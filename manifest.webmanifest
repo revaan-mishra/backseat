@@ -1,0 +1,1 @@
+{"name": "Backseat", "short_name": "Backseat", "start_url": "./", "display": "standalone", "theme_color": "#190f1a", "background_color": "#190f1a", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
