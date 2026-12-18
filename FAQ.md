@@ -1,3 +1,11 @@
-# Faq
+# FAQ
 
-The atlas and text are embedded. Community photos need network access. Progress is local to this browser. Backups omit personal images. No live console connection.
+**Will the introduction show every time?** No. On supported browsers, First Ride records its presentation locally. Existing users get a one-time non-blocking invitation. Replay it anytime under Guide.
+
+**Where do I go for an outing?** Open its Map & waypoints. Select a numbered stop, use the overview or zoom control, then place your waypoint in GTA VI. Community destinations are reported map positions, named landmarks are starting points, and area-only markers are not confirmed precise locations. Check in-game mission markers when available.
+
+**Why does a shop or encounter not appear?** Availability can depend on game progress, time, characters, branch and chance. Some exact locations remain unconfirmed, and the app explicitly labels them. It does not have access to your PlayStation or current save.
+
+**Can I use Backseat offline?** The Atlas, route maps and text are embedded; once the service worker has cached the app, these work without network. External outfit photos and guides require a connection.
+
+**Where is my progress?** Locally in your browser. Export it in Settings. Backups omit personal images.
