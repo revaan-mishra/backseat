@@ -2,7 +2,7 @@
 
 **Will the introduction show every time?** No. On supported browsers, First Ride records its presentation locally. Existing users get a one-time non-blocking invitation. Replay it anytime under Guide.
 
-**Where do I go for an outing?** Open its Map & waypoints. Select a numbered stop, use the overview or zoom control, then place your waypoint in GTA VI. Community destinations are reported map positions, named landmarks are starting points, and area-only markers are not confirmed precise locations. Check in-game mission markers when available.
+**Where do I go for an outing?** Open its Map & waypoints. Select a named stop, use the overview or zoom control, then place your waypoint in GTA VI. Community destinations are reported map positions, named landmarks are starting points, and area-only markers are not confirmed precise locations. Check in-game mission markers when available.
 
 **Why does a shop or encounter not appear?** Availability can depend on game progress, time, characters, branch and chance. Some exact locations remain unconfirmed, and the app explicitly labels them. It does not have access to your PlayStation or current save.
 
@@ -17,7 +17,7 @@ The app uses straight-line map distances and editorial time allowances. It does 
 Yes. Started itineraries live in local browser storage and your progress export. Skip is not completion. Swap recalculates remaining stops; end and plan another whenever needed.
 
 **What do the map symbols mean?**
-The visible Map key describes category icons, numbered references, named landmarks, approximate areas and selected/next stops. Cluster counts expand into a list. Locality labels are drawn from source-address data and are not exact boundaries. Bearings and distance bars are approximate straight-line game-world estimates; set your waypoint in the game yourself.
+Symbols & controls describes category icons, named references, named landmarks, approximate areas and selected/next stops. Stacked symbols zoom in or open a list. Locality labels are drawn from source-address data and are not exact boundaries. Bearings and distance bars are approximate straight-line game-world estimates; set your waypoint in the game yourself.
 
 ### How do I find something without a specific destination?
 

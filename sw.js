@@ -1,5 +1,5 @@
 // A complete release is cached before activation. Third-party photos are not cached.
-const name='backseat-183d43fdc117';
+const name='backseat-f6192affcb0a';
 const root=new URL('./',self.location.href).href;
 const shell=['index.html', 'catalogue.js', 'app.js', 'styles.css', 'atlas.webp', 'manifest.webmanifest', 'icon.png', 'icon-192.png', 'apple-touch-icon.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{

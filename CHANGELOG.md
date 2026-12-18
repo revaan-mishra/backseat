@@ -1,3 +1,10 @@
+## Atlas interaction update — 18 December 2026
+
+- Preview place names in the Atlas without leaving the map. Selected maps show the name and district, plus Area and Site controls where a focus is available.
+- Replace numeric map markers with category symbols and stacked groups. Add touch drag thresholds, keyboard and wheel zoom, and reduced motion.
+- Search by guide title, source label, shop alias or address. Restore the previous place and directory state.
+- Page long lists, fold away the directory and use searchable choice sheets across discovery filters, planning, route selection and outfit sorting.
+
 # Discovery and navigation update — 18 December 2026
 
 - Redesigned Explore as a responsive curated home with separate, searchable Browse and visible filter status.

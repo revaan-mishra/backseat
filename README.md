@@ -32,7 +32,7 @@ Explore opens with a curated home rather than a wall of filters and cards. The c
 
 Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting pin, an interest, and optional game-time and character constraints. Backseat creates up to three compatible, mapped stops within the estimated budget, prioritising nearby and source-supported outings.
 
-- Preview the itinerary before committing. Open the numbered stops to inspect directions.
+- Preview the itinerary before committing. Open the named stops to inspect directions.
 - Start or resume the next stop from Explore. Ride Mode guides you one instruction at a time.
 - Swap an unavailable stop, skip it, or explicitly mark it discovered. Your session persists on your device.
 - Estimates use straight-line distance and a travel allowance, not road routing or real-time game data. Story unlocks, encounter timings and availability remain unverified. A broad starting region assumes five minutes of initial travel.
@@ -41,9 +41,9 @@ Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting
 
 | Explore | What you can do |
 | :--- | :--- |
-| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 290 entries with multi-word search, visible active filters and progressive results. Nearby discoveries appear directly on location and guide screens. |
-| **Ride Mode** | Use interactive maps that fit mapped stops, distinct source-precision markers, a numbered waypoint directory, and named orientation landmarks with straight-line bearings; then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
-| **Atlas** | Pan, pinch and zoom a shared map with named localities, distinct category symbols and an always-visible key. Search/filter before the map; expand clusters into a named list, inspect nearby reference landmarks and use a mapped Play Session start. |
+| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 290 entries with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
+| **Ride Mode** | Use interactive maps that fit mapped stops, distinct source-precision markers, a named waypoint directory, and named orientation landmarks with straight-line bearings; then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
+| **Atlas** | Pan, pinch and zoom a shared map with named localities, distinct category symbols and a collapsible symbol guide. Search/filter before the map; expand clusters into a named list, inspect nearby reference landmarks and use a mapped Play Session start. |
 | **Wardrobe** | Browse film-inspired, streetwear, coastal, tailored and after-dark looks. See tagged clothing pieces, creator references, store names and known in-game prices. Save a look or attach your own screenshot locally. |
 | **Store run** | Combine saved outfits into a shopping list and see mapped store choices. Explicit branches are distinguished from unspecified name matches or alternate branches. Shared pieces appear once and owned items are excluded. |
 | **Scenes** | Get a curated cinematic session with an outfit, car suggestion, soundtrack inspiration and a mapped itinerary. |
@@ -69,10 +69,16 @@ Where available, the item breakdown tells you what to wear, where to shop and wh
 
 Backseat connects the things you want to do instead of making you jump between a collectible map, a style guide, a video walkthrough and your own notes.
 
+## Find the same place on your TV
+
+Search Atlas by venue, neighbourhood, guide title or store alias. Tap a stack to zoom in, then select an icon to preview its name and neighbourhood. Choose **Directions** for the local view. On your game map, use **Area** to match the neighbourhood and **Site** to match the nearest road bend or stretch of coast. The gold ring marks the reported position. Set your waypoint in the game using its on-screen prompt.
+
+The place directory stays collapsed until needed. Browse, Wardrobe, Saved and Scenes show six entries per page. Filters open in a choice sheet, with search for longer lists.
+
 ## Read the map at a glance
 
 - **Category symbols** identify activities, clothing, food, nightlife, motoring, outdoors, shops, interiors and landmarks; clusters expand into a list of their named places.
-- **Numbered map references** correspond to a selectable directory. A solid round marker is a reported point, a square marker is a named landmark, and a dashed marker suggests an area or uncertain position. A highlighted outline marks the selected/next place.
+- **Named map references** correspond to a selectable directory. A solid round marker is a reported point, a square marker is a named landmark, and a dashed marker suggests an area or uncertain position. A highlighted outline marks the selected/next place.
 - **Locality names** derive from existing source addresses; they are approximate orientation labels, not official boundaries or independently confirmed game markers. Nearby named source landmarks and straight-line bearings help you align the map with your game.
 - Drag or pinch across maps, use +/−, Fit pins/stops, Full map or Center, and use the inset to understand your current viewport. Set the waypoint manually in GTA VI. No road-route navigation or live player location is claimed.
 
