@@ -9,3 +9,9 @@
 **Can I use Backseat offline?** The Atlas, route maps and text are embedded; once the service worker has cached the app, these work without network. External outfit photos and guides require a connection.
 
 **Where is my progress?** Locally in your browser. Export it in Settings. Backups omit personal images.
+
+**How does Play Session estimate travel?**
+The app uses straight-line map distances and editorial time allowances. It does not know your console location, real-time road route, story progression or current game clock. Broad region starts assume five minutes to the first stop.
+
+**Can I resume or skip a session?**
+Yes. Started itineraries live in local browser storage and your progress export. Skip is not completion. Swap recalculates remaining stops; end and plan another whenever needed.

@@ -3,7 +3,7 @@
 
   <h1>Backseat</h1>
 
-  <p><strong>Find a different kind of night in Leonida.</strong></p>
+  <p><strong>Make time for Leonida.</strong></p>
   <p>A spoiler-controlled second screen for GTA VI. Discover overlooked encounters, build your next outfit, and turn free roam into an evening worth playing.</p>
 
   <p><a href="https://revaan-mishra.github.io/backseat/"><strong>Open Backseat ↗</strong></a> · <a href="#get-backseat-on-your-phone">Install on iPhone</a> · <a href="#inside-backseat">Explore the features</a></p>
@@ -12,7 +12,7 @@
 
 ---
 
-[![Backseat’s live Explore screen, with mood filters, a recommended encounter and an in-game waypoint](explore-preview.jpg)](https://revaan-mishra.github.io/backseat/)
+**[Open the latest live build →](https://revaan-mishra.github.io/backseat/)**
 
 ## A different way to explore Leonida
 
@@ -22,23 +22,32 @@ Pick the kind of session you feel like having. See the starting point on a map, 
 
 ## Leonida, by the numbers
 
-| **2,542** map locations | **73** guided experiences | **135** outfit recipes | **14** cinematic outings |
+| **2,584** map locations | **172** discoveries | **135** outfit recipes | **14** cinematic outings |
 | :---: | :---: | :---: | :---: |
-| Includes community activity waypoints | Includes 25 vehicle hunts | Jason, Lucia & duo looks | A look, a ride and a route |
+| Searchable, interactive Atlas | 73 guided · 42 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
 
-The catalogue also includes **57 reference leads** that are kept separate from guided recommendations. All 73 guided experiences have a visible map: 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
+Explore makes all three collections directly visible: **73 guided outings, 42 quick discoveries, and 57 research leads**. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
+
+## Play Session — your next hour, planned
+
+Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting pin, an interest, and optional game-time and character constraints. Backseat creates up to three compatible, mapped stops within the estimated budget, prioritising nearby and source-supported outings.
+
+- Preview the itinerary before committing. Open the numbered stops to inspect directions.
+- Start or resume the next stop from Explore. Ride Mode guides you one instruction at a time.
+- Swap an unavailable stop, skip it, or explicitly mark it discovered. Your session persists on your device.
+- Estimates use straight-line distance and a travel allowance, not road routing or real-time game data. Story unlocks, encounter timings and availability remain unverified. A broad starting region assumes five minutes of initial travel.
 
 ## Inside Backseat
 
 | Explore | What you can do |
 | :--- | :--- |
-| **Explore** | Discover supernatural sightings, hidden interiors, unusual side stories, music discoveries, film references and car hunts. Filter by mood, area, session duration, time of day and protagonist. |
+| **Explore** | Start a Play Session or browse all, guided, quick and research-lead collections. Search, filter by mood, region, duration, time and character, and load more results progressively. |
 | **Ride Mode** | View the embedded route map, select numbered waypoints, then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
-| **Atlas** | Search named places, streets, venues and activity pins. Use a landmark as your starting point, find nearby places by category and estimated distance, and plan a three-stop night out, makeover, garage day or day trip. |
+| **Atlas** | Pan, pinch, zoom or fit the full-width map. Tap clustered markers, filter and search locations, then open nearby activities, shops or an exact Play Session starting pin. |
 | **Wardrobe** | Browse film-inspired, streetwear, coastal, tailored and after-dark looks. See tagged clothing pieces, creator references, store names and known in-game prices. Save a look or attach your own screenshot locally. |
 | **Store run** | Combine saved outfits into a single shopping list. Shared pieces appear once, items already owned are excluded, and shops with the most matches come first. |
 | **Scenes** | Get a curated cinematic session with an outfit, car suggestion, soundtrack inspiration and a mapped itinerary. |
-| **First Ride & Glovebox** | Optional first-visit introduction and an integrated quick guide, with direct links to each feature. Returning users can replay the introduction from Guide. |
+| **First Ride & Glovebox** | Optional first-visit introduction, contextual task hints within each feature, and an integrated quick guide with direct links. Returning users can replay the introduction from Guide. |
 | **Saved** | Keep places, outfits and outings you want to return to. Mark discoveries, dismiss recommendations or export your progress. |
 
 ### Community style, not AI-generated outfits
@@ -49,7 +58,7 @@ Where available, the item breakdown tells you what to wear, where to shop and wh
 
 ## A different way to experience the game
 
-- **Twenty minutes, after dark:** choose Supernatural, open a recommended encounter, and use the in-game waypoint and Ride Mode instead of a full walkthrough.
+- **Thirty minutes, after dark:** plan a Play Session with Supernatural and your current region; follow the map and Ride Mode or swap an unavailable encounter.
 - **A quiet afternoon:** choose a waterfront or interesting venue in Atlas and build a three-stop outing around it.
 - **A new look:** save two outfits, open Store run, and make one shopping trip for the missing pieces.
 - **A movie night:** pick a Scene, dress the part, find a suitable ride, and follow the suggested stops at your own pace.
@@ -67,7 +76,7 @@ You can also open it directly in a modern desktop or mobile browser. No download
 ## Designed to stay out of your way
 
 - **Spoiler-controlled:** encounter previews avoid revealing the payoff; detailed answers are tucked away where available. Directions necessarily reveal some locations and prerequisites.
-- **Offline-friendly:** the catalogue and atlas are embedded in the app. The service worker is designed to cache the app after an online visit. External photos and source guides still require connectivity.
+- **Offline-friendly:** the catalogue and Atlas are bundled with the app. The service worker caches a complete versioned shell, including the map, after a successful online visit. External photos and source guides still require connectivity.
 - **Private by design:** no Backseat account, analytics or console connection. Saved items, steps, preferences and personal outfit screenshots stay in browser storage. You can turn remote images off.
 - **Your progress stays yours:** use Settings to export and import progress across devices. Backups omit personal screenshots; clearing browser data can erase local progress.
 
@@ -77,7 +86,7 @@ Backseat is an independent, community-researched fan companion, built around fre
 
 ### Under the hood
 
-Vanilla HTML, CSS and JavaScript · embedded data and map assets · local browser storage · web app manifest · service worker · GitHub Pages.
+Vanilla HTML, CSS and JavaScript · local browser storage · web app manifest · versioned service worker · GitHub Pages. Source is split into `index.html`, `styles.css`, `app.js`, `catalogue.js` and `atlas.webp`; run a local static server (e.g. `python3 -m http.server 8000`) inside the release folder for development. No build step or dependencies.
 
 For local use, clone the repository and serve its root with a static HTTP server:
 
