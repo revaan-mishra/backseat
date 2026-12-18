@@ -1,3 +1,18 @@
+# Discovery and navigation update — 18 December 2026
+
+- Redesigned Explore as a responsive curated home with separate, searchable Browse and visible filter status.
+- Added 118 source-attributed discoveries and map pins: 55 Easter eggs and mysteries, 35 sightseeing, 16 drone races and 12 underwater. 290 total discovery records; 2,702 places.
+- Added unvisited, mapped Surprise me, new Play Session collections, and distance-sorted nearby discoveries on guide and Atlas detail pages. Underwater stops require an explicit planning selection.
+- Retained local preferences/progress, original guide content, wardrobe and scenes. All map and reliability improvements in the next section are included.
+
+# Map navigation usability update — 18 Dec 2026
+
+- Added a shared interactive map across Atlas, routes, scenes, sessions, local outings and wardrobe store choices, with category symbols, visible legends, source-precision marker shapes, status and selected markers.
+- Named source-derived locality labels, nearby orientation landmarks, bearings, scale bars and an overview inset give real context. Fit stops instead of zooming every itinerary to the full state.
+- Atlas filters move above the map; return to a prior filtered directory/camera after selecting a place. Cluster lists and numbered directories make overlapping targets findable.
+- Clarified shop name matches vs explicit branches; approximate/unavailable sites cannot be selected as session starts. Unpinned leads no longer show a map masquerading as a destination.
+- No new game coordinates, boundaries, entrances or road directions invented. Source data and local progress stay intact.
+
 # Play Session update — 18 Dec 2026
 
 - Added time-budgeted, mapped Play Session planning with persistent itinerary, swap/skip and completion.

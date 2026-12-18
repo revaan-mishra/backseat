@@ -15,3 +15,10 @@ The app uses straight-line map distances and editorial time allowances. It does 
 
 **Can I resume or skip a session?**
 Yes. Started itineraries live in local browser storage and your progress export. Skip is not completion. Swap recalculates remaining stops; end and plan another whenever needed.
+
+**What do the map symbols mean?**
+The visible Map key describes category icons, numbered references, named landmarks, approximate areas and selected/next stops. Cluster counts expand into a list. Locality labels are drawn from source-address data and are not exact boundaries. Bearings and distance bars are approximate straight-line game-world estimates; set your waypoint in the game yourself.
+
+### How do I find something without a specific destination?
+
+On Explore, choose a collection such as Easter eggs & mysteries, sightseeing or activities, or try Surprise me. Browse all lets you search by multiple words and narrow the results; applied filters are always shown. Selecting an Atlas pin surfaces nearby mapped discoveries; distances are not driving routes. Underwater stops need suitable in-game gear.

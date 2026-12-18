@@ -22,11 +22,11 @@ Pick the kind of session you feel like having. See the starting point on a map, 
 
 ## Leonida, by the numbers
 
-| **2,584** map locations | **172** discoveries | **135** outfit recipes | **14** cinematic outings |
+| **2,702** map locations | **290** discoveries | **135** outfit recipes | **14** cinematic outings |
 | :---: | :---: | :---: | :---: |
-| Searchable, interactive Atlas | 73 guided · 42 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
+| Searchable, interactive Atlas | 73 guided · 160 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
 
-Explore makes all three collections directly visible: **73 guided outings, 42 quick discoveries, and 57 research leads**. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
+Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **73 guided outings, 160 quick discoveries, and 57 research leads**. Browse by Easter eggs & mysteries (108 entries), side stories, activities (37), sightseeing (35), underwater discoveries (12), quick detours and guided outings. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped outing, and Atlas pins and route guides surface nearby discoveries by straight-line distance. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
 
 ## Play Session — your next hour, planned
 
@@ -41,14 +41,18 @@ Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting
 
 | Explore | What you can do |
 | :--- | :--- |
-| **Explore** | Start a Play Session or browse all, guided, quick and research-lead collections. Search, filter by mood, region, duration, time and character, and load more results progressively. |
-| **Ride Mode** | View the embedded route map, select numbered waypoints, then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
-| **Atlas** | Pan, pinch, zoom or fit the full-width map. Tap clustered markers, filter and search locations, then open nearby activities, shops or an exact Play Session starting pin. |
+| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 290 entries with multi-word search, visible active filters and progressive results. Nearby discoveries appear directly on location and guide screens. |
+| **Ride Mode** | Use interactive maps that fit mapped stops, distinct source-precision markers, a numbered waypoint directory, and named orientation landmarks with straight-line bearings; then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
+| **Atlas** | Pan, pinch and zoom a shared map with named localities, distinct category symbols and an always-visible key. Search/filter before the map; expand clusters into a named list, inspect nearby reference landmarks and use a mapped Play Session start. |
 | **Wardrobe** | Browse film-inspired, streetwear, coastal, tailored and after-dark looks. See tagged clothing pieces, creator references, store names and known in-game prices. Save a look or attach your own screenshot locally. |
-| **Store run** | Combine saved outfits into a single shopping list. Shared pieces appear once, items already owned are excluded, and shops with the most matches come first. |
+| **Store run** | Combine saved outfits into a shopping list and see mapped store choices. Explicit branches are distinguished from unspecified name matches or alternate branches. Shared pieces appear once and owned items are excluded. |
 | **Scenes** | Get a curated cinematic session with an outfit, car suggestion, soundtrack inspiration and a mapped itinerary. |
 | **First Ride & Glovebox** | Optional first-visit introduction, contextual task hints within each feature, and an integrated quick guide with direct links. Returning users can replay the introduction from Guide. |
 | **Saved** | Keep places, outfits and outings you want to return to. Mark discoveries, dismiss recommendations or export your progress. |
+
+### Expanded discovery catalogue
+
+118 newly curated map-based entries: 55 Easter eggs and mysteries, 35 sightseeing stops, 16 drone-race activities, and 12 underwater discoveries. Each includes a source-attributed map pin, specific visual or interaction clue, preparation and availability caveats. The Open GTA 6 Map and GTA6Help snapshots are community sources; a map record does not establish a quest trigger, access, depth or reward. Underwater discoveries require suitable in-game equipment and are excluded from general Play Session recommendations unless explicitly requested.
 
 ### Community style, not AI-generated outfits
 
@@ -64,6 +68,13 @@ Where available, the item breakdown tells you what to wear, where to shop and wh
 - **A movie night:** pick a Scene, dress the part, find a suitable ride, and follow the suggested stops at your own pace.
 
 Backseat connects the things you want to do instead of making you jump between a collectible map, a style guide, a video walkthrough and your own notes.
+
+## Read the map at a glance
+
+- **Category symbols** identify activities, clothing, food, nightlife, motoring, outdoors, shops, interiors and landmarks; clusters expand into a list of their named places.
+- **Numbered map references** correspond to a selectable directory. A solid round marker is a reported point, a square marker is a named landmark, and a dashed marker suggests an area or uncertain position. A highlighted outline marks the selected/next place.
+- **Locality names** derive from existing source addresses; they are approximate orientation labels, not official boundaries or independently confirmed game markers. Nearby named source landmarks and straight-line bearings help you align the map with your game.
+- Drag or pinch across maps, use +/−, Fit pins/stops, Full map or Center, and use the inset to understand your current viewport. Set the waypoint manually in GTA VI. No road-route navigation or live player location is claimed.
 
 ## Get Backseat on your phone
 
