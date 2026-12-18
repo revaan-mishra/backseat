@@ -1,3 +1,10 @@
+## 19 December 2026 — Exploration and wardrobe update
+
+- Added Around Me, cross-category search, named lists, recent items, individual links and undo.
+- Added full-screen maps, source agreement notes, two-interest sessions with alternatives and skip replanning, and three guide detail levels.
+- Added ten editorial collections and 36 mapped stops, including wildlife, story-dependent encounters, interiors, equipment and salvage. 326 total entries, including 57 research leads.
+- Wardrobe Studio, comparison, ownership matching, accessibility preferences, offline photo management and cache updates. Progress keeps its existing storage key.
+
 ## Atlas interaction update — 18 December 2026
 
 - Preview place names in the Atlas without leaving the map. Selected maps show the name and district, plus Area and Site controls where a focus is available.

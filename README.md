@@ -20,13 +20,23 @@ You have a controller in your hand, half an hour to spare, and a state full of t
 
 Pick the kind of session you feel like having. See the starting point on a map, get just enough direction to reach it, and discover the rest for yourself. Or give your character a completely different look, take a scenic drive, and make your own little movie.
 
+## Start where you are
+
+Choose **Around Me**, search for a landmark you recognise in the game and select **Use as my location**. Backseat remembers the place on this device. Choose Day or Night for nearby suggestions, or plan a trip from that point. No phone location permission or PS5 connection is involved.
+
+- **Play Session** accepts up to two interests and offers up to three different plans within the estimated budget. Preview travel and activity time, swap a stop, or skip one to recalculate. Completing a session stop moves your selected location there.
+- **Field collections** link themed stops. Rabbit holes distinguish source-linked clues from editorial connections. Choose Discover, Guide or Reveal in Settings and change the level for one outing when needed. Place names and sources may contain clues.
+- **Search Backseat** searches guides, places, looks and scenes. Share an individual link or add it to a private collection. Recent visits and collections are included in progress exports. Personal photos stay on your device.
+- **Wardrobe Studio** compares two looks, recognises matching owned item names, estimates remaining spend and offers alternative colours when the catalogue supports them. Screen icons and coordinated looks are available under Wardrobe.
+- **Settings** includes text size, contrast, motion, offline photo management and updates. Maps can expand to fill the screen.
+
 ## Leonida, by the numbers
 
-| **2,702** map locations | **290** discoveries | **135** outfit recipes | **14** cinematic outings |
+| **2,738** map locations | **326** discoveries | **135** outfit recipes | **14** cinematic outings |
 | :---: | :---: | :---: | :---: |
-| Searchable, interactive Atlas | 73 guided · 160 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
+| Searchable, interactive Atlas | 73 guided · 196 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
 
-Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **73 guided outings, 160 quick discoveries, and 57 research leads**. Browse by Easter eggs & mysteries (108 entries), side stories, activities (37), sightseeing (35), underwater discoveries (12), quick detours and guided outings. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped outing, and Atlas pins and route guides surface nearby discoveries by straight-line distance. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
+Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **73 guided outings, 196 quick discoveries, and 57 research leads**. Browse by Easter eggs & mysteries (108 entries), side stories, activities (38), sightseeing (35), underwater discoveries (16), quick detours and guided outings. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped outing, and Atlas pins and route guides surface nearby discoveries by straight-line distance. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
 
 ## Play Session — your next hour, planned
 
@@ -41,7 +51,7 @@ Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting
 
 | Explore | What you can do |
 | :--- | :--- |
-| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 290 entries with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
+| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 326 entries with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
 | **Ride Mode** | Use interactive maps that fit mapped stops, distinct source-precision markers, a named waypoint directory, and named orientation landmarks with straight-line bearings; then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
 | **Atlas** | Pan, pinch and zoom a shared map with named localities, distinct category symbols and a collapsible symbol guide. Search/filter before the map; expand clusters into a named list, inspect nearby reference landmarks and use a mapped Play Session start. |
 | **Wardrobe** | Browse film-inspired, streetwear, coastal, tailored and after-dark looks. See tagged clothing pieces, creator references, store names and known in-game prices. Save a look or attach your own screenshot locally. |
@@ -122,3 +132,7 @@ GTA VI Landmarks Data and Map Tiles © [GTADB.org and contributors](https://map.
 [Features](FEATURES.md) · [Installation](INSTALLATION.md) · [FAQ](FAQ.md) · [Changelog](CHANGELOG.md)
 
 <sub>GTA VI and its associated names and marks belong to their respective owners. Backseat is unofficial and is not affiliated with Rockstar Games or Take-Two Interactive.</sub>
+
+### Release checks
+
+Run `node validate.cjs` from this directory with Node 20 or later. It checks IDs, map bounds, known source disagreements, relationships, HTTPS link format, syntax and offline shell integrity. It does not confirm network availability or in-game access.
