@@ -22,7 +22,8 @@
   "sources": [
    "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
    "https://www.gta6choices.com/locations/easter-eggs/skunk-ape-roadside-sighting",
-   "https://www.gta6map.net/wiki/gta-6/guides/gta-6-mysteries"
+   "https://www.gta6map.net/wiki/gta-6/guides/gta-6-mysteries",
+   "https://howtogta6.com/secrets/bigfoot"
   ],
   "kind": "Chance encounter",
   "certainty": "Multiple guides; random spawn",
@@ -55,6 +56,5 @@
    "near": "L3748"
   }
  ],
- "anchor": "Qr56-1",
- "links": "https://howtogta6.com/secrets/bigfoot"
+ "anchor": "Qr56-1"
 }

@@ -22,7 +22,8 @@
   "retry": "If dawn arrives first, retry the following night. Start earlier for the boat section; a metal detector can help locate the wreck.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/st-lucia-lighthouse-ghost-ship",
-   "https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough"
+   "https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
   ],
   "kind": "Multi-stage encounter",
   "certainty": "Several guides; time-sensitive",
@@ -68,6 +69,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr101-1",
- "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+ "anchor": "Qr101-1"
 }

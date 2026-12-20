@@ -19,7 +19,8 @@
   "finish": "The underwater landmark has been seen; no mission needs starting.",
   "retry": "The pin is community-mapped to the underwater sculpture. Keep the boat nearby and allow for visibility and depth; exact in-game placement has not been independently checked.",
   "sources": [
-   "https://www.gta6choices.com/locations/easter-eggs/kraken-shipwreck"
+   "https://www.gta6choices.com/locations/easter-eggs/kraken-shipwreck",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
   ],
   "kind": "Search area",
   "certainty": "Several guides; approximate location",
@@ -41,6 +42,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr109-1",
- "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+ "anchor": "Qr109-1"
 }

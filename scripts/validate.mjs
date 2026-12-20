@@ -1,5 +1,6 @@
 // Content validation. Run: npm run validate. Ported from validate.cjs, now reading content/.
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { buildCatalogue } from './build-content.mjs';
 
 const data = buildCatalogue();
@@ -29,7 +30,16 @@ for (const [id, ms] of Object.entries(data.questMaps)) {
 }
 for (const f of data.fits) { https(f.url); if (f.photo) https(f.photo); assert(f.items.length, f.id); }
 for (const sc of data.scenes) assert(data.fits.some(f => f.id === sc.fit) && sc.stops.every(id => data.routes.some(r => r.id === id)), sc.id);
-for (const [k, list] of Object.entries(data.trails)) assert(list.every(id => ids.has(id)), 'Trail ' + k + ' references unknown guide');
+// Editorial data lives in content/collections.json and must point at real guides.
+const col = data.collections, guideIds = new Set(routes.map(r => r.id));
+assert(col.featured.every(id => guideIds.has(id)), 'featured references an unknown guide');
+for (const s of col.shelves) { assert(s.name && s.why && s.ids.length, 'Empty shelf ' + s.name); assert(s.ids.every(id => guideIds.has(id)), 'Shelf ' + s.name + ' references an unknown guide'); }
+for (const [from, [to, note]] of Object.entries(col.related)) assert(guideIds.has(from) && guideIds.has(to) && note, 'Bad related link ' + from);
+for (const f of data.fits) if (f.unlockGuide) assert(guideIds.has(f.unlockGuide), f.id + ' unlockGuide');
+// Region names come from one list; aliases are normalised, anything else must be added deliberately.
+const regions = JSON.parse(fs.readFileSync('content/regions.json', 'utf8'));
+for (const r of routes) assert(regions.regions.includes(r.region), 'Unknown region "' + r.region + '" on ' + r.id + (regions.aliases[r.region] ? ' (use "' + regions.aliases[r.region] + '")' : ''));
+for (const r of routes) for (const u of r.sources || []) assert(!r.sources.some((v, i) => v === u && r.sources.indexOf(v) !== i), 'Duplicate source on ' + r.id);
 
 const flamingos = data.routes.filter(r => r.category === 'Flamingos');
 assert.equal(flamingos.length, 24);
@@ -42,4 +52,4 @@ for (const card of flamingos) {
   matched.add(m.other);
   assert(card.steps.length >= 2 && card.prep && card.retry && card.spoiler, card.id);
 }
-console.log(`Validated ${routes.length} discoveries, ${points.size} positions, ${data.fits.length} outfits, ${data.scenes.length} scenes, ${Object.keys(data.trails).length} trails; 24 Flamingos verified.`);
+console.log(`Validated ${routes.length} discoveries, ${points.size} positions, ${data.fits.length} outfits, ${data.scenes.length} scenes, ${col.shelves.length} shelves; 24 Flamingos verified.`);

@@ -20,7 +20,8 @@
   "finish": "The secret mission resolves when you escape; make sure you collected the item before leaving.",
   "retry": "Sources disagree whether it starts after Coffee Break or from Chapter 3. If you just get a normal Busted screen, reload the save and try the street stop another time.",
   "sources": [
-   "https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only"
+   "https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only",
+   "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"
   ],
   "kind": "Secret mission",
   "certainty": "Community guides; trigger disputed; missable",
@@ -40,6 +41,5 @@
    "near": "L1606"
   }
  ],
- "anchor": "L1606",
- "links": "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"
+ "anchor": "L1606"
 }

@@ -4,7 +4,7 @@
   "id": "field-easter-egg-117",
   "title": "Below the hotel",
   "theme": "Hidden places",
-  "region": "Lummox County",
+  "region": "Lummox",
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
@@ -39,6 +39,5 @@
    "offset": 0
   }
  ],
- "anchor": null,
- "links": null
+ "anchor": null
 }

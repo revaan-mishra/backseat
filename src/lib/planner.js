@@ -2,7 +2,7 @@
 import {dist} from './geo.js';
 export function createPlanner({D,byId,indexPlaces,placeStatus,state:S}){
  const has=(k,id)=>S()[k].includes(id);
- function rank(x){let s=0;const first=['r1','r101','r50','r54','r87','r56','x02','r49','m83','r67','m25','x04'];s+=first.includes(x.id)?(first.length-first.indexOf(x.id))*1.5:0;s+=x.sources?.length>1?1:0;s-=x.reference?12:x.kind==='Quick discovery'?3:0;s+=D.questMaps[x.id]?.[0]?.kind==='point'?18:D.questMaps[x.id]?.[0]?.kind==='landmark'?8:-18;s+=has('saved',x.id)?5:0;s+=S().liked.filter(id=>byId[id]?.theme===x.theme).length*3;s-=has('seen',x.id)?5:0;s+= x.id.charCodeAt(0)%5/10;return s;}
+ function rank(x){let s=0;const first=D.collections.featured;s+=first.includes(x.id)?(first.length-first.indexOf(x.id))*1.5:0;s+=x.sources?.length>1?1:0;s-=x.reference?12:x.kind==='Quick discovery'?3:0;s+=D.questMaps[x.id]?.[0]?.kind==='point'?18:D.questMaps[x.id]?.[0]?.kind==='landmark'?8:-18;s+=has('saved',x.id)?5:0;s+=S().liked.filter(id=>byId[id]?.theme===x.theme).length*3;s-=has('seen',x.id)?5:0;s+= x.id.charCodeAt(0)%5/10;return s;}
  function sanitizeSessionConfig(v={}){
   const allowed=['All',...new Set(D.routes.map(r=>r.region))];
   return {second:typeof v.second==='string'?v.second:'',start:D.places.some(p=>p[0]===v.start)?v.start:'',region:allowed.includes(v.region)?v.region:'All',minutes:[15,30,45,60,90].includes(Number(v.minutes))?Number(v.minutes):30,mood:['All','Side stories','Supernatural','Hidden places','Slow living','Cinema & cars','Music','Odd jobs','Quick discovery','Easter eggs','Activities','Sightseeing','Underwater','Flamingos','Wildlife','Together','Locals','Chance encounters','Interiors','Gear','Rare rides','Photography'].includes(v.mood)?v.mood:'All',clock:['Flexible','Day','Night'].includes(v.clock)?v.clock:'Flexible',party:['Either','Solo','Jason','Lucia','Duo'].includes(v.party)?v.party:'Either'};
@@ -25,7 +25,7 @@ export function createPlanner({D,byId,indexPlaces,placeStatus,state:S}){
   if(c.second)return sessionEligible(r,{...c,second:''})||sessionEligible(r,{...c,mood:c.second,second:''});
   const first=D.questMaps[r.id]?.[0],p=first&&indexPlaces.get(first.id);
   if(!p||first.conflict||!['point','landmark'].includes(first.kind)||placeStatus(p)||has('done',r.id)||has('hidden',r.id)||r.reference)return false;
-  if(/return days later|final ritual|several days|multi.day/i.test(r.clock)||r.id==='r67')return false;
+  if(/return days later|final ritual|several days|multi.day/i.test(r.clock)||r.sessionExcluded)return false;
   if(c.region!=='All'&&!c.start&&r.region!==c.region)return false;
   if(r.category==='Flamingos'&&c.mood!=='Flamingos')return false;
   if(r.category==='Underwater'&&c.mood!=='Underwater')return false;

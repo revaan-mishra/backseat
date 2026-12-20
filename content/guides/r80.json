@@ -18,7 +18,8 @@
   "clock": "Any",
   "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts"
+   "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts",
+   "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
@@ -40,6 +41,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr80-1",
- "links": "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
+ "anchor": "Qr80-1"
 }

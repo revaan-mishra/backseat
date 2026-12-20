@@ -4,7 +4,7 @@
   "id": "field-standout-vehicle-006",
   "title": "Moreau off-roader",
   "theme": "Cinema & cars",
-  "region": "Lummox County",
+  "region": "Lummox",
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
@@ -39,6 +39,5 @@
    "offset": 0
   }
  ],
- "anchor": null,
- "links": null
+ "anchor": null
 }

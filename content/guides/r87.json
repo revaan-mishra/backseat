@@ -21,7 +21,8 @@
   "retry": "If the balloon is missing, try midnight and return another night. Guides differ on whether the window ends at 02:00 or 04:00 and on the ticket.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/haymarket-killer-clown",
-   "https://www.gtaboom.com/gta-6-killer-clown-balloon-elevator-easter-egg-e23b/"
+   "https://www.gtaboom.com/gta-6-killer-clown-balloon-elevator-easter-egg-e23b/",
+   "https://howtogta6.com/news/gta-6-it-clown-easter-egg-where-to-find-the-haunted-haymarket-hotel-elevator"
   ],
   "kind": "Hidden interaction",
   "certainty": "Several guides; timing disputed",
@@ -56,6 +57,5 @@
    "near": "L114"
   }
  ],
- "anchor": "Qr87-1",
- "links": "https://howtogta6.com/news/gta-6-it-clown-easter-egg-where-to-find-the-haunted-haymarket-hotel-elevator"
+ "anchor": "Qr87-1"
 }

@@ -336,7 +336,7 @@ function fitDetail(f){
  const shops=shopPlan(f);
  s+=shops.length?shopOverview(shops.map(x=>x.shop),f.id)+shops.map(x=>'<div class="store-plan"><b>'+h(x.shop)+'</b>'+storeMapLinks(x.shop)+'<ul>'+x.items.map(i=>'<li>'+h(i.item[0])+'</li>').join('')+'</ul></div>').join(''):'<div class="empty">All tagged items owned.</div>';
  s+='<p class="small-note">Grouped by available branch to reduce visits. No travel-time optimisation or live stock data. Substitute labels are retained from the guide.</p>';
- if(f.id==='f78')s+=b('open:x03','Open the shirt-unlock route →','primary full');
+ if(f.unlockGuide)s+=b('open:'+f.unlockGuide,'Open the unlock route →','primary full');
  s+='<div class="panel"><h3>Wear it somewhere</h3>'+D.scenes.filter(sc=>sc.fit===f.id).map(sc=>b('open:'+sc.id,h(sc.title)+' →','secondary full')).join('')+(D.scenes.some(sc=>sc.fit===f.id)?'':b(' tab:Scenes'.trim(),'Browse cinematic scenes →','secondary full'))+'</div></div>';
  return s;
 }
@@ -952,22 +952,7 @@ function followLink(){
  const id=new URLSearchParams(location.hash.slice(1)).get('item');if(!id||!Object.hasOwn(byId,id))return false;
  if(indexPlaces.has(id)){center=id;remember(id);setTab('Atlas')}else openId(id);return true
 }
-const shelves=[
- ['A changing world','dis-easter-egg-066 dis-easter-egg-099 p4-waink-curiosity-039 p4-random-event-022 p4-random-event-382','Storms, chance events and places worth a return visit. Check the conditions before travelling.'],
- ['Two at a time','qd-easter-eggs-21011994 p4-random-event-982 field-random-event-414 p4-easter-egg-159','Bring Jason and Lucia. Keep an ear out for dialogue.'],
- ['After hours and odd colours','p4-hunting-034 p4-hunting-049 p4-hunting-052 p4-hunting-023','Four reported wildlife sightings. Look from a distance and bring the camera.'],
- ['One more game','qd-pool-9b80437d field-arcade-002 p4-basketball-031 p4-basketball-047','A table, a cabinet and two unusual courts. Check each site for access.'],
- ['Messages from the coast','079 150 153 157','Four waterfront warnings. Compare the messages without assuming a shared quest.'],
- ['Play it by ear','128 235 qd-easter-eggs-b192b6cc qd-easter-eggs-f71824bc','Listen for familiar themes in a studio, a garage and on the road.'],
- ['After the credits','121 237 186 025 r81','Look for set dressing and references to film and television.'],
- ['Back to earlier games','014 055 204 212','Vehicles, miniature toys and familiar streets from earlier games.'],
- ['When the weather changes','099 066 r67','A storm-time report, a changing house and a reservoir to revisit.'],
- ['Two for the road','field-random-event-414 qd-easter-eggs-21011994','Try the bridge encounter or the wishing well with both characters.'],
- ['A camera and an afternoon','field-easter-egg-247 dis-waink-scans-3572cad9 dis-waink-scans-eb9cccf3 dis-waink-scans-b4840d4e','Frame a rooftop, a lookout, a pond and a fountain.'],
- ['Something in the walls','field-easter-egg-028 field-easter-egg-027 266','Compare the clues about birds. The sign is a thematic lead.'],
- ['Strange neighbours','field-easter-egg-056 field-easter-egg-088 field-easter-egg-242 243','Look inside unusual homes and garages.'],
- ['No shopping required','170 174 111 176','Roadside jokes you can look for on foot.']
-].map(([name,raw,why])=>({name,why,ids:raw.split(' ').map(id=>/^\d+$/.test(id)?'dis-easter-egg-'+id:id).filter(id=>byId[id])}));
+const shelves=D.collections.shelves;
 function readingRoom(){drawer('Field collections',b('catalog:Flamingos','Vice City Flamingos · '+flamingosProgress()+' →','tool-link')+b('catalog:Photography','Photo stops · 6 compositions →','tool-link')+shelves.map(s=>'<details><summary>'+h(s.name)+'</summary><p>'+h(s.why)+'</p>'+s.ids.map(id=>summaryLink(id)).join('')+'</details>').join('')+section('Browse by interest')+[...new Set(D.routes.map(r=>r.category).filter(c=>c&&c!=='Flamingos'))].map(cat=>b('catalog:'+cat,h(cat)+' · '+collectionRoutes(cat).length,'tool-link')).join(''))}
 function rabbit(x){
  if(x.category==='Flamingos'){
@@ -975,7 +960,7 @@ function rabbit(x){
   const next=collectionRoutes('Flamingos').filter(r=>r.id!==x.id&&mappedDiscovery(r)).sort((a,z)=>dist(origin,sessionPoint(a))-dist(origin,sessionPoint(z))).slice(0,2);
   return next.length?section('Next cards nearby','<span>Straight-line distance</span>')+next.map(r=>summaryLink(r.id,r.region+' · '+(dist(origin,sessionPoint(r))/1000).toFixed(1)+' km')).join(''):'';
  }
- const linked={'field-easter-egg-028':['field-easter-egg-027','The source points across the street to another room.'],'field-easter-egg-133':['field-easter-egg-134','A second community report describes a cat leading toward the cemetery.']};
+ const linked=D.collections.related;
  const t=shelves.find(s=>s.ids.includes(x.id)),direct=linked[x.id];
  const ids=(t?t.ids:D.routes.filter(r=>r.theme===x.theme&&mappedDiscovery(r)&&!r.conditional&&r.category!=='Flamingos').sort((a,b)=>rank(b)-rank(a)).map(r=>r.id)).filter(id=>id!==x.id&&id!==direct?.[0]&&!has('hidden',id)&&!has('done',id)).slice(0,2);
  return '<details><summary>Rabbit hole · '+h(t?.name||x.theme)+'</summary>'+(direct?summaryLink(...direct):'')+'<p>'+h(t?.why||'Related by theme. These are independent visits.')+'</p>'+ids.map(id=>summaryLink(id,'Thematic connection · '+byId[id].region)).join('')+b('reading','All collections','textbtn')+'</details>'

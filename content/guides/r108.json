@@ -22,7 +22,8 @@
   "retry": "Do not wait at the office before the two sightings. Cycle the three locations and sleep to reset. The final candle is night-only.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/grayson-pet-cemetery",
-   "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb"
+   "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
   ],
   "kind": "Community mystery",
   "certainty": "Two guides; expanded route documented",
@@ -68,6 +69,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr108-1",
- "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+ "anchor": "Qr108-1"
 }

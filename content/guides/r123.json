@@ -18,7 +18,8 @@
   "clock": "Any",
   "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/ghosts-exposed-parkland"
+   "https://www.gta6choices.com/locations/hidden-cars/ghosts-exposed-parkland",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
@@ -40,6 +41,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr123-1",
- "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+ "anchor": "Qr123-1"
 }

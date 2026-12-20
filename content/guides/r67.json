@@ -28,7 +28,8 @@
   "certainty": "Community walkthroughs",
   "spoiler": "A unique pistol and collectible hat are near the wagon.",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "sessionExcluded": true
  },
  "maps": [
   {
@@ -54,6 +55,5 @@
    "offset": 0
   }
  ],
- "anchor": "L1563",
- "links": "https://howtogta6.com/news/gta-6-kalaga-reservoir-secret-how-to-drain-the-lake-and-get-the-patriarch-drx-pi"
+ "anchor": "L1563"
 }

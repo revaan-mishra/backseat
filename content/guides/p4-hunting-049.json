@@ -4,7 +4,7 @@
   "id": "p4-hunting-049",
   "title": "Electric blue",
   "theme": "Slow living",
-  "region": "Watson Bay area",
+  "region": "Watson Bay",
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
@@ -41,6 +41,5 @@
    "offset": 0
   }
  ],
- "anchor": null,
- "links": null
+ "anchor": null
 }

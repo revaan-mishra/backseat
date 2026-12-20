@@ -19,7 +19,8 @@
   "finish": "The paired interaction plays. Look at the trunk afterward.",
   "retry": "Try with Jason leading and Lucia beside him. Sources differ on whether a knife is necessary.",
   "sources": [
-   "https://www.gta6choices.com/locations/easter-eggs/old-goliath-tree-carving"
+   "https://www.gta6choices.com/locations/easter-eggs/old-goliath-tree-carving",
+   "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
   ],
   "kind": "Date / dialogue",
   "certainty": "Multiple guides; equipment disputed",
@@ -41,6 +42,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr75-1",
- "links": "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
+ "anchor": "Qr75-1"
 }

@@ -4618,7 +4618,8 @@
   "photo": "https://i.ytimg.com/vi/VarZ75XxMzI/maxresdefault.jpg",
   "photoType": "Source video preview",
   "knownCost": 0,
-  "completeCost": false
+  "completeCost": false,
+  "unlockGuide": "x03"
  },
  {
   "name": "Red Zone",

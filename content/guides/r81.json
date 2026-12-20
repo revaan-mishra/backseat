@@ -19,7 +19,8 @@
   "finish": "You have inspected the film-reference room.",
   "retry": "The window is short: save nearby before noon and retry if the handle does not respond.",
   "sources": [
-   "https://www.gta6choices.com/locations/easter-eggs/scarface-sunlite-motel"
+   "https://www.gta6choices.com/locations/easter-eggs/scarface-sunlite-motel",
+   "https://howtogta6.com/news/gta-6-scarface-easter-egg-how-to-get-the-little-friend-w-10-smg-at-the-sunlite-m"
   ],
   "kind": "Hidden interaction",
   "certainty": "Community guides",
@@ -41,6 +42,5 @@
    "offset": 0
   }
  ],
- "anchor": "Qr81-1",
- "links": "https://howtogta6.com/news/gta-6-scarface-easter-egg-how-to-get-the-little-friend-w-10-smg-at-the-sunlite-m"
+ "anchor": "Qr81-1"
 }
