@@ -247,3 +247,31 @@ test('Undo is offered for destructive actions only', async ({ page }) => {
   await act(page, 'undo19').click();
   expect((await stored(page)).done.length).toBe(1);
 });
+
+test('in-app Back and the browser Back button stay in step', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'tab:Atlas').click();
+  await expect(page.locator('.eyebrow').first()).toContainText('Leonida atlas');
+  await page.locator('.place-directory summary').click();
+  await page.locator('.place-rows [data-act^="place:"]').first().click();
+  await expect(act(page, 'clearPlace')).toBeVisible();                       // viewing a single place
+  await act(page, 'clearPlace').click();                                     // in-app "← All locations"
+  await expect(act(page, 'clearPlace')).toHaveCount(0);
+  await page.goBack();                                                       // ONE browser back = previous screen
+  await expect(page.locator('h1.title').first()).toHaveText('Explore Leonida.');
+  await page.goForward();
+  await expect(page.locator('.eyebrow').first()).toContainText('Leonida atlas');
+});
+
+test('browser Back leaves a guide, in-app Back leaves it too, with no stale entries', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await actStarts(page, 'catalog:Guided outings').click();
+  await page.locator('.route-card [data-act^="open:"]').first().click();
+  await act(page, 'back').first().click();
+  await expect(page.locator('.route-card').first()).toBeVisible();
+  await page.goBack();
+  await expect(page.locator('.browse-heading')).toHaveCount(0);              // back on Explore home
+  await expect(page.locator('h1.title').first()).toHaveText('Explore Leonida.');
+});

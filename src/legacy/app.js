@@ -1054,16 +1054,24 @@ installBackNavigation();
 function installBackNavigation(){
  if(!window.history?.pushState||location.protocol==='file:')return;
  const history=window.history;
- const snapshot=()=>({backseat:true,tab,view,detail,modeRide,center,district,placeQuery,atlasPage,localOnly,explorePage,catalogScope,showFilters,planMode,sessionPicking,guideOverride,query:{...query},pages:{...pages},scroll:window.scrollY});
+ let idx=history.state?.idx??0; // position in this app's own history stack
+ const snapshot=()=>({backseat:true,idx,tab,view,detail,modeRide,center,district,placeQuery,atlasPage,localOnly,explorePage,catalogScope,showFilters,planMode,sessionPicking,guideOverride,query:{...query},pages:{...pages},scroll:window.scrollY});
  const routes=new Set(['place','open','resume','catalog','tab','settings','guide','sessionOpen','sessionChooseMap','plan','atlasHome','pickBase']);
+ // Every "back" control pops the real browser history, so the in-app button and the system
+ // back gesture are the same thing. At the first entry there is nothing to pop: fall through
+ // to the legacy handler, which returns to the list.
+ const backCmds=new Set(['back','guideBack','sessionClose','sessionPickCancel','returnPlace','clearPlace','previousPin']);
  history.replaceState(snapshot(),'');
  document.addEventListener('click',e=>{
-  const cmd=e.target.closest('[data-act]')?.dataset.act.split(':')[0];if(!routes.has(cmd))return;
+  const cmd=e.target.closest('[data-act]')?.dataset.act.split(':')[0];
+  if(backCmds.has(cmd)&&idx>0){e.stopPropagation();e.preventDefault();history.replaceState(snapshot(),'');history.back();return}
+  if(!routes.has(cmd))return;
   const prior=snapshot();history.replaceState(prior,'');
-  setTimeout(()=>{const next=snapshot();if(JSON.stringify(next)!==JSON.stringify(prior))history.pushState(next,'',location.pathname+location.search)},0)
+  setTimeout(()=>{const before=JSON.stringify({...prior,scroll:0}),next=snapshot();if(JSON.stringify({...next,scroll:0,idx:prior.idx})!==before){idx=prior.idx+1;history.pushState(snapshot(),'',location.pathname+location.search)}},0)
  },true);
  window.addEventListener('popstate',e=>{
   const v=e.state;if(!v?.backseat)return;
+  idx=v.idx??0;
   ({tab,view,detail,modeRide,center,district,placeQuery,atlasPage,localOnly,explorePage,catalogScope,showFilters,planMode,sessionPicking,guideOverride,query}=v);
   Object.assign(pages,v.pages);historyStack=[];mapReturn=null;placeTrail=[];sessionDetailReturn=false;
   render();window.scrollTo(0,v.scroll)
