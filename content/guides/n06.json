@@ -1,0 +1,71 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any",
+  "party": "Jason",
+  "prep": "Chapter 3 • Jason only • one race is missable (hourglass marker) • counts toward the Strangers & Freaks trophy",
+  "mode": "Side stories",
+  "retry": "If the Race Against Yago marker has an hourglass, do it first. If a marker is locked, sleep a few hours and retry.",
+  "finish": "Yago dies either way and his Elegy is yours to keep, register or sell. The strand counts toward the Strangers & Freaks trophy.",
+  "followups": [],
+  "id": "n06",
+  "title": "Yago’s questline: Brother to Brother",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 40,
+  "sessionExcluded": true,
+  "kind": "Side story",
+  "type": "Side mission",
+  "certainty": "Five guides; chapter and character agreed",
+  "hook": "Race with Yago, then back him up at a deal that goes wrong.",
+  "anchor": "El Rincón Notorio, Little Cuba — Yago’s meeting place and the back door where the last mission starts",
+  "steps": [
+   "Join a Street Race: after the Dealer’s Choice story mission, Manuel texts Jason. Rent a car (about $600–$900) and win the race (about $3,000).",
+   "Bumper to Bumper: meet Yago at El Rincón Notorio in Little Cuba. He pays for a Custom Street Racing Build and a Nitrous Boost; lose the wanted level afterwards (about $500). If the marker is locked, sleep and try again.",
+   "Race Against Yago (missable, hourglass marker): the Freeway Run race. Winning pays about $3,800 before the rental fee. It can disappear for good if you wait.",
+   "Brother to Brother (Back Up Yago): after a delayed message, go to the back door of El Rincón Notorio and select Knock. Drive to the deal (west Vice City; one guide names the Tisha-Wocka Flea Market), recover the bag and escape the chase. Choosing Save or Leave changes nothing."
+  ],
+  "spoiler": "Yago is an undercover cop sent to arrest Jason and the Guardia Brothers. Two guides report a stash bag worth about $9,000; two others say there is no cash payout.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/",
+   "https://finalboss.io/gta-6-yago-questline",
+   "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-brother-to-brother-mission-walkthrough/",
+   "https://www.noobfeed.com/articles/gta-6-brother-to-brother-optional-mission"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 5,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/",
+    "https://finalboss.io/gta-6-yago-questline",
+    "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-brother-to-brother-mission-walkthrough/",
+    "https://www.noobfeed.com/articles/gta-6-brother-to-brother-optional-mission"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Stash bag: about $9,000 (two guides), no cash payout (two guides), no figure (one).",
+    "Where the deal happens: the Tisha-Wocka Flea Market (one guide), west Vice City (two), south-west of the restaurant (one).",
+    "Prices for the earlier races and Yago’s Elegy values come from one or two guides each.",
+    "The two earlier-mission details (the Shoreline race name and the “Ruthless” mark for leaving Yago) are single-source."
+   ],
+   "note": "No page credits another. All five agree on the order of the four missions, Chapter 3, Jason only, the start door and that the choice does not matter."
+  }
+ },
+ "maps": [
+  {
+   "id": "L2824",
+   "label": "El Rincón Notorio, Little Cuba",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2824",
+   "near": "L2824"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -47,7 +47,8 @@
     "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/"
    ]
   ],
-  "type": "Side mission"
+  "type": "Side mission",
+  "next": "n07"
  },
  "maps": [
   {

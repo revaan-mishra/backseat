@@ -1,0 +1,72 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any",
+  "party": "Either",
+  "prep": "A boat (or any vehicle you can leave at sea) • well away from land • no mission needed",
+  "mode": "Free roam",
+  "retry": "If the dog does not come, try a different spot further from land, or wait longer. To get the island again, trigger the rescue again.",
+  "finish": "You have about $1,200 and a Focus boost. The island is random and cannot be revisited from the map.",
+  "followups": [],
+  "id": "n05",
+  "title": "The dog on the jet ski",
+  "theme": "Slow living",
+  "region": "Key Lento",
+  "minutes": 15,
+  "kind": "Chance encounter",
+  "type": "Encounter",
+  "certainty": "Two guides; random spawn",
+  "hook": "Strand yourself at sea and a dog on a jet ski may come to the rescue.",
+  "anchor": "Open water in Gambit Bay, west of Key Lento, or further out towards the Gulf of Leonida",
+  "steps": [
+   "Take a boat into Gambit Bay, west of Key Lento, or further out towards the Gulf of Leonida. One guide suggests the dock at Jason’s house.",
+   "Get well away from land and other boats, leave your vehicle and swim away from it. Wait: about five minutes (one guide) or “within a few minutes” (the other).",
+   "Listen for barking. Cool Dog arrives on a jet ski: talk to him and hop on the back.",
+   "He takes you to a secret island with a pack of dogs (one guide mentions an overturned-boat shelter). Pet them or play fetch to raise Focus.",
+   "A dog leads you to a wallet containing about $1,200."
+  ],
+  "spoiler": "The dog is called Cool Dog in the game; press coverage calls him Lucky Dog or the Jet Ski Dog.",
+  "sources": [
+   "https://beebom.com/gta-6-jet-ski-dog/",
+   "https://www.noobfeed.com/articles/gta-6-jet-ski-dog-easter-egg",
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/cool-dog/",
+   "https://insider-gaming.com/how-to-find-lucky-dog-in-gta-6-secret-jet-ski-dog-location/",
+   "https://dotesports.com/gta/guides/gta-6-jet-ski-dog-location-reward"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://beebom.com/gta-6-jet-ski-dog/",
+    "https://www.noobfeed.com/articles/gta-6-jet-ski-dog-easter-egg"
+   ],
+   "unreadable": [
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/cool-dog/",
+    "https://insider-gaming.com/how-to-find-lucky-dog-in-gta-6-secret-jet-ski-dog-location/",
+    "https://dotesports.com/gta/guides/gta-6-jet-ski-dog-location-reward"
+   ],
+   "conflicts": [
+    "Waiting time: “within a few minutes” vs about five minutes (and at least five before giving up).",
+    "Vehicle: any water or air vehicle (one guide) vs a boat or jet ski (the other).",
+    "What must not be near you: land or beach (one guide) vs other boats and islands (the other).",
+    "Island details (shelter, a body on the ground) and how the cash is found are described by one guide only."
+   ],
+   "note": "The encounter is random and the island is not a fixed place, so the map shows a search area rather than a pin. Two pages could not be read and one had no readable article text."
+  }
+ },
+ "maps": [
+  {
+   "id": "L3450",
+   "label": "Gambit Bay (open-water search area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L3450",
+   "near": "L3450"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

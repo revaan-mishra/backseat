@@ -1,0 +1,72 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any",
+  "party": "Either",
+  "prep": "A suppressed weapon and armour • armed guards • the boost belongs to whichever character injects it",
+  "mode": "Free roam",
+  "retry": "If you are overwhelmed, a suppressed weapon and stealth help; the scientists inside are harmless (one guide).",
+  "finish": "The character who injected the syringe has a permanently higher maximum health. No guide gives the size of the boost.",
+  "followups": [],
+  "id": "n04",
+  "title": "The experimental drug",
+  "theme": "Hidden places",
+  "region": "Grassrivers",
+  "minutes": 20,
+  "kind": "Hidden upgrade",
+  "type": "Easter egg",
+  "certainty": "Several guides; location details differ",
+  "hook": "A guarded radar base in the marshes keeps a syringe that permanently raises your maximum health.",
+  "anchor": "Mill Station Radar Base, in the marshes of Grassrivers north of Watson Bay (the map data lists it under Mariana County)",
+  "steps": [
+   "Head to Mill Station Radar Base in the Grassrivers marshes, north of Watson Bay. One guide describes only an unnamed research facility north of Mariana County, which is probably the same place.",
+   "It is a fenced compound with armed guards. Entry routes differ: over the right-hand fence to the front entrance, or round the north side through an old checkpoint, up to the roof and down through a hatch.",
+   "Inside, find the lab area: the Experimental Drug syringe sits on a trolley, tray or table beside a patient’s chair (guides place it in slightly different rooms).",
+   "Use the interaction prompt to inject it. Maximum health rises permanently for the character who does it; repeat as the other character for both.",
+   "Also reported: a Hostile Super400 shotgun in a storage room and a safe with cash that needs no code."
+  ],
+  "spoiler": "A permanent max-health boost for one character.",
+  "sources": [
+   "https://www.altchar.com/guides/grand-theft-auto-6-where-to-find-the-experimental-drug-for-a-permanent-health-boost-aVba44S7yI6N",
+   "https://www.noobfeed.com/articles/gta-6-experimental-drug-easter-egg",
+   "https://patchcrazy.co.uk/how-to-get-the-experimental-drug-and-unlock-max-health-boost-gta-6/",
+   "https://www.magicgameworld.com/gta-6-mill-station-radar-base-guide-experimental-drug-and-hidden-weapons/",
+   "https://alcasthq.com/gta-6-permanent-upgrades/"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.altchar.com/guides/grand-theft-auto-6-where-to-find-the-experimental-drug-for-a-permanent-health-boost-aVba44S7yI6N",
+    "https://www.noobfeed.com/articles/gta-6-experimental-drug-easter-egg",
+    "https://patchcrazy.co.uk/how-to-get-the-experimental-drug-and-unlock-max-health-boost-gta-6/"
+   ],
+   "unreadable": [
+    "https://www.magicgameworld.com/gta-6-mill-station-radar-base-guide-experimental-drug-and-hidden-weapons/",
+    "https://alcasthq.com/gta-6-permanent-upgrades/"
+   ],
+   "conflicts": [
+    "Name and region: two guides say Mill Station Radar Base north of Watson Bay; the third describes an unnamed facility north of Mariana County. The two descriptions are not confirmed to be the same place.",
+    "Entry route, guard numbers, and where the syringe, shotgun and safe are all differ between guides.",
+    "The sell-for-$1,050 lab pills and a grenade launcher are each reported by one guide only.",
+    "No guide gives the boost amount. Which character should take it is advised differently."
+   ],
+   "note": "All three readable guides agree on the effect and the region and none credits another; the name is confirmed by two."
+  }
+ },
+ "maps": [
+  {
+   "id": "L6000",
+   "label": "Mill Station Radar Base",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L6000",
+   "near": "L6000"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,74 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any",
+  "party": "Either",
+  "prep": "Chapter 3 • Jason or Lucia (the character who did the intro must also do Trial by Tire; one mission needs both) • make a manual save before the launch party",
+  "mode": "Side stories",
+  "retry": "If you missed the sale, reload a manual save from before the party; it is the only documented way to try again. No guide flags any single mission as missable.",
+  "finish": "Selling at the peak pays about $25,000. Selling earlier pays about $22,350–$22,500, and selling after the final stunt pays nothing. The strand counts toward the Strangers & Freaks trophy.",
+  "followups": [],
+  "id": "n07",
+  "title": "Papa Audacity and the Dacity Coin",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 45,
+  "sessionExcluded": true,
+  "kind": "Side story",
+  "type": "Side mission",
+  "certainty": "Several guides; payout timing matters",
+  "hook": "A stuntman’s crypto scheme: the money is only there if you sell at the right moment.",
+  "anchor": "Starts with the flyer or board at the Bayside apartment lobby, or the event at Ocean Beach (see “The unknown stuntman”)",
+  "steps": [
+   "Start in Chapter 3 with the flyer or board in your Bayside apartment lobby, or the event at Ocean Beach. Play it as Jason or Lucia; the same character must do Trial by Tire.",
+   "Quit Your Job, Sell Your House (starts in Peacock Bay; needs both characters): lose the police and deliver Papa Audacity to the medical centre. The Sandking truck is the reward: keep it or sell it for over $10,000.",
+   "AudaCity Stunts (starts at Ocean Beach): seven stunts — five dirt-bike jumps, a Downtown parachute run and a course on a provided dirt bike. Guides disagree on whether a unique AudaCity Sanchez is a reward.",
+   "The Audacity (launch party in Tequesta, about a day after Catching a Whale): the Dacity Coin can be sold on your phone once you leave the elevator. The price peaks after the helicopter ride, before the bike stunt."
+  ],
+  "spoiler": "The coin value peaks at about $5.05 after the helicopter ride (5,000 coins); after the last stunt it is worth nothing.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/",
+   "https://powerpyx.com/gta-6-audacity-stunts-walkthrough",
+   "https://powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough",
+   "https://powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough",
+   "https://thedroidguy.com/gta-6-papa-audacity-missions-1312677"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/",
+    "https://powerpyx.com/gta-6-audacity-stunts-walkthrough",
+    "https://powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough",
+    "https://powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough",
+    "https://thedroidguy.com/gta-6-papa-audacity-missions-1312677"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The AudaCity Sanchez: a keepable reward in one guide, “no reward” in the PowerPyx stunt page.",
+    "Coin values: $22,350 at the elevator in one guide, about $22,500 in another; the rise after the helicopter is about $2,900 or about $3,000.",
+    "Mission 3’s jump is over Catalan Key in two guides and above the stadium in the third.",
+    "Delay before the final mission: about a day (two guides) vs a few in-game days (one, citing another site).",
+    "The exact order of the middle missions and a “Catching a Whale” mission is named only in passing, so the steps list only what the pages state."
+   ],
+   "note": "The PowerPyx pages are one site and the Droid Guy page compiles PowerPyx and others, so the independent sources are KeenGamer and PowerPyx."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qm68-1",
+   "label": "Stuntman’s event",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "random-event-091",
+   "near": "L5135",
+   "sourceName": "Stuntman",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

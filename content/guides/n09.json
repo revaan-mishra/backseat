@@ -1,0 +1,53 @@
+{
+ "group": "references",
+ "guide": {
+  "clock": "Any",
+  "party": "Either",
+  "prep": "",
+  "mode": "Free roam",
+  "retry": "No route into the room has been found.",
+  "finish": "",
+  "followups": [],
+  "id": "n09",
+  "title": "The room in the mine",
+  "theme": "Supernatural",
+  "region": "Moreau",
+  "minutes": 10,
+  "kind": "Reference lead",
+  "type": "Lead",
+  "reference": true,
+  "certainty": "One page; unconfirmed",
+  "hook": "A reported mineshaft room with blood, bones and scratch marks, said to hint at a werewolf.",
+  "anchor": "MacAlister Gold Mine, reported north of the Lawton Paper Mill in Moreau (not found in the map data)",
+  "steps": [
+   "Look at the room deep in the mineshaft from outside: one page reports blood, bones and scratch marks, and that it cannot be entered. No trigger or payoff has been reported."
+  ],
+  "spoiler": "Unresolved: the same page lists it among its open mysteries.",
+  "sources": [
+   "https://xboxplay.games/gta-6/gta-6-all-unsolved-mysteries-where-to-find-them-77892",
+   "https://meowdb.com/gta6/mysteries",
+   "https://www.ezg.com/blog/gta-6-creepy-mysteries-locations-rewards"
+  ],
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://xboxplay.games/gta-6/gta-6-all-unsolved-mysteries-where-to-find-them-77892",
+    "https://meowdb.com/gta6/mysteries"
+   ],
+   "unreadable": [
+    "https://www.ezg.com/blog/gta-6-creepy-mysteries-locations-rewards"
+   ],
+   "conflicts": [
+    "The second readable page does not mention a werewolf at all, so the claim rests on one unsourced page.",
+    "That page gives no county, route or access method, and does not say whether the clues were confirmed in game.",
+    "The mine could not be matched to any place in the map data, so the lead is unpinned."
+   ],
+   "note": "Kept as a lead, not a guide, because two independent pages do not agree on it."
+  }
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

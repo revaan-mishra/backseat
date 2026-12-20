@@ -126,7 +126,15 @@
   "p4-basketball-031",
   "p4-basketball-047",
   "p4-waink-curiosity-039",
-  "p4-standout-vehicle-065"
+  "p4-standout-vehicle-065",
+  "n01",
+  "n02",
+  "n03",
+  "n04",
+  "n05",
+  "n06",
+  "n07",
+  "n08"
  ],
  "references": [
   "r47",
@@ -185,6 +193,7 @@
   "edit9",
   "edit10",
   "edit11",
-  "edit12"
+  "edit12",
+  "n09"
  ]
 }

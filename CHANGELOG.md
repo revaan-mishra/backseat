@@ -1,3 +1,9 @@
+## 20 December 2026 — New guides from web research
+
+- Added 8 guides and 1 lead that were missing, each found by searching and then read against 2–5 independent pages before being written: the Peewees billboard outfit challenge, the Mario and Luigi caps, the three Washington Beach sniper rifles, the experimental drug (permanent max health), the dog on the jet ski, and three Strangers & Freaks strands (Yago’s Brother to Brother, Papa Audacity and the Dacity Coin, Pilot Pete’s The Last Mile). The werewolf-in-the-mine rumour is a lead because only one page supports it.
+- New guides are only published when 2 or more independent sources agree on where and how; pins are existing map places, and where a spot is not in the map data the map says so instead of guessing.
+- Differences between guides are listed on each guide page, for example which rooftop holds the third sniper rifle, how long to wait for the dog, and whether Yago’s stash bag pays.
+
 ## 20 December 2026 — Guides re-checked against their sources
 
 - 24 guides (the 12 featured, then 12 more side missions, mysteries and encounters) were re-read against their cited pages. Each now records what was checked, how many independent guides agree, and where they differ. Results so far: 12 verified, 7 agreed (but possibly sharing a source), 5 single-source.

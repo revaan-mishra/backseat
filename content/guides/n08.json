@@ -1,0 +1,82 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any",
+  "party": "Jason",
+  "prep": "Chapter 4 • Jason only • a plane • deliveries are timed and all-or-nothing",
+  "mode": "Side stories",
+  "retry": "If you miss a deadline you simply miss the payout. One guide advises clearing everything else before starting Backseat Pilot.",
+  "finish": "Each later run pays $20,000 if you hit every drop in time. Finishing the strand counts toward the Strangers & Freaks trophy.",
+  "followups": [],
+  "id": "n08",
+  "title": "Pilot Pete: The Last Mile",
+  "theme": "Odd jobs",
+  "region": "Leonard",
+  "minutes": 45,
+  "sessionExcluded": true,
+  "kind": "Side story",
+  "type": "Side mission",
+  "certainty": "Several guides; scope and trophy details differ",
+  "hook": "Recover a plane, then fly timed seaplane deliveries across the state.",
+  "anchor": "Sundown Private Airfield (Waning Sands, Leonard County), then Wild Hog Airfield and the Port Gellhorn airstrip",
+  "steps": [
+   "Passing the Torch: after Pool Day, Pete’s message points you to Sundown Private Airfield in Leonard County. Go through the red door and open the hangar safe (code in the spoiler), take the KZ-59 plane, fly the three marked drops and land at the airstrip south of Port Gellhorn. There is no time limit. You are paid $12,000 on landing.",
+   "Backseat Pilot: about half an in-game day later, Pete texts. Collect the plane (guides say Wild Hog Airfield in Kelly County or the Port Gellhorn airstrip), land on the water by the supplier, make seven drops within two in-game hours and return to the hangar. $20,000, only if all seven arrive in time. Red circles add a wanted level and cost time.",
+   "Pete’s Deliveries (two guides list three more runs): Southpoint Airfield in Mariana County (a gunfight, grab the bag; seven drops before 20:00), the Avery Allen & Co. airstrip in Kelly County (land on water; before 14:00), and a final run in Leonard County (before 08:00). $20,000 each; the first two can be done in either order."
+  ],
+  "spoiler": "The hangar safe code is 3718.",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-last-mile-missions-pilot-pete-walkthrough/",
+   "https://finalboss.io/gta-6-pilot-pete-the-last-mile",
+   "https://thedroidguy.com/gta-6-pilot-pete-missions-1294251",
+   "https://egamers.io/gta-6-backseat-pilot-walkthrough-pilot-petes-seven-drop-seaplane-run-in-the-last-mile/",
+   "https://www.magicgameworld.com/?p=150706"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-last-mile-missions-pilot-pete-walkthrough/",
+    "https://finalboss.io/gta-6-pilot-pete-the-last-mile",
+    "https://thedroidguy.com/gta-6-pilot-pete-missions-1294251",
+    "https://egamers.io/gta-6-backseat-pilot-walkthrough-pilot-petes-seven-drop-seaplane-run-in-the-last-mile/"
+   ],
+   "unreadable": [
+    "https://www.magicgameworld.com/?p=150706"
+   ],
+   "conflicts": [
+    "How many missions: one guide calls The Last Mile two missions; two list five (Passing the Torch, Backseat Pilot and three delivery runs).",
+    "Where Backseat Pilot’s plane waits: Wild Hog Airfield (two guides) or the Port Gellhorn airstrip (two); one source says the two guides differ.",
+    "Trophy: only the finale counts (one guide), the whole strand counts (another), not mentioned (two).",
+    "The $12,000 payment arrives on landing or as soon as you leave the plane, depending on the guide.",
+    "One page’s source note points to an unrelated article, so it is not relied on for anything."
+   ],
+   "note": "games.gg and FinalBoss are independent and agree on the first two missions in detail; the Droid Guy compiles other sites and is not counted separately."
+  }
+ },
+ "maps": [
+  {
+   "id": "L1566",
+   "label": "Sundown Private Airfield",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1566",
+   "near": "L1566"
+  },
+  {
+   "id": "L1554",
+   "label": "Wild Hog Airfield",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1554",
+   "near": "L1554"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

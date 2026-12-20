@@ -1,0 +1,95 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any (visit Belville by day)",
+  "party": "Either",
+  "prep": "The WAiNK scanning app • a car (four counties) • visit Belville by day: one guide says the manager can be missing late at night",
+  "mode": "Free roam",
+  "retry": "Scan from the right face (two billboards are scanned from the west, two from the north). If Collect Prize does not appear, check that all four scans registered, and return to Belville in daylight.",
+  "finish": "You collect the Mr Enigma x Peewees cap and T-shirt (both characters get them, per three guides). Wearing both is reported to give free chicken meals at Peewees.",
+  "followups": [],
+  "id": "n01",
+  "title": "The Peewees chicken challenge",
+  "theme": "Odd jobs",
+  "region": "Belville",
+  "minutes": 45,
+  "sessionExcluded": true,
+  "kind": "Scan challenge",
+  "type": "Collectible",
+  "certainty": "Several guides; scanning puzzle",
+  "hook": "Scan four pink billboards in four counties and collect a matching cap and T-shirt.",
+  "anchor": "Four Mr Enigma billboards (Mariana, Vice-Dale, Leonard, Lummox) → Peewees, Belville, beside Belville Hospital",
+  "steps": [
+   "Optionally look at Mr Enigma’s sponsored post in Snapmatic, then use the WAiNK scanning app on each of the four pink billboards, in any order. The first scan starts the Chicken Challenge.",
+   "Mariana County: the median of US-82 on the Grassrivers / north Mariana border, east of Richardson Hunting Supplies. Scan the west face.",
+   "Vice-Dale: Balsero, between US-10 and US-35, north-west of Ron Stop’n’Snack. Scan the west face.",
+   "Leonard: Waning Sands, on the east side of SR-27 near Lake Leonida, at the north-west corner of Mount Hailes Club. Scan the north face.",
+   "Lummox: Mount Kalaga National Park, on the west side of US-628, south-east of Grayson (one guide says east). Scan the north face.",
+   "Each scan makes Mr Enigma text a photo with black chickens covering letters. After the fourth, solve the final puzzle, then go to the Peewees in Belville beside Belville Hospital, speak to the manager and choose Collect Prize."
+  ],
+  "spoiler": "The answer to the final puzzle is BELVILLE, the branch to visit. The eight hidden letters unscramble to it.",
+  "sources": [
+   "https://powerpyx.com/gta-6-all-peewees-billboard-locations",
+   "https://holdtoreset.com/where-to-find-all-peewees-billboards-in-gta-6/",
+   "https://www.gtaboss.gg/gta-6/guides/gta-6-peewees-billboards",
+   "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/",
+   "https://www.magicgameworld.com/gta-6-peewees-billboards-guide-all-four-locations-and-the-belville-prize/"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 4,
+   "checked": "2026-12-20",
+   "read": [
+    "https://powerpyx.com/gta-6-all-peewees-billboard-locations",
+    "https://holdtoreset.com/where-to-find-all-peewees-billboards-in-gta-6/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-peewees-billboards",
+    "https://games.gg/grand-theft-auto-vi/guides/all-peewees-billboard-locations-gta-6/"
+   ],
+   "unreadable": [
+    "https://www.magicgameworld.com/gta-6-peewees-billboards-guide-all-four-locations-and-the-belville-prize/"
+   ],
+   "conflicts": [
+    "Lummox billboard: south-east of Grayson in three guides, east of Grayson in one.",
+    "Vice-Dale billboard: north-west of Ron Stop’n’Snack in two guides, “just north of” it in another.",
+    "Free meals: every meal at any Peewees (one guide) vs only the chicken meals and sandwiches, with drinks still paid (another).",
+    "One guide’s per-billboard letter pairs do not add up to the same letters as the other guides; all agree on the answer.",
+    "Only two of the four billboards could be pinned: Ron Stop’n’Snack and the Lummox spot are not in the map data, so the map shows two orientation landmarks and the Belville restaurant."
+   ],
+   "note": "No page credits another and all four give the same locations, faces, answer and reward."
+  }
+ },
+ "maps": [
+  {
+   "id": "L6069",
+   "label": "Mariana billboard · east of Richardson Hunting Supplies (orientation landmark)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L6069",
+   "near": "L6069"
+  },
+  {
+   "id": "L1552",
+   "label": "Leonard billboard · NW corner of Mount Hailes Club (orientation landmark)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1552",
+   "near": "L1552"
+  },
+  {
+   "id": "L3873",
+   "label": "Claim the prize · Peewees, Belville",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3873",
+   "near": "L3873"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
