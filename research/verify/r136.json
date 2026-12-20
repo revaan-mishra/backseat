@@ -1,0 +1,47 @@
+{
+ "id": "r136",
+ "set": {
+  "steps": [
+   "Go to Gellhorn International Raceway, south of Port Gellhorn.",
+   "Play the Gellhorn Raceway introduction event first.",
+   "Then find the Keep It PG amateur series; its five races unlock after the introduction."
+  ],
+  "retry": "Finish the introduction before searching for the five Keep It PG races.",
+  "party": "Either"
+ },
+ "addSources": [
+  "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+ ],
+ "changes": [
+  "Named the intro event and the series as the pages do: 'Gellhorn Raceway – Introduction' and Keep It PG.",
+  "Party value 'Open' is not in the allowed list, so it is set to Either."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place Gellhorn International Raceway south of Port Gellhorn.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say the introduction event unlocks the five-race Keep It PG amateur series.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/activities",
+   "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx places the raceway in Kelly County, while this lead's region is Gellhorn; the region field is fixed in the record and was not changed."
+  ],
+  "note": "Two independent sites agree on the intro-to-series unlock and the raceway's position south of Port Gellhorn."
+ }
+}

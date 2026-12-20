@@ -1,0 +1,52 @@
+{
+ "id": "r126",
+ "set": {
+  "anchor": "Anywhere you can tune the radio: the CircoLoco Records Radio station.",
+  "steps": [
+   "Tune the radio to CircoLoco Records Radio while driving.",
+   "Wait for Rhythm of the Night by Michael Bibi; the station shuffles, so it may take a while.",
+   "About 1 minute 48 seconds in, listen under the beat for the distorted voice."
+  ],
+  "retry": "The message is low in the mix, so listen closely. Its meaning is unsolved.",
+  "finish": "Nothing recorded: the message has no known mission, marker or reward.",
+  "spoiler": "",
+  "party": "Either"
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/",
+  "https://gtaside.com/games/gta6/radio-stations/"
+ ],
+ "changes": [
+  "Lead said to lower effects and dialogue volume; no page read says that, so it is removed.",
+  "Shuffle note added: the station does not play the track in a fixed slot (games.gg).",
+  "Timing 1:48 confirmed by games.gg; gtaside.com does not give timing.",
+  "Status: the message is unsolved as of the games.gg date; no reward or mission is recorded."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "On CircoLoco Records Radio, within the Rhythm of the Night track.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/",
+    "https://gtaside.com/games/gta6/radio-stations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Hear the track on CircoLoco Records Radio and listen about 1:48 in; the track is not fixed.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/",
+   "https://gtaside.com/games/gta6/radio-stations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The 1:48 timing is only on games.gg; gtaside.com confirms the hidden voice in Rhythm of the Night but gives no timing."
+  ],
+  "note": "Two independent sites agree the voice is hidden in the track on CircoLoco Records Radio. The timing is single-source."
+ }
+}

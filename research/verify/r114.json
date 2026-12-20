@@ -1,0 +1,48 @@
+{
+ "id": "r114",
+ "set": {
+  "anchor": "Inside Game Horde, the electronics store in Port Gellhorn marked with a headphones icon.",
+  "steps": [
+   "Go into the Game Horde electronics store in Port Gellhorn.",
+   "Look along the shelves of fictional JoySystem game cases for one called We Came Together.",
+   "Zoom in on the case's artwork and spine to read it."
+  ],
+  "retry": "",
+  "finish": "Nothing: it is a display case, not a playable game, and it gives no reward or achievement."
+ },
+ "addSources": ["https://games.gg/grand-theft-auto-vi/guides/all-the-last-of-us-easter-eggs-in-gta-6/"],
+ "changes": [
+  "The cover is a parody of The Last of Us artwork, not a 'post-apocalyptic' composition as the lead says (games.gg).",
+  "Title of the case, We Came Together, added (games.gg).",
+  "Removed the phone-camera tip: it is not on any page read.",
+  "Finish clarified: no reward, collectible or achievement, and not playable (gtaside.com and games.gg)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "On the shelves of the Game Horde store in Port Gellhorn.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/all-the-last-of-us-easter-eggs-in-gta-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "Walk into the store and inspect the game shelves; the case is only a display item.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/all-the-last-of-us-easter-eggs-in-gta-6/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://games.gg/grand-theft-auto-vi/guides/all-the-last-of-us-easter-eggs-in-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com does not name the case; games.gg names it We Came Together and gives no shelf position."
+  ],
+  "note": "gtaside.com and games.gg are independent and agree on the store, the display-only nature, and no reward."
+ }
+}

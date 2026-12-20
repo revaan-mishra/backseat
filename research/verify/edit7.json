@@ -1,0 +1,37 @@
+{
+ "id": "edit7",
+ "set": {
+  "hook": "A capsized yacht sits in the shallows of a small island off Capri, with a safe inside.",
+  "anchor": "Southern tip of Belpoint island, in Capri Sound southwest of Capri.",
+  "prep": "A boat, jet ski or helicopter; no road reaches the island.",
+  "party": "Either",
+  "steps": [
+   "Reach Belpoint by boat or jet ski from the south beaches of Capri, or fly a helicopter to the island's southern tip.",
+   "Wade to the stern of the capsized yacht and go through the open doorway.",
+   "Find the flooded cabin compartment with the green painting."
+  ],
+  "retry": "Some players place Belpoint in different regions; look for the island west or southwest of Capri.",
+  "spoiler": "The safe code is 731997, handwritten on the wall near the top-left corner of the green painting. The code 4242 belongs to another safe, per howtogta6."
+ },
+ "addSources": ["https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/"],
+ "changes": [
+  "Safe code 731997 confirmed on two readable sites: howtogta6 and keengamer.",
+  "Removed the 'swim low and angle the hull' hook and the 'circle the wooded point' retry; no read page supports them.",
+  "Steps now follow the approach and entry described on both pages.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the yacht on the southern end of Belpoint island, southwest of Capri.", "urls": ["https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck", "https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/"]},
+  "trigger": {"summary": "Both pages say to reach it by boat or jet ski (or helicopter) and enter through the stern; neither gives a time requirement.", "urls": ["https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck", "https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck", "https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Region disagreement: howtogta6 places the island southwest of Capri, while keengamer gives Mariana County.",
+   "Howtogta6 says the code is near the painting's top-left corner; keengamer says it is partly hidden by that corner, so both agree on the spot."
+  ],
+  "note": "Two independent readable sites agree on the code and the spot."
+ }
+}

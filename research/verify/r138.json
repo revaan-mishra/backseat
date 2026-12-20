@@ -1,0 +1,51 @@
+{
+ "id": "r138",
+ "set": {
+  "steps": [
+   "Walk down to Jason's dock in Key Lento once Jason can move freely.",
+   "Equip the fishing rod from the weapon wheel's Equipment section and pick a lure.",
+   "Cast from the dock, then set the hook when a fish bites and reel it in.",
+   "Fish at dawn or dusk, which both pages suggest for larger fish."
+  ],
+  "retry": "Chuck's Tackle & Shot in Key Lento sells extra lures if you run out.",
+  "hook": "A quiet morning or evening on Jason's dock with a rod.",
+  "party": "Jason"
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
+ ],
+ "changes": [
+  "The lead said to choose the rod under Equipment; the pages say to open the weapon wheel and pick it from the Equipment section.",
+  "The lead said to fish at dawn and again at dusk for the coast; the pages say dawn and dusk suit larger fish, not a separate coast spot.",
+  "Removed the suggestion to change time or try a river, which no read page supports.",
+  "Removed 'leave the car at home', which no read page supports."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the free rod on the dock behind Jason's house in Key Lento.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages describe equipping the rod through the weapon wheel and say dawn and dusk suit larger fish.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/activities",
+   "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 says to take Jason to the dock once he can move freely, while keengamer says the rod is available after finishing the opening mission and returning to the dock."
+  ],
+  "note": "Two independent sites agree on the dock, the weapon-wheel equip step and the dawn/dusk tip."
+ }
+}

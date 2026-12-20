@@ -1,0 +1,51 @@
+{
+ "id": "r118",
+ "set": {
+  "anchor": "Salton, Vice City: a storeroom in a warehouse south of the Ammu-Nation, against the elevated highway.",
+  "steps": [
+   "Drive to the warehouse in Salton just south of the Ammu-Nation, against the elevated highway.",
+   "Walk under the highway to the back lot and go through the gray metal door beside the wooden pallet.",
+   "Cross the first room, go through the white double doors, and find the robot Domestobot beside the big red toolbox.",
+   "Lock on to Domestobot and flip him off to open the compartment in his torso."
+  ],
+  "retry": "Make sure the gesture targets the robot itself. Talking to him gives nothing.",
+  "finish": "Loot from his chest, using the pickup prompt.",
+  "spoiler": "A Crowex Submerge luxury watch (one of 34), marked bills and cocaine. Gtaboom gives $1,800 for the bills and $1,200 for the cocaine."
+ },
+ "addSources": ["https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"],
+ "changes": [
+  "Location: gtaboom.com places the robot in a storeroom of the Levelheaded Co. building south of the Ammu-Nation; the lead's NW 17th Street and Logan's Machine Shop sign is only in gtaside.com.",
+  "Trigger confirmed: lock on and flip him off (gtaside.com and gtaboom.com).",
+  "Loot details added to the spoiler from gtaboom.com; the lead did not list them.",
+  "The Logan's Machine Shop sign and NW 17th Street details are not on gtaboom.com, so they are recorded as a conflict rather than kept."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A storeroom in a Salton warehouse just south of the Ammu-Nation, against the elevated highway, by the canal.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
+   ]
+  },
+  "trigger": {
+   "summary": "Lock on to the robot and make the rude hand gesture; the torso compartment opens.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com places the robot in a rear storeroom on NW 17th Street by a Logan's Machine Shop sign; gtaboom.com places it in a Levelheaded Co. building just south of the Ammu-Nation, and does not mention Logan's.",
+   "Dialogue: gtaside.com's trigger is a gesture only; gtaboom.com adds that talking gives no loot."
+  ],
+  "note": "gtaside.com and gtaboom.com agree on the trigger and the robot's identity; they name different buildings, so the anchor is kept general."
+ }
+}

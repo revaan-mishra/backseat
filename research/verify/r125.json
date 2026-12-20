@@ -1,0 +1,58 @@
+{
+ "id": "r125",
+ "set": {
+  "anchor": "The Badger R&D radio tower in Key Lento, near Jason's house, just above the Nifty Threads marker.",
+  "prep": "",
+  "steps": [
+   "Climb the chain-link gate behind the Badger building in Key Lento, then go through the gray door at the tower's base.",
+   "Take the wall ladder up to the control room and go out through the balcony door at the top.",
+   "Pick up the sniper rifle propped against the balcony railing.",
+   "Aim the scope at lone pedestrians, holding on each for one or two seconds, until one looks up and makes a throat-cut gesture.",
+   "If he starts chasing you, jump from the tower with the parachute and glide away."
+  ],
+  "retry": "The pedestrian is random, so his appearance varies. Sniper hits and car impacts did not stop him in one account. Move to another pedestrian if nothing happens.",
+  "finish": "",
+  "spoiler": "Reported $2,000 loot from the body if he is killed (games.gg only; gtaboom.com reports no reward).",
+  "party": "Solo"
+ },
+ "addSources": [
+  "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/"
+ ],
+ "changes": [
+  "Weapon: gtaboom.com says SM-69 sniper rifle; games.gg says SM-59. The record uses SM-69 with the conflict noted, since the lead's source is also unreadable.",
+  "Removed 'a reported chance event; try another high vantage point': not on any page read.",
+  "Tower access and balcony steps added from gtaboom.com.",
+  "Trigger: aim one to two seconds on a lone pedestrian (games.gg); the lead's sound and gesture details are confirmed by both pages."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The Badger R&D radio tower in Key Lento, near Jason's house in Chapter 1.",
+   "urls": [
+    "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "Aim the scope at a pedestrian for a moment until he looks up and makes a throat-cut gesture; he then chases.",
+   "urls": [
+    "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaboom.com names the weapon an SM-69 sniper rifle; games.gg names it an SM-59.",
+   "games.gg says the body can be looted for $2,000; gtaboom.com mentions no reward.",
+   "gtaboom.com says aim time is not specified; games.gg says one to two seconds."
+  ],
+  "note": "gtaboom.com and games.gg are independent and agree on the tower and the chase. The reward and weapon model differ."
+ }
+}

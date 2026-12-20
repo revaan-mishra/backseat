@@ -1,0 +1,51 @@
+{
+ "id": "r139",
+ "set": {
+  "steps": [
+   "After the Chapter 1 mission Island Dreams, get scuba gear from Kenton's yellow charter boat, or from the set on the dock beside his shop in Key Lento.",
+   "Stop the boat in a purple circle on the map and dive.",
+   "Select the metal detector from the weapon wheel, sweep until the signal turns green, and follow it to the chest.",
+   "Dig up the buried chest using the on-screen prompts, then open it.",
+   "Return the treasure to Kenton and choose Treasures to sell it."
+  ],
+  "retry": "Gear can also be found on other boats and docks, and the detector helps with buried finds.",
+  "anchor": "Start at Island Dreams Boat Charters in Key Lento."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
+ ],
+ "changes": [
+  "The lead said to pick up scuba gear at the dock; the pages place it on Kenton's yellow boat, with a second set on the dock per howtogta6 only.",
+  "Turn-in location is disputed (charter boat per keengamer, counter in Key Lento per howtogta6), so the step names both.",
+  "The lead's 'select Treasures' turn-in wording is kept, because howtogta6 describes that menu choice at Kenton's counter."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the diving gear and Kenton's operation at his Island Dreams boat business in Key Lento.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33",
+    "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Only howtogta6 says diving unlocks after the Chapter 1 mission Island Dreams.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33",
+   "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "keengamer places the scuba tanks on Kenton's boat by the swim platform and does not mention the dock; howtogta6 also mentions a second set on the dock.",
+   "keengamer says treasure is handed to Kenton on his charter boat, while howtogta6 says it is sold at his counter in Key Lento.",
+   "The page does not say whether the gear is free; howtogta6 says it cannot be bought and is found on boats and docks."
+  ],
+  "note": "Two independent sites agree on the detector steps and on Island Dreams as the unlock; turn-in and gear spots differ."
+ }
+}

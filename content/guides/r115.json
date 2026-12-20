@@ -9,21 +9,37 @@
   "clock": "Day",
   "party": "Open",
   "hook": "A TV reference you could drive past twenty times.",
-  "anchor": "Head to the western edge of Ambrosia.",
+  "anchor": "A green house on an arched residential road west of the Gun Store, western Ambrosia.",
   "prep": "",
   "steps": [
-   "Locate the green house and examine the roof from the opposite side of the street."
+   "Drive to the arched residential road west of the Gun Store in western Ambrosia.",
+   "Find the green house and look up at its roof, where a pizza sits."
   ],
-  "retry": "A higher vehicle or elevated camera helps.",
+  "retry": "",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gta6choices.com/locations"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://gta6choices.com/locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices.com says the entry has no trigger or unlock condition, so the lead's viewing-angle tip cannot be supported."
+   ],
+   "note": "Location is on two independent sites; trigger is unsupported. Not verified for trigger. The Breaking Bad and special-delivery naming appears only in search snippets, not on read pages."
+  }
  },
  "maps": [
   {

@@ -6,24 +6,41 @@
   "theme": "Sports",
   "region": "Gellhorn",
   "minutes": 30,
-  "clock": "Night",
+  "clock": "Any",
   "party": "Open",
   "hook": "Two ways to find a late pool opponent.",
   "anchor": "Look at the map card for Delights Cabaret in Port Gellhorn.",
   "prep": "",
   "steps": [
-   "Check the pool table for a challenger. If closed, try Kowaachobee Cafe & Bar off the highway in Buckskin Swamp."
+   "Check the pool table at Delights Cabaret in Port Gellhorn for a challenger.",
+   "If Delights is closed, try Kowaachobee Cafe & Bar, on the west side off the highway in Buckskin Swamp.",
+   "Track credited opponents under Progress > Activities > Sports > Pool."
   ],
-  "retry": "An empty table can still be playable. Named opponents count separately.",
+  "retry": "Delights Cabaret is sometimes closed or temporarily shut, so check back or use the Kowaachobee alternative.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+   "https://finalboss.io/gta-6-golf-mini-golf-locations"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The 'Night' clock on this lead is not supported by either read page, so it is set to Any."
+   ],
+   "note": "Two independent sites agree on the venues and the closed-door caveat."
+  }
  },
  "maps": [
   {

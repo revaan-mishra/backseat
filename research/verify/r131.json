@@ -1,0 +1,49 @@
+{
+ "id": "r131",
+ "set": {
+  "steps": [
+   "Go to Dino Golf at Frogswater in Kelly County.",
+   "Start a round at the first hole."
+  ],
+  "retry": "Players report the course is free to play; the pages read do not confirm whether there is an entry fee.",
+  "finish": "A round played on the abandoned Dino Golf course.",
+  "party": "Either"
+ },
+ "addSources": [
+  "https://finalboss.io/gta-6-golf-mini-golf-locations"
+ ],
+ "changes": [
+  "Removed 'play a nine-hole round', which no read page supports.",
+  "Removed the claim that finishing records a score; neither page says this.",
+  "Players report free entry per howtogta6, but finalboss does not state it, so it is kept as a player report.",
+  "Party value 'Open' is not in the allowed list, so it is set to Either."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place Dino Golf in Frogswater, Kelly County.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Only howtogta6 describes the course as abandoned and free to play, and it is a player report.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+   "https://finalboss.io/gta-6-golf-mini-golf-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "finalboss does not say whether Dino Golf is free to play, while howtogta6 reports players say it is free.",
+   "Entry requirements for Dino Golf are single-source (howtogta6 player reports)."
+  ],
+  "note": "Location is supported by two independent sites; the free-entry detail is single-source."
+ }
+}

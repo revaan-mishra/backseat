@@ -7,23 +7,40 @@
   "region": "Kelly County",
   "minutes": 30,
   "clock": "Day",
-  "party": "Open",
+  "party": "Either",
   "hook": "Make a swamp day out of miniature golf.",
   "anchor": "Head to Buckskin Swamp.",
   "prep": "",
   "steps": [
-   "Choose King Gator Adventure Golf and start the shortest round. Try finishing under par."
+   "Go to King Gator Adventure Golf in Buckskin Swamp and start a round.",
+   "Two of the three mini golf courses count toward the 100 percent checklist."
   ],
-  "retry": "If you were here recently, try Frontier Adventure Golf in Waning Sands.",
-  "finish": "",
+  "retry": "If King Gator is not convenient, Frontier Adventure Golf in Waning Sands is the other course to pick from.",
+  "finish": "A round finished at King Gator Adventure Golf.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+   "https://finalboss.io/gta-6-golf-mini-golf-locations"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The completion rule (two of three mini golf courses) appears only on howtogta6 among the pages read.",
+    "howtogta6 places Buckskin Swamp in Kelly County; finalboss does not name a county."
+   ],
+   "note": "Location is supported by two independent sites; the checklist rule is single-source."
+  }
  },
  "maps": [
   {

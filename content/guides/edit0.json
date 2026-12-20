@@ -7,23 +7,42 @@
   "region": "Lummox",
   "minutes": 30,
   "clock": "Day",
-  "party": "Open",
-  "hook": "Leave Grayson in a muscle car. Take the slow road to Millport and look for a second film car before sunset.",
-  "anchor": "Drive the older streets in Grayson.",
+  "party": "Either",
+  "hook": "Two film-inspired cars hide in Lummox County, one of them in Grayson.",
+  "anchor": "Find the wooden house northeast of the Grayson town marker, near the railway.",
   "prep": "",
   "steps": [
-   "Check behind weathered timber houses for a rusty muscle car with a protruding blower."
+   "In Grayson, go around the back of Sid Thompson's wooden house to find a rusty muscle car with a supercharger poking out of its hood.",
+   "Drive it away for free, or repaint it black at a Pay 'n' Spray if you want the matching look.",
+   "In Millport, check the grass in front of a single-storey house for a locked yellow-and-green off-road vehicle with a red roof; a Slim Jim or a broken window gets you in."
   ],
-  "retry": "The paint is weathered. Identify it by the hood hardware.",
+  "retry": "Identify the Grayson car by the supercharger poking through the hood, since the paint is faded. Keeping it needs the Chapter 2 Moses service at Watkins Auto Parts in Port Gellhorn.",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://beebom.com/gta-6-doms-charger-location/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://beebom.com/gta-6-doms-charger-location/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The Millport vehicle is only on gtaside among the read pages (beebom does not cover it), so its location is single-source.",
+    "The paint is described as rust-weathered by gtaside and as faded blue by beebom; the hood supercharger is the common identifier.",
+    "Keeping the Grayson car needs Moses at Watkins Auto Parts after the Chapter 2 mission Moses, per beebom only."
+   ],
+   "note": "Grayson placement is supported by two independent sites; the Millport find is single-source."
+  }
  },
  "maps": [
   {

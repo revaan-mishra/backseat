@@ -1,0 +1,39 @@
+{
+ "id": "r55",
+ "set": {
+  "anchor": "Open water in Gambit Bay, west of Key Lento.",
+  "prep": "A boat to reach open water. The jet ski needs fuel for the ride.",
+  "steps": [
+   "Take a boat out to open water in Gambit Bay, west of Key Lento.",
+   "Get off the boat and swim well away from the boat and the shore.",
+   "Tread water for a few minutes and listen for barking.",
+   "When the jet ski dog arrives, press the greet button and climb on.",
+   "Stay on his jet ski for the whole ride; hopping off ends the trip."
+  ],
+  "retry": "If nothing happens in Gambit Bay, try the open Gulf of Leonida or Partridge Bay near Lummox County. Stay on the jet ski all the way, since one source ran out of fuel on the first attempt.",
+  "finish": "A ride to a small dog island with fetch toys and a wallet to dig up.",
+  "spoiler": "A wallet dug up by the dog on the island, worth about $1,200 (one source says $1,218)."
+ },
+ "addSources": ["https://playday.one/2026/11/19/gta-6-cool-dog-easter-egg/"],
+ "changes": [
+  "The encounter starts in Gambit Bay, west of Key Lento, at grid K6; the open Gulf also works, per howtogta6.",
+  "The dog only takes you to the island if you stay on his jet ski; the earlier lead did not say this.",
+  "The payoff is a wallet worth about $1,200 that the dog digs up, not a generic prize; the amount is disputed.",
+  "The lead's steps did not describe the greeting or the ride; they are now listed in order."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages put the encounter in open water near Gambit Bay, west of Key Lento; playday also names Partridge Bay.", "urls": ["https://howtogta6.com/secrets/jet-ski-dog", "https://playday.one/2026/11/19/gta-6-cool-dog-easter-egg/"]},
+  "trigger": {"summary": "Both pages say to get off the boat, swim away and listen for barking; the dog arrives on a jet ski and you must stay on for the island ride.", "urls": ["https://howtogta6.com/secrets/jet-ski-dog", "https://playday.one/2026/11/19/gta-6-cool-dog-easter-egg/"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/secrets/jet-ski-dog", "https://playday.one/2026/11/19/gta-6-cool-dog-easter-egg/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The wallet amount is about $1,200 on howtogta6 but $1,218 on playday, which calls it unconfirmed.",
+   "Playday says the island is reached after the dog rescues you; howtogta6 says it is not marked and may move between visits.",
+   "Playday names Partridge Bay as the place its author found the dog; howtogta6 does not mention it."
+  ],
+  "note": "The two read sites are independent and do not credit each other; neither is an official source."
+ }
+}

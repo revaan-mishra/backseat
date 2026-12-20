@@ -1,0 +1,39 @@
+{
+ "id": "edit12",
+ "set": {
+  "hook": "A giant tree in northwest Ambrosia rewards a pair who visit it together.",
+  "anchor": "Old Goliath tree in the roped-off park where Magnolia Road meets Sycamore Avenue, by a gun store and gas station in northwest Ambrosia.",
+  "clock": "Any",
+  "party": "Duo",
+  "steps": [
+   "Bring Jason or Lucia to Old Goliath with the other character on foot beside them.",
+   "Step over the low rope and stand at the trunk together.",
+   "Inspect the existing carvings first, then choose the carve option."
+  ],
+  "prep": "Carry any knife; the carve option needs one, though you do not have to hold it. Biff's Gun Supply sells one.",
+  "retry": "Bring a knife if the carve option does not appear; it only shows after inspecting the carvings.",
+  "finish": "A short scene of Jason carving the initials, with extra dialogue between the two.",
+  "spoiler": "Carving J+L in the trunk. A relationship boost is reported but not confirmed by the pages read."
+ },
+ "addSources": ["https://holdtoreset.com/how-to-find-old-goliath-and-carve-your-initials-in-gta-6/"],
+ "changes": [
+  "The 'shoot from behind the fence with hanging roots' hook has no support on the pages read; replaced.",
+  "Steps now include the inspect-then-carve prompt that both pages describe.",
+  "Clock changed to Any; holdtoreset reports no time, weather or chapter restriction.",
+  "The knife requirement is confirmed on both pages and is now in prep."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the tree at the Magnolia Road and Sycamore Avenue corner in northwest Ambrosia, by a gun store and gas station.", "urls": ["https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge", "https://holdtoreset.com/how-to-find-old-goliath-and-carve-your-initials-in-gta-6/"]},
+  "trigger": {"summary": "Both pages say both characters must be at the trunk, inspect the carvings, and use the carve prompt with a knife.", "urls": ["https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge", "https://holdtoreset.com/how-to-find-old-goliath-and-carve-your-initials-in-gta-6/"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge", "https://holdtoreset.com/how-to-find-old-goliath-and-carve-your-initials-in-gta-6/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Howtogta6 says both must be together in a story stage; holdtoreset reports no story-chapter restriction.",
+   "The relationship boost is reported but not confirmed, and whether it is one-time is unknown."
+  ],
+  "note": "Two independent sites agree on place and trigger; the reward effect is not confirmed."
+ }
+}

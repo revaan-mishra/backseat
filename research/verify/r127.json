@@ -1,0 +1,54 @@
+{
+ "id": "r127",
+ "set": {
+  "hook": "A four-stop poster hunt in the city, tied to a hidden radio station.",
+  "anchor": "Start in La Perle with the WAiNK app on your phone.",
+  "party": "Either",
+  "steps": [
+   "Scan the WAiNK posters at Aunt Zola's Soul Food in La Perle, at the entrance table of TWA Ponya Tattoo, and at the counter by the till at Drip Drops.",
+   "Finish in the second-floor recording studio of the Jack of Hearts club in Crosstown, once story progress reaches Chapter 3."
+  ],
+  "retry": "Check the eastern booth and nearby tables in the Jack of Hearts studio. Most players report the studio opens around Chapter 3.",
+  "prep": "Use the WAiNK app on Jason's or Lucia's phone.",
+  "finish": "The Sniper of La Perle radio station unlocked."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/"
+ ],
+ "changes": [
+  "Lead said to scan posters at Aunt Zola's counter; both pages place that poster on a wall or bulletin board near the counter, so the wording is generalised.",
+  "Studio poster location differs: howtogta6 says a crate in the eastern booth or a table in the studio, keengamer says a black equipment case by a fan at the back of the recording room. Both are kept in conflicts.",
+  "The Vault nightclub station is a separate single-poster unlock in Downtown Vice City and is not part of this route.",
+  "Party value 'Open' is not in the allowed list, so it is set to Either."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the four Sniper of La Perle posters in La Perle businesses, with the fourth in the Jack of Hearts studio in Crosstown.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-secret-radio-stations-how-to-unlock-kodak-blacks-sniper-of-la-perle-and-th",
+    "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say the Jack of Hearts studio opens with story progress to Chapter 3, and that the posters are scanned with the WAiNK app.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-secret-radio-stations-how-to-unlock-kodak-blacks-sniper-of-la-perle-and-th",
+    "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-secret-radio-stations-how-to-unlock-kodak-blacks-sniper-of-la-perle-and-th",
+   "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Aunt Zola's poster is on a wall by the entrance per howtogta6 but on a bulletin board beside the ATM per keengamer.",
+   "The Jack of Hearts studio poster is on a crate in the eastern booth per howtogta6 but on an equipment case by a fan per keengamer.",
+   "One source says The Vault station is a separate unlock with its own poster; neither read page links it to the Sniper route."
+  ],
+  "note": "Two independent fan sites agree on the four poster businesses and the Chapter 3 requirement; exact spots differ."
+ }
+}

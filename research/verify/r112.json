@@ -1,0 +1,47 @@
+{
+ "id": "r112",
+ "set": {
+  "anchor": "The far northern tip of the beach southwest of Gellhorn Raceway, where the sand meets Capri Sound.",
+  "steps": [
+   "Drive to the far northern tip of the beach southwest of Gellhorn Raceway, between the coastal road and the water.",
+   "Drop your own waypoint at the northern end of the beach; there is no map marker.",
+   "Walk up to the carcass of the stranded whale. It bursts open once, with no prompt."
+  ],
+  "retry": "Shooting the carcass or ramming it with a car also sets it off. No mission or special item is needed. Follow the sand to its end if you cannot see it.",
+  "finish": "The carcass bursts open; no reward is recorded on the pages read."
+ },
+ "addSources": ["https://holdtoreset.com/where-to-find-the-exploding-whale-in-gta-6/"],
+ "changes": [
+  "Trigger corrected: the lead says to inspect from a distance, but both pages say the carcass bursts when you walk up to it (gtaside.com and holdtoreset.com); shooting or ramming also sets it off (holdtoreset.com).",
+  "Location confirmed as the northern tip of the beach southwest of Gellhorn Raceway, near Port Gellhorn; there is no map marker (holdtoreset.com).",
+  "Finish changed to state only what the pages say; the loot in search snippets (drugs, wheelchair) was not on a page read, so it is left out."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The northern tip of the beach southwest of Gellhorn Raceway, on the Capri Sound side, with no map marker.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://holdtoreset.com/where-to-find-the-exploding-whale-in-gta-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam: walk up to the carcass or shoot or ram it, and it bursts open once.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://holdtoreset.com/where-to-find-the-exploding-whale-in-gta-6/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://holdtoreset.com/where-to-find-the-exploding-whale-in-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com places the whale on the beach north of Capri; holdtoreset.com places it at the northern tip of a beach southwest of Gellhorn Raceway near Port Gellhorn and does not say north of Capri."
+  ],
+  "note": "gtaside.com and holdtoreset.com are independent and agree on the trigger and the absence of a marker. The exact town reference differs, so the region is left unchanged."
+ }
+}

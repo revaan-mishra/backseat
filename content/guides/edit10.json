@@ -7,23 +7,44 @@
   "region": "Keys",
   "minutes": 30,
   "clock": "Day",
-  "party": "Open",
-  "hook": "Compose the instrument against open water, then shoot through the trees toward the beach.",
+  "party": "Either",
+  "hook": "A forgotten piano on a Shoeless Keys beach is a quiet joke worth a boat trip.",
   "anchor": "Boat west of Key Lento through the Shoeless Keys.",
   "prep": "",
   "steps": [
-   "Land at the beach with the decaying piano. Walk inland through the trees and read the sign."
+   "Boat west of Key Lento through the Shoeless Keys to a small island with a decaying grand piano on the beach.",
+   "Walk past the piano and head inland through the trees.",
+   "Find the wooden signpost in the trees and read it."
   ],
-  "retry": "Check the small islands individually from the boat.",
+  "retry": "",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.gtaboom.com/gta-6-easter-eggs-and-secrets",
+   "https://meowdb.com/gta6/easter-eggs"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The signpost points to Carcer City and other GTA cities.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.gtaboom.com/gta-6-easter-eggs-and-secrets",
+    "https://meowdb.com/gta6/easter-eggs"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "No second readable page confirms the piano or the Carcer City signpost; gtaboom has no entry and meowdb has only a different Shoeless Keys entry (The Merman).",
+    "A search summary (not read) says the signpost players report points to other cities near Permit Keys, a different sign; this needs an in-game check."
+   ],
+   "note": "Single-source for location and trigger; the anchor (boat west of Key Lento) is unchanged."
+  }
  },
  "maps": [
   {

@@ -1,0 +1,38 @@
+{
+ "id": "edit6",
+ "set": {
+  "hook": "The old lighthouse on Little Hardin Island has a ghostly story after midnight.",
+  "anchor": "St. Lucia Lighthouse, Little Hardin Island.",
+  "clock": "Around 00:00",
+  "party": "Either",
+  "steps": [
+   "Go to St. Lucia Lighthouse on Little Hardin Island around midnight.",
+   "Climb to the top of the lighthouse.",
+   "Watch the two ghost keepers at the top."
+  ],
+  "retry": "Only the midnight timing is reported; no other conditions are known.",
+  "spoiler": "The ghost keepers' story leads to a wreck at sea, a Cursed Knife, and a ghost ship on the horizon; one table also lists a sighting around 1:30 AM at sea."
+ },
+ "addSources": ["https://meowdb.com/gta6/easter-eggs"],
+ "changes": [
+  "Removed the shoreline beam-framing hook and the second frame from the landing; no page read supports them.",
+  "Removed 'stop moving and listen' and the few-minutes-at-the-top retry; no page read supports them.",
+  "Midnight timing and the top-of-lighthouse setting now come from gtaside.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the haunted lighthouse on Little Hardin Island.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://meowdb.com/gta6/easter-eggs"]},
+  "trigger": {"summary": "Only gtaside gives the around-midnight timing for the ghost keepers at the top; meowdb gives no time.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://meowdb.com/gta6/easter-eggs"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only gtaside gives the midnight timing; meowdb gives no time.",
+   "Meowdb describes one keeper pushing another off the top, while gtaside describes the two keepers arguing.",
+   "The 1:30 AM sea sighting appears in one table on gtaside only."
+  ],
+  "note": "The two sites are independent; the timing is single-source."
+ }
+}

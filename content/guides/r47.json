@@ -9,21 +9,40 @@
   "clock": "Any",
   "party": "Open",
   "hook": "An old address hides a couple of callbacks.",
-  "anchor": "Return to the early home on Key Lento. Grid K6.",
+  "anchor": "Jason's Chapter 1 house on Key Lento, in the front yard by the water.",
   "prep": "",
   "steps": [
-   "Inspect the boat out front and look at the book inside."
+   "Walk out to the front yard of Jason's Key Lento house and find the old sailboat by the water.",
+   "Check the dash screen, whose GPS still shows the Los Santos map.",
+   "Go inside through the back door and look at the book on the round table, before Chapter 1 ends."
   ],
-  "retry": "Start outside if the interior is unavailable.",
-  "finish": "",
+  "retry": "Both the boat and the book appear only in Chapter 1 according to one source, so act before that chapter ends. Do not confuse it with Jason's fishing boat.",
+  "finish": "A short story set in Liberty City, read from the book (one source only).",
   "sources": [
-   "https://howtogta6.com/secrets/michaels-boat"
+   "https://howtogta6.com/secrets/michaels-boat",
+   "https://gta6choices.com/locations/easter-eggs/michaels-boat-jasons-house"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/secrets/michaels-boat",
+    "https://gta6choices.com/locations/easter-eggs/michaels-boat-jasons-house"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Only howtogta6 mentions a book inside the house; gta6choices names an 'Off the Hook' fishing magazine in the boathouse instead.",
+    "howtogta6 says the boat and book are available only in Chapter 1, while gta6choices says the boat is available as soon as free roam opens.",
+    "Rockstar has not confirmed the boat is Michael De Santa's."
+   ],
+   "note": "The two read sites both mention the boat in Jason's yard but do not credit each other."
+  }
  },
  "maps": [
   {

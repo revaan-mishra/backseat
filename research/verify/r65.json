@@ -1,0 +1,36 @@
+{
+ "id": "r65",
+ "set": {
+  "anchor": "Millport waterfront in far northern Lummox County, at the large cargo ships on the docks.",
+  "steps": [
+   "Go to the Millport waterfront in the far north of the map.",
+   "Check the large cargo ships tied up along the docks, since players do not agree on one exact berth.",
+   "Read the stern lettering from a boat or jet ski, or from the end of the pier looking back at it."
+  ],
+  "retry": "The lettering faces the water, so approach from the sea. It is hard to read at night, so visit in daylight or aim a light at the stern.",
+  "finish": "A look at the ship's lettering. No reward is confirmed.",
+  "spoiler": "The stern reads a ship name and a six-digit number. Fans read the number as the date 29 April 2028; this is unconfirmed fan speculation."
+ },
+ "addSources": ["https://powerupgaming.co.uk/2026/12/09/gta-6-easter-egg-liberty-city-dlc-gta-iv-remaster-speculation/"],
+ "changes": [
+  "The 'back away from the quay' tip is replaced: the lettering faces the water, so view it from a boat or the end of the pier.",
+  "The ship is in Millport and the exact berth is not agreed; the lead's wording is kept but made specific.",
+  "One source says the Liberty City lettering is on the hull, while howtogta6 places the ship name on the stern; the exact placement is disputed.",
+  "The number is a fan date reading only and is not confirmed by Rockstar."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the ship at Millport on the far northern waterfront, docked among large cargo ships.", "urls": ["https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m", "https://powerupgaming.co.uk/2026/12/09/gta-6-easter-egg-liberty-city-dlc-gta-iv-remaster-speculation/"]},
+  "trigger": {"summary": "Both pages describe the ship and its lettering as a visual spot to find in the Millport docks; neither describes a trigger or reward.", "urls": ["https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m", "https://powerupgaming.co.uk/2026/12/09/gta-6-easter-egg-liberty-city-dlc-gta-iv-remaster-speculation/"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m", "https://powerupgaming.co.uk/2026/12/09/gta-6-easter-egg-liberty-city-dlc-gta-iv-remaster-speculation/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 says the ship name is on the stern, while powerupgaming says the Liberty City wording is on the hull.",
+   "The exact berth is not agreed; howtogta6 says to check every large cargo ship at the docks.",
+   "The 290428 date reading (29 April 2028) is fan speculation, not confirmed by any source."
+  ],
+  "note": "Both read pages are independent; powerupgaming's piece is a news article that discusses the same find."
+ }
+}

@@ -9,21 +9,44 @@
   "clock": "Night",
   "party": "Solo",
   "hook": "An observation exercise with a nasty edge.",
-  "anchor": "Climb the Badger R&D radio tower by Jason’s Key Lento house.",
+  "anchor": "The Badger R&D radio tower in Key Lento, near Jason's house, just above the Nifty Threads marker.",
   "prep": "",
   "steps": [
-   "At night, use the scope at the top to scan pedestrians below. Watch for anyone behaving differently."
+   "Climb the chain-link gate behind the Badger building in Key Lento, then go through the gray door at the tower's base.",
+   "Take the wall ladder up to the control room and go out through the balcony door at the top.",
+   "Pick up the sniper rifle propped against the balcony railing.",
+   "Aim the scope at lone pedestrians, holding on each for one or two seconds, until one looks up and makes a throat-cut gesture.",
+   "If he starts chasing you, jump from the tower with the parachute and glide away."
   ],
-  "retry": "A reported chance event. Try another high vantage point if the streets are empty.",
+  "retry": "The pedestrian is random, so his appearance varies. Sniper hits and car impacts did not stop him in one account. Move to another pedestrian if nothing happens.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/news/gta-6-immortal-man-where-to-find-the-sniper-scope-stalker-and-beat-him-for-2-000"
+   "https://howtogta6.com/news/gta-6-immortal-man-where-to-find-the-sniper-scope-stalker-and-beat-him-for-2-000",
+   "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "Reported $2,000 loot from the body if he is killed (games.gg only; gtaboom.com reports no reward).",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaboom.com names the weapon an SM-69 sniper rifle; games.gg names it an SM-59.",
+    "games.gg says the body can be looted for $2,000; gtaboom.com mentions no reward.",
+    "gtaboom.com says aim time is not specified; games.gg says one to two seconds."
+   ],
+   "note": "gtaboom.com and games.gg are independent and agree on the tower and the chase. The reward and weapon model differ."
+  }
  },
  "maps": [
   {

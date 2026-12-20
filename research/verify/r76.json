@@ -1,0 +1,42 @@
+{
+ "id": "r76",
+ "set": {
+  "anchor": "The isolated barn north of the prison, near Ambrosia, with a tunnel under it.",
+  "prep": "Go alone; one source says a partner blocks the barn door from opening.",
+  "steps": [
+   "Go to the barn north of the prison and break open the small side door.",
+   "Study the prison blueprints and photos on the wall board inside.",
+   "Climb down the ladder through the hole in the floor by the generator and follow the tunnel to its cave-in.",
+   "Take the unique pistol and the business card from beside the dead inmate.",
+   "Shoot through the boards to leave the tunnel.",
+   "Drive to the garage west of Ambrosia and enter the code from the spoiler on its keypad.",
+   "Register the car at a Pay 'n' Spray to keep it."
+  ],
+  "retry": "Some players say entering the prison by parachute, plane or stunt jump raises the wanted level, so use the tunnel. Clear the armed people at the nearby house before going to the garage.",
+  "finish": "The unique Kalinga .50 pistol and the Emancipator Stallion muscle car.",
+  "spoiler": "Garage code 120113, written on the back of an auto repair business card found in the tunnel. The car is a blue Classique Emancipator Stallion."
+ },
+ "addSources": ["https://gtaside.com/tips/gta6/prison-tunnel/"],
+ "changes": [
+  "The barn is north of a prison in Kelly County near Ambrosia, not north of the Hamlet prison as the lead said; one source names Leonida State Prison.",
+  "The garage code and car are the reward; the code itself is now in the spoiler, not the steps.",
+  "The 'stay outside the prison grounds' retry was not supported; the pages say the wanted-level risk is from entering the prison by air or stunt, so use the tunnel instead.",
+  "The 'inspect the plans and the floor by the generator' step is supported by one source, so it is kept with the side door and wall board steps."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the barn just north of a prison, with a farmhouse garage west of Ambrosia.", "urls": ["https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion", "https://gtaside.com/tips/gta6/prison-tunnel/"]},
+  "trigger": {"summary": "Both pages describe breaking the side door, climbing down through the floor, reaching the cave-in and taking the pistol and code card, then using the garage keypad.", "urls": ["https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion", "https://gtaside.com/tips/gta6/prison-tunnel/"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion", "https://gtaside.com/tips/gta6/prison-tunnel/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 places the barn north of the Hamlet prison; gtaside places it north of Leonida State Prison in southern Kelly County.",
+   "gtaside says the barn door will not open with a partner present; howtogta6 says only that some players had trouble with both characters.",
+   "howtogta6 says the Stallion has nitrous and is bulletproof; gtaside does not confirm that and notes not all sources agree.",
+   "howtogta6 says a photo of a house on the wall board points to the car's location; gtaside does not mention it."
+  ],
+  "note": "Both pages are independent of each other; both are fan reports."
+ }
+}

@@ -7,23 +7,40 @@
   "region": "Hamlet",
   "minutes": 30,
   "clock": "Day",
-  "party": "Open",
+  "party": "Either",
   "hook": "Fly low enough to make every corner count.",
   "anchor": "Select Top Fun Drones in Hamlet on the activity map.",
   "prep": "",
   "steps": [
-   "Beat the first two par times to open the third run. Reported targets are 1m31 and 1m26."
+   "Open the activity map, filter for Top Fun Drones, and select the Hamlet site.",
+   "Beat par on Deep Roots (1:31) and on Power Station South (1:26) to unlock the third run, Power Station North.",
+   "Finish Power Station North; for the checklist, finishing it is enough and its par time does not need to be beaten."
   ],
-  "retry": "Avoid sweeping turns on the first two courses. Finishing the third is enough.",
+  "retry": "Beating the first two par times is what unlocks the third run, so do those two first.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/activities"
+   "https://howtogta6.com/activities",
+   "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/activities",
+    "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The par time for the third run (2:04) is in powerpyx only and is not on the howtogta6 page."
+   ],
+   "note": "Two independent sites agree on the Hamlet location, the two par times and the unlock rule."
+  }
  },
  "maps": [
   {

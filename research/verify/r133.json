@@ -1,0 +1,48 @@
+{
+ "id": "r133",
+ "set": {
+  "steps": [
+   "Check the pool table at Delights Cabaret in Port Gellhorn for a challenger.",
+   "If Delights is closed, try Kowaachobee Cafe & Bar, on the west side off the highway in Buckskin Swamp.",
+   "Track credited opponents under Progress > Activities > Sports > Pool."
+  ],
+  "retry": "Delights Cabaret is sometimes closed or temporarily shut, so check back or use the Kowaachobee alternative.",
+  "anchor": "Look at the map card for Delights Cabaret in Port Gellhorn.",
+  "clock": "Any"
+ },
+ "addSources": [
+  "https://finalboss.io/gta-6-golf-mini-golf-locations"
+ ],
+ "changes": [
+  "Removed the claim that an empty table can still be playable and that named opponents count separately; neither read page supports it.",
+  "Added the Progress > Activities > Sports > Pool tracking path from howtogta6."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place Delights Cabaret in Port Gellhorn and Kowaachobee Cafe & Bar in Buckskin Swamp off the highway.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages describe the pool tables at these venues as the place to play for opponents, and both say Delights can be temporarily closed.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+   "https://finalboss.io/gta-6-golf-mini-golf-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The 'Night' clock on this lead is not supported by either read page, so it is set to Any."
+  ],
+  "note": "Two independent sites agree on the venues and the closed-door caveat."
+ }
+}

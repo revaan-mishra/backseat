@@ -7,23 +7,42 @@
   "region": "Kelly County",
   "minutes": 30,
   "clock": "Any",
-  "party": "Phone",
-  "hook": "One more meeting after the Watson Bay job.",
-  "anchor": "Look for a group leader’s message.",
+  "party": "Either",
+  "hook": "A follow-up invitation after a Dodos job, in a city park.",
+  "anchor": "Wait for the invitation message that arrives after Twin Flames.",
   "prep": "",
   "steps": [
-   "Finish Twin Flames first. Travel to Emerald Springs park when the contact is marked."
+   "Finish the Twin Flames mission first.",
+   "Wait for the follow-up invitation message after Twin Flames; the sources disagree on who sends it.",
+   "Travel to Emerald Springs park, east of Port Gellhorn, and start from its entrance."
   ],
-  "retry": "Check the previous Watson Bay job before travelling.",
+  "retry": "",
   "finish": "",
   "sources": [
-   "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
+   "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Side stories",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "powerpyx says the Dodos leader messages you, while keengamer says an unknown number texts you and does not confirm it is Yvonne.",
+    "powerpyx says the meeting is on an island in the park centre, while keengamer says the mission starts at the park entrance with a security guard.",
+    "The Watson Bay requirement from the lead is not stated on either read page."
+   ],
+   "note": "Two independent sites agree on Twin Flames as the prerequisite and on Emerald Springs as the location; the sender and the meeting spot differ."
+  }
  },
  "maps": [],
  "anchor": null

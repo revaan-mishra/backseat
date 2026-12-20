@@ -1,0 +1,50 @@
+{
+ "id": "r107",
+ "set": {
+  "anchor": "South of Moreau, Lummox County: the ruins of the Lawton Co. Paper Mill on the river.",
+  "steps": [
+   "Go to the ruins of the Lawton Co. Paper Mill on the river in south Moreau.",
+   "Find the graffiti-covered brick wall near the river and use the bong resting on the purple tarp at its base.",
+   "Look up above the ruins for the pale, see-through cube that appears.",
+   "Climb the crumbling brick walls and planks to the high point by the waterfall, then hit the cube from below."
+  ],
+  "finish": "Two caps for the characters: a pink cap with a white J (Jason) and a green cap with a white L (Lucia).",
+  "retry": "If the cube does not appear, the bong has probably not been used yet. Check the high ledges before leaving.",
+  "spoiler": ""
+ },
+ "addSources": ["https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/"],
+ "changes": [
+  "Steps rewritten: the bong is used first, then the floating cube is reached from below by the waterfall; the lead's 'tallest wall' wording is not what the pages say.",
+  "Finish added: two caps, pink J and green L, dropped when the cube is broken, per games.gg and gtaside.",
+  "Location confirmed as the ruins in south Moreau, Lummox County, on the river (gtaside and games.gg agree)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The Lawton Co. Paper Mill ruins by the river in south Moreau, Lummox County.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/"
+   ]
+  },
+  "trigger": {
+   "summary": "Interact with the bong in the ruins; a see-through floating cube then appears above, and hitting it from below drops two caps.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "A search snippet placed the mill in northern Leonida; both read pages place it in south Moreau, Lummox County.",
+   "gtaside.com says jump into the floating block from below for two caps; games.gg says break the cube from the high point by the waterfall. Both describe the same reward."
+  ],
+  "note": "gtaside.com and games.gg are independent sites that agree on location and trigger. The reward is Mario-themed hats; no official tie-in is stated on either page."
+ }
+}

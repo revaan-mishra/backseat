@@ -9,21 +9,41 @@
   "clock": "Any",
   "party": "Open",
   "hook": "A forgotten appliance with an unusual input.",
-  "anchor": "Look for Logan’s Machine Shop signage on NW 17th Street in Salton.",
+  "anchor": "Salton, Vice City: a storeroom in a warehouse south of the Ammu-Nation, against the elevated highway.",
   "prep": "",
   "steps": [
-   "Search the warehouse rear storeroom for an old robot. Target it and try the rude hand gesture."
+   "Drive to the warehouse in Salton just south of the Ammu-Nation, against the elevated highway.",
+   "Walk under the highway to the back lot and go through the gray metal door beside the wooden pallet.",
+   "Cross the first room, go through the white double doors, and find the robot Domestobot beside the big red toolbox.",
+   "Lock on to Domestobot and flip him off to open the compartment in his torso."
   ],
-  "retry": "Make sure the gesture targets the robot itself.",
-  "finish": "",
+  "retry": "Make sure the gesture targets the robot itself. Talking to him gives nothing.",
+  "finish": "Loot from his chest, using the pickup prompt.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "A Crowex Submerge luxury watch (one of 34), marked bills and cocaine. Gtaboom gives $1,800 for the bills and $1,200 for the cocaine.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com places the robot in a rear storeroom on NW 17th Street by a Logan's Machine Shop sign; gtaboom.com places it in a Levelheaded Co. building just south of the Ammu-Nation, and does not mention Logan's.",
+    "Dialogue: gtaside.com's trigger is a gesture only; gtaboom.com adds that talking gives no loot."
+   ],
+   "note": "gtaside.com and gtaboom.com agree on the trigger and the robot's identity; they name different buildings, so the anchor is kept general."
+  }
  },
  "maps": [
   {

@@ -1,0 +1,36 @@
+{
+ "id": "r82",
+ "set": {
+  "anchor": "The Friends of Freedom memorial wall on Catalan Boulevard, eastern Downtown Vice City.",
+  "steps": [
+   "Go to the Friends of Freedom memorial wall on Catalan Boulevard in eastern Downtown Vice City.",
+   "Talk to the seated man beside the wall, Jose Bermudez, and pick the dialogue option about what really happened.",
+   "Note the apartment address he gives you, in Little Cuba."
+  ],
+  "retry": "Pick the dialogue options about what really happened and about Russo; the conversation is what starts the longer hunt.",
+  "finish": "Jose's apartment address and the start of a longer hunt.",
+  "spoiler": "The hunt continues to his apartment, then two hidden presidential bunkers (one on Sharktooth Island, one near Big Pine). It ends with a pistol, a rifle and a tank. Codes are player reports only."
+ },
+ "addSources": ["https://gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"],
+ "changes": [
+  "The man at the memorial is Jose Bermudez; the lead called him a veteran, but gtaboom describes him as Cuban and says he claims to have killed President Russo, with no military service mentioned.",
+  "The conversation is the trigger: choosing the 'what really happened' option makes him confess and give his apartment address.",
+  "The 'check both ends of the wall' retry tip is not supported by either page and was removed.",
+  "The longer hunt (apartment, two bunkers, tank) is described only as player reports; no code is given here."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the seated man at the Friends of Freedom memorial wall in eastern Downtown Vice City.", "urls": ["https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank", "https://gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"]},
+  "trigger": {"summary": "Both pages say talking to him and choosing the option about what really happened starts the hunt and leads to his apartment.", "urls": ["https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank", "https://gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank", "https://gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The lead calls him a veteran; gtaboom says he is Cuban and claims to have killed Russo, and does not describe him as a veteran.",
+   "Neither read page states a time of day for the encounter; one search snippet claims he is only there in daylight, which is unverified.",
+   "The bunker locations and codes come from player reports on howtogta6 and are not confirmed."
+  ],
+  "note": "The two pages are independent and do not credit each other."
+ }
+}

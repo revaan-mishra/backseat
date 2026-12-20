@@ -9,21 +9,40 @@
   "clock": "Day",
   "party": "Open",
   "hook": "A years-old fan mystery hiding on an ordinary block.",
-  "anchor": "Walk the northern residential row in Belville.",
+  "anchor": "Walk the northern residential row in Belville and look for the pale yellow house with the wide garage.",
   "prep": "",
   "steps": [
-   "Match a pale yellow single-storey home with a broad garage and twin palms. Inspect the garage for notes."
+   "In Belville, on the northern row of residential streets, find a pale yellow single-storey house with a wide garage door.",
+   "Park in the driveway, not at the front door, and use the garage door's prompt to lift it.",
+   "Step inside and read the corkboard of notes and photos."
   ],
-  "retry": "Try daylight and compare the landscaping with the guide.",
+  "retry": "A dog near the front path may attack, so stay on the driveway and garage. Daytime visits are what players report.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill"
+   "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill",
+   "https://www.gtaboom.com/gta-6-self-aware-npc-garage-location-5885"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill",
+    "https://www.gtaboom.com/gta-6-self-aware-npc-garage-location-5885"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 describes two palm trees and a for-sale sign, while gtaboom describes a Dream House sign behind a picket fence and a silver coupe in the driveway.",
+    "The house is placed west of Andy's house by howtogta6 and near Lucia's vape delivery area by another guide; the sources disagree on the exact spot.",
+    "The meteorite under the bed and the card near the entrance come from player reports only."
+   ],
+   "note": "Two independent fan sites agree on the street row, house colour, garage access and the notes room; landmarks differ."
+  }
  },
  "maps": [
   {

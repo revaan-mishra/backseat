@@ -1,0 +1,37 @@
+{
+ "id": "edit1",
+ "set": {
+  "hook": "A corner house by Draper Bay in north Port Gellhorn only opens its garage late at night.",
+  "anchor": "Corner house on Gellhorn Avenue, north Port Gellhorn near Draper Bay.",
+  "clock": "00:00 – 04:00",
+  "party": "Either",
+  "steps": [
+   "Go to the corner house on Gellhorn Avenue in north Port Gellhorn, near Draper Bay, between midnight and 4 AM.",
+   "Talk to the two metalheads inside the open garage.",
+   "Climb into their van when it pulls up.",
+   "At the campsite, hold L2 (LT on Xbox) to stare into the fire."
+  ],
+  "retry": "It only starts at night; it will not start in daylight."
+ },
+ "addSources": ["https://gtaside.com/tips/gta6/easter-eggs/"],
+ "changes": [
+  "The old lead put this at the Starlet Motel after 2 am; the pages read place it at a corner house on Gellhorn Avenue near Draper Bay, midnight to 4 AM, night only.",
+  "The Starlet Motel and the friendly-conversation retry have no support on any page read, so both were removed.",
+  "Steps now follow the howtogta6 trigger: talk to the metalheads, climb into the van, then the campsite fire prompt.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place it at a corner house in north Port Gellhorn near Draper Bay, midnight to 4 AM; gtaside gives only the area and night timing.", "urls": ["https://howtogta6.com/secrets/satan-boss-fight", "https://gtaside.com/tips/gta6/easter-eggs/"]},
+  "trigger": {"summary": "The garage conversation, van ride and campsite prompt come from howtogta6 only; gtaside says only that it happens at night.", "urls": ["https://howtogta6.com/secrets/satan-boss-fight"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/secrets/satan-boss-fight", "https://gtaside.com/tips/gta6/easter-eggs/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The in-game trigger details (talk to the metalheads, van, campsite fire) come from one site only.",
+   "The Starlet Motel 2 am encounter in the old lead is not supported by any page read."
+  ],
+  "note": "The two sites are independent; the search for the Starlet Motel secret returned no matching page."
+ }
+}

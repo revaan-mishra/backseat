@@ -8,22 +8,40 @@
   "minutes": 15,
   "clock": "Day",
   "party": "Jason",
-  "hook": "Leave the car at home for sunrise.",
+  "hook": "A quiet morning or evening on Jason's dock with a rod.",
   "anchor": "Walk down to Jason’s dock on Key Lento.",
   "prep": "",
   "steps": [
-   "Choose the rod under Equipment and fish off the dock at dawn. Try the coast again at dusk."
+   "Walk down to Jason's dock in Key Lento once Jason can move freely.",
+   "Equip the fishing rod from the weapon wheel's Equipment section and pick a lure.",
+   "Cast from the dock, then set the hook when a fish bites and reel it in.",
+   "Fish at dawn or dusk, which both pages suggest for larger fish."
   ],
-  "retry": "If the dock is quiet, change the in-game time or try a river.",
+  "retry": "Chuck's Tackle & Shot in Key Lento sells extra lures if you run out.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/activities"
+   "https://howtogta6.com/activities",
+   "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/activities",
+    "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 says to take Jason to the dock once he can move freely, while keengamer says the rod is available after finishing the opening mission and returning to the dock."
+   ],
+   "note": "Two independent sites agree on the dock, the weapon-wheel equip step and the dawn/dusk tip."
+  }
  },
  "maps": [
   {

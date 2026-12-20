@@ -9,21 +9,43 @@
   "clock": "Any",
   "party": "Open",
   "hook": "A reason to turn off the boat engine and listen.",
-  "anchor": "Take a boat west from Key Lento into Gambit Bay, grid K6.",
-  "prep": "",
+  "anchor": "Open water in Gambit Bay, west of Key Lento.",
+  "prep": "A boat to reach open water. The jet ski needs fuel for the ride.",
   "steps": [
-   "Swim away from the boat and the coast. Tread water for a few minutes."
+   "Take a boat out to open water in Gambit Bay, west of Key Lento.",
+   "Get off the boat and swim well away from the boat and the shore.",
+   "Tread water for a few minutes and listen for barking.",
+   "When the jet ski dog arrives, press the greet button and climb on.",
+   "Stay on his jet ski for the whole ride; hopping off ends the trip."
   ],
-  "retry": "Chance encounter. Try the open Gulf on a second attempt.",
-  "finish": "",
+  "retry": "If nothing happens in Gambit Bay, try the open Gulf of Leonida or Partridge Bay near Lummox County. Stay on the jet ski all the way, since one source ran out of fuel on the first attempt.",
+  "finish": "A ride to a small dog island with fetch toys and a wallet to dig up.",
   "sources": [
-   "https://howtogta6.com/secrets/jet-ski-dog"
+   "https://howtogta6.com/secrets/jet-ski-dog",
+   "https://playday.one/2026/11/19/gta-6-cool-dog-easter-egg/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "A wallet dug up by the dog on the island, worth about $1,200 (one source says $1,218).",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/secrets/jet-ski-dog",
+    "https://playday.one/2026/11/19/gta-6-cool-dog-easter-egg/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The wallet amount is about $1,200 on howtogta6 but $1,218 on playday, which calls it unconfirmed.",
+    "Playday says the island is reached after the dog rescues you; howtogta6 says it is not marked and may move between visits.",
+    "Playday names Partridge Bay as the place its author found the dog; howtogta6 does not mention it."
+   ],
+   "note": "The two read sites are independent and do not credit each other; neither is an official source."
+  }
  },
  "maps": [
   {

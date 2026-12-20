@@ -9,21 +9,38 @@
   "clock": "Day",
   "party": "Open",
   "hook": "An unmarked find at the far end of a beach.",
-  "anchor": "Approach the coastline southwest of Gellhorn Raceway.",
+  "anchor": "The far northern tip of the beach southwest of Gellhorn Raceway, where the sand meets Capri Sound.",
   "prep": "",
   "steps": [
-   "Walk to the northern tip of the beach above Capri. Inspect the stranded whale from a distance."
+   "Drive to the far northern tip of the beach southwest of Gellhorn Raceway, between the coastal road and the water.",
+   "Drop your own waypoint at the northern end of the beach; there is no map marker.",
+   "Walk up to the carcass of the stranded whale. It bursts open once, with no prompt."
   ],
-  "retry": "There’s no activity marker. Follow the sand to its end.",
-  "finish": "",
+  "retry": "Shooting the carcass or ramming it with a car also sets it off. No mission or special item is needed. Follow the sand to its end if you cannot see it.",
+  "finish": "The carcass bursts open; no reward is recorded on the pages read.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://holdtoreset.com/where-to-find-the-exploding-whale-in-gta-6/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://holdtoreset.com/where-to-find-the-exploding-whale-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com places the whale on the beach north of Capri; holdtoreset.com places it at the northern tip of a beach southwest of Gellhorn Raceway near Port Gellhorn and does not say north of Capri."
+   ],
+   "note": "gtaside.com and holdtoreset.com are independent and agree on the trigger and the absence of a marker. The exact town reference differs, so the region is left unchanged."
+  }
  },
  "maps": [
   {

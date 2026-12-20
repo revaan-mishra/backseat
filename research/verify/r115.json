@@ -1,0 +1,45 @@
+{
+ "id": "r115",
+ "set": {
+  "anchor": "A green house on an arched residential road west of the Gun Store, western Ambrosia.",
+  "steps": [
+   "Drive to the arched residential road west of the Gun Store in western Ambrosia.",
+   "Find the green house and look up at its roof, where a pizza sits."
+  ],
+  "retry": "",
+  "finish": ""
+ },
+ "addSources": ["https://gta6choices.com/locations"],
+ "changes": [
+  "The location is narrowed to an arched residential road west of the Gun Store (gta6choices.com).",
+  "Removed the 'view from the opposite side of the street' and 'higher vehicle' tips: no page read says either.",
+  "Finish is empty: no page read states a reward or unlock."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A green house with a pizza on its roof, on the western edge of Ambrosia; gta6choices.com places it on an arched road west of the Gun Store.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://gta6choices.com/locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Only a sighting is described; no trigger or unlock condition is given on any page read.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gta6choices.com/locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gta6choices.com says the entry has no trigger or unlock condition, so the lead's viewing-angle tip cannot be supported."
+  ],
+  "note": "Location is on two independent sites; trigger is unsupported. Not verified for trigger. The Breaking Bad and special-delivery naming appears only in search snippets, not on read pages."
+ }
+}

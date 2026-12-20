@@ -1,0 +1,36 @@
+{
+ "id": "edit4",
+ "set": {
+  "hook": "A supervised lap at Gellhorn International Raceway opens the first circuit series.",
+  "anchor": "Gellhorn International Raceway, Port Gellhorn.",
+  "prep": "One guide says reading the brochure at the Starlet Motel front desk unlocks the intro in Chapter 2.",
+  "party": "Either",
+  "steps": [
+   "Find Beau in the pit garages at Gellhorn International Raceway and start the supervised intro lap.",
+   "Complete the intro lap cleanly in under one minute.",
+   "Enter the five-race Keep It PG series, which uses cars rated 500 to 780."
+  ],
+  "retry": "Finish the intro before entering the five-race series."
+ },
+ "addSources": ["https://spawningpoint.com/article/gta-6-street-racing-port-gellhorn-raceway-trials-guide-2026"],
+ "changes": [
+  "The old lead's route south of Port Gellhorn to the shore and on foot has no support on the page read; removed from the hook and anchor.",
+  "Anchor now names the raceway itself; the old anchor was a vague direction.",
+  "Steps replaced with the intro and series details the read page gives.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "One readable page places the intro at Gellhorn International Raceway; no second readable page was available.", "urls": ["https://spawningpoint.com/article/gta-6-street-racing-port-gellhorn-raceway-trials-guide-2026"]},
+  "trigger": {"summary": "The one readable page says the intro is a supervised lap with Beau in the pit garages, done in under one minute.", "urls": ["https://spawningpoint.com/article/gta-6-street-racing-port-gellhorn-raceway-trials-guide-2026"]}
+ },
+ "verification": {
+  "read": ["https://spawningpoint.com/article/gta-6-street-racing-port-gellhorn-raceway-trials-guide-2026"],
+  "unreadable": ["https://thegameswiki.com/gta6/wiki/gellhorn-raceway (HTTP 429, rate limited)"],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The Chapter 2 unlock by reading the Starlet Motel brochure is single-source.",
+   "Race totals disagree in search summaries (40 races against a wiki table with ten Gellhorn races); the pages read do not give a total, so none is used."
+  ],
+  "note": "Single readable source; the wiki page for the raceway could not be fetched."
+ }
+}

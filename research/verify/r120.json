@@ -1,0 +1,48 @@
+{
+ "id": "r120",
+ "set": {
+  "anchor": "The northernmost building on the Rialto Islands; the painting is in its garage.",
+  "steps": [
+   "Go to the northernmost building on the Rialto Islands and enter its garage.",
+   "Look along the garage walls for a painting."
+  ],
+  "retry": "",
+  "finish": "",
+  "spoiler": "The painting shows Ayauhtéotl holding the cursed jade mask from Red Dead Redemption: Undead Nightmare."
+ },
+ "addSources": ["https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"],
+ "changes": [
+  "Subject identified: Ayauhtéotl with the cursed jade mask, from Undead Nightmare (gtaside.com and keengamer.com).",
+  "Removed 'the detail is on the wall, away from the cars': the away-from-the-cars detail is not on any page read.",
+  "Wall versus easel is disputed: keengamer.com's caption says easel, its body says wall; the step avoids choosing one."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The garage of the northernmost building on the Rialto Islands.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+   ]
+  },
+  "trigger": {
+   "summary": "Visit the garage and look at the painting; no mission or trigger is described.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com places it in a garage of the northernmost building on the Rialto Islands, in Vice City; keengamer.com places the island in Leonida.",
+   "keengamer.com's caption calls it an easel painting, but its body text calls it a wall mural."
+  ],
+  "note": "gtaside.com and keengamer.com are independent and agree on the garage and the subject. The island's province is disputed, so region is left as recorded."
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "r134",
+ "set": {
+  "steps": [
+   "Start at Skeeter's in Hamlet and play a pool opponent there.",
+   "Then try Zotico's and The Thirsty Wolf in Belville.",
+   "Track credited opponents under Progress > Activities > Sports > Pool."
+  ],
+  "retry": "Pool opponents are tracked under Progress > Activities > Sports > Pool, so check there which venues have counted.",
+  "party": "Either"
+ },
+ "addSources": [
+  "https://finalboss.io/gta-6-golf-mini-golf-locations"
+ ],
+ "changes": [
+  "Zotico's location is not settled: howtogta6 lists it in Vice City, finalboss lists it in Balsero, so the step no longer names a town for it.",
+  "Removed 'move on if the table has no opponent', which no read page supports.",
+  "Party value 'Open' is not in the allowed list, so it is set to Either."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place Skeeter's in Hamlet and The Thirsty Wolf in Belville; they disagree on Zotico's town.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages describe pool opponents at these venues, tracked under Progress > Activities > Sports > Pool.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://finalboss.io/gta-6-golf-mini-golf-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/activities",
+   "https://finalboss.io/gta-6-golf-mini-golf-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 lists Zotico's in Vice City, while finalboss places it in Balsero."
+  ],
+  "note": "Two independent sites agree on Skeeter's and The Thirsty Wolf; Zotico's town is in conflict."
+ }
+}

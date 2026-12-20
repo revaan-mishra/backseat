@@ -1,0 +1,35 @@
+{
+ "id": "edit10",
+ "set": {
+  "hook": "A forgotten piano on a Shoeless Keys beach is a quiet joke worth a boat trip.",
+  "steps": [
+   "Boat west of Key Lento through the Shoeless Keys to a small island with a decaying grand piano on the beach.",
+   "Walk past the piano and head inland through the trees.",
+   "Find the wooden signpost in the trees and read it."
+  ],
+  "retry": "",
+  "spoiler": "The signpost points to Carcer City and other GTA cities.",
+  "party": "Either"
+ },
+ "addSources": [],
+ "changes": [
+  "The open-water composition and shooting-through-trees hook has no support on the page read; replaced.",
+  "The check-the-small-islands-from-the-boat retry has no support; removed.",
+  "The signpost's destination moved to the spoiler field, as it is the payoff.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Only gtaside places the piano on a Shoeless Keys island west of Key Lento.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]},
+  "trigger": {"summary": "Only gtaside describes the piano beach and the signpost in the trees.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.gtaboom.com/gta-6-easter-eggs-and-secrets", "https://meowdb.com/gta6/easter-eggs"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "No second readable page confirms the piano or the Carcer City signpost; gtaboom has no entry and meowdb has only a different Shoeless Keys entry (The Merman).",
+   "A search summary (not read) says the signpost players report points to other cities near Permit Keys, a different sign; this needs an in-game check."
+  ],
+  "note": "Single-source for location and trigger; the anchor (boat west of Key Lento) is unchanged."
+ }
+}

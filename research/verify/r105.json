@@ -1,0 +1,38 @@
+{
+ "id": "r105",
+ "set": {
+  "anchor": "The crashed plane on the western bank of Pelican Valley, Grassrivers, reached by airboat or on foot.",
+  "steps": [
+   "Search the Pelican Valley swamp, northwest of Key Lento, for the crashed plane on its western bank.",
+   "Check the downed plane and read the dead pilot's notepad, which names Bobcat Key and a yacht.",
+   "Go to the inlet on Bobcat Key's west coast and take a boat due west into open water.",
+   "Find the yacht and collect its cash and cocaine.",
+   "Take the cocaine to a buyer; one source says to hold it for Tyrone."
+  ],
+  "retry": "If you already saw the plane, start directly at Bobcat Key. One source suggests going at night, since the yacht's headlight is easier to spot.",
+  "finish": "Cash and cocaine bricks from the yacht, worth a few thousand dollars combined.",
+  "spoiler": "The yacht is the Undaunted. It holds some cash on its lower deck and three cocaine bricks on the upper deck; with the two from the plane, that is five bricks."
+ },
+ "addSources": ["https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"],
+ "changes": [
+  "The yellow boat is removed: only gtaside mentions it, and altchar does not; the lead's 'heading west' is kept as a boat heading due west.",
+  "The plane is on the western bank of Pelican Valley, reached by airboat or on foot, per both pages.",
+  "The yacht holds about $650 in cash according to gtaside; altchar gives no number, so the cash amount is disputed.",
+  "Altchar says Tyrone paid about $1,600 a brick in Chapter 4, so holding the bricks is worth more than selling early."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the crashed plane in Pelican Valley, Grassrivers, northwest of Key Lento, with the yacht offshore via Bobcat Key.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"]},
+  "trigger": {"summary": "Both pages say the pilot's notepad names Bobcat Key and the yacht Undaunted, and that a boat heading west finds the yacht.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The yellow boat heading west is on gtaside only; altchar does not mention a yellow boat.",
+   "gtaside gives about $650 in cash on the yacht; altchar does not give a cash figure.",
+   "gtaside says the yacht holds three bricks; altchar also says three bricks on the upper deck, which makes five with the plane bricks."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

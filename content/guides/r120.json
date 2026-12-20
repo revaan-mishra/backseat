@@ -9,21 +9,39 @@
   "clock": "Day",
   "party": "Open",
   "hook": "A tiny gallery for Red Dead fans.",
-  "anchor": "Go to the northernmost building in the Rialto Islands.",
+  "anchor": "The northernmost building on the Rialto Islands; the painting is in its garage.",
   "prep": "",
   "steps": [
-   "Check the garage walls for a painting tied to Undead Nightmare."
+   "Go to the northernmost building on the Rialto Islands and enter its garage.",
+   "Look along the garage walls for a painting."
   ],
-  "retry": "The detail is on the wall, away from the cars.",
+  "retry": "",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The painting shows Ayauhtéotl holding the cursed jade mask from Red Dead Redemption: Undead Nightmare.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com places it in a garage of the northernmost building on the Rialto Islands, in Vice City; keengamer.com places the island in Leonida.",
+    "keengamer.com's caption calls it an easel painting, but its body text calls it a wall mural."
+   ],
+   "note": "gtaside.com and keengamer.com are independent and agree on the garage and the subject. The island's province is disputed, so region is left as recorded."
+  }
  },
  "maps": [
   {
