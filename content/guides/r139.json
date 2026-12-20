@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r139",
+  "title": "Salvage run",
+  "theme": "Underwater",
+  "region": "Keys",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A self-contained treasure dive and sale.",
+  "anchor": "Start at Island Dreams Boat Charters in Key Lento.",
+  "prep": "",
+  "steps": [
+   "Pick up scuba gear at the dock, choose a chest site and use the detector. Return to Kenton and select Treasures."
+  ],
+  "retry": "Look for the gear on boats and docks. The detector helps with buried finds.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L4394",
+   "label": "Island Dreams Boat Charters",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4394",
+   "near": "L4394"
+  }
+ ],
+ "anchor": "L4394",
+ "links": "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33"
+}

@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-drone-races-b75ce974",
+  "title": "Drone race · Shoreline Market",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Shoreline Market · Shoreline, Vice City",
+  "prep": "A drone activity is reported here; ownership, unlock and story conditions are not established.",
+  "steps": [
+   "Set a waypoint at the marked site near Shoreline Market. Use the local map to compare the surrounding roads or shoreline.",
+   "Head to the mapped drone-race start at Shoreline Market. Look for the activity prompt or marker; start a run if available."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-b75ce974"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Activities",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-drone-races-b75ce974",
+   "label": "Drone race · Shoreline Market",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-b75ce974",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:drone-races-b75ce974",
+   "sourceName": "Shoreline Market",
+   "near": "L1696",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

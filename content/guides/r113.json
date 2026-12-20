@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r113",
+  "title": "Green run-off",
+  "theme": "Cinema",
+  "region": "Lummox",
+  "minutes": 15,
+  "clock": "Night",
+  "party": "Open",
+  "hook": "A comic-book reference hides below street level.",
+  "anchor": "Follow the road from Millport toward Lake Tallaloko.",
+  "prep": "",
+  "steps": [
+   "Find the concrete drain north of town. Follow the coloured seepage and look closely at the water."
+  ],
+  "retry": "Use a flashlight to check the small details.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr113-1",
+   "label": "Lake Tallaloko",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2490",
+   "near": "L5380"
+  }
+ ],
+ "anchor": "Qr113-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

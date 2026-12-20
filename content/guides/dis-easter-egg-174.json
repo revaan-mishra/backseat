@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-174",
+  "title": "Inflatable wildlife",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A playful bit of scenery among the branches.",
+  "anchor": "Inflatable Dangers · Mariana County",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Gullet Marsh. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for inflatable reptiles and a cluster of ducks at the site."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-174",
+   "label": "Inflatable wildlife",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-174",
+   "sourceName": "Inflatable Dangers",
+   "near": "L3447",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

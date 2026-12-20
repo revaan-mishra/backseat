@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-176",
+  "title": "The ball in a tree",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A small, easy-to-miss visual gag.",
+  "anchor": "Big Ball in a Tree · Lummox County",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Lake. Use the local map to compare the surrounding roads or shoreline.",
+   "Look up into the tree canopy at the marker."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-176",
+   "label": "The ball in a tree",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-176",
+   "sourceName": "Big Ball in a Tree",
+   "near": "L2497",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

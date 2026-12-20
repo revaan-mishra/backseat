@@ -1,0 +1,47 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "m35",
+  "title": "The shortlist",
+  "theme": "Adventure",
+  "region": "Lummox",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "A veteran has a field assignment.",
+  "anchor": "Switch to Jason and check messages from Bret Vogel.",
+  "prep": "",
+  "steps": [
+   "Use Bret’s text marker in Lummox County to start Veteran Hunted."
+  ],
+  "retry": "The contact follows Coffee Break in Chapter 2.",
+  "finish": "",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Complete the introduction and select a deck. The active target determines your area.",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "L4780",
+   "label": "Killtelligence Provisions",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4780",
+   "near": "L4780"
+  }
+ ],
+ "anchor": "L4780",
+ "links": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+}

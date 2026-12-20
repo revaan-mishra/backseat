@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-waink-scans-76112427",
+  "title": "Fairy Lane",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Fairy Lane · Grayson, Lummox County",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Grayson Train Station. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for Fairy Lane at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-76112427"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Sightseeing",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-waink-scans-76112427",
+   "label": "Fairy Lane",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Awaink-scans-76112427",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:waink-scans-76112427",
+   "sourceName": "Curiosities: Fairy Lane",
+   "near": "L2104",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r128",
+  "title": "The house in the photo",
+  "theme": "Mystery",
+  "region": "Leonard",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A years-old fan mystery hiding on an ordinary block.",
+  "anchor": "Walk the northern residential row in Belville.",
+  "prep": "",
+  "steps": [
+   "Match a pale yellow single-storey home with a broad garage and twin palms. Inspect the garage for notes."
+  ],
+  "retry": "Try daylight and compare the landscaping with the guide.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L164",
+   "label": "Belville (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L164",
+   "near": "L164"
+  }
+ ],
+ "anchor": "L164",
+ "links": "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill"
+}

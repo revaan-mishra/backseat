@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-982",
+  "title": "A synchronised jump",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Listen for Lucia to point out activity on the bridge.",
+  "anchor": "Kelly County · By Bridge",
+  "prep": "Bring Jason and Lucia. The report mentions only two chances.",
+  "steps": [
+   "By Bridge. Use the pin for the final approach.",
+   "Bring both characters to the bridge deck.",
+   "Wait for the invitation, then time your jump with your partner."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Together",
+  "finish": "Mark this stop when you find A synchronised jump.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-982",
+   "label": "A synchronised jump",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-982",
+   "sourceName": "Jump Together",
+   "near": "L2661",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

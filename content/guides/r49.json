@@ -1,0 +1,55 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r49",
+  "title": "The hotel that shouldn’t exist",
+  "theme": "Supernatural",
+  "region": "Vice City",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Explore a boarded hotel, following the building’s clues instead of looking up a code.",
+  "anchor": "Marbelle Hotel, NW 8th Street, one block east of Pawn & Gun, beside Pizza Pete",
+  "prep": "Torch • no active mission",
+  "steps": [
+   "Start at Pawn & Gun near Nine1Nine and go one block east towards the elevated highway. Find the boarded three-storey Marbelle.",
+   "Walk around the side alley past graffiti and use the side or rear entrance. Turn on your torch.",
+   "Notice the keypad safe at the foot of the staircase. Leave it closed and climb to the upper landing.",
+   "Observe the changes in lighting and the writing on the left wall. Read the note on the roof for confirmation.",
+   "Return to the safe. Enter the code you discovered."
+  ],
+  "finish": "The hotel sequence resolves and the safe opens.",
+  "retry": "If you only want the safe solution, reveal the answer. Exploring upstairs first preserves the experience.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/marbelle-hotel-silent-hill",
+   "https://howtogta6.com/secrets/silent-hill-hotel",
+   "https://www.gtaboom.com/how-to-trigger-the-gta-6-silent-hill-easter-egg-at-the-marbelle-hotel-4f21"
+  ],
+  "kind": "Puzzle",
+  "certainty": "Multiple guides",
+  "spoiler": "Safe solution: 955214. A watch and cash are inside.",
+  "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/fd/94/how-to-trigger-the-gta-6-silent-hill-easter-egg-at-the-marbelle-hotel-6.jpg",
+  "mapCredit": "GTA BOOM / Rockstar Games · street north of elevated highway",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr49-1",
+   "label": "Marbelle Hotel · reported site",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-77983c57",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-77983c57",
+   "near": "L1690",
+   "sourceName": "Haunted Marbelle Hotel: Marbelle Hotel",
+   "offset": 0,
+   "cross": 15,
+   "other": "easter-egg-010",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qr49-1",
+ "links": "https://howtogta6.com/secrets/silent-hill-hotel"
+}

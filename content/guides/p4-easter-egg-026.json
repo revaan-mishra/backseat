@@ -1,0 +1,49 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-easter-egg-026",
+  "title": "Under the highway",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A curious door visible from beneath the highway.",
+  "anchor": "Balsero, Vice City · About 30 m southeast of Levelheaded Machining Co.",
+  "prep": "Community pin. Access can depend on your save.",
+  "steps": [
+   "About 30 m southeast of Levelheaded Machining Co.. Use the pin for the final approach.",
+   "Stay at street level under the elevated road.",
+   "Face the building at the pin and try the door visible from underneath."
+  ],
+  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-7dbfc0fd"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Interiors",
+  "finish": "Mark this stop when you find Under the highway."
+ },
+ "maps": [
+  {
+   "id": "Qp4-easter-egg-026",
+   "label": "Under the highway",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "easter-egg-026",
+   "sourceName": "Domestobot",
+   "near": "L5966",
+   "offset": 0,
+   "cross": 2,
+   "other": "game:easter-eggs-7dbfc0fd",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

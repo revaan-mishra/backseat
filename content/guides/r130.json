@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r130",
+  "title": "Home court",
+  "theme": "Sports",
+  "region": "Keys",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Jason",
+  "hook": "A quick shooting session before leaving home.",
+  "anchor": "Start by Jason’s house on Key Lento.",
+  "prep": "",
+  "steps": [
+   "Use the nearby hoop. Try landing shots from both corners and straight on."
+  ],
+  "retry": "Map → Exploration → Basketball Hoops can show other courts.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L266",
+   "label": "Jason’s House",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L266",
+   "near": "L266"
+  }
+ ],
+ "anchor": "L266",
+ "links": "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+}

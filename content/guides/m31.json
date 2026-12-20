@@ -1,0 +1,65 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m31",
+  "title": "Missing faces",
+  "theme": "Odd jobs",
+  "region": "Gellhorn",
+  "minutes": 40,
+  "clock": "Any • daylight useful",
+  "party": "Either",
+  "hook": "A motel wall sends you hunting for missing people.",
+  "anchor": "Starlet Motel office posters, then warehouse opposite Moses’ shop",
+  "prep": "Chapter 2+ • manual save",
+  "steps": [
+   "At Starlet Motel enter reception and inspect the missing persons posters until the lead registers.",
+   "Go to the industrial plot across from Moses’ car shop in Port Gellhorn. Look for the overgrown warehouse and enter the investigation location.",
+   "Inspect the materials inside and follow the newly marked objectives. Match the photos against their landmarks in daylight.",
+   "After the next contact, return to the trophy room and respond to the scene. Bring a partner if you prefer a shorter version of the encounter."
+  ],
+  "finish": "The investigation progresses to its conclusion via the in-game quest markers.",
+  "retry": "If the entrance is not obvious, check just northeast of Moses too: guides differ on the warehouse/bunker wording. If already scanned, use the latest contact or Trophy Room marker.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/alvan-west-missing-tourists",
+   "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
+  ],
+  "kind": "Side story",
+  "certainty": "Multiple guides",
+  "spoiler": "The quest concerns a serial killer; solo and duo outcomes differ.",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Resolve the first poster lead and revisit Port Gellhorn.",
+    "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qm31-1",
+   "label": "Missing persons poster at Starlet Motel",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "side-mission-042",
+   "near": "L304",
+   "sourceName": "Gellhorn's Missing Tourists (Missing Persons poster)",
+   "offset": 0
+  },
+  {
+   "id": "Qm31-2",
+   "label": "Later warehouse",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "random-event-687",
+   "near": "L3305",
+   "sourceName": "Missing Person: Warehouse",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm31-1",
+ "links": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
+}

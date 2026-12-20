@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-116",
+  "title": "A very unusual cupboard",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "An unexpected discovery in a building by the dam.",
+  "anchor": "Crocodile in a Cupboard · Kelly County",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Paradise Wines Vineyards. Use the local map to compare the surrounding roads or shoreline.",
+   "At the mapped building near the dam, look inside the cupboard if access is available."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-116",
+   "label": "A very unusual cupboard",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-116",
+   "sourceName": "Crocodile in a Cupboard",
+   "near": "L4797",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

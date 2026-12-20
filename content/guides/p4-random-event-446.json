@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-446",
+  "title": "Gold on the pavement",
+  "theme": "Odd jobs",
+  "region": "Capri",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Find a street performer standing perfectly still.",
+  "anchor": "Capri · By Charlie's Kitchen",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "By Charlie's Kitchen. Use the pin for the final approach.",
+   "Approach the gold-painted performer and offer a tip if prompted.",
+   "Stay nearby to hear the warning and watch the street."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Locals",
+  "finish": "Mark this stop when you find Gold on the pavement.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-446",
+   "label": "Gold on the pavement",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-446",
+   "sourceName": "Golden Street Performer",
+   "near": "L2843",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-96258947",
+  "title": "Moreau watchtower",
+  "theme": "Hidden places",
+  "region": "Moreau",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Visit the watchtower site and look around from public paths.",
+  "anchor": "Moreau Mysteries: Moreau Watchtower · Moreau",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Moreau. The map also shows a nearby named landmark for orientation.",
+   "Visit the watchtower site and look around from public paths; the map does not establish an accessible stairway."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-96258947"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-96258947",
+   "label": "Moreau Mysteries: Moreau Watchtower",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-96258947",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-96258947",
+   "sourceName": "Moreau Mysteries: Moreau Watchtower",
+   "near": "L4826",
+   "offset": 0,
+   "cross": 0,
+   "other": "easter-egg-011",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-96258947",
+ "links": null
+}

@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m141",
+  "title": "The Watson Bay contact",
+  "theme": "Odd jobs",
+  "region": "Watson Bay",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Lucia",
+  "hook": "The next stage of the campaign moves away from Vice City.",
+  "anchor": "Tyler’s mission marker in Watson Bay",
+  "prep": "Complete both opening protest jobs • Lucia",
+  "steps": [
+   "Check for Tyler’s message after both opening jobs end. Switch to Lucia.",
+   "Travel to the marked Watson Bay meeting. Accept the ride and follow the southeastern site waypoint.",
+   "Follow the in-game objective prompts until the mission concludes. Check for the next invitation."
+  ],
+  "finish": "Twin Flames ends and the next optional chapter unlocks.",
+  "retry": "If no marker appears, verify both Noah and Rosebud missions are finished; switch to Lucia and wait for Tyler’s contact.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/"
+  ],
+  "kind": "Side story",
+  "certainty": "Walkthrough",
+  "mode": "Side stories"
+ },
+ "maps": [
+  {
+   "id": "Qm141-1",
+   "label": "Watson Bay (meeting area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-2bff75a9",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:drone-races-2bff75a9",
+   "near": "L5226",
+   "sourceName": "Watson Bay",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm141-1",
+ "links": "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/"
+}

@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-gyms-50d812df",
+  "title": "Aichi outdoor gym",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Locate the mapped outdoor gym and check which exercise interactions are available.",
+  "anchor": "Aichi Condominiums Outdoor Gym · Washington Beach, Vice Beach",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Washington Beach, Vice Beach. The map also shows a nearby named landmark for orientation.",
+   "Locate the mapped outdoor gym and check which exercise interactions are available."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Agyms-50d812df"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-gyms-50d812df",
+   "label": "Aichi Condominiums Outdoor Gym",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Agyms-50d812df",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:gyms-50d812df",
+   "sourceName": "Aichi Condominiums Outdoor Gym",
+   "near": "L3",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-gyms-50d812df",
+ "links": null
+}

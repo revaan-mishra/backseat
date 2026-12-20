@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x04",
+  "title": "Three minutes above Vice",
+  "theme": "Slow living",
+  "region": "Vice City",
+  "minutes": 20,
+  "clock": "Sunset suggested",
+  "party": "Duo",
+  "hook": "A real conversation tucked inside a waterfront date.",
+  "anchor": "Downtown waterfront — Ferris wheel beside Sahara Arena",
+  "prep": "Jason with Lucia • call to hang out",
+  "steps": [
+   "As Jason, call Lucia and choose to hang out. Pick her up and drive to the mapped Ferris wheel on the Downtown waterfront, beside Sahara Arena.",
+   "Walk into Top Fun fairground and find the Ferris wheel at the pier.",
+   "Choose a gondola and use the Sit prompt together. Listen through the entire ride; it lasts around three and a half real minutes."
+  ],
+  "finish": "The paired ride and conversation are finished.",
+  "retry": "If the option is missing, check that Lucia is physically with you outside a story mission. Sunset is for atmosphere rather than a requirement.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/top-fun-ferris-wheel-date"
+  ],
+  "kind": "Date / dialogue",
+  "certainty": "Documented interaction",
+  "spoiler": "Unique conversation about their past.",
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qx04-1",
+   "label": "Vice City Ferris Wheel",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "landmark-016",
+   "near": "L438",
+   "sourceName": "Vice City Ferris Wheel",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qx04-1",
+ "links": null
+}

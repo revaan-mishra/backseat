@@ -1,0 +1,53 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "m20",
+  "title": "Below deck",
+  "theme": "Adventure",
+  "region": "Keys",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "Take a break from asphalt and work a dive site.",
+  "anchor": "Check Kenton Rees in Contacts and locate a purple chest marker.",
+  "prep": "",
+  "steps": [
+   "Take a boat, equip scuba gear and use the metal detector underwater at the selected site."
+  ],
+  "retry": "Check Progress → Contacts → Kenton Rees for cleared sites. The marker determines the actual region.",
+  "finish": "",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Side stories",
+  "followups": [
+   [
+    "After three completed dive sites, check in on Key Lento.",
+    "https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/"
+   ],
+   [
+    "Once checked in, revisit the shop in Chapter 3 or later.",
+    "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qm20-1",
+   "label": "Kenton’s contact",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Acontacts-6a24c142",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:contacts-6a24c142",
+   "near": "L4394",
+   "sourceName": "Kenton",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm20-1",
+ "links": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+}

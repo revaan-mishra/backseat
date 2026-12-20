@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r112",
+  "title": "Low tide",
+  "theme": "Oddities",
+  "region": "Capri",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "An unmarked find at the far end of a beach.",
+  "anchor": "Approach the coastline southwest of Gellhorn Raceway.",
+  "prep": "",
+  "steps": [
+   "Walk to the northern tip of the beach above Capri. Inspect the stranded whale from a distance."
+  ],
+  "retry": "There’s no activity marker. Follow the sand to its end.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L281",
+   "label": "Gellhorn Raceway (coastal area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L281",
+   "near": "L281"
+  }
+ ],
+ "anchor": "L281",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

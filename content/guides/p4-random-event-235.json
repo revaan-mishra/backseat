@@ -1,0 +1,50 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-235",
+  "title": "Familiar faces in Hamlet",
+  "theme": "Odd jobs",
+  "region": "Hamlet",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Watch for two people approaching your car.",
+  "anchor": "Hamlet · About 50 m south of Hamlet Traders",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 50 m south of Hamlet Traders. Use the pin for the final approach.",
+   "Approach the pin in an expendable car.",
+   "Stay in the driver’s seat and watch the pair before choosing a response."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Arandom-events-66562a55"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Chance encounters",
+  "finish": "Mark this stop when you find Familiar faces in Hamlet.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-235",
+   "label": "Familiar faces in Hamlet",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-235",
+   "sourceName": "Couple Carjacking",
+   "near": "L6397",
+   "offset": 0,
+   "cross": 8,
+   "other": "game:random-events-66562a55",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit12",
+  "title": "Two for the road",
+  "theme": "Photography",
+  "region": "Ambrosia",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Bring both characters. Shoot from behind the low fence, using hanging roots to frame the shoulders.",
+  "anchor": "Magnolia Road meets Sycamore Avenue near a gas station in Ambrosia.",
+  "prep": "",
+  "steps": [
+   "Bring both characters to Old Goliath. Cross the low rope and look for an interaction by the trunk."
+  ],
+  "retry": "Bring a knife if the prompt is greyed out.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qedit12-1",
+   "label": "Ambrosia (area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Araces-7f21716c",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:races-7f21716c",
+   "near": "L932",
+   "sourceName": "Ambrosia Raceway Park",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qedit12-1",
+ "links": "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
+}

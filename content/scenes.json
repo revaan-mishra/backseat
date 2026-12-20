@@ -1,0 +1,183 @@
+[
+ {
+  "id": "s0",
+  "title": "Beyond the Pines",
+  "fit": "f0",
+  "ride": "Dirt bike",
+  "song": "The Wolves · Bon Iver",
+  "clock": "Late afternoon",
+  "hook": "A quiet northern road, weathered clothes and one strange stop.",
+  "stops": [
+   "r67",
+   "r1"
+  ]
+ },
+ {
+  "id": "s1",
+  "title": "Heat",
+  "fit": "f4",
+  "ride": "Executive sedan",
+  "song": "God Moving Over the Face of the Waters · Moby",
+  "clock": "After dark",
+  "hook": "Tailored clothes, city lights and an unsettling detour.",
+  "stops": [
+   "r58",
+   "r49"
+  ]
+ },
+ {
+  "id": "s2",
+  "title": "Runaway",
+  "fit": "f3",
+  "ride": "White grand tourer",
+  "song": "Runaway · Kanye West",
+  "clock": "Sunset",
+  "hook": "Make an evening for both characters, then try a hidden paired interaction.",
+  "stops": [
+   "x04",
+   "r75"
+  ]
+ },
+ {
+  "id": "s3",
+  "title": "Somebody Else",
+  "fit": "f9",
+  "ride": "Older coupé",
+  "song": "Somebody Else · The 1975",
+  "clock": "Night",
+  "hook": "Find a nightclub playlist; drift toward an unusual hotel after midnight.",
+  "stops": [
+   "r58",
+   "r87"
+  ]
+ },
+ {
+  "id": "s4",
+  "title": "Off the air",
+  "fit": "f13",
+  "ride": "Weathered pickup",
+  "song": "Red Right Hand · Nick Cave & The Bad Seeds",
+  "clock": "Day into night",
+  "hook": "Climb above the marsh before returning after dark.",
+  "stops": [
+   "r45",
+   "r56"
+  ]
+ },
+ {
+  "id": "s5",
+  "title": "Salt on the lens",
+  "fit": "f26",
+  "ride": "Open-top convertible, then boat",
+  "song": "Apocalypse · Cigarettes After Sex",
+  "clock": "Daylight",
+  "hook": "Leave the tarmac for an offshore find.",
+  "stops": [
+   "r57",
+   "x05"
+  ]
+ },
+ {
+  "id": "s6",
+  "title": "Vice, 2002",
+  "fit": "f78",
+  "ride": "Sports car",
+  "song": "Out of Touch · Hall & Oates",
+  "clock": "Any; reserve an hour",
+  "hook": "Do the full state-spanning tribute to unlock the shirt.",
+  "stops": [
+   "x03"
+  ]
+ },
+ {
+  "id": "s7",
+  "title": "Dead air",
+  "fit": "f109",
+  "ride": "Black sedan",
+  "song": "After Dark · Mr.Kitty",
+  "clock": "Night",
+  "hook": "Two genuinely strange roads and a secret room.",
+  "stops": [
+   "r1",
+   "x02"
+  ]
+ },
+ {
+  "id": "s8",
+  "title": "In the pits",
+  "fit": "f134",
+  "ride": "Two-door coupé",
+  "song": "Black Skinhead · Kanye West",
+  "clock": "Day",
+  "hook": "Meet the dirt-bike crew and try the street circuit.",
+  "stops": [
+   "m37",
+   "m43"
+  ]
+ },
+ {
+  "id": "s9",
+  "title": "Off season",
+  "fit": "f99",
+  "ride": "Vintage convertible",
+  "song": "Space Song · Beach House",
+  "clock": "Daylight",
+  "hook": "A small park and an abandoned yacht off Capri.",
+  "stops": [
+   "x06",
+   "r68"
+  ]
+ },
+ {
+  "id": "s10",
+  "title": "Neon receipts",
+  "fit": "f103",
+  "ride": "Black coupé",
+  "song": "Nights · Frank Ocean",
+  "clock": "Club hours",
+  "hook": "Dress up and find a hidden station.",
+  "stops": [
+   "r58",
+   "x04"
+  ]
+ },
+ {
+  "id": "s11",
+  "title": "Double feature",
+  "fit": "f85",
+  "ride": "Faded pickup",
+  "song": "The Chain · Fleetwood Mac",
+  "clock": "Day",
+  "hook": "An unusual farm story and a lake that changes.",
+  "stops": [
+   "m28",
+   "r67"
+  ]
+ },
+ {
+  "id": "s12",
+  "title": "Marsh lights",
+  "fit": "f83",
+  "ride": "Off-road truck, then boat",
+  "song": "A Forest · The Cure",
+  "clock": "Dusk into night",
+  "hook": "Explore an isolated lab, then look for something in the woods.",
+  "stops": [
+   "r54",
+   "r56"
+  ]
+ },
+ {
+  "id": "s13",
+  "title": "Last ferry",
+  "fit": "f3",
+  "ride": "Speedboat",
+  "song": "Sunsetz · Cigarettes After Sex",
+  "clock": "Daylight",
+  "hook": "Cruise to an island and finish under the surface.",
+  "stops": [
+   "x05",
+   "r109"
+  ]
+ }
+]

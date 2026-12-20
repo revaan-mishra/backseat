@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-treasure-005",
+  "title": "Lujuriosa salvage",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "After Kenton’s first three requests, survey the shipwreck for a reported six-piece set.",
+  "anchor": "Key Lento",
+  "prep": "Bring a boat and diving equipment.",
+  "steps": [
+   "Approach the marked water by boat. Use Cal's House as a reference.",
+   "After Kenton’s first three requests, survey the shipwreck for a reported six-piece set."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Underwater"
+ },
+ "maps": [
+  {
+   "id": "Qfield-treasure-005",
+   "label": "Lujuriosa salvage",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "treasure-005",
+   "sourceName": "Nuestra Señora Lujuriosa Treasure",
+   "near": "L848",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

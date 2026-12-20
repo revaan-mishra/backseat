@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-book-swaps-e3e6287c",
+  "title": "Book swap in Waning Sands",
+  "theme": "Slow living",
+  "region": "Waning Sands",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for the mapped book-swap point during a quiet walk through the area.",
+  "anchor": "Book Swaps · Waning Sands",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Waning Sands. The map also shows a nearby named landmark for orientation.",
+   "Look for the mapped book-swap point during a quiet walk through the area."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abook-swaps-e3e6287c"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-book-swaps-e3e6287c",
+   "label": "Book Swaps",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Abook-swaps-e3e6287c",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:book-swaps-e3e6287c",
+   "sourceName": "Book Swaps",
+   "near": "L1991",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-book-swaps-e3e6287c",
+ "links": null
+}

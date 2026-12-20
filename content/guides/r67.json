@@ -1,0 +1,59 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r67",
+  "title": "Drain the lake",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 25,
+  "clock": "Any • return days later",
+  "party": "Solo",
+  "hook": "Change the landscape and come back when the water retreats.",
+  "anchor": "Dawson Dam, north end of Kalaga Reservoir",
+  "prep": "Split up • save • allow 5–7 in-game days",
+  "steps": [
+   "Find the long reservoir west of Lake Tallaloko and south of Moreau. Mark the dam at the north end.",
+   "Go alone; the control room’s main door is closed. Climb the fence and the yellow generator to reach the roof.",
+   "Open the hatch and descend the ladder. Set the valve panel to Low, then operate the adjacent lever.",
+   "Leave and play other activities for several in-game days. Return when the lake bed is exposed.",
+   "Walk onto the southwest lake bed and inspect the old station wagon and suitcase."
+  ],
+  "finish": "You have uncovered the submerged area and inspected the wreck.",
+  "retry": "The lake falls gradually; five to seven in-game days are reported. Do not expect an immediate change. If the hatch is closed, ensure your partner is away.",
+  "sources": [
+   "https://vicecitysupport.com/gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/",
+   "https://howtogta6.com/news/gta-6-kalaga-reservoir-secret-how-to-drain-the-lake-and-get-the-patriarch-drx-pi"
+  ],
+  "kind": "Return visit",
+  "certainty": "Community walkthroughs",
+  "spoiler": "A unique pistol and collectible hat are near the wagon.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "L1563",
+   "label": "Dawson Dam",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1563",
+   "near": "L1563"
+  },
+  {
+   "id": "Qr67-2",
+   "label": "Control building",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-164",
+   "near": "L1563",
+   "sourceName": "Dam Controls",
+   "offset": 0
+  }
+ ],
+ "anchor": "L1563",
+ "links": "https://howtogta6.com/news/gta-6-kalaga-reservoir-secret-how-to-drain-the-lake-and-get-the-patriarch-drx-pi"
+}

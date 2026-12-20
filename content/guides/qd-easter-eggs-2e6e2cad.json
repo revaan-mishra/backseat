@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-2e6e2cad",
+  "title": "Riquezas Keys bird shrine",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Follow the map to the reported shrine site.",
+  "anchor": "Bird Shrine - Riquezas Keys · Mariana County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Mariana County.",
+   "Follow the map to the reported shrine site; choose suitable land or water transport and look around the immediate area."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-2e6e2cad"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-2e6e2cad",
+   "label": "Bird Shrine - Riquezas Keys",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-2e6e2cad",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-2e6e2cad",
+   "sourceName": "Bird Shrine - Riquezas Keys",
+   "near": "",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-2e6e2cad",
+ "links": null
+}

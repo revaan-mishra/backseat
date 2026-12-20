@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-259",
+  "title": "A submerged arcade machine",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A surprising gaming reference hidden beneath the water.",
+  "anchor": "\"The Wizards Ruin\" Arcade Machine · Gloriana Key",
+  "prep": "Bring a boat and suitable in-game diving gear if going offshore; check access before diving.",
+  "steps": [
+   "Mark the offshore position shown on the map and approach by boat. The marker identifies the reported seabed site.",
+   "With suitable in-game diving gear, inspect the seabed behind the kraken-and-plane sculpture."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Underwater",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-259",
+   "label": "A submerged arcade machine",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-259",
+   "sourceName": "\"The Wizards Ruin\" Arcade Machine",
+   "near": "L2260",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

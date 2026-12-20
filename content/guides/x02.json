@@ -1,0 +1,70 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x02",
+  "title": "A cabin with a code",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 60,
+  "clock": "Any • cabin night suggested",
+  "party": "Either",
+  "hook": "A three-location investigation with real-world-style puzzle solving.",
+  "anchor": "Poppers Convenience Store, Watson Bay; then BURG facility and Evergreen Cabin",
+  "prep": "Chapter 3+ • phone camera • boat and dive gear",
+  "steps": [
+   "In Watson Bay, find Poppers. Open its Employee Only door and photograph the email displayed on the back-office PC using the in-game phone.",
+   "Head west of Mile Zero Air Station by boat to the yellow buoy. Dive to the BURG facility. At the computer near its sign, photograph the second email.",
+   "Travel to the gated Tallaloko Lakeside Resort on the western shore. Find Evergreen Cabin near the amphitheatre.",
+   "Optional full puzzle: inspect the four monument symbol sites at Blanco Memorial, Big Entrance on Dalton Island, the Tallaloko Amphitheater bell and the Manifest Canyon horse monument. Match their symbols using the photographed email table.",
+   "Enter the unlocked front door and climb the wooden stairs to the keypad. Derive the code by matching the emails and symbol clues, or reveal the answer.",
+   "Search the hidden upstairs room, including its projector and wall markings."
+  ],
+  "finish": "The hidden room is unlocked. Its later markings remain an open mystery.",
+  "retry": "If the code fails, retake both phone photos; simply reading the emails is insufficient. Watch for resort security.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room",
+   "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+  ],
+  "kind": "Multi-stage puzzle",
+  "certainty": "Solved entrance; further mystery open",
+  "spoiler": "Reported solution 7304. Four additional clue sites: Blanco Memorial, Big Entrance on Dalton Island, amphitheatre bell and Manifest Canyon horse monument.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "L4598",
+   "label": "Poppers Convenience Store",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4598",
+   "near": "L4598"
+  },
+  {
+   "id": "L354",
+   "label": "Mile Zero Air Station (dive area only)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L354",
+   "near": "L354"
+  },
+  {
+   "id": "Qx02-3",
+   "label": "Tallaloko Lakeside Resort (cabin area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-73930f97",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:drone-races-73930f97",
+   "near": "L5380",
+   "sourceName": "Tallaloko Lakeside Resort",
+   "offset": 0
+  }
+ ],
+ "anchor": "L4598",
+ "links": null
+}

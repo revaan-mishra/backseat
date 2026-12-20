@@ -1,0 +1,46 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r120",
+  "title": "Jade on the wall",
+  "theme": "Cinema",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A tiny gallery for Red Dead fans.",
+  "anchor": "Go to the northernmost building in the Rialto Islands.",
+  "prep": "",
+  "steps": [
+   "Check the garage walls for a painting tied to Undead Nightmare."
+  ],
+  "retry": "The detail is on the wall, away from the cars.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr120-1",
+   "label": "Reported music location",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-b192b6cc",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-b192b6cc",
+   "near": "L1876",
+   "sourceName": "GTA Themes in the Garage",
+   "offset": 0,
+   "cross": 1,
+   "other": "easter-egg-065",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qr120-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

@@ -1,0 +1,80 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m52",
+  "title": "The jewellery requests",
+  "theme": "Odd jobs",
+  "region": "Vice Beach",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A local character has a string of small, specific jobs.",
+  "anchor": "Yasmani’s phone requests; Casa De Empeno first recommended",
+  "prep": "Boobie Time complete • active job",
+  "steps": [
+   "Check Yasmani’s message and select the Casa De Empeno job in the in-game map.",
+   "Complete the marked in-game robbery objective and return the requested item to Yasmani.",
+   "Collect the Snap Gun unlock after the first delivery. Choose another available job from the map."
+  ],
+  "finish": "One of Yasmani’s requests is resolved; the rest remain selectable.",
+  "retry": "Return after the first job before taking another so you unlock the relevant tool. If no marker, check Boobie Time and messages.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+  ],
+  "kind": "Repeatable job",
+  "certainty": "Walkthrough",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Finish the jewellery jobs and Credit Check. Check Little Cuba for the optional branch.",
+    "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/"
+   ],
+   [
+    "After those prerequisites, a $1,000 tip in Little Cuba opens another branch.",
+    "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/"
+   ],
+   [
+    "Complete one payday loan job before checking Little Cuba again.",
+    "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
+   ],
+   [
+    "From Chapter 4 check the paid tip option in Little Cuba.",
+    "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/"
+   ],
+   [
+    "Look around Ocean Beach after the Chapter 4 airport operation.",
+    "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/"
+   ],
+   [
+    "After the previous job, the next lead costs $10,000 in Little Cuba.",
+    "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "L5073",
+   "label": "Casa de Empeño",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L5073",
+   "near": "L5073"
+  },
+  {
+   "id": "Qm52-2",
+   "label": "Yasmani’s contact marker",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Acontacts-2b3d0a5e",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:contacts-2b3d0a5e",
+   "near": "L3131",
+   "sourceName": "Yasmani",
+   "offset": 0
+  }
+ ],
+ "anchor": "L5073",
+ "links": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+}

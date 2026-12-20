@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-f50ec136",
+  "title": "A TV-inspired garage",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Visit the mapped garage and look for its visual reference from accessible space.",
+  "anchor": "Dexter’s Garage · Key Lento",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Key Lento. The map also shows a nearby named landmark for orientation.",
+   "Visit the mapped garage and look for its visual reference from accessible space; no interior access promised."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-f50ec136"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-f50ec136",
+   "label": "Dexter’s Garage",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-f50ec136",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-f50ec136",
+   "sourceName": "Dexter’s Garage",
+   "near": "L3511",
+   "offset": 0,
+   "cross": 6,
+   "other": "easter-egg-016",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-f50ec136",
+ "links": null
+}

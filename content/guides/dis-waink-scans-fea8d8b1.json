@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-waink-scans-fea8d8b1",
+  "title": "Gellhorn Fun Fair",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Gellhorn Fun Fair · Port Gellhorn",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Red Raccoon Diner. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for Gellhorn Fun Fair at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-fea8d8b1"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Sightseeing",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-waink-scans-fea8d8b1",
+   "label": "Gellhorn Fun Fair",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Awaink-scans-fea8d8b1",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:waink-scans-fea8d8b1",
+   "sourceName": "Landmarks: Gellhorn Fun Fair",
+   "near": "L295",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

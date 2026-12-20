@@ -1,0 +1,42 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car71",
+  "title": "Showroom exit",
+  "region": "Vice City",
+  "anchor": "Sunrise Premium Autos, Southside",
+  "prep": "Chapter 3 Key Cloner from Randy required.",
+  "steps": [
+   "Find the dealership near VCIA next to Illegals Good Store. Enter via the front doors.",
+   "Locate the blue Banshee at the rear. Choose Clone Key and keep the indicator in the pink zone.",
+   "Line up with the front windows and drive through them for the challenge."
+  ],
+  "retry": "If Clone Key is absent, check Randy’s introductory job first.",
+  "hook": "Sunrise Premium Autos, Southside",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/banshee-showroom-smash"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary"
+ },
+ "maps": [
+  {
+   "id": "L1593",
+   "label": "Sunrise Premium Autos",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1593",
+   "near": "L1593"
+  }
+ ],
+ "anchor": "L1593",
+ "links": null
+}

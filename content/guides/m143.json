@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m143",
+  "title": "An unusual roadside rescue",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 25,
+  "clock": "21:00 – 04:00",
+  "party": "Either",
+  "hook": "A neon-night roadside interruption that becomes a full optional mission.",
+  "anchor": "Vice City — one reported roadside encounter in Balsero",
+  "prep": "Chapter 3+ • save beforehand • chance / missable",
+  "steps": [
+   "Head to the marked reported encounter near the Balsero water tower. The encounter can appear elsewhere; look for police activity and a person in costume.",
+   "When the costumed person is spotted, pull up and offer a ride before the scene ends.",
+   "Follow the escape objectives and lose the wanted level. Drive to the hideout indicated by the game; the destination can differ by encounter.",
+   "Complete the meeting in the garage and choose a reward."
+  ],
+  "finish": "The optional rescue has ended; collect the chosen reward.",
+  "retry": "If absent, return a different night. This is reportedly missable if the person is killed during the first encounter.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/furry-no-paws-clause",
+   "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/"
+  ],
+  "kind": "Chance side mission",
+  "certainty": "Multiple guides; missable",
+  "spoiler": "No Paws Clause; selection of a unique item or cash.",
+  "mode": "Free roam",
+  "crossover": true
+ },
+ "maps": [
+  {
+   "id": "Qm143-1",
+   "label": "Reported roadside encounter",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "random-event-065",
+   "near": "L885",
+   "sourceName": "Fox Furry Cornered by Police",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm143-1",
+ "links": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/"
+}

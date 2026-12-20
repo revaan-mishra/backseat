@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-055",
+  "title": "A familiar neighbourhood",
+  "theme": "Cinema & cars",
+  "region": "Hamlet",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for a nod to San Andreas.",
+  "anchor": "Grove Street (San Andreas reference) · Hamlet",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Peyton's Auto Auction. Use the local map to compare the surrounding roads or shoreline.",
+   "Explore the marked street and look at its design rather than expecting a mission."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-055",
+   "label": "A familiar neighbourhood",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-055",
+   "sourceName": "Grove Street (San Andreas reference)",
+   "near": "L2096",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

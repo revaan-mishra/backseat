@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-030",
+  "title": "Mateo Caballero · Gold",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Watson Bay. Identify the Watson Bay water tower and find a way to the top.",
+  "anchor": "Watson Bay · By Watson Bay Water Tower",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "By Watson Bay Water Tower. Use the pin for the final approach.",
+   "Identify the Watson Bay water tower and find a way to the top.",
+   "Check the large nest above the tank."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-45f4ab22",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Mateo Caballero · Gold in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Watson Bay"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-030",
+   "label": "Mateo Caballero · Gold",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-030",
+   "sourceName": "Vice City Flamingos card: Mateo Caballero (Gold)",
+   "near": "L544",
+   "offset": 0,
+   "cross": 6,
+   "other": "game:cards-flamingos-45f4ab22",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

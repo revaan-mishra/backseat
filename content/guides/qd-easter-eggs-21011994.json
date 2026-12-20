@@ -1,0 +1,57 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-21011994",
+  "title": "A wishing well in the hills",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Follow a ribbon trail to a well and a heart-shaped arch.",
+  "anchor": "Wishing Well · Lummox County",
+  "prep": "Bring both characters for the shared version. You can also visit the lookout alone.",
+  "steps": [
+   "In southwest Mount Kalaga National Park, follow the trail with ribbons to Lovers Lookout. This is separate from Kalaga Lookout.",
+   "At the well, use the interaction prompt. Switch characters and check for a second prompt.",
+   "Continue to the cliff and scan the wooden heart arch with WAiNK."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the scan fails, centre the wooden arch instead of the well. A second interaction is unconfirmed.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994",
+   "https://gtalab.site/articles/gta-6-lovers-lookout-wishing-well-heart-arch/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs",
+  "tags": [
+   "Together",
+   "Jason",
+   "Lucia",
+   "Lovers Lookout"
+  ],
+  "spoiler": "The arch scan adds a curiosity. No relationship boost is established."
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-21011994",
+   "label": "Wishing Well",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-21011994",
+   "sourceName": "Wishing Well",
+   "near": "L3754",
+   "offset": 0,
+   "cross": 2,
+   "other": "easter-egg-201",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-21011994",
+ "links": null
+}

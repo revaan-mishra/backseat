@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-86ea6575",
+  "title": "Frampton Islands bunker",
+  "theme": "Hidden places",
+  "region": "Frampton Islands",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Scout the mapped island bunker site, with water transport if required.",
+  "anchor": "Frampton Island Bunker · Frampton Islands",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Frampton Islands.",
+   "Scout the mapped island bunker site, with water transport if required. Exact entrance and access conditions are unknown."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-86ea6575"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-86ea6575",
+   "label": "Frampton Island Bunker",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-86ea6575",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-86ea6575",
+   "sourceName": "Frampton Island Bunker",
+   "near": "",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-86ea6575",
+ "links": null
+}

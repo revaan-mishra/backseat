@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-079",
+  "title": "A message about the ocean",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A cryptic piece of coastal graffiti.",
+  "anchor": "Leviathan Graffiti · Southwind",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Shoreman Ships. Use the local map to compare the surrounding roads or shoreline.",
+   "Inspect the writing at the marked spot."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-079",
+   "label": "A message about the ocean",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-079",
+   "sourceName": "Leviathan Graffiti",
+   "near": "L4804",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

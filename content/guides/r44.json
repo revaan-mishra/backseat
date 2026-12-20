@@ -1,0 +1,52 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r44",
+  "title": "A familiar apartment block",
+  "theme": "Cinema & cars",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A crime-drama homage on the roof and waterfront.",
+  "anchor": "Washington Island, Vice Beach — Trinity Apartments",
+  "prep": "Daylight helps • any character",
+  "steps": [
+   "Approach the mapped block by Oleander Boulevard and Bonita Court on Washington Island. Look for the waterfront apartment building.",
+   "The apartment is closed; use the available access to the roof and inspect the toolbox there.",
+   "Return to ground level and walk to the waterfront jetty. Look at the boat moored beside the building."
+  ],
+  "finish": "Both television-reference details have been inspected.",
+  "retry": "If the building is hard to identify, compare its waterfront frontage rather than searching apartment doors.",
+  "sources": [
+   "https://howtogta6.com/secrets/dexter-apartment"
+  ],
+  "map": [
+   83,
+   43.3,
+   "F8"
+  ],
+  "mapPrecision": "Source pin",
+  "kind": "Film location",
+  "certainty": "Location guide",
+  "spoiler": "A Dexter tribute with a rooftop kit and boat.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr44-1",
+   "label": "Trinity Apartments",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-296d0c52",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-296d0c52",
+   "near": "L1807",
+   "sourceName": "Dexter: Trinity Apartments - Rooftop",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr44-1",
+ "links": "https://howtogta6.com/secrets/dexter-apartment"
+}

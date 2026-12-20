@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-drone-races-8f50966f",
+  "title": "Drone race · Swampy Sal's Safari Park",
+  "theme": "Odd jobs",
+  "region": "Emerald Springs",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Swampy Sal's Safari Park · Emerald Springs",
+  "prep": "A drone activity is reported here; ownership, unlock and story conditions are not established.",
+  "steps": [
+   "Set a waypoint at the marked site near The Chomp Stop. Use the local map to compare the surrounding roads or shoreline.",
+   "Head to the mapped drone-race start at Swampy Sal's Safari Park. Look for the activity prompt or marker; start a run if available."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-8f50966f"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Activities",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-drone-races-8f50966f",
+   "label": "Drone race · Swampy Sal's Safari Park",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-8f50966f",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:drone-races-8f50966f",
+   "sourceName": "Swampy Sal's Safari Park",
+   "near": "L5911",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

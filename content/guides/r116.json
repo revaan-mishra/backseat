@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r116",
+  "title": "Under canvas",
+  "theme": "Cinema",
+  "region": "Capri",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "The second half of a crime-drama double bill.",
+  "anchor": "Cruise residential streets on the east side of Capri.",
+  "prep": "",
+  "steps": [
+   "Look for a home wrapped in a fumigation tent. Compare its colours to the Breaking Bad reference."
+  ],
+  "retry": "Exterior sighting only. No entrance needed.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L1606",
+   "label": "Capri (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1606",
+   "near": "L1606"
+  }
+ ],
+ "anchor": "L1606",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

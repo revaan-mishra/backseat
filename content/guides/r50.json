@@ -1,0 +1,78 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r50",
+  "title": "Lights on the backroad",
+  "theme": "Supernatural",
+  "region": "Gellhorn",
+  "minutes": 30,
+  "clock": "After 02:00",
+  "party": "Solo",
+  "hook": "A roadside emergency in the woods becomes a much stranger night.",
+  "anchor": "Kelly County — reported abandoned-car road; Starlet Motel for orientation",
+  "prep": "Chapter 2+ • alone • torch recommended",
+  "steps": [
+   "Drive to the marked abandoned-car location in Kelly County. Starlet Motel is a second map pin for orientation, not the encounter. If the first road is quiet, try the separately marked alternative.",
+   "After 2 AM, look for a stationary car with its doors ajar and its lights flashing. Park nearby.",
+   "Walk in the direction the headlights point, following the woodland track and signs on the ground.",
+   "Approach the bright clearing. Speak to the person there and agree to help.",
+   "Return along the track towards the stranded car. Let the encounter finish."
+  ],
+  "finish": "The roadside event has run its course. Keep the same character if you want the follow-up.",
+  "retry": "The timing and spawn can vary. Try the second marked encounter location on another night.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location",
+   "https://www.gta6choices.com/locations/easter-eggs/ufo-abduction-starlet-motel",
+   "https://howtogta6.com/secrets/alien-rescue"
+  ],
+  "map": [
+   32,
+   37.1,
+   "E3"
+  ],
+  "kind": "Chance encounter",
+  "certainty": "Multiple guides; random spawn",
+  "spoiler": "An abduction begins a dream-and-rescue chain.",
+  "next": "x01",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr50-1",
+   "label": "Abandoned car encounter",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-dc3f6f73",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-dc3f6f73",
+   "near": "L3754",
+   "sourceName": "UFO Abduction: Abandoned Car",
+   "offset": 0
+  },
+  {
+   "id": "L304",
+   "label": "Starlet Motel",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L304",
+   "near": "L304"
+  },
+  {
+   "id": "Qr50-3",
+   "label": "Alternative encounter road",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-18e5d2cb",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-18e5d2cb",
+   "near": "L2691",
+   "sourceName": "UFO Abduction: Abandoned Car (South Gellhorn)",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr50-1",
+ "links": "https://howtogta6.com/secrets/alien-rescue"
+}

@@ -1,0 +1,53 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m24",
+  "title": "Cal’s bigger fish",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 25,
+  "clock": "Day suggested",
+  "party": "Jason",
+  "hook": "A peaceful fishing outing with an actual objective.",
+  "anchor": "Gambit Bay, Mariana County • Rusty Anchor docks for boat",
+  "prep": "Feng Shui complete • Jason • fishing gear",
+  "steps": [
+   "Switch to Jason and find Cal’s message. Mark the challenge spot in Gambit Bay.",
+   "Find a fishing boat at the Rusty Anchor docks if your early safehouse boat is gone. Sail to the objective.",
+   "Use the boat interaction menu to anchor, then equip fishing gear and fish within the marked competition area.",
+   "Keep fishing until you beat Cal’s stated catch target."
+  ],
+  "finish": "Cal’s challenge is complete.",
+  "retry": "If the marker is absent, check Cal’s messages after Feng Shui and ensure Jason is active.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
+  ],
+  "kind": "Side activity",
+  "certainty": "Walkthrough",
+  "mode": "Side stories"
+ },
+ "maps": [
+  {
+   "id": "L3450",
+   "label": "Gambit Bay (fishing area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3450",
+   "near": "L3450"
+  },
+  {
+   "id": "L325",
+   "label": "The Rusty Anchor",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L325",
+   "near": "L325"
+  }
+ ],
+ "anchor": "L3450",
+ "links": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
+}

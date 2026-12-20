@@ -1,0 +1,72 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m28",
+  "title": "The strawberry farmer",
+  "theme": "Odd jobs",
+  "region": "Gellhorn",
+  "minutes": 45,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A seemingly simple crop-dusting job grows into a bizarre recurring story.",
+  "anchor": "Starlet Motel reception, Kelly County; McKittrick Farm northeast",
+  "prep": "Chapter 2+; final part Chapter 3+ • separate save",
+  "steps": [
+   "Read the Pilot Wanted flyer outside the motel reception. Follow the KM marker to the farm airstrip northeast of the motel.",
+   "Meet Kyle and complete the crop-dusting instructions using his plane. Save beforehand; a crash can prevent the chain.",
+   "Check for his next text. Return with the requested chemical van, using the options the mission gives you.",
+   "In Chapter 3 or later, wait for a garbled message, then return to the farm. Tell the contact at the entrance you know Kyle and follow the scene."
+  ],
+  "finish": "Each completed visit advances the same side story. The final visit is available after its text.",
+  "retry": "If the plane crashes, reload. Some guides report returning to the plane at the farm restarts the first job. Wait a few in-game days for texts.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/red-hulk-mckittrick-farm",
+   "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"
+  ],
+  "map": [
+   33.2,
+   37.5,
+   "E3"
+  ],
+  "kind": "Side story",
+  "certainty": "Multiple guides; missable",
+  "spoiler": "Kyle’s experiments have a surprising outcome.",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Finish the farm visit and wait for Kyle’s message about Leonard County.",
+    "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/"
+   ],
+   [
+    "After the collection job, wait for the next message before returning to the farm.",
+    "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qm28-1",
+   "label": "Job posting at Starlet Motel",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "side-mission-041",
+   "near": "L304",
+   "sourceName": "Check Out McKittrick Farm (Kyle's flyer)",
+   "offset": 0
+  },
+  {
+   "id": "L4397",
+   "label": "McKittrick Farm",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4397",
+   "near": "L4397"
+  }
+ ],
+ "anchor": "Qm28-1",
+ "links": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"
+}

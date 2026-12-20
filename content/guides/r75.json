@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r75",
+  "title": "A mark on the tree",
+  "theme": "Slow living",
+  "region": "Ambrosia",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Leave a small mark together under a giant banyan.",
+  "anchor": "Old Goliath, grassy park behind Ambrosia Ammu-Nation",
+  "prep": "Jason with Lucia • knife",
+  "steps": [
+   "Drive to the gun store near the northwest edge of Ambrosia. Walk behind it towards the grassy park.",
+   "Look for the huge banyan with hanging roots and low rope fence. Bring Lucia to its trunk.",
+   "Cross to the base, equipped with a knife if needed, and select the Carve interaction."
+  ],
+  "finish": "The paired interaction plays. Look at the trunk afterward.",
+  "retry": "Try with Jason leading and Lucia beside him. Sources differ on whether a knife is necessary.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/old-goliath-tree-carving"
+  ],
+  "kind": "Date / dialogue",
+  "certainty": "Multiple guides; equipment disputed",
+  "spoiler": "A J+L carving and reported relationship boost.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr75-1",
+   "label": "Old Goliath tree",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-049",
+   "near": "L2412",
+   "sourceName": "Old Goliath Tree Carving",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr75-1",
+ "links": "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
+}

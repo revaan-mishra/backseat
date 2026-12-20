@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r105",
+  "title": "Last known heading",
+  "theme": "Mystery",
+  "region": "Grassrivers",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A muddy bank is the first half of a sea story.",
+  "anchor": "Search the margins of Pelican Valley by shallow boat.",
+  "prep": "",
+  "steps": [
+   "Check the downed plane for clues. Follow up from the inlet on Bobcat Key using the yellow boat heading west."
+  ],
+  "retry": "If you already saw the plane, start directly at Bobcat Key.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L609",
+   "label": "Pelican Valley Observation Tower",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L609",
+   "near": "L609"
+  }
+ ],
+ "anchor": "L609",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

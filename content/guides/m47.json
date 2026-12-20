@@ -1,0 +1,60 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m47",
+  "title": "The pitch in Belville",
+  "theme": "Odd jobs",
+  "region": "Leonard",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Lucia",
+  "hook": "A small-time business venture comes with three increasingly peculiar errands.",
+  "anchor": "Andy’s home marker, Belville",
+  "prep": "Chapter 3 • Lucia • Mami Knows Best / Car Service complete",
+  "steps": [
+   "Switch to Lucia and look for Andy’s phone call followed by her new address text.",
+   "Set the marked house waypoint in Belville. Enter the meeting and accept the first assignment.",
+   "After each delivery return to Andy’s house. There are three deliveries in this strand in total."
+  ],
+  "finish": "Three completed delivery missions close the chain.",
+  "retry": "If Andy never calls, ensure both listed Lucia story missions are complete and stay as Lucia while waiting.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+  ],
+  "kind": "Side story",
+  "certainty": "Walkthrough",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Keep playing as Lucia until Andy calls. This step works by phone.",
+    "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
+   ],
+   [
+    "Wait for Andy’s text as Lucia before heading to Belville.",
+    "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
+   ],
+   [
+    "After the initiation, play as Lucia until Cecilia contacts you in Vice City.",
+    "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/"
+   ],
+   [
+    "Wait for Cecilia again as Lucia. Look for the Leonard County marker.",
+    "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "L164",
+   "label": "Belville Water Tower (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L164",
+   "near": "L164"
+  }
+ ],
+ "anchor": "L164",
+ "links": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+}

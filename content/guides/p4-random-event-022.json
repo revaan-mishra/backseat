@@ -1,0 +1,51 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-022",
+  "title": "A second visit to the marsh",
+  "theme": "Odd jobs",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Return days later",
+  "party": "Either",
+  "hook": "A local has a story about the swamp.",
+  "anchor": "Mariana County · About 350 m west of Cannon Sound",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 350 m west of Cannon Sound. Use the pin for the final approach.",
+   "Stop and let the woman finish talking.",
+   "If she asks you back, revisit the same clearing after several in-game days."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Chance encounters",
+  "finish": "Mark this stop when you find A second visit to the marsh.",
+  "variable": true,
+  "conditional": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-022",
+   "label": "A second visit to the marsh",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-022",
+   "sourceName": "Witch of the Swamp",
+   "near": "L4466",
+   "offset": 0,
+   "cross": 47,
+   "other": "game:random-events-5fafe464",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

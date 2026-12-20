@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r124",
+  "title": "Brian’s Penumbra FF",
+  "region": "Vice City",
+  "anchor": "Neptune Circle, Vespucci Island",
+  "prep": "Bring the Snap Gun and Slim Jim if unlocked.",
+  "steps": [
+   "Cross Catalan Island to the central oval island. Look north of the through road for a villa midway along the block.",
+   "Follow the hedge to the small gate. Go up the driveway to the door beside the wide garage shutter.",
+   "Inside, check the alarm panel and raise the shutter. Look for the green tuner."
+  ],
+  "retry": "If you reach the easternmost island, turn back one bridge.",
+  "hook": "Neptune Circle, Vespucci Island",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/brians-penumbra-ff"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary"
+ },
+ "maps": [
+  {
+   "id": "Qr124-1",
+   "label": "Villa garage location",
+   "kind": "point",
+   "provider": "GTA6Help / gta6help",
+   "url": "https://gta6help.com/map/?place=gta6help%3Agreen-penumbra-ff",
+   "verification": "screenshot-derived location",
+   "sourceKey": "gta6help:green-penumbra-ff",
+   "near": "L1876",
+   "sourceName": "'97 Penumbra FF",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr124-1",
+ "links": "https://howtogta6.com/secrets/paul-walker-eclipse"
+}

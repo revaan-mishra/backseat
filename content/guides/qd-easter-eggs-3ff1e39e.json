@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-3ff1e39e",
+  "title": "Moreau: abandoned mine",
+  "theme": "Hidden places",
+  "region": "Moreau",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Drive out to the mapped mine site.",
+  "anchor": "Moreau Mysteries: Abandoned Mine · Moreau",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Moreau. The map also shows a nearby named landmark for orientation.",
+   "Drive out to the mapped mine site; look for accessible mine structures rather than attempting to enter a blocked tunnel."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-3ff1e39e"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-3ff1e39e",
+   "label": "Moreau Mysteries: Abandoned Mine",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-3ff1e39e",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-3ff1e39e",
+   "sourceName": "Moreau Mysteries: Abandoned Mine",
+   "near": "L4826",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-3ff1e39e",
+ "links": null
+}

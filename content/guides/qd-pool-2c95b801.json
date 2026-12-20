@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-pool-2c95b801",
+  "title": "Pool at Jacob’s Tavern",
+  "theme": "Slow living",
+  "region": "Millport",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Find the mapped pool-table site at Jacob’s Tavern and check whether a game is available.",
+  "anchor": "Pool - Jacob's Tavern · Millport",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Millport. The map also shows a nearby named landmark for orientation.",
+   "Find the mapped pool-table site at Jacob’s Tavern and check whether a game is available."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Apool-2c95b801"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-pool-2c95b801",
+   "label": "Pool - Jacob's Tavern",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Apool-2c95b801",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:pool-2c95b801",
+   "sourceName": "Pool - Jacob's Tavern",
+   "near": "L3398",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-pool-2c95b801",
+ "links": null
+}

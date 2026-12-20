@@ -1,0 +1,61 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r87",
+  "title": "The wrong elevator",
+  "theme": "Supernatural",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "clock": "22:00 – 02:00",
+  "party": "Either",
+  "hook": "A hotel lift with an unsettling invitation.",
+  "anchor": "Haymarket, Portside Lane, western Ocean Beach; southwest of the large park",
+  "prep": "Night • save if you dislike jump scares",
+  "steps": [
+   "Find Haymarket on Portside Lane southwest of the large park near the waterfront. Enter its lit glass reception doors and turn left.",
+   "Turn left into the lift lobby. Check the left lift for a maintenance sign and red balloon; listen for music.",
+   "Call the right lift once the clue is present. Enter and let the ride reach the roof.",
+   "When you can step out, inspect the floor for a ticket."
+  ],
+  "finish": "The lift ride completes; check for a carnival ticket if present.",
+  "retry": "If the balloon is missing, try midnight and return another night. Guides differ on whether the window ends at 02:00 or 04:00 and on the ticket.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/haymarket-killer-clown",
+   "https://www.gtaboom.com/gta-6-killer-clown-balloon-elevator-easter-egg-e23b/"
+  ],
+  "kind": "Hidden interaction",
+  "certainty": "Several guides; timing disputed",
+  "spoiler": "A clown jump scare.",
+  "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/80/29/haymarket-map-11ad4681ac5cba86.jpg",
+  "mapCredit": "GTA BOOM / Rockstar Games · cursor marks Haymarket",
+  "next": "x08",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr87-1",
+   "label": "Haymarket elevator · reported site",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "random-event-186",
+   "near": "L114",
+   "sourceName": "Killer Clown (elevator)",
+   "offset": 0
+  },
+  {
+   "id": "L114",
+   "label": "Haymarket",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L114",
+   "near": "L114"
+  }
+ ],
+ "anchor": "Qr87-1",
+ "links": "https://howtogta6.com/news/gta-6-it-clown-easter-egg-where-to-find-the-haunted-haymarket-hotel-elevator"
+}

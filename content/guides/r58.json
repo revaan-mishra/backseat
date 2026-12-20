@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r58",
+  "title": "Unlock the club’s radio",
+  "theme": "Music",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Club opening hours",
+  "party": "Either",
+  "hook": "Take the music from a night out into your car.",
+  "anchor": "Downtown, Vice City — The Vault",
+  "prep": "WAiNK phone app • club open",
+  "steps": [
+   "Set a waypoint on The Vault itself using the map. Approach its main entrance; avoid using a nearby club as a substitute.",
+   "Enter via the front entrance. Look around inside for the mask on a red poster marked The Vault.",
+   "Open WAiNK on your in-game phone, point it at the poster and scan.",
+   "Return to a car; hold D-pad Left to open the radio menu and check for The Vault."
+  ],
+  "finish": "The club playlist is unlocked on your dial.",
+  "retry": "If the door is closed, return during club hours. Verify the scan in Progress → Collections → Exploration → Unique Playlists.",
+  "sources": [
+   "https://howtogta6.com/secrets/the-vault-radio"
+  ],
+  "map": [
+   69.4,
+   50,
+   "G7"
+  ],
+  "kind": "Music discovery",
+  "certainty": "Location guide",
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L556",
+   "label": "The Vault",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L556",
+   "near": "L556"
+  }
+ ],
+ "anchor": "L556",
+ "links": "https://howtogta6.com/secrets/the-vault-radio"
+}

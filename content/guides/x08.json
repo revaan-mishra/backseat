@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x08",
+  "title": "The storage-unit invitation",
+  "theme": "Supernatural",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A seemingly empty storage unit hides a second ridiculous surprise.",
+  "anchor": "Big House Storage Inc., south Crosstown; block east of pistol icon north of expressway, west of Panos Plaza",
+  "prep": "Separate save • complete The wrong elevator first for optional dialogue",
+  "steps": [
+   "Find the pistol icon north of the expressway and west of Panos Plaza. Big House Storage is on the block immediately east. Walk round the building to the rear glass entrance.",
+   "At the yellow reception counter enter the doorway to its right. Use the elevator panel to select Storage Units.",
+   "On the lower floor turn left, then left at the ladder leaning by the blue shutters. Continue past the stairs, then turn right at the corridor end.",
+   "Open the second blue shutter to your left. Inspect the sign and cup; use the Drink prompt.",
+   "When control returns, immediately use the Parachute prompt and steer to open ground."
+  ],
+  "finish": "The surprise sequence ends after landing.",
+  "retry": "If the unit is empty, verify the exact left-left-right corridor. Completing Haymarket first gives extra dialogue, but is not described as required.",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-helicopter-prank-storage-unit-easter-egg-96c2"
+  ],
+  "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/d3/71/storage-map-pistol-icon-dbc3f699d324cff5.jpg",
+  "mapCredit": "GTA BOOM / Rockstar Games · storage block marked",
+  "kind": "Hidden interaction",
+  "certainty": "Documented walkthrough",
+  "spoiler": "A prank helicopter drop.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "L486",
+   "label": "Panos Plaza (orientation only)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L486",
+   "near": "L486"
+  }
+ ],
+ "anchor": "L486",
+ "links": null
+}

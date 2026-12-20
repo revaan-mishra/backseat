@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-standout-vehicle-006",
+  "title": "Moreau off-roader",
+  "theme": "Cinema & cars",
+  "region": "Lummox County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Check the garage at Nancy Buchanan’s Moreau residence.",
+  "anchor": "Lummox County",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Ruins as a reference.",
+   "Check the garage at Nancy Buchanan’s Moreau residence. Access may require a story clue."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Rare rides"
+ },
+ "maps": [
+  {
+   "id": "Qfield-standout-vehicle-006",
+   "label": "Moreau off-roader",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "standout-vehicle-006",
+   "sourceName": "Canis Nancy's Crawler",
+   "near": "L6242",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

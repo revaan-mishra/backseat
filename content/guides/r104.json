@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r104",
+  "title": "Deep research",
+  "theme": "Underwater",
+  "region": "Goose Key",
+  "minutes": 60,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Start offshore and finish in the mountains.",
+  "anchor": "Take a boat beyond the southwest military base with scuba gear.",
+  "prep": "",
+  "steps": [
+   "Dive to the submerged Burg research station. Use the laptop email tab and photograph Zanda Burg’s message."
+  ],
+  "retry": "Reading alone may fail. Confirm the photo before travelling to Evergreen Cabin on the west bank of Lake Tallaloko.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr104-1",
+   "label": "Goose Key (offshore orientation)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Awaink-scans-406bf432",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:waink-scans-406bf432",
+   "near": "L4804",
+   "sourceName": "Curiosities: Goose Key Carcass",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr104-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

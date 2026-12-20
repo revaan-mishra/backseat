@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-underwater-e577e983",
+  "title": "Underwater Hotel",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Underwater Hotel · Key Lento",
+  "prep": "Use suitable in-game diving equipment and a boat; depth, access and story requirements are unconfirmed.",
+  "steps": [
+   "Mark the offshore position shown on the map. Reach the pin by boat before diving; there is no road route to this site.",
+   "Navigate to the offshore marker by boat. Dive at the marked position and look for underwater hotel on the seabed; the map does not specify depth."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-e577e983"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Underwater",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-underwater-e577e983",
+   "label": "Underwater Hotel",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aunderwater-e577e983",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:underwater-e577e983",
+   "sourceName": "Underwater Hotel",
+   "near": "L3170",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,61 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m37",
+  "title": "A day at the mud club",
+  "theme": "Cinema & cars",
+  "region": "Gellhorn",
+  "minutes": 35,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Trade the strip for a real dirt-bike crew and muddy racing.",
+  "anchor": "Thrillbilly Mud Club, Kelly County",
+  "prep": "After Coffee Break • both protagonists for first visit",
+  "steps": [
+   "Use the optional club marker added after Coffee Break. Drive to Thrillbilly Mud Club and park by its entrance.",
+   "Enter the souvenir store and buy the required clothes for Jason and Lucia.",
+   "Leave wearing the outfits, watch Billy’s introduction, and follow the first marked dirt-bike activity.",
+   "Check Billy’s messages for repeat trips and follow-up races."
+  ],
+  "finish": "You’ve made the club introduction and advanced the crew storyline.",
+  "retry": "If no marker is active, verify Coffee Break and look for Billy in contacts; return with both characters for the first visit.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
+  ],
+  "kind": "Side story",
+  "certainty": "Walkthrough",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Wait for Billy’s text in Port Gellhorn after the club introduction.",
+    "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/"
+   ],
+   [
+    "After the first job, check the next message for Ocean Beach.",
+    "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"
+   ],
+   [
+    "Allow several in-game days for the next Ambrosia request.",
+    "https://www.powerpyx.com/gta-6-the-impaler-steal-the-impaler-walkthrough/"
+   ],
+   [
+    "Give Billy a few days to invite you back to the club.",
+    "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "L512",
+   "label": "Thrillbilly Mud Club",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L512",
+   "near": "L512"
+  }
+ ],
+ "anchor": "L512",
+ "links": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
+}

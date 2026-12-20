@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r131",
+  "title": "Prehistoric par",
+  "theme": "Sports",
+  "region": "Kelly County",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "An abandoned course you can still play.",
+  "anchor": "Head to Frogswater in Kelly County.",
+  "prep": "",
+  "steps": [
+   "Find Dino Golf and interact at the first hole. Play a nine-hole round."
+  ],
+  "retry": "Finish the round to record the score. Players report free entry here.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr131-1",
+   "label": "Frogswater (area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Atattoo-magazines-6102710b",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:tattoo-magazines-6102710b",
+   "near": "L2663",
+   "sourceName": "Tattoo Magazine - Frogswater",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr131-1",
+ "links": "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+}

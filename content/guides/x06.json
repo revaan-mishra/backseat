@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x06",
+  "title": "The small fountain",
+  "theme": "Slow living",
+  "region": "Capri",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A tiny local landmark that does more than decorate the park.",
+  "anchor": "Woodhatch gun store, southern Capri",
+  "prep": "None",
+  "steps": [
+   "Mark Woodhatch in southern Capri. From there walk about 70 m northwest to the park opposite the hospital Emergency entrance.",
+   "Look for the gazebo with the dark roof. Stand by the spout of the stone fountain.",
+   "Use the Drink prompt and inspect the temporary status effect."
+  ],
+  "finish": "You have tried the fountain.",
+  "retry": "If the prompt is absent, move around the spout. The benefit is reported as temporary.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/capri-fountain-of-youth"
+  ],
+  "kind": "Local interaction",
+  "certainty": "Several guides",
+  "spoiler": "Temporary boost to health, stamina and focus.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qx06-1",
+   "label": "Small fountain",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "hidden-package-129",
+   "near": "L3734",
+   "sourceName": "Fountain of Youth",
+   "offset": 0
+  },
+  {
+   "id": "L2874",
+   "label": "Woodhatch Gunsmith",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2874",
+   "near": "L2874"
+  }
+ ],
+ "anchor": "Qx06-1",
+ "links": null
+}

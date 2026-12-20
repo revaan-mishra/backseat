@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-036",
+  "title": "A dollar for advice",
+  "theme": "Odd jobs",
+  "region": "Key Lento",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Find a fortune teller with a sliding price scale.",
+  "anchor": "Key Lento · By RE:NU Dermatology & Cosmetic Surgery",
+  "prep": "Bring cash. Prices reportedly range from $1 to $1,000.",
+  "steps": [
+   "By RE:NU Dermatology & Cosmetic Surgery. Use the pin for the final approach.",
+   "Stop by the reader and inspect the price choices.",
+   "Start with the $1 option if you just want to hear the pitch."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Locals",
+  "finish": "Mark this stop when you find A dollar for advice.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-036",
+   "label": "A dollar for advice",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-036",
+   "sourceName": "Fortune Teller",
+   "near": "L6382",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

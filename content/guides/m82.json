@@ -1,0 +1,54 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m82",
+  "title": "The orange container",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A construction-site curiosity becomes an unexpected playable sequence.",
+  "anchor": "East Lummox County — mapped construction camp near Tallaloko Lake Road",
+  "prep": "Save first • open container",
+  "steps": [
+   "Set a waypoint on the construction camp pin near Tallaloko Lake Road. Look for the construction workers and the orange container.",
+   "Walk past the workers into the orange container through its open doors. At the rear workbench use Triangle on the ??? prompt by the lamp and compost bag.",
+   "After the scene changes, stand with the on-screen prompt. Walk to the gray corridor’s dead end and operate the wall lever.",
+   "Turn back; move through the darker rooms and coloured passages towards the light. Take the partly open door into the large floating-container room.",
+   "Climb across the containers and logs to the glowing red exit sign. Follow the corridor beneath it.",
+   "Drop into the flooded passage, dive with R1 and follow the illuminated jellyfish. Surface with Cross when necessary.",
+   "Continue through the dark room and orange, red and purple halls. At the final container, look down and jump with Cross to complete the sequence."
+  ],
+  "finish": "The unusual sequence ends and you return to the normal world.",
+  "retry": "If there is no interaction, confirm you have the open orange container rather than another site container. Reload if stuck.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+   "https://www.gta6choices.com/locations/easter-eggs/mushroom-trip-lake-tallaloko",
+   "https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c"
+  ],
+  "kind": "Secret mission",
+  "certainty": "Walkthrough",
+  "spoiler": "A surreal hallucination sequence.",
+  "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/67/68/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-2-1.jpg",
+  "mapCredit": "GTA BOOM / Rockstar Games · construction-site location",
+  "mode": "Free roam",
+  "crossover": true
+ },
+ "maps": [
+  {
+   "id": "Qm82-1",
+   "label": "Construction camp",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-098",
+   "near": "L835",
+   "sourceName": "Mushroom Trip",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm82-1",
+ "links": "https://www.powerpyx.com/gta-6-mushroom-easter-egg/"
+}

@@ -1,0 +1,30 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r84",
+  "title": "Paint the town",
+  "theme": "Photography",
+  "region": "Vice City",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Trade street level for a rooftop photo hunt.",
+  "anchor": "Start at New Quay Plaza downtown on SE 1st Ave.",
+  "prep": "",
+  "steps": [
+   "Take the lobby lift to the roof. Photograph the mural and look for the 1010 collaboration post in Snapmatic."
+  ],
+  "retry": "Some players report a Chapter 3 prerequisite. Bring a helicopter for other rooftops.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-1010-murals-all-5-locations-and-how-to-get-the-secret-1010-cheetah"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [],
+ "anchor": null,
+ "links": "https://howtogta6.com/news/gta-6-1010-murals-all-5-locations-and-how-to-get-the-secret-1010-cheetah"
+}

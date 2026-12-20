@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-029",
+  "title": "Julian Cruz · Silver",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Watson Bay. Go behind the shopping block and look up toward the apartments.",
+  "anchor": "Watson Bay · About 40 m southeast of The Parker's Law Firm of Watson Bay",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 40 m southeast of The Parker's Law Firm of Watson Bay. Use the pin for the final approach.",
+   "Go behind the shopping block and look up toward the apartments.",
+   "Reach the left balcony on the highest floor."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-4e039c0c",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Julian Cruz · Silver in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Watson Bay"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-029",
+   "label": "Julian Cruz · Silver",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-029",
+   "sourceName": "Vice City Flamingos card: Julian Cruz (Silver)",
+   "near": "L622",
+   "offset": 0,
+   "cross": 6,
+   "other": "game:cards-flamingos-4e039c0c",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

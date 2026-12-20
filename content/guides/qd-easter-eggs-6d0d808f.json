@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-6d0d808f",
+  "title": "The hidden party cave",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Find the reported cave site and look for an approach from accessible terrain.",
+  "anchor": "Hidden Party Cave · Lummox County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Lummox County. The map also shows a nearby named landmark for orientation.",
+   "Find the reported cave site and look for an approach from accessible terrain; access or a gathering is not guaranteed."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-6d0d808f"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-6d0d808f",
+   "label": "Hidden Party Cave",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-6d0d808f",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-6d0d808f",
+   "sourceName": "Hidden Party Cave",
+   "near": "L1027",
+   "offset": 0,
+   "cross": 6,
+   "other": "easter-egg-092",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-6d0d808f",
+ "links": null
+}

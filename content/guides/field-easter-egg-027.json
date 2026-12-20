@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-easter-egg-027",
+  "title": "The room across the way",
+  "theme": "Supernatural",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Check the wall left of the door before inspecting the arrangement at the centre of the room.",
+  "anchor": "Mariana County",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Abandoned Radome Station as a reference.",
+   "Check the wall left of the door before inspecting the arrangement at the centre of the room."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Mystery trail"
+ },
+ "maps": [
+  {
+   "id": "Qfield-easter-egg-027",
+   "label": "The room across the way",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "easter-egg-027",
+   "sourceName": "Bird Cult Ritual",
+   "near": "L4000",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

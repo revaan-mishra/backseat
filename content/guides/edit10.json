@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit10",
+  "title": "Wish you were here",
+  "theme": "Photography",
+  "region": "Keys",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Compose the instrument against open water, then shoot through the trees toward the beach.",
+  "anchor": "Boat west of Key Lento through the Shoeless Keys.",
+  "prep": "",
+  "steps": [
+   "Land at the beach with the decaying piano. Walk inland through the trees and read the sign."
+  ],
+  "retry": "Check the small islands individually from the boat.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L3450",
+   "label": "Gambit Bay (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3450",
+   "near": "L3450"
+  }
+ ],
+ "anchor": "L3450",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

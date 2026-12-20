@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit6",
+  "title": "Ghost light",
+  "theme": "Photography",
+  "region": "Little Hardin",
+  "minutes": 30,
+  "clock": "Night",
+  "party": "Open",
+  "hook": "From the shoreline, line the rotating beam up with your subject. Take a second frame from the landing facing out to sea.",
+  "anchor": "Find St. Lucia Lighthouse on Little Hardin Island.",
+  "prep": "",
+  "steps": [
+   "Reach the lantern room around midnight. Stop moving and listen before checking the horizon."
+  ],
+  "retry": "Allow a few in-game minutes at the top. Visibility affects the view.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L3422",
+   "label": "St. Lucia Lighthouse",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3422",
+   "near": "L3422"
+  }
+ ],
+ "anchor": "L3422",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-easter-egg-134",
+  "title": "Follow the black cat",
+  "theme": "Supernatural",
+  "region": "Grayson",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "If a black cat appears in the street, keep it in sight and follow on foot.",
+  "anchor": "Grayson",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Stone Hill Cafe Shop as a reference.",
+   "If a black cat appears in the street, keep it in sight and follow on foot."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Mystery trail"
+ },
+ "maps": [
+  {
+   "id": "Qfield-easter-egg-134",
+   "label": "Follow the black cat",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "easter-egg-134",
+   "sourceName": "Ghost Bombay Cat",
+   "near": "L3809",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

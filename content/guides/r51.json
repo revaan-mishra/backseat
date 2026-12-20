@@ -1,0 +1,67 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r51",
+  "title": "The after-hours invitation",
+  "theme": "Supernatural",
+  "region": "Gellhorn",
+  "minutes": 35,
+  "clock": "00:00 – 04:00",
+  "party": "Solo",
+  "hook": "A garage with loud music leads somewhere far stranger.",
+  "anchor": "Port Gellhorn — Circles of Hell house",
+  "prep": "Chapter 2+ • solo • separate save",
+  "steps": [
+   "Set your waypoint at the mapped house in northern Port Gellhorn. Look for the open garage and music, then follow the second mapped location only when the game directs you there.",
+   "Walk inside and talk to the two people. Choose the positive response when asked about the music.",
+   "Wait for the van, enter the back and ride to the woodland camp.",
+   "At the campsite, hold L2 while looking into the fire beside the carved throne. Follow the scene and in-game prompts.",
+   "If combat begins, follow the green doorways; watch the health bar to judge attack windows. Search near the throne after the sequence."
+  ],
+  "finish": "The camp sequence has concluded and any dropped items are available.",
+  "retry": "If the garage is closed, leave the neighbourhood and return in the time window. The camp throne can restart a failed sequence.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/circles-of-hell-satan",
+   "https://howtogta6.com/secrets/satan-boss-fight"
+  ],
+  "map": [
+   29.3,
+   34.8,
+   "E3"
+  ],
+  "kind": "Secret mission",
+  "certainty": "Multiple guides",
+  "spoiler": "An underground horror-themed boss encounter and unlocks.",
+  "mode": "Free roam",
+  "crossover": true,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr51-1",
+   "label": "Circles of Hell house",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-12cc12c7",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-12cc12c7",
+   "near": "L1918",
+   "sourceName": "1. Circles of Hell House",
+   "offset": 0
+  },
+  {
+   "id": "Qr51-2",
+   "label": "Later meeting location",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-ab7e13f9",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-ab7e13f9",
+   "near": "L1341",
+   "sourceName": "2. Circles of Hell Campsite",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr51-1",
+ "links": "https://howtogta6.com/secrets/satan-boss-fight"
+}

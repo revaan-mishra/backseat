@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-f71824bc",
+  "title": "A familiar keyboard",
+  "theme": "Music",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for the reported keyboard reference at the mapped location.",
+  "anchor": "Classic GTA Keyboard Demos · Tisha-Wocka, Vice City",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Tisha-Wocka, Vice City. The map also shows a nearby named landmark for orientation.",
+   "Look for the reported keyboard reference at the mapped location. No specific tune or interaction is guaranteed."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-f71824bc"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-f71824bc",
+   "label": "Classic GTA Keyboard Demos",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-f71824bc",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-f71824bc",
+   "sourceName": "Classic GTA Keyboard Demos",
+   "near": "L2754",
+   "offset": 0,
+   "cross": 6,
+   "other": "easter-egg-084",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-f71824bc",
+ "links": null
+}

@@ -1,0 +1,51 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r45",
+  "title": "Above the static",
+  "theme": "Hidden places",
+  "region": "Hamlet",
+  "minutes": 20,
+  "clock": "Day suggested",
+  "party": "Either",
+  "hook": "A long climb to an unusual reward and a spectacular view.",
+  "anchor": "Bluegrass mast, north of Hamlet",
+  "prep": "Daylight • allow time for a long ladder",
+  "steps": [
+   "Leave Hamlet heading north into Bluegrass. Find the tallest open lattice antenna inside its fenced compound.",
+   "Enter the compound and use the ladder, climbing all the way to the top. Budget roughly seven real minutes according to the guide.",
+   "Find the nest at the summit. Pick up one of its painted objects and use the interact/throw action.",
+   "Take a wide photo of the view before descending."
+  ],
+  "finish": "The short interaction has played at the top of the antenna.",
+  "retry": "Some sources place the nest at another southern Vice-Dale mast. If this mast is empty, treat it as a reported find rather than a guarantee.",
+  "sources": [
+   "https://howtogta6.com/secrets/painted-easter-egg"
+  ],
+  "map": [
+   56.2,
+   63.7,
+   "I6"
+  ],
+  "kind": "Hidden interaction",
+  "certainty": "Reported location; mast disputed",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr45-1",
+   "label": "Bluegrass radio mast",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-c51b07f5",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-c51b07f5",
+   "near": "L264",
+   "sourceName": "Bluegrass Radio Mast",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr45-1",
+ "links": "https://howtogta6.com/secrets/painted-easter-egg"
+}

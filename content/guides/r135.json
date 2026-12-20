@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r135",
+  "title": "Beat the clock",
+  "theme": "Sports",
+  "region": "Hamlet",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Fly low enough to make every corner count.",
+  "anchor": "Select Top Fun Drones in Hamlet on the activity map.",
+  "prep": "",
+  "steps": [
+   "Beat the first two par times to open the third run. Reported targets are 1m31 and 1m26."
+  ],
+  "retry": "Avoid sweeping turns on the first two courses. Finishing the third is enough.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/activities"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L4719",
+   "label": "Hamlet (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4719",
+   "near": "L4719"
+  }
+ ],
+ "anchor": "L4719",
+ "links": "https://howtogta6.com/activities"
+}

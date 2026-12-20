@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-024",
+  "title": "Thunder Lee · Standard",
+  "theme": "Hidden places",
+  "region": "Belville",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Belville. Walk onto the baseball field and enter the dugout.",
+  "anchor": "Belville · About 30 m southwest of Belville Baseball Field",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 30 m southwest of Belville Baseball Field. Use the pin for the final approach.",
+   "Walk onto the baseball field and enter the dugout.",
+   "Check the very end of the players’ bench."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-a0074336",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Thunder Lee · Standard in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Belville"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-024",
+   "label": "Thunder Lee · Standard",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-024",
+   "sourceName": "Vice City Flamingos card: Thunder Lee",
+   "near": "L5576",
+   "offset": 0,
+   "cross": 4,
+   "other": "game:cards-flamingos-a0074336",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

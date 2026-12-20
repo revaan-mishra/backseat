@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-book-swaps-dae4d7d0",
+  "title": "Watson Bay book swap",
+  "theme": "Slow living",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for the mapped book-swap point, then continue exploring the neighborhood.",
+  "anchor": "Book Swaps · Watson Bay",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Watson Bay. The map also shows a nearby named landmark for orientation.",
+   "Look for the mapped book-swap point, then continue exploring the neighborhood."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abook-swaps-dae4d7d0"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-book-swaps-dae4d7d0",
+   "label": "Book Swaps",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Abook-swaps-dae4d7d0",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:book-swaps-dae4d7d0",
+   "sourceName": "Book Swaps",
+   "near": "L3587",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-book-swaps-dae4d7d0",
+ "links": null
+}

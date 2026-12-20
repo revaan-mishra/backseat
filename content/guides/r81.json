@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r81",
+  "title": "Motel matinee",
+  "theme": "Cinema & cars",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "clock": "12:00 – 13:00",
+  "party": "Either",
+  "hook": "One door opens for a short film-inspired window.",
+  "anchor": "Sunlite Motel, Shore Drive, southern Ocean Beach",
+  "prep": "Arrive shortly before noon",
+  "steps": [
+   "Find Sunlite Motel’s red awning on Shore Drive. Use the stairs from the parking area to the balcony.",
+   "At noon, face the first upstairs door and use the handle interaction, waiting for the animation. Walk along the balcony to inspect the room.",
+   "Explore the scene without leaving until the time window closes."
+  ],
+  "finish": "You have inspected the film-reference room.",
+  "retry": "The window is short: save nearby before noon and retry if the handle does not respond.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/scarface-sunlite-motel"
+  ],
+  "kind": "Hidden interaction",
+  "certainty": "Community guides",
+  "spoiler": "Scarface chainsaw-room tribute.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr81-1",
+   "label": "Sunlite Motel",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-939c104f",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-939c104f",
+   "near": "L46",
+   "sourceName": "Scarface - Sunlite Motel",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr81-1",
+ "links": "https://howtogta6.com/news/gta-6-scarface-easter-egg-how-to-get-the-little-friend-w-10-smg-at-the-sunlite-m"
+}

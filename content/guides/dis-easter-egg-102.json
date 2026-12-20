@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-102",
+  "title": "A barrel of bananas",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A strange cargo inside a car.",
+  "anchor": "Banana Robber's Car · Watson Bay",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Go Postal. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for the vehicle at the marker and inspect the open trunk if it is accessible."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-102",
+   "label": "A barrel of bananas",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-102",
+   "sourceName": "Banana Robber's Car",
+   "near": "L775",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

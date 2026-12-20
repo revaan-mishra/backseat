@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-0cd15306",
+  "title": "A familiar block at Lawton Paper Mill",
+  "theme": "Cinema & cars",
+  "region": "Lummox",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for the reported visual reference around the mapped paper mill site.",
+  "anchor": "Mario Block - Lawton Paper Mill · Lummox County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Lummox County. The map also shows a nearby named landmark for orientation.",
+   "Look for the reported visual reference around the mapped paper mill site; the precise object position is not confirmed."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-0cd15306"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-0cd15306",
+   "label": "Mario Block - Lawton Paper Mill",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-0cd15306",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-0cd15306",
+   "sourceName": "Mario Block - Lawton Paper Mill",
+   "near": "L1027",
+   "offset": 0,
+   "cross": 1,
+   "other": "easter-egg-044",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-0cd15306",
+ "links": null
+}

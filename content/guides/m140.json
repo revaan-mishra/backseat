@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m140",
+  "title": "A waterfront protest",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 35,
+  "clock": "Any",
+  "party": "Solo",
+  "hook": "The other half of a two-branch optional campaign.",
+  "anchor": "Vice City Oceanarium, Catalan Key",
+  "prep": "Solo for meeting • contact Rosebud",
+  "steps": [
+   "At the Oceanarium entrance, locate the protesters and talk to Rosebud, who is on the ground.",
+   "Agree to give your details. After her message, use the marker south of the Oceanarium buildings while solo.",
+   "Follow the automatic night mission and its objective prompts through to the end.",
+   "Complete A roadside protest too if you haven’t, then wait for the shared follow-up contact."
+  ],
+  "finish": "Sisters of the Sea ends and the next branch becomes possible.",
+  "retry": "Wait about a game day for the text. Both starter quests are required for the next one.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/"
+  ],
+  "kind": "Side story",
+  "certainty": "Walkthrough",
+  "next": "m141",
+  "mode": "Side stories"
+ },
+ "maps": [
+  {
+   "id": "Qm140-1",
+   "label": "Oceanarium entrance",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "strangers-011",
+   "near": "L2027",
+   "sourceName": "Sisters of the Sea (Dodos Rising protesters)",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm140-1",
+ "links": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/"
+}

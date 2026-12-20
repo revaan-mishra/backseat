@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r68",
+  "title": "The yacht below the coast",
+  "theme": "Hidden places",
+  "region": "Capri",
+  "minutes": 25,
+  "clock": "Day suggested",
+  "party": "Either",
+  "hook": "A stranded yacht is hiding a small puzzle.",
+  "anchor": "Belpoint Island, southwest of Capri in Capri Sound",
+  "prep": "Boat • swim / scuba if needed",
+  "steps": [
+   "Take a boat southwest from Capri into Capri Sound and identify Belpoint Island.",
+   "Circle the island’s southern wooded point until you spot the yacht lying on its side in the shallows.",
+   "Approach and inspect the interior for a keypad safe. Enter the answer only when ready; Backseat stores it below.",
+   "Search the wreck and return to your boat."
+  ],
+  "finish": "The safe has been opened and the wreck searched.",
+  "retry": "If the yacht is obscured from shore, approach by water. Verify you are on the southern end of Belpoint.",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck"
+  ],
+  "kind": "Puzzle",
+  "certainty": "Location guide",
+  "spoiler": "Safe code 731997; a watch and cash.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "L5733",
+   "label": "Belpoint Ranger Station (island orientation)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L5733",
+   "near": "L5733"
+  }
+ ],
+ "anchor": "L5733",
+ "links": "https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck"
+}

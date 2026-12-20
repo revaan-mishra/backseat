@@ -1,0 +1,57 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m43",
+  "title": "A seat at the starting line",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Try the city’s street-racing scene and meet the crew.",
+  "anchor": "Join a Street Race marker in Salton, Vice City",
+  "prep": "Dealer’s Choice complete • $600–900 for rental",
+  "steps": [
+   "Look for Manuel’s group chat after Dealer’s Choice and choose the optional race marker in Salton.",
+   "At the marker select one of the three rentals, between $600 and $900.",
+   "Complete the race and meet Yago via the scripted introduction.",
+   "Check the group chat for the next marked race."
+  ],
+  "finish": "The introductory race has ended; later jobs appear in the chat.",
+  "retry": "If the race is gone or completed, check Yago’s current text. Later missions can have character or time restrictions.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/"
+  ],
+  "kind": "Side story",
+  "certainty": "Walkthrough",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Switch to Jason after the first race. Wait for the Little Cuba marker.",
+    "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/"
+   ],
+   [
+    "Check Yago’s messages over the next few days. The Salton invitation is time-sensitive.",
+    "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/"
+   ],
+   [
+    "Switch to Jason and look for the next Little Cuba text.",
+    "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/"
+   ]
+  ]
+ },
+ "maps": [
+  {
+   "id": "L218",
+   "label": "VCIA Metro Mover Station, Salton (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L218",
+   "near": "L218"
+  }
+ ],
+ "anchor": "L218",
+ "links": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/"
+}

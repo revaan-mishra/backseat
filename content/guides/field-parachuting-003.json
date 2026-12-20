@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-parachuting-003",
+  "title": "Effluvia rooftop",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for a parachute box on the roof of the Effluvia building.",
+  "anchor": "Ocean Beach, Vice Beach",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Tech Point as a reference.",
+   "Look for a parachute box on the roof of the Effluvia building."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Gear"
+ },
+ "maps": [
+  {
+   "id": "Qfield-parachuting-003",
+   "label": "Effluvia rooftop",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "parachuting-003",
+   "sourceName": "Parachute (Effluvia roof)",
+   "near": "L4892",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

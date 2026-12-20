@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r115",
+  "title": "Special delivery",
+  "theme": "Cinema",
+  "region": "Ambrosia",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A TV reference you could drive past twenty times.",
+  "anchor": "Head to the western edge of Ambrosia.",
+  "prep": "",
+  "steps": [
+   "Locate the green house and examine the roof from the opposite side of the street."
+  ],
+  "retry": "A higher vehicle or elevated camera helps.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr115-1",
+   "label": "Ambrosia (area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Araces-7f21716c",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:races-7f21716c",
+   "near": "L932",
+   "sourceName": "Ambrosia Raceway Park",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr115-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

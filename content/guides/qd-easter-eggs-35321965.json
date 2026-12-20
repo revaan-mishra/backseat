@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-35321965",
+  "title": "Under the bridge",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Explore the reported bridge site for the unusual detail listed on the community map.",
+  "anchor": "Fireworks Under the Bridge · Kelly County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Kelly County. The map also shows a nearby named landmark for orientation.",
+   "Explore the reported bridge site for the unusual detail listed on the community map. No fireworks trigger is confirmed."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-35321965"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-35321965",
+   "label": "Fireworks Under the Bridge",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-35321965",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-35321965",
+   "sourceName": "Fireworks Under the Bridge",
+   "near": "L309",
+   "offset": 0,
+   "cross": 5,
+   "other": "easter-egg-194",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-35321965",
+ "links": null
+}

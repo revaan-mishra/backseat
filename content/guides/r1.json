@@ -1,0 +1,63 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r1",
+  "title": "The midnight passenger",
+  "theme": "Supernatural",
+  "region": "Lummox",
+  "minutes": 25,
+  "clock": "01:00 – 04:00",
+  "party": "Solo",
+  "hook": "Take a lonely mountain drive. Something may come back with you.",
+  "anchor": "Mount Kalaga National Park, East Lummox County — road just north of Bret’s BV marker",
+  "prep": "Own car • no wanted level • split up • preferably an inexpensive car",
+  "steps": [
+   "Set the waypoint at the mapped encounter road, north of Bret’s BV / Killtelligence Provisions. West of Lake Tallaloko and north of Kalaga Reservoir, follow the road beneath the long overpass.",
+   "Arrive between 1 and 4 AM with no partner. Drive slowly through the bends and under each rail crossing.",
+   "Keep an eye on flickering lamps and unusual green mist. If the car stops, pull over and stay at the scene.",
+   "Step out, hold L2 to target the figure and choose the call-out interaction. Return to your car."
+  ],
+  "finish": "The roadside sequence has played; your vehicle may have a persistent supernatural effect.",
+  "retry": "Try 01:00–04:00 alone in your own car. Return to the same marked road near Bret’s BV icon on a different night if it does not trigger.",
+  "sources": [
+   "https://www.radiotimes.com/technology/gaming/gta-6-ghost-girl-location-explained",
+   "https://www.gta6choices.com/locations/easter-eggs/lummox-ghost-lady",
+   "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f",
+   "https://rarethief.com/gta-vi-ghost-lady-guide/",
+   "https://gta6playertools.com/locations/ghost-woman"
+  ],
+  "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/20/51/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-2-1.jpg",
+  "mapCredit": "GTA BOOM / Rockstar Games · confirmed sighting at railroad crossing",
+  "kind": "Chance encounter",
+  "certainty": "Multiple guides; random spawn",
+  "spoiler": "A woman appears in the passenger seat and may continue to haunt the car.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr1-1",
+   "label": "Encounter road",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-042",
+   "near": "L4780",
+   "sourceName": "Ghost (foggy road)",
+   "offset": 0
+  },
+  {
+   "id": "L4780",
+   "label": "Bret’s BV marker",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4780",
+   "near": "L4780"
+  }
+ ],
+ "anchor": "Qr1-1",
+ "links": "https://www.radiotimes.com/technology/gaming/gta-6-ghost-girl-location-explained"
+}

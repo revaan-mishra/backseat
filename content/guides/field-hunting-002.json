@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-hunting-002",
+  "title": "Grassrivers cats",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Pause near cover and look for movement from a Leonida panther.",
+  "anchor": "Mariana County",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use The Cherry Popper as a reference.",
+   "Pause near cover and look for movement from a Leonida panther."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Wildlife",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qfield-hunting-002",
+   "label": "Grassrivers cats",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "hunting-002",
+   "sourceName": "Grassrivers Hunting Spot",
+   "near": "L4485",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

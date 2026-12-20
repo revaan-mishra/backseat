@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-115",
+  "title": "The alien-costume dog",
+  "theme": "Slow living",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A peculiar animal sighting.",
+  "anchor": "Dog in an Alien Costume · Ambrosia",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Wesley Lyndhurst Donation Center. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for the costumed dog; try a WAiNK scan if the game offers it."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-115",
+   "label": "The alien-costume dog",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-115",
+   "sourceName": "Dog in an Alien Costume",
+   "near": "L4202",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

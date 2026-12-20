@@ -1,0 +1,51 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-waink-scans-dfeecac6",
+  "title": "Sky Ride",
+  "theme": "Slow living",
+  "region": "Emerald Springs",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Sky Ride · Emerald Springs",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Sky Ride. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for Sky Ride at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-dfeecac6"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Sightseeing",
+  "mapPhoto": null,
+  "photoTip": "Stand off to one side so the ride cuts across the sky on a diagonal. Leave space in front of the moving cabin.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qdis-waink-scans-dfeecac6",
+   "label": "Sky Ride",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Awaink-scans-dfeecac6",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:waink-scans-dfeecac6",
+   "sourceName": "Landmarks: Sky Ride",
+   "near": "L5291",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

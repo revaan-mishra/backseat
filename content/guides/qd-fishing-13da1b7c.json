@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-fishing-13da1b7c",
+  "title": "Black drum fishing spot",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Head to the mapped fishing location and check for an accessible bank or boat approach.",
+  "anchor": "Black Drum · Port Gellhorn",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Port Gellhorn. The map also shows a nearby named landmark for orientation.",
+   "Head to the mapped fishing location and check for an accessible bank or boat approach. Fish availability is not guaranteed."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-13da1b7c"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-fishing-13da1b7c",
+   "label": "Black Drum",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Afishing-13da1b7c",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:fishing-13da1b7c",
+   "sourceName": "Black Drum",
+   "near": "L309",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-fishing-13da1b7c",
+ "links": null
+}

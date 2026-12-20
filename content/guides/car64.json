@@ -1,0 +1,53 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car64",
+  "title": "Montana’s convertible and shirt",
+  "region": "Vice Beach",
+  "anchor": "Sunlite Motel; The Savannah on Waxman Island (boatyard orientation)",
+  "prep": "Trigger Motel matinee first. Arrive at noon.",
+  "steps": [
+   "After the motel sequence let the convertible leave. Then use the Savannah landmark pin to orient yourself on Waxman Island; the exact boatyard vehicle spawn is not independently pinned.",
+   "Go to the boatyard near The Savannah Restaurant & Bar on Waxman Island’s southeastern waterfront.",
+   "Check between boat trailers and open the convertible’s trunk for the shirt before driving away."
+  ],
+  "retry": "If absent, check that you saw the motel scene before heading to Waxman.",
+  "hook": "Sunlite Motel, then southeast Waxman Island",
+  "minutes": 25,
+  "party": "Either",
+  "clock": "12:00 – 13:00",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/tony-montana-cereza-manana"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "L46",
+   "label": "Sunlite Motel",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L46",
+   "near": "L46"
+  },
+  {
+   "id": "L1476",
+   "label": "The Savannah (boatyard orientation)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1476",
+   "near": "L1476"
+  }
+ ],
+ "anchor": "L46",
+ "links": null
+}

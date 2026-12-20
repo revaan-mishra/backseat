@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit1",
+  "title": "The midnight double",
+  "theme": "Drives",
+  "region": "Gellhorn",
+  "minutes": 60,
+  "clock": "Night",
+  "party": "Open",
+  "hook": "Start near Draper Bay at midnight. Head toward the Starlet Motel after 2 am. Both stops have narrow windows.",
+  "anchor": "North Port Gellhorn near Draper Bay, grid E3.",
+  "prep": "",
+  "steps": [
+   "Between midnight and 4 am find the open corner garage on Gellhorn Avenue. Speak to the pair inside."
+  ],
+  "retry": "Try the friendly conversation option and give it a few minutes.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/secrets/satan-boss-fight"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qedit1-1",
+   "label": "Draper Island (area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Atrain-stations-d0be784e",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:train-stations-d0be784e",
+   "near": "L3149",
+   "sourceName": "Draper Island",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qedit1-1",
+ "links": "https://howtogta6.com/secrets/satan-boss-fight"
+}

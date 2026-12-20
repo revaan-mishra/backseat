@@ -1,0 +1,53 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-099",
+  "title": "Four Horses monument",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "clock": "Thunderstorm",
+  "party": "Either",
+  "hook": "Watch the globe over the four horses when lightning reaches the canyon.",
+  "anchor": "Four Horses Monument (globe) · Kelly County",
+  "prep": "Requires a local thunderstorm. Save this for when you see lightning above the monument.",
+  "steps": [
+   "In northern Manifest Canyon locate the Monument of Leonidan Supremacy. Confirm four horses below a globe.",
+   "Frame the globe with the camera and watch during lightning strikes."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "Rain alone may not be enough. If the storm moves off, leave this saved for another visit. No guaranteed timing.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gtaafterdark.com/guides/easter-egg-099/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null,
+  "conditional": true,
+  "tags": [
+   "weather",
+   "storm",
+   "lightning"
+  ],
+  "spoiler": "Reports describe an opening high inside the globe after a strike. An aircraft may be needed for access."
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-099",
+   "label": "Four Horses monument",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-099",
+   "sourceName": "Four Horses Monument (globe)",
+   "near": "L3754",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

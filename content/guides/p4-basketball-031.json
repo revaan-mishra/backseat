@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-basketball-031",
+  "title": "Clear the court",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "This hoop has a parking problem.",
+  "anchor": "Kelly County · About 110 m southeast of Hargrove Service Co. Marine Repair",
+  "prep": "Community pin. Access can depend on your save.",
+  "steps": [
+   "About 110 m southeast of Hargrove Service Co. Marine Repair. Use the pin for the final approach.",
+   "Check the space under the hoop for a trailer.",
+   "Move it clear before trying a shot."
+  ],
+  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Activities",
+  "finish": "Mark this stop when you find Clear the court."
+ },
+ "maps": [
+  {
+   "id": "Qp4-basketball-031",
+   "label": "Clear the court",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "basketball-031",
+   "sourceName": "Hoop 94 - Kelly County",
+   "near": "L6243",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

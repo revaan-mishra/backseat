@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r109",
+  "title": "The wreck below",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 25,
+  "clock": "Daylight recommended",
+  "party": "Either",
+  "hook": "Find an impossibly large silhouette under water.",
+  "anchor": "Gloriana Key, open sea to the southeast",
+  "prep": "Boat • scuba • daylight",
+  "steps": [
+   "Launch a boat from Gloriana Key. Go southeast past the shallows into deep water.",
+   "Equip diving gear before leaving the boat. Scan for a large wreck silhouette on the seabed.",
+   "Swim down to the ship and circle its outer structure to see what is wrapped around it."
+  ],
+  "finish": "The underwater landmark has been seen; no mission needs starting.",
+  "retry": "The pin is community-mapped to the underwater sculpture. Keep the boat nearby and allow for visibility and depth; exact in-game placement has not been independently checked.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/kraken-shipwreck"
+  ],
+  "kind": "Search area",
+  "certainty": "Several guides; approximate location",
+  "spoiler": "A giant kraken sculpture around a wreck.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr109-1",
+   "label": "Offshore wreck",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-260",
+   "near": "L1874",
+   "sourceName": "Kraken with a Boat",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr109-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

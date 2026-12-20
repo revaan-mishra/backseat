@@ -1,0 +1,73 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r108",
+  "title": "The missing pet",
+  "theme": "Supernatural",
+  "region": "Lummox",
+  "minutes": 30,
+  "clock": "Sightings at dawn/dusk; final ritual night",
+  "party": "Either",
+  "hook": "Follow a strange sound at the edge of a small town.",
+  "anchor": "Grayson: Pay ’n’ Spray, slope near town, roadside store; then Benson Rentals",
+  "prep": "WAiNK app • night • separate save",
+  "steps": [
+   "Search Grayson for the black cat at three spots: by Pay ’n’ Spray near 06:00, on the slope near 18:00, or left of the roadside store. Approach it and follow until it disappears.",
+   "Sleep one or two days if needed; find the cat a second time. It only appears outside Benson Rentals after two sightings.",
+   "At the open Benson Rentals office, read the agent’s notepad on the reception desk. Scan the magazine near the candles below the Burn to Dust writing, and collect the cash at the back.",
+   "After dark leave via the front door. Follow the waiting cat past the Customer Parking Only sign, down the road and across the grass into the woods.",
+   "When WAiNK detects the cemetery, scan the location using R1. Light the last unlit candle by the stone slab at night."
+  ],
+  "finish": "The cemetery curiosity is scanned and the last candle interaction resolves.",
+  "retry": "Do not wait at the office before the two sightings. Cycle the three locations and sleep to reset. The final candle is night-only.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/grayson-pet-cemetery",
+   "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb"
+  ],
+  "kind": "Community mystery",
+  "certainty": "Two guides; expanded route documented",
+  "spoiler": "A purported pet cemetery curiosity.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr108-1",
+   "label": "First reported sighting",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-6b48bbb5",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-6b48bbb5",
+   "near": "L1602",
+   "sourceName": "Grayson Ghost Cat: Ghost Cat - Ledford Motorcycles",
+   "offset": 0
+  },
+  {
+   "id": "Qr108-2",
+   "label": "Alternative reported sighting",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-f0ba7263",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-f0ba7263",
+   "near": "L4456",
+   "sourceName": "Grayson Ghost Cat: Ghost Cat - Marlin's Bait Shop",
+   "offset": 0
+  },
+  {
+   "id": "Qr108-3",
+   "label": "Later indoor location",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-070",
+   "near": "L3809",
+   "sourceName": "Satanic Room (Benson Real Estate office)",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr108-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

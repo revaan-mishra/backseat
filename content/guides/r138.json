@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r138",
+  "title": "First cast",
+  "theme": "Chill",
+  "region": "Keys",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Jason",
+  "hook": "Leave the car at home for sunrise.",
+  "anchor": "Walk down to Jason’s dock on Key Lento.",
+  "prep": "",
+  "steps": [
+   "Choose the rod under Equipment and fish off the dock at dawn. Try the coast again at dusk."
+  ],
+  "retry": "If the dock is quiet, change the in-game time or try a river.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/activities"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L266",
+   "label": "Jason’s House",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L266",
+   "near": "L266"
+  }
+ ],
+ "anchor": "L266",
+ "links": "https://howtogta6.com/activities"
+}

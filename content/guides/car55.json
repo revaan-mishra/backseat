@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car55",
+  "title": "Pixel Elegy",
+  "region": "Capri",
+  "anchor": "Waterfront construction yard near Capri pier",
+  "prep": "Cut-Off Tool required.",
+  "steps": [
+   "Walk inland from the pier to the worksite. Find the container obstructed by a portable toilet and crate.",
+   "Use the site’s heavy equipment to clear both obstacles from the doors.",
+   "Cut the container lock and inspect the car’s pixel livery."
+  ],
+  "retry": "Leave room for the doors to swing before trying the interaction.",
+  "hook": "Waterfront construction yard near Capri pier",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/pixel-elegy"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary"
+ },
+ "maps": [
+  {
+   "id": "Qcar55-1",
+   "label": "Capri shipping container",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-292",
+   "near": "L1884",
+   "sourceName": "Annis Pixel Elegy",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qcar55-1",
+ "links": null
+}

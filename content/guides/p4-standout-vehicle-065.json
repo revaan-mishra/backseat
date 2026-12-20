@@ -1,0 +1,53 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-standout-vehicle-065",
+  "title": "Trainyard hot rod",
+  "theme": "Cinema & cars",
+  "region": "Mariana County",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A custom pickup sits behind a problem you can move.",
+  "anchor": "Mariana County · About 380 m north of Mariana County Sheriff's Office",
+  "prep": "Allow time to move heavy equipment. No specific story unlock is established.",
+  "steps": [
+   "About 380 m north of Mariana County Sheriff's Office. Use the pin for the final approach.",
+   "At the old trainyard in northern Mariana County, look for a blocked SCOOP container.",
+   "Locate the bulldozer in the yard. Push the obstructing containers aside to clear the doors.",
+   "Open the container and check the truck for flame graphics."
+  ],
+  "retry": "If the container is empty, check whether you have already collected the vehicle. A respawn is unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Rare rides",
+  "finish": "Mark this stop when you find Trainyard hot rod.",
+  "spoiler": "A flame-painted 1972 Declasse Picador is reported here.",
+  "tags": [
+   "car",
+   "vehicle",
+   "picador",
+   "hot rods"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qp4-standout-vehicle-065",
+   "label": "Trainyard hot rod",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "standout-vehicle-065",
+   "sourceName": "Declasse Caliente Picador",
+   "near": "L4488",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

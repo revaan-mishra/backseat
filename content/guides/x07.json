@@ -1,0 +1,58 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x07",
+  "title": "Suburban case file",
+  "theme": "Odd jobs",
+  "region": "Waning Sands",
+  "minutes": 45,
+  "clock": "After midnight",
+  "party": "Either",
+  "hook": "Four unsettling notes lead to a final house in an ordinary estate.",
+  "anchor": "Lake Bonner residential estate south of Waning Sands",
+  "prep": "Chapter 3 after Meet the Heders • Cut-Off Tool • save",
+  "steps": [
+   "Start after midnight in the south end of Lake Bonner. Find the red-painted wall; walk round the rear of the house and read the note.",
+   "Go north to the house with blood by its garage. Enter through the shutter or side door and read the next note.",
+   "Find the pool behind a house in the southwestern estate. Inspect the notebook there.",
+   "At the building site southwest of the estate, locate the SCOOP container next to the construction machine. Use the Cut-Off Tool on the padlock and read the fourth clue.",
+   "Go to the northwestern house near the street end. Enter by the now-open side door, turn left and inspect the rulebook. Follow the encounter."
+  ],
+  "finish": "The case is resolved after all four notes and the final house.",
+  "retry": "If the container is empty, confirm the other three notes registered first. Return after midnight. Reward reports differ.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/killer-karen-lake-bonner"
+  ],
+  "kind": "Investigation",
+  "certainty": "Community guides; reward disputed",
+  "spoiler": "A fictional HOA mystery culminates in a confrontation.",
+  "mode": "Free roam",
+  "crossover": true
+ },
+ "maps": [
+  {
+   "id": "Qx07-1",
+   "label": "House & garage",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-127",
+   "near": "L1235",
+   "sourceName": "Serial Killer's House (Waning Sands)",
+   "offset": 0
+  },
+  {
+   "id": "L1235",
+   "label": "Lake Bonner",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1235",
+   "near": "L1235"
+  }
+ ],
+ "anchor": "Qx07-1",
+ "links": null
+}

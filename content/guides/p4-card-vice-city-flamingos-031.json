@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-031",
+  "title": "Ulysses Whitlock · Silver",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Tequesta, Vice City. Reach the roof of Penny Haus and climb the spiral stairs.",
+  "anchor": "Tequesta, Vice City · By Penny Haus",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "By Penny Haus. Use the pin for the final approach.",
+   "Reach the roof of Penny Haus and climb the spiral stairs.",
+   "At the top, check under the chair on the ledge."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-f859b66a",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Ulysses Whitlock · Silver in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Tequesta, Vice City"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-031",
+   "label": "Ulysses Whitlock · Silver",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-031",
+   "sourceName": "Vice City Flamingos card: Ulysses Whitlock (Silver)",
+   "near": "L233",
+   "offset": 0,
+   "cross": 5,
+   "other": "game:cards-flamingos-f859b66a",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car74",
+  "title": "Spiderweb Coquette",
+  "region": "Keys",
+  "anchor": "Dolphin Drive, party house south of the bridge",
+  "prep": "Snap Gun useful. Keep the leading zero.",
+  "steps": [
+   "East of the gas station find the seal mailbox wearing a traffic cone. Take the outside stairs.",
+   "Look near the upstairs kitchen for a framed car photo. Read its date in US order.",
+   "Downstairs use 092319 on the grey pedestrian door beside the garage. Operate the shutter switch inside."
+  ],
+  "retry": "Use the keypad on the smaller door, away from the roll-up shutter.",
+  "hook": "Dolphin Drive, party house south of the bridge",
+  "minutes": 25,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/spiderweb-coquette-party-house"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary"
+ },
+ "maps": [
+  {
+   "id": "Qcar74-1",
+   "label": "Party house garage",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-107",
+   "near": "L503",
+   "sourceName": "Spiderweb Coquette",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qcar74-1",
+ "links": null
+}

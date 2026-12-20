@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-easter-egg-159",
+  "title": "Three guard dogs",
+  "theme": "Hidden places",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Listen for a reaction from Jason and Lucia.",
+  "anchor": "Ambrosia · About 90 m east of Wesley Lyndhurst Donation Center",
+  "prep": "Community pin. Access can depend on your save.",
+  "steps": [
+   "About 90 m east of Wesley Lyndhurst Donation Center. Use the pin for the final approach.",
+   "Approach the house with both characters and look for three Rottweilers.",
+   "Pause by the house and listen before moving on."
+  ],
+  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Together",
+  "finish": "Mark this stop when you find Three guard dogs.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-easter-egg-159",
+   "label": "Three guard dogs",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "easter-egg-159",
+   "sourceName": "Rottweiler House",
+   "near": "L4202",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

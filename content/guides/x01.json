@@ -1,0 +1,53 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x01",
+  "title": "A dream worth remembering",
+  "theme": "Supernatural",
+  "region": "Hamlet",
+  "minutes": 50,
+  "clock": "Any",
+  "party": "Solo",
+  "hook": "An encounter from the backroad follows you home.",
+  "anchor": "Safehouse, then South Point Airfield south of Hamlet",
+  "prep": "Complete Lights on the backroad • same protagonist • Chapter 2+",
+  "steps": [
+   "Sleep at a safehouse as the character who experienced the roadside event until the unusual dream occurs.",
+   "Inside the dream, crouch past the egg room. Record the four-digit code represented by bars over the keypad. Work through the console until its lights are white; pull the lever.",
+   "In the dream take milk from the left room, skip the centre door, and feed the right-hand machine.",
+   "After waking, find the fenced compound at the north end of the long airstrip south of Hamlet, beside the radio mast. Climb via the building roof hatch.",
+   "Use your own dream code downstairs. Repeat the console and milk puzzle.",
+   "Take the occupant outside promptly using the lift."
+  ],
+  "finish": "The underground sequence ends outside the compound.",
+  "retry": "Wrong code? Ensure the dream actually happened and you are the same character. Sources disagree about some details, so follow the puzzle prompts.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/alien-rescue-south-point-airfield",
+   "https://howtogta6.com/secrets/alien-rescue"
+  ],
+  "map": [
+   56.2,
+   74.5,
+   "J6"
+  ],
+  "kind": "Multi-stage encounter",
+  "certainty": "Community guides; some details disputed",
+  "spoiler": "A rescue can grant permanent stat boosts.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qx01-1",
+   "label": "Southpoint Airfield",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1562",
+   "near": "L4466"
+  }
+ ],
+ "anchor": "Qx01-1",
+ "links": null
+}

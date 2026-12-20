@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-treasure-004",
+  "title": "Cinco Torres salvage",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "After Kenton’s first three requests, explore the marked wreck for six reported artefacts.",
+  "anchor": "Key Lento",
+  "prep": "Bring a boat and diving equipment.",
+  "steps": [
+   "Approach the marked water by boat. Use Cal's House as a reference.",
+   "After Kenton’s first three requests, explore the marked wreck for six reported artefacts."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Underwater"
+ },
+ "maps": [
+  {
+   "id": "Qfield-treasure-004",
+   "label": "Cinco Torres salvage",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "treasure-004",
+   "sourceName": "Urca de Cinco Torres Treasure",
+   "near": "L848",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

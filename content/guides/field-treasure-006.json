@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-treasure-006",
+  "title": "Below the huts",
+  "theme": "Hidden places",
+  "region": "Bobcat Key",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Find three huts grouped together.",
+  "anchor": "Bobcat Key",
+  "prep": "Bring a boat and diving equipment.",
+  "steps": [
+   "Approach the marked water by boat. Use Cove as a reference.",
+   "Find three huts grouped together. Dive beneath them and search for a doubloon."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Underwater"
+ },
+ "maps": [
+  {
+   "id": "Qfield-treasure-006",
+   "label": "Below the huts",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "treasure-006",
+   "sourceName": "Gold Doubloon",
+   "near": "L2890",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

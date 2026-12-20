@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-fishing-d6e70cb9",
+  "title": "Grassrivers fishing",
+  "theme": "Slow living",
+  "region": "Grassrivers",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Explore the mapped littlehead porgy fishing spot.",
+  "anchor": "Littlehead Porgy · Grassrivers, Mariana County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Grassrivers, Mariana County. The map also shows a nearby named landmark for orientation.",
+   "Explore the mapped littlehead porgy fishing spot; use suitable transport and check availability."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-d6e70cb9"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-fishing-d6e70cb9",
+   "label": "Littlehead Porgy",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Afishing-d6e70cb9",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:fishing-d6e70cb9",
+   "sourceName": "Littlehead Porgy",
+   "near": "L772",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-fishing-d6e70cb9",
+ "links": null
+}

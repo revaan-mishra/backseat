@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-026",
+  "title": "Elias Delgado · Pink",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Ocean Beach, Vice Beach. Go behind the condo complex to the yellow building.",
+  "anchor": "Ocean Beach, Vice Beach · About 90 m east of Ciao Mangione!",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 90 m east of Ciao Mangione!. Use the pin for the final approach.",
+   "Go behind the condo complex to the yellow building.",
+   "Follow the wall to the shaded couch and look on the ground beside it."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-b205ca19",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Elias Delgado · Pink in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Ocean Beach, Vice Beach"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-026",
+   "label": "Elias Delgado · Pink",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-026",
+   "sourceName": "Vice City Flamingos card: Elias Delgado (Pink)",
+   "near": "L6003",
+   "offset": 0,
+   "cross": 8,
+   "other": "game:cards-flamingos-b205ca19",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r134",
+  "title": "Three-cushion tour",
+  "theme": "Sports",
+  "region": "Hamlet",
+  "minutes": 60,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "Take a cue through three neighbourhoods.",
+  "anchor": "Start at Skeeter’s in Hamlet.",
+  "prep": "",
+  "steps": [
+   "Play an opponent, then try Zotico’s in Balsero and The Thirsty Wolf in Belville. Check Progress → Activities → Sports → Pool."
+  ],
+  "retry": "Move on if the table has no opponent.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/activities"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L4719",
+   "label": "Skeeter’s",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4719",
+   "near": "L4719"
+  }
+ ],
+ "anchor": "L4719",
+ "links": "https://howtogta6.com/activities"
+}

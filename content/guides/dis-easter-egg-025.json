@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-025",
+  "title": "A familiar cartoon house",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A small Key Lento house may look familiar to animation fans.",
+  "anchor": "Brian and Lori's House · Key Lento",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Heder's Residence. Use the local map to compare the surrounding roads or shoreline.",
+   "Compare the exterior of the marked residence with the cartoon reference."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-025",
+   "label": "A familiar cartoon house",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-025",
+   "sourceName": "Brian and Lori's House",
+   "near": "L503",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

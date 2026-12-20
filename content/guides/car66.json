@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car66",
+  "title": "Charred Toros",
+  "region": "Vice City",
+  "anchor": "NW 10th Avenue, La Perle",
+  "prep": "Potentially hostile area.",
+  "steps": [
+   "Start at the La Perle fire station. Follow the nearby stretch of NW 10th Avenue.",
+   "Look for the San4San house just off the avenue.",
+   "Check the front of the property for the yellow customised SUV."
+  ],
+  "retry": "The fire station is a starting point. Search the bordering side streets.",
+  "hook": "NW 10th Avenue, La Perle",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/charred-toros-la-perle"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary"
+ },
+ "maps": [
+  {
+   "id": "Qcar66-1",
+   "label": "La Perle vehicle location",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Astandout-vehicles-201c05fb",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:standout-vehicles-201c05fb",
+   "near": "L2785",
+   "sourceName": "Charred Toros",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qcar66-1",
+ "links": null
+}

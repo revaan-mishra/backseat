@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-easter-egg-028",
+  "title": "The warning on the wall",
+  "theme": "Supernatural",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Read the wall inside the marked room.",
+  "anchor": "Mariana County",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Abandoned Radome Station as a reference.",
+   "Read the wall inside the marked room. Look for a second building across from it."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Mystery trail"
+ },
+ "maps": [
+  {
+   "id": "Qfield-easter-egg-028",
+   "label": "The warning on the wall",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "easter-egg-028",
+   "sourceName": "Bird Cult Clue",
+   "near": "L4000",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

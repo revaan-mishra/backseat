@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit11",
+  "title": "Low angle",
+  "theme": "Photography",
+  "region": "Lummox",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Set the camera near the front wheel. Keep the entire roofline and a strip of sky above the house.",
+  "anchor": "Cruise Millport’s single-storey homes.",
+  "prep": "",
+  "steps": [
+   "Check the lawns for a yellow and green off-roader with a red roof. Confirm the RAWWRR plate."
+  ],
+  "retry": "Expect a locked vehicle. A photo from the street is enough for the reference.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qedit11-1",
+   "label": "Millport residential area",
+   "kind": "area",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-131",
+   "near": "L3792",
+   "sourceName": "Jurassic Park Explorer",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qedit11-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

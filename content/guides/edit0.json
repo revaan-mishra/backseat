@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit0",
+  "title": "Two lanes north",
+  "theme": "Drives",
+  "region": "Lummox",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Leave Grayson in a muscle car. Take the slow road to Millport and look for a second film car before sunset.",
+  "anchor": "Drive the older streets in Grayson.",
+  "prep": "",
+  "steps": [
+   "Check behind weathered timber houses for a rusty muscle car with a protruding blower."
+  ],
+  "retry": "The paint is weathered. Identify it by the hood hardware.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L2104",
+   "label": "Grayson (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2104",
+   "near": "L2104"
+  }
+ ],
+ "anchor": "L2104",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

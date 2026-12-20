@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-underwater-29af9ab4",
+  "title": "Trolley Car Reefs",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Trolley Car Reefs",
+  "prep": "Use suitable in-game diving equipment and a boat; depth, access and story requirements are unconfirmed.",
+  "steps": [
+   "Mark the offshore position shown on the map. Reach the pin by boat before diving; there is no road route to this site.",
+   "Navigate to the offshore marker by boat. Dive at the marked position and look for trolley car reefs on the seabed; the map does not specify depth."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-29af9ab4"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "category": "Underwater",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-underwater-29af9ab4",
+   "label": "Trolley Car Reefs",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aunderwater-29af9ab4",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:underwater-29af9ab4",
+   "sourceName": "Trolley Car Reefs",
+   "near": "L274",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

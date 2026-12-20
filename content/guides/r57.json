@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r57",
+  "title": "The liquor-store local",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "An unexpected character gives away a little secret behind a shop.",
+  "anchor": "Three Sheets Liquor, Key Lento, wooden shop with pirate flag",
+  "prep": "Jason • save before approaching",
+  "steps": [
+   "Locate Three Sheets Liquor (also marked by Shirley’s rum errand). Look for its pirate flag.",
+   "Walk down the side alley to the fenced rear yard and enter through the broken fence or wall. Follow the in-game interactions in the guarded yard.",
+   "Speak to the red parrot at the back. Listen carefully to what it says about the generator.",
+   "Inspect the vent panel next to the generator, then the back-office safe."
+  ],
+  "finish": "The one-time backyard discovery is complete.",
+  "retry": "If empty, it may already have been resolved; the guide lists this as a one-time find.",
+  "sources": [
+   "https://howtogta6.com/secrets/talking-parrot-stash"
+  ],
+  "map": [
+   56.7,
+   83.3,
+   "K6"
+  ],
+  "kind": "Hidden interaction",
+  "certainty": "Location guide",
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L3176",
+   "label": "Three Sheets Liquor",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3176",
+   "near": "L3176"
+  }
+ ],
+ "anchor": "L3176",
+ "links": "https://howtogta6.com/secrets/talking-parrot-stash"
+}

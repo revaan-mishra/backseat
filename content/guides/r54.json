@@ -1,0 +1,66 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r54",
+  "title": "Research station zero",
+  "theme": "Supernatural",
+  "region": "Grassrivers",
+  "minutes": 35,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Board an isolated lab, restore power and investigate the records.",
+  "anchor": "Pelican Valley, Mariana County — mapped research station and boathouse",
+  "prep": "Boat recommended • manual save",
+  "steps": [
+   "Go to the research station pin in the marsh. The second pin marks the boathouse; use the water-side entrance.",
+   "Dock at the outpost and switch the breaker on the outside wall of the main house.",
+   "Search the back bedroom floorboards for the intact word among crossed-out names. Use that word at the office computer, then step away.",
+   "Inspect the research note in the small building. Apply the computer’s instruction to the successful specimen number and open the office safe.",
+   "Read the emergency code inside. Follow the dock to the boathouse and use its keypad."
+  ],
+  "finish": "The lab sequence is complete and the boathouse can be searched.",
+  "retry": "If you cannot progress, reveal the puzzle solutions. If the sequence causes trouble, reload the save made before docking.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/giant-crab-research-station",
+   "https://howtogta6.com/secrets/giant-crab"
+  ],
+  "map": [
+   48.8,
+   71.7,
+   "J5"
+  ],
+  "kind": "Puzzle / encounter",
+  "certainty": "Multiple guides",
+  "spoiler": "Computer CLEAVES; safe 0072; boathouse 0212. A mutant crab and unique item.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr54-1",
+   "label": "Research station",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-81b8a7c0",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-81b8a7c0",
+   "near": "L3447",
+   "sourceName": "Giant Crab: Research Station",
+   "offset": 0
+  },
+  {
+   "id": "Qr54-2",
+   "label": "Boathouse",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-231d61bb",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-231d61bb",
+   "near": "L1457",
+   "sourceName": "Giant Crab: Boathouse",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr54-1",
+ "links": "https://howtogta6.com/secrets/giant-crab"
+}

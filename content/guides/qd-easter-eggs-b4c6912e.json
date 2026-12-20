@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-b4c6912e",
+  "title": "Bay viewing scope",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Visit the mapped viewing-scope location and look over the bay.",
+  "anchor": "Bay Viewing Scope · Mariana County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Mariana County. The map also shows a nearby named landmark for orientation.",
+   "Visit the mapped viewing-scope location and look over the bay; use the scope only if the game offers the interaction."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-b4c6912e"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-b4c6912e",
+   "label": "Bay Viewing Scope",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-b4c6912e",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-b4c6912e",
+   "sourceName": "Bay Viewing Scope",
+   "near": "L325",
+   "offset": 0,
+   "cross": 1,
+   "other": "easter-egg-122",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-b4c6912e",
+ "links": null
+}

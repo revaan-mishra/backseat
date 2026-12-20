@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-fishing-ec959485",
+  "title": "Emerald Springs fishing",
+  "theme": "Slow living",
+  "region": "Emerald Springs",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Visit the marked redfin pickerel location and look for access to water.",
+  "anchor": "Redfin Pickerel · Emerald Springs",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Emerald Springs. The map also shows a nearby named landmark for orientation.",
+   "Visit the marked redfin pickerel location and look for access to water. The catch is not guaranteed."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-ec959485"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-fishing-ec959485",
+   "label": "Redfin Pickerel",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Afishing-ec959485",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:fishing-ec959485",
+   "sourceName": "Redfin Pickerel",
+   "near": "L5291",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-fishing-ec959485",
+ "links": null
+}

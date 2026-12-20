@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-cf1af60d",
+  "title": "A familiar place on the GPS",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for the reported GPS reference at this site if an accessible object or vehicle is present.",
+  "anchor": "Los Santos on the GPS · Key Lento",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Key Lento. The map also shows a nearby named landmark for orientation.",
+   "Look for the reported GPS reference at this site if an accessible object or vehicle is present."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-cf1af60d"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-cf1af60d",
+   "label": "Los Santos on the GPS",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-cf1af60d",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-cf1af60d",
+   "sourceName": "Los Santos on the GPS",
+   "near": "L325",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-cf1af60d",
+ "links": null
+}

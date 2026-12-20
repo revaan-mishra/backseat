@@ -1,0 +1,47 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-hunting-034",
+  "title": "A pale visitor after dark",
+  "theme": "Slow living",
+  "region": "Key Lento",
+  "minutes": 15,
+  "clock": "Night",
+  "party": "Either",
+  "hook": "Watch for an albino raccoon near a garage.",
+  "anchor": "Key Lento · About 80 m south of Key Lento Kahuna",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 80 m south of Key Lento Kahuna. Use the pin for the final approach.",
+   "Find the garage entrance and step back into the street.",
+   "Scan the ground near the doorway after nightfall."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6smash.com/guides/gta-6-rare-animals-white-otter-albino-raccoon-iguana/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Wildlife",
+  "finish": "Mark this stop when you find A pale visitor after dark.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-hunting-034",
+   "label": "A pale visitor after dark",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "hunting-034",
+   "sourceName": "Northern Albino Raccoon",
+   "near": "L1197",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

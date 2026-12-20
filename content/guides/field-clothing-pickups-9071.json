@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-clothing-pickups-9071",
+  "title": "A spare dive tank",
+  "theme": "Hidden places",
+  "region": "Capri",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Face the pair of garages.",
+  "anchor": "Capri",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Leonida Credit Union as a reference.",
+   "Face the pair of garages. Check the rear of the one on the right."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Gear"
+ },
+ "maps": [
+  {
+   "id": "Qfield-clothing-pickups-9071",
+   "label": "A spare dive tank",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "clothing-pickups-9071",
+   "sourceName": "Scuba Gear",
+   "near": "L3615",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

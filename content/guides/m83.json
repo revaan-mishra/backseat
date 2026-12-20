@@ -1,0 +1,48 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m83",
+  "title": "No signal on Hyde Island",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 35,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A boat trip begins an unexpected survival encounter.",
+  "anchor": "Hyde Island north Lummox • docks south of it on Moreau River",
+  "prep": "Boat • separate save • allow time to finish",
+  "steps": [
+   "Take a boat from the Moreau River docks immediately south of Hyde Island. Cross to the island.",
+   "Go ashore and wander on foot for a short period until the scripted event starts.",
+   "Follow the survival objectives, navigating the marked escape sequence instead of abandoning the island."
+  ],
+  "finish": "Return from the encounter and check your mission status.",
+  "retry": "Direct boat travel is the reliable trigger described by PowerPyx; random city triggers are optional. Make a save before going ashore.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/",
+   "https://www.gta6choices.com/locations/easter-eggs/hyde-island-manhunt"
+  ],
+  "kind": "Secret mission",
+  "certainty": "Walkthrough",
+  "spoiler": "An abduction and island escape.",
+  "mode": "Free roam",
+  "crossover": true,
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qm83-1",
+   "label": "Hyde Island encounter",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-22580aaf",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-22580aaf",
+   "near": "L3435",
+   "sourceName": "Manhunt - Hyde Island",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm83-1",
+ "links": "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/"
+}

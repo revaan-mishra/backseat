@@ -1,0 +1,55 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m67",
+  "title": "A tip from Dunk",
+  "theme": "Odd jobs",
+  "region": "Gellhorn",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A late-game contact gives you several small regional jobs.",
+  "anchor": "Map → Robberies → Dunk’s Robbery Tips; first Starlet Motel room 08",
+  "prep": "Late Chapter 3 • receive Dunk’s text",
+  "steps": [
+   "Open Map and find the bag-icon Robberies category. Select Dunk’s Robbery Tips after receiving his message.",
+   "Choose an unfinished marked tip. For the first, head to the Starlet Motel, Room 08.",
+   "Follow the in-game objective and inspect the room for the requested packages. Search the kitchen counter and bathroom.",
+   "End the job and select another marker if desired."
+  ],
+  "finish": "The selected tip is completed; others remain in the category.",
+  "retry": "If the tip is not visible, check messages or previously completed objectives.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/"
+  ],
+  "kind": "Repeatable job",
+  "certainty": "Walkthrough",
+  "mode": "Side stories"
+ },
+ "maps": [
+  {
+   "id": "L304",
+   "label": "Starlet Motel (first tip)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L304",
+   "near": "L304"
+  },
+  {
+   "id": "Qm67-2",
+   "label": "Dunk’s trailer",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Acontacts-cf47f23b",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:contacts-cf47f23b",
+   "near": "L3956",
+   "sourceName": "Dunk's Trailer",
+   "offset": 0
+  }
+ ],
+ "anchor": "L304",
+ "links": "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/"
+}

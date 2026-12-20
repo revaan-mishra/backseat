@@ -1,0 +1,44 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-parachuting-002",
+  "title": "Radio tower pack",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for a parachute at the top of the radio tower.",
+  "anchor": "Key Lento",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use The Pelican's Prize as a reference.",
+   "Look for a parachute at the top of the radio tower."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Gear"
+ },
+ "maps": [
+  {
+   "id": "Qfield-parachuting-002",
+   "label": "Radio tower pack",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "parachuting-002",
+   "sourceName": "Parachute (radio tower)",
+   "near": "L3493",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

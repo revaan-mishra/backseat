@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r125",
+  "title": "Someone looks back",
+  "theme": "Eerie",
+  "region": "Keys",
+  "minutes": 15,
+  "clock": "Night",
+  "party": "Solo",
+  "hook": "An observation exercise with a nasty edge.",
+  "anchor": "Climb the Badger R&D radio tower by Jason’s Key Lento house.",
+  "prep": "",
+  "steps": [
+   "At night, use the scope at the top to scan pedestrians below. Watch for anyone behaving differently."
+  ],
+  "retry": "A reported chance event. Try another high vantage point if the streets are empty.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-immortal-man-where-to-find-the-sniper-scope-stalker-and-beat-him-for-2-000"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr125-1",
+   "label": "Badger R&D Tower",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-66f0de98",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-66f0de98",
+   "near": "L3268",
+   "sourceName": "Vice City Portal (Badger R&D Tower)",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr125-1",
+ "links": "https://howtogta6.com/news/gta-6-immortal-man-where-to-find-the-sniper-scope-stalker-and-beat-him-for-2-000"
+}

@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r110",
+  "title": "Below Bobcat",
+  "theme": "Underwater",
+  "region": "Bobcat Key",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A huge silhouette lies below the sea.",
+  "anchor": "Start off Bobcat Key and travel west.",
+  "prep": "",
+  "steps": [
+   "Search the seabed for a long pale structure. Look lengthwise before moving closer."
+  ],
+  "retry": "This is separate from the drifting yacht above. Take scuba gear.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "Qr110-1",
+   "label": "Bobcat Key offshore area",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aunderwater-0121bdb4",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:underwater-0121bdb4",
+   "near": "L4473",
+   "sourceName": "Bobcat Key Carcass",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr110-1",
+ "links": "https://gtaside.com/tips/gta6/easter-eggs/"
+}

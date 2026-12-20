@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m144",
+  "title": "By invitation only",
+  "theme": "Odd jobs",
+  "region": "Capri",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "The local police are hiding an unusual optional mission.",
+  "anchor": "Beacon Circle Park pavilion near Bean Machine, Capri",
+  "prep": "Chapter 3 recommended • separate save",
+  "steps": [
+   "Walk around the pavilion and look for local police with the street performer. Interact if the stop occurs.",
+   "Follow the in-game encounter until arrested, rather than fleeing. A minor offence in Capri followed by surrender may also trigger it.",
+   "Wait for the next scene; follow the escape objectives inside the new location.",
+   "Search the open police-car boot before leaving, recover your equipment and inspect the optional unique item. Complete the remaining marked objectives."
+  ],
+  "finish": "The secret mission resolves when you escape; make sure you collected the item before leaving.",
+  "retry": "Sources disagree whether it starts after Coffee Break or from Chapter 3. If you just get a normal Busted screen, reload the save and try the street stop another time.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only"
+  ],
+  "kind": "Secret mission",
+  "certainty": "Community guides; trigger disputed; missable",
+  "spoiler": "A hidden police compound and optional unique item.",
+  "mode": "Free roam",
+  "crossover": true
+ },
+ "maps": [
+  {
+   "id": "L1606",
+   "label": "Beacon Circle Park",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1606",
+   "near": "L1606"
+  }
+ ],
+ "anchor": "L1606",
+ "links": "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"
+}

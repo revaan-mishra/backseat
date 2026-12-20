@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r82",
+  "title": "A veteran’s request",
+  "theme": "Adventure",
+  "region": "Vice City",
+  "minutes": 60,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A conversation by a memorial opens a longer hunt.",
+  "anchor": "Eastern Downtown on Catalan Boulevard.",
+  "prep": "",
+  "steps": [
+   "Look for the seated veteran at the Friends of Freedom memorial wall. Talk to Jose."
+  ],
+  "retry": "Check both ends of the wall before leaving.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam"
+ },
+ "maps": [
+  {
+   "id": "L187",
+   "label": "Catalan Boulevard / Sahara Arena",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L187",
+   "near": "L187"
+  }
+ ],
+ "anchor": "L187",
+ "links": "https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank"
+}

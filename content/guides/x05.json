@@ -1,0 +1,57 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x05",
+  "title": "Send beer",
+  "theme": "Hidden places",
+  "region": "Grassrivers",
+  "minutes": 25,
+  "clock": "Daylight suggested",
+  "party": "Either",
+  "hook": "An abandoned sandbar contains a tiny documentary mystery.",
+  "anchor": "Watson Bay docks; sandbar south of Bobcat Key",
+  "prep": "Boat • daylight recommended",
+  "steps": [
+   "Set out west-southwest from the Watson Bay docks across Leonida Bay toward the water south of Bobcat Key.",
+   "Slow near the small pale sand island with thin palms; swim in if the boat cannot reach shore.",
+   "Walk from the words written on the beach to the SOS debris. Search next to the first S by the discarded netting.",
+   "Pick up the phone and watch its clip. Circle the island for any fragments."
+  ],
+  "finish": "The recorded clue has been found. There is no confirmed continuation.",
+  "retry": "Search adjacent sandbars if the first one is empty. The source locations vary slightly; this is a bounded search area.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/sos-sendbeer-island"
+  ],
+  "kind": "Open mystery",
+  "certainty": "Multiple sources; no known ending",
+  "spoiler": "A distress video; two reported meteorite fragments.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qx05-1",
+   "label": "Offshore sandbar",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-086",
+   "near": "L1007",
+   "sourceName": "#SendBeer Sign",
+   "offset": 0
+  },
+  {
+   "id": "L2890",
+   "label": "Bobcat Key cove (orientation)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2890",
+   "near": "L2890"
+  }
+ ],
+ "anchor": "Qx05-1",
+ "links": null
+}

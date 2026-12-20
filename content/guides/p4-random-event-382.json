@@ -1,0 +1,51 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-382",
+  "title": "The nature talk",
+  "theme": "Odd jobs",
+  "region": "Hamlet",
+  "minutes": 10,
+  "clock": "Return days later",
+  "party": "Either",
+  "hook": "Look for a speaker with an unusual invitation.",
+  "anchor": "Hamlet · About 180 m northwest of Boone Speedway Grandstands",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 180 m northwest of Boone Speedway Grandstands. Use the pin for the final approach.",
+   "Listen for a conversation about nature.",
+   "If invited, return to this spot a few game days later."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Arandom-events-71f841c6"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Chance encounters",
+  "finish": "Mark this stop when you find The nature talk.",
+  "variable": true,
+  "conditional": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-382",
+   "label": "The nature talk",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-382",
+   "sourceName": "Woman of Nature",
+   "near": "L2097",
+   "offset": 0,
+   "cross": 9,
+   "other": "game:random-events-71f841c6",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

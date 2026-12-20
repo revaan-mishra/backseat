@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-random-event-059",
+  "title": "Motel visitor",
+  "theme": "Hidden places",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Check the bins outside the couple’s motel during Chapter 2.",
+  "anchor": "Historic Route 628, Gellhorn",
+  "prep": "Community sighting. Access and repeat appearances can vary.",
+  "steps": [
+   "Match the highlighted location with the game map. Use Taco Bomb as a reference.",
+   "Check the bins outside the couple’s motel during Chapter 2."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "Check access and story progress. If absent, try another nearby discovery.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Chance encounters",
+  "conditional": true,
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qfield-random-event-059",
+   "label": "Motel visitor",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-059",
+   "sourceName": "Dumpster Diver",
+   "near": "L306",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

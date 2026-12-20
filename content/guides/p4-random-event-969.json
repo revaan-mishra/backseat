@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-969",
+  "title": "A small favour",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A stranger offers information in exchange for a cigarette.",
+  "anchor": "La Perle, Vice City · About 50 m east of Jeudy's Food Depot",
+  "prep": "Carry a cigarette for the exchange.",
+  "steps": [
+   "About 50 m east of Jeudy's Food Depot. Use the pin for the final approach.",
+   "Approach on foot and wait for the request.",
+   "If you have a cigarette, accept and listen to the reply."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Locals",
+  "finish": "Mark this stop when you find A small favour.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-969",
+   "label": "A small favour",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-969",
+   "sourceName": "Cigarette Tip-Off",
+   "near": "L408",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,53 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-066",
+  "title": "A house that changes",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "clock": "Multiple visits",
+  "party": "Either",
+  "hook": "Check how a Grayson property changes between visits.",
+  "anchor": "Burning House · Grayson",
+  "prep": "Multiple visits. No fixed interval is established.",
+  "steps": [
+   "Find the property about 30 m from Williams Guest House in Grayson. Frame the front of the house so you can recognise it later.",
+   "If you witness a fire here, leave and check the same facade on later trips."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "An intact house is possible. The initial event is random. There is no confirmed trigger.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null,
+  "conditional": true,
+  "tags": [
+   "environment",
+   "changes",
+   "construction",
+   "fire"
+  ],
+  "spoiler": "Community reports describe gradual rebuilding after the fire."
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-066",
+   "label": "A house that changes",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-066",
+   "sourceName": "Burning House",
+   "near": "L3783",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

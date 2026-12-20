@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-standout-vehicle-256",
+  "title": "Rock tour runway",
+  "theme": "Cinema & cars",
+  "region": "Vice City International Airport",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A band-branded aircraft has been spotted at the airport.",
+  "anchor": "Vice City International Airport · By Autograph Aviation Hangar 2",
+  "prep": "Airport access may provoke a wanted level. Storage is unverified.",
+  "steps": [
+   "By Autograph Aviation Hangar 2. Use the pin for the final approach.",
+   "Locate Autograph Aviation Hangar 2 on the airfield.",
+   "Check the aircraft body for Love Fist graphics."
+  ],
+  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Rare rides",
+  "finish": "Mark this stop when you find Rock tour runway."
+ },
+ "maps": [
+  {
+   "id": "Qp4-standout-vehicle-256",
+   "label": "Rock tour runway",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "standout-vehicle-256",
+   "sourceName": "Buckingham Love Fist Shamal",
+   "near": "L216",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

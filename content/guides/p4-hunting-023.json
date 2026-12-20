@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-hunting-023",
+  "title": "White in the shallows",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for an albino alligator near Cottonmouth Lake.",
+  "anchor": "Mariana County · About 450 m northeast of Cottonmouth Lake",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 450 m northeast of Cottonmouth Lake. Use the pin for the final approach.",
+   "Stay on the bank and zoom across the shallows.",
+   "Look for a white shape against the darker water."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Wildlife",
+  "finish": "Mark this stop when you find White in the shallows.",
+  "variable": true
+ },
+ "maps": [
+  {
+   "id": "Qp4-hunting-023",
+   "label": "White in the shallows",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "hunting-023",
+   "sourceName": "Albino American Alligator",
+   "near": "L3748",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

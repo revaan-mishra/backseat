@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-fishing-3384c45b",
+  "title": "Tiger grouper spot",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Follow the mapped fishing point.",
+  "anchor": "Tiger Grouper · Lummox County",
+  "prep": "Map-based discovery. Access, story requirements, opening times and interactions have not been independently established.",
+  "steps": [
+   "Set your in-game waypoint at the highlighted pin in Lummox County.",
+   "Follow the mapped fishing point; if on water, use suitable transport, then check whether fishing is available. The species is a source label, not a guaranteed catch."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-3384c45b"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities"
+ },
+ "maps": [
+  {
+   "id": "Qqd-fishing-3384c45b",
+   "label": "Tiger Grouper",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Afishing-3384c45b",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:fishing-3384c45b",
+   "sourceName": "Tiger Grouper",
+   "near": "",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-fishing-3384c45b",
+ "links": null
+}

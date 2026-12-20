@@ -1,0 +1,59 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r52",
+  "title": "The warehouse ritual",
+  "theme": "Supernatural",
+  "region": "Capri",
+  "minutes": 30,
+  "clock": "Night suggested",
+  "party": "Either",
+  "hook": "An abandoned warehouse hides an interactive ritual.",
+  "anchor": "Capri — industrial warehouse northwest of Tortoise Lake",
+  "prep": "Separate save • in-game fuel can or Molotov available inside",
+  "steps": [
+   "Use the mapped warehouse pin on the northwest bank of Tortoise Lake. Approach from the construction area and enter by the loading door.",
+   "Enter the open loading bay and inspect the marked outline on the floor. Read the notebook upstairs for instructions.",
+   "For the in-game ritual, follow the notebook clue: place an unconscious NPC on the marked outline. Keep a fuel can from the warehouse.",
+   "Go upstairs and follow the prompts, then return downstairs. If combat occurs, use the environment and the notebook’s fire clue."
+  ],
+  "finish": "The ritual’s encounter resolves.",
+  "retry": "If it never starts, check the placement in the centre outline. Save before attempting; the source guides disagree on rewards.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/capri-demon-ritual",
+   "https://howtogta6.com/secrets/capri-warehouse-ritual",
+   "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/"
+  ],
+  "kind": "Puzzle / encounter",
+  "certainty": "Multiple guides; reward disputed",
+  "spoiler": "A supernatural opponent is vulnerable to fire.",
+  "mode": "Free roam",
+  "category": "Easter eggs"
+ },
+ "maps": [
+  {
+   "id": "Qr52-1",
+   "label": "Warehouse encounter",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-006",
+   "near": "L3636",
+   "sourceName": "Easter Egg: Lucia Possessed",
+   "offset": 0
+  },
+  {
+   "id": "L1551",
+   "label": "Tortoise Lake",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1551",
+   "near": "L1551"
+  }
+ ],
+ "anchor": "Qr52-1",
+ "links": "https://howtogta6.com/secrets/capri-warehouse-ritual"
+}

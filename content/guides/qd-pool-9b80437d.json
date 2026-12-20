@@ -1,0 +1,51 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-pool-9b80437d",
+  "title": "Pool at the Rusty Anchor",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Visit the mapped Rusty Anchor pool-table site.",
+  "anchor": "Pool - Rusty Anchor · Key Lento",
+  "prep": "Bring a partner or check for an opponent. Practice and matches can have different requirements.",
+  "steps": [
+   "Enter the Rusty Anchor in northwest Key Lento. Check the left side of the bar for the table.",
+   "Look for the cue rack on the wall, then approach the table to see available play options."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If no challenge appears, check for a cue and a partner. A table by itself does not guarantee a match.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Apool-9b80437d",
+   "https://playermanual.com/guides/gta-6-activities-minigames-nightlife/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities",
+  "tags": [
+   "pool",
+   "repeatable",
+   "recreation"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qqd-pool-9b80437d",
+   "label": "Pool - Rusty Anchor",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Apool-9b80437d",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:pool-9b80437d",
+   "sourceName": "Pool - Rusty Anchor",
+   "near": "L325",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-pool-9b80437d",
+ "links": null
+}

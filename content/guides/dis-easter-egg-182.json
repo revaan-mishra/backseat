@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-182",
+  "title": "A pet tortoise",
+  "theme": "Slow living",
+  "region": "Rialto Islands",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "An unusually colourful animal in a residential setting.",
+  "anchor": "Pet Gopher Tortoise · Rialto Islands",
+  "prep": "Use the map as a starting point. Story availability and access are unconfirmed.",
+  "steps": [
+   "Set a waypoint at the marked site near Bridge. Use the local map to compare the surrounding roads or shoreline.",
+   "Look for the tortoise on the property if it is accessible."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-182",
+   "label": "A pet tortoise",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-182",
+   "sourceName": "Pet Gopher Tortoise",
+   "near": "L1875",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

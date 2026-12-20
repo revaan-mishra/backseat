@@ -1,0 +1,50 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-arcade-002",
+  "title": "Diner arcade",
+  "theme": "Hidden places",
+  "region": "Grayson",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Walk around the side of the diner and look for the Bang For Your Buck cabinet.",
+  "anchor": "Grayson · side of the diner",
+  "prep": "Look outside first. The cabinet is beside the diner.",
+  "steps": [
+   "In Grayson walk along the side wall of the diner at the pin.",
+   "Find Bang For Your Buck. Face the cabinet directly and check for the play prompt."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "If the cabinet is busy, leave space for the current player and try again. No unlock requirement has been established.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://www.gtabase.com/gta-6/map/?feature=arcade"
+  ],
+  "kind": "Quick discovery",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Activities",
+  "tags": [
+   "minigame",
+   "arcade",
+   "recreation"
+  ]
+ },
+ "maps": [
+  {
+   "id": "Qfield-arcade-002",
+   "label": "Diner arcade",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "arcade-002",
+   "sourceName": "Bang For Your Buck",
+   "near": "L2650",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
