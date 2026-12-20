@@ -15,8 +15,8 @@ const allRoutes=[...D.routes,...D.references];
 const all=[...allRoutes,...D.fits,...D.scenes,...D.places.map(([id])=>({id}))];
 const byId=Object.fromEntries(all.map(x=>[x.id,x]));
 const {gaz,indexPlaces,placeStatus,mapPrecision}=createPlaceIndex(D);
-const {rank,sanitizeSessionConfig,cleanSession,sessionClockMatches,sessionEligible,sessionPoint,sessionTravel,buildSession,sessionTotal,replan}=createPlanner({D,byId,indexPlaces,placeStatus,state:()=>state});
-const {defaults,cleanState,prefs19}=createStateModel({D,byId,cleanSession});
+const {rank,sanitizeSessionConfig,cleanSession,sessionClockMatches,sessionPoint,buildSession,sessionTotal,replan}=createPlanner({D,byId,indexPlaces,placeStatus,state:()=>state});
+const {defaults,cleanState}=createStateModel({D,byId,cleanSession});
 const {STORE_ALIASES,resolveStore,storeLocations}=createStoreResolver({gaz,placeStatus});
 let state=structuredClone(defaults),storageOK=true,persistedPhotos={},hasPriorProgress=false;
 try{const raw=localStorage.getItem('backseat3')||localStorage.getItem('backseat1'),photos=localStorage.getItem('backseat3-personal-photos');hasPriorProgress=Boolean(raw||photos);if(raw)state=cleanState(JSON.parse(raw));persistedPhotos=JSON.parse(photos||'{}')}catch(e){storageOK=false}
@@ -24,7 +24,7 @@ function save(){try{localStorage.setItem('backseat3',JSON.stringify(state));stor
 function has(k,id){return state[k].includes(id)}
 function toggle(k,id){state[k]=has(k,id)?state[k].filter(x=>x!==id):[...state[k],id];save()}
 function markSteps(id,i){let s=state.steps[id]||[];state.steps[id]=s.includes(i)?s.filter(x=>x!==i):[...s,i];save()}
-let tab='Explore',view='list',detail=null,priorTab='Explore',query={Explore:'',Wardrobe:''},photoFilter='Screenshots',shelf='Saved',rotation=0,showFilters=false,refs=false,catalogScope='All',modeRide=false,uploadTarget=null,restoreScroll=0,sortFits='Curated',explorePage='home',surpriseId=null,surpriseHistory=[];
+let tab='Explore',view='list',detail=null,query={Explore:'',Wardrobe:''},shelf='Saved',showFilters=false,catalogScope='All',modeRide=false,uploadTarget=null,restoreScroll=0,sortFits='Curated',explorePage='home',surpriseId=null,surpriseHistory=[];
 const MAIN=$('#main');
 const icons={
  Explore:'<path d="m21 3-6.8 17-3.1-7.2L4 9.8 21 3Z"/><path d="M11 13l4-4"/>',
@@ -39,7 +39,6 @@ const icons={
  'Slow living':'<path d="M3 13h18M8 13a4 4 0 1 1 8 0M12 2v3M5 5l2 2M19 5l-2 2M3 17h18M6 21h12"/>',
  Music:'<path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/>'
 };
-const themes=['All','Supernatural','Hidden places','Odd jobs','Cinema & cars','Slow living','Music'];
 const colors={'Supernatural':['#44363e','#ffc3ad'],'Hidden places':['#234644','#b5e2d4'],'Odd jobs':['#493b32','#f7bd87'],'Cinema & cars':['#3c414e','#c9c9f9'],'Slow living':['#394a39','#dbe8aa'],Music:['#493644','#fbc0e0']};
 function svg(name){return '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+((name==='Atlas'?icons.map:icons[name])||icons['Hidden places'])+'</svg>'}
 const b=(act,text,cls='secondary',extra='')=>'<button type="button" class="'+cls+'" data-act="'+attr(act)+'" '+extra+'>'+text+'</button>';
@@ -75,7 +74,6 @@ function pageBlock(items,key,card,cls){
  return '<section class="page-block" id="page-'+key+'" tabindex="-1">'+nav+'<div class="'+cls+'">'+items.slice(offset,offset+size).map(card).join('')+'</div>'+nav+'</section>'
 }
 function section(title,detail=''){return '<div class="section-head"><h2>'+h(title)+'</h2>'+detail+'</div>'}
-function anchor(x){const m=D.questMaps[x.id]?.[0];return '<div class="anchor"><span class="pin">'+svg('map')+'</span><div><strong>'+h(m?(m.kind==='area'?'Area only':m.kind==='landmark'?'Mapped landmark':'Mapped encounter'):'Location not pinned')+'</strong>'+h(m?m.label:x.region)+'</div></div>'}
 function meta(x){return '<div class="meta"><span>'+h(x.region)+'</span><span>~'+x.minutes+' min</span><span>'+h(x.clock)+'</span></div>'}
 function tone(x){const c=colors[x.theme]||colors['Hidden places'];return '<span class="glyph-tile" style="--tile:'+c[0]+';--tiletext:'+c[1]+'">'+svg(x.theme)+'</span>'}
 function routeCard(x){return '<article class="route-card"><button type="button" class="open" data-act="open:'+x.id+'">'+tone(x)+'<div class="open-text"><div class="theme-label">'+h(x.reference?'Reference lead':x.category||x.kind)+(has('done',x.id)?' · Done':'')+'</div><h3>'+h(x.title)+'</h3><p>'+h(state.level==='Discover'?x.theme:x.hook)+'</p>'+meta(x)+'<span class="card-map-quality">'+h(D.questMaps[x.id]?.[0]?mapQuality(D.questMaps[x.id][0]):'No map pin')+'</span></div></button><div class="save-area">'+bookmark(x.id,'icon-button')+'</div></article>'}
@@ -147,7 +145,6 @@ function swapSessionStop(){
  if(!replacement.length){sessionNotice='No alternative fits your remaining estimate and choices. You can skip, or end and plan another session.';render(true);return}
  s.stops.splice(i,s.stops.length-i,...replacement);if(state.active===st.id)state.active=null;save();sessionNotice='Remaining stops updated; completed discoveries were preserved.';render(true);
 }
-document.addEventListener('change',e=>{if(e.target.dataset?.sessionPref)updateSessionPref(e.target.dataset.sessionPref,e.target.value)});
 
 const collections=[
  ['Easter eggs','Easter eggs & mysteries','Supernatural','Secrets, references and strange details'],
@@ -241,13 +238,11 @@ function routeMap(x){
  return out+'</section>';
 }
 function setRouteStop(id){const x=byId[detail],q=(D.questMaps[x?.id]||[]).filter(m=>indexPlaces.has(m.id)),i=Number(id);if(!Number.isInteger(i)||i<0||i>=q.length)return;questMapState.set(x.id,{stop:i,z:1});resetMap('route:'+x.id);render(true);requestAnimationFrame(()=>$('#routeMap')?.scrollIntoView({block:'start',behavior:motion()}))}
-function routeZoom(dir){const x=byId[detail];if(!x?.steps)return;resetMap('route:'+x.id);render(true)}
 function sceneRouteMap(stops){
  const entries=stops.map((x,i)=>({x,i,m:D.questMaps[x.id]?.[0]})).filter(x=>x.m).map(x=>({...x,p:indexPlaces.get(x.m.id)})).filter(x=>x.p);
  if(!entries.length)return '<p class="notice">No mapped stops for this outing.</p>';
  return '<section class="quest-map"><div class="quest-map-header"><div><h2>Outing map</h2><p>'+entries.length+' of '+stops.length+' stops mapped · tap a pin or name to open the guide.</p></div></div>'+routeMapCanvas(entries,null,'fit','sceneStop','scene:'+detail)+'<div class="scene-map-stops">'+entries.map(e=>b('open:'+e.x.id,mapBadge({number:e.i+1,kind:e.m.kind,type:'Activities'})+'<div><b>'+h(e.x.title)+'</b><small>'+h(e.m.label)+' · '+h(mapQuality(e.m))+' · '+h(e.p.area||e.x.region)+'</small></div>','scene-map-stop')).join('')+'</div>'+(entries.length<stops.length?'<p class="sub">Unmapped stops remain listed under The route; no waypoint has been invented.</p>':'')+'</section>';
 }
-document.addEventListener('change',e=>{if(e.target.id==='routeStopSelect')setRouteStop(e.target.value)});
 
 function fact(label,val){return '<div class="fact"><label>'+h(label)+'</label><strong>'+h(val)+'</strong></div>'}
 function detailRoute(x){
@@ -345,12 +340,10 @@ function scenes(){return '<div class="eyebrow">LEONIDA • NIGHT DRIVE</div><h1 
 function sceneDetail(sc){const f=byId[sc.fit],stops=sc.stops.map(id=>byId[id]).filter(Boolean);return '<div class="detail-wrap">'+b('back','← Back','back')+'<div class="eyebrow">Cinematic outing · '+h(sc.clock)+'</div><div class="detail-top"><h1 class="title">'+h(sc.title)+'</h1>'+bookmark(sc.id)+'</div><p class="lead">'+h(sc.hook)+'</p><div class="panel"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">Wear this</div><h2 class="headline">'+h(f.name)+'</h2><p>'+h(f.who)+' · '+h(f.by)+'</p>'+b('open:'+f.id,'Shop the look →','textbtn')+'</div></div></div><div class="factgrid">'+fact('Ride',sc.ride)+fact('Soundtrack suggestion',sc.song)+'</div>'+sceneRouteMap(stops)+section('The route','<span>~'+stops.reduce((n,x)=>n+x.minutes,0)+' min + travel</span>')+'<div class="cards">'+stops.map(routeCard).join('')+'</div><div class="panel"><h3>Make it your own</h3><p class="sub">Use Photo Studio for a wide shot at the first stop. Leave time to drive between the locations; change the plan if the in-game clock makes a stop impractical.</p></div></div>'}
 function saved(){let list=(shelf==='Saved'?state.saved:shelf==='Discovered'?state.done:state.hidden).map(id=>byId[id]).filter(Boolean);return '<div class="eyebrow">YOUR BACKSEAT</div><h1 class="title">Saved & discoveries</h1><p class="lead">Return to saved outfits and places, or review what you’ve already discovered.</p><div class="segment">'+['Saved','Discovered','Hidden'].map(v=>b('shelf:'+v,h(v),v===shelf?'active':'')).join('')+'</div>'+(list.length?'':'<div class="empty">'+({Saved:'Save a place, quest or outfit to find it again.',Discovered:'Mark an outing discovered after you visit it.',Hidden:'Items hidden from recommendations will appear here.'}[shelf])+' '+b('tab:Explore','Browse discoveries','secondary')+'</div>')+pageBlock(list,'saved',x=>indexPlaces.has(x.id)?placeLine(indexPlaces.get(x.id)):x.steps?routeCard(x):x.items?fitCard(x):sceneCard(x),'saved-grid')}
 function settings(){return '<div class="detail-wrap">'+b('back','← Back','back')+'<h1 class="title">Settings</h1><div class="panel"><h3>Local & private</h3><div class="setting-row"><div><b>Online outfit and reference images</b><p class="sub">Loads images directly from the source host. Routes, outfits and the interactive Atlas are built in.</p></div><input type="checkbox" id="remote" '+(state.remote?'checked':'')+' aria-label="Load online images"></div><div class="setting-row"><div><b>Device storage</b><p class="sub">'+(storageOK?'Your progress is stored in this browser.':'Browser storage is unavailable.')+' No account or telemetry.</p></div></div>'+b('export','Export progress','secondary full')+'<div class="spacer"></div>'+b('import','Import progress','secondary full')+'</div><div class="panel"><h3>Catalogue</h3><p>'+D.routes.filter(r=>r.kind!=='Quick discovery').length+' guided routes · '+D.routes.filter(r=>r.kind==='Quick discovery').length+' quick discoveries · '+D.references.length+' reference leads · '+D.fits.length+' outfits · '+D.scenes.length+' scenes.</p><p class="small-note">Navigation data updated 18 December 2026. Community pins are distinguished from landmarks and area estimates. No live console state or automatic GPS. Community guides can disagree and chance encounters can fail. Open sources only if you want to inspect evidence; they may contain spoilers.</p></div><div class="panel"><h3>iPhone access</h3><p class="small-note">Open Backseat in Safari and choose Share → Add to Home Screen. The app caches its guide and atlas on HTTPS. Community images need a connection.</p></div><p class="small-note">Independent personal fan companion. GTA VI, its map and game footage belong to their owners. Outfit imagery is attributed at each look. No affiliation with Rockstar Games.</p></div>'}
-let district='All',placeQuery='',center=null,scale=1,atlasPage=1,planMode=false,localOnly=false,mapReturn=null;
+let district='All',placeQuery='',center=null,atlasPage=1,planMode=false,localOnly=false,mapReturn=null;
 const mapCredit='<div class="map-caption">GTA VI Landmarks Data and Map Tiles © <a href="https://map.gtadb.org" target="_blank" rel="noreferrer">GTADB.org and contributors</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a> · cropped, filtered and annotated. Approximate game positions.</div>';
 // Draw the map in one logical coordinate space. The embedded bitmap is 4608 × 5632 (2x).
 document.documentElement.style.setProperty('--atlas-image','url("'+new URL(D.atlas,document.baseURI).href+'")');
-function atlasPoint(p){return 100*p.x/ATLAS_WIDTH+'%'}
-function atlasTop(p){return 100*p.y/ATLAS_HEIGHT+'%'}
 function miniMap(p,z=1,nearby=[]){
  const ref=mapPrecision(p)==='area'?null:namedAnchor(p,null);
  const dots=nearby.filter(a=>a.id!==ref?.id&&a.cats.length&&!placeStatus(a)&&dist(a,p)<=1700&&norm(a.name)!==norm(p.name)).filter((v,i,a)=>a.findIndex(x=>norm(x.name)===norm(v.name))===i).slice(0,5);
@@ -360,10 +353,6 @@ function miniMap(p,z=1,nearby=[]){
 function placeLine(p,base=null,label=null){
  const status=placeStatus(p);
  return b('place:'+p.id,mapSymbol(mapType(p,district))+'<span><strong>'+h(p.name)+'</strong><small>'+h(p.area||'Leonida')+' · '+h(MAP_TYPES[mapType(p,district)].label)+'</small>'+(status?'<small class="atlas-place-status">'+h(status)+'</small>':'')+(mapPrecision(p)==='area'?'<small class="atlas-place-status">Approximate area</small>':'')+'</span><em>'+h(label||(base?relative(base,p):'Map'))+' ›</em>','placeLine')
-}
-function mapLink(x){
- const p=indexPlaces.get(D.anchors[x.id]);if(!p)return '';
- return '<div class="panel"><div class="eyebrow">Nearby anchor · '+h(p.name)+'</div>'+b('place:'+p.id,'View '+h(p.name)+' on map →','secondary full')+'<p class="sub">Use this landmark to orient yourself. Follow the route for the final approach.</p></div>'
 }
 // Only explicit aliases and literal names are resolved. Never invent positions or
 // silently identify a different branch as the one stated in an outfit recipe.
@@ -738,7 +727,7 @@ function jumpFromGuide(target){
  if(target==='Settings'){guideSettingsReturn=true;view='settings';render();return}
  if(target==='Store run'){mapReturn=null;planMode=true;setTab('Wardrobe');return}
  if(!sectionIntroductions.some(x=>x.tab===target))return;
- if(target==='Atlas'){sessionPicking=false;placeTrail=[];atlasBrowseState=null;resetMap('atlas-main');center=null;placeQuery='';district='All';localOnly=false;atlasPage=1;scale=1}
+ if(target==='Atlas'){sessionPicking=false;placeTrail=[];atlasBrowseState=null;resetMap('atlas-main');center=null;placeQuery='';district='All';localOnly=false;atlasPage=1}
  planMode=false;mapReturn=null;setTab(target);
 }
 
@@ -767,19 +756,18 @@ function render(keep=false){
  MAIN.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{const p=img.closest('.photo,.map-image');if(p){p.classList.add('failed');p.querySelector('.map-failure')?.classList.add('show');if(p.classList.contains('map-image'))img.style.display='none'}}));
  if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);if(MAIN.animate&&motion()==='smooth')MAIN.animate([{opacity:.72,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:155,easing:'ease-out'})}
 }
-function openId(id,ride=false){clearTimeout(searchTimer);if(!byId[id])return;remember(id);guideOverride=''; if(view==='session')sessionDetailReturn=true;else if(view==='list')restoreScroll=window.scrollY; else if(view==='detail'&&detail!==id)historyStack.push({detail,modeRide});priorTab=tab;view='detail';detail=id;modeRide=ride;if(byId[id].steps&&!has('seen',id)){state.seen.push(id);save()}render();}
+function openId(id,ride=false){clearTimeout(searchTimer);if(!byId[id])return;remember(id);guideOverride=''; if(view==='session')sessionDetailReturn=true;else if(view==='list')restoreScroll=window.scrollY; else if(view==='detail'&&detail!==id)historyStack.push({detail,modeRide});view='detail';detail=id;modeRide=ride;if(byId[id].steps&&!has('seen',id)){state.seen.push(id);save()}render();}
 let historyStack=[],sessionDetailReturn=false;
 let settingsOrigin=null;
 function goBack(){if(view==='settings'&&settingsOrigin){view=settingsOrigin.view;const y=settingsOrigin.scroll;settingsOrigin=null;render();window.scrollTo(0,y);return}if(view==='guide'){closeGuide();return}if(view==='settings'&&guideSettingsReturn){guideSettingsReturn=false;view='guide';render();$('#guideHeading')?.focus({preventScroll:true});return}if(view==='detail'&&historyStack.length){const old=historyStack.pop();detail=old.detail;modeRide=old.modeRide;render();return}if(view==='detail'&&sessionDetailReturn){sessionDetailReturn=false;openSession();return}view='list';modeRide=false;detail=null;historyStack=[];render();window.scrollTo(0,restoreScroll)}
 function setTab(t){sessionDetailReturn=false;clearTimeout(searchTimer);clearTimeout(placeSearchTimer);if(!['Explore','Atlas','Wardrobe','Scenes','Saved'].includes(t))return;guideOrigin=null;settingsOrigin=null;guideSettingsReturn=false;tab=t;view='list';detail=null;modeRide=false;historyStack=[];restoreScroll=0;showFilters=false;render()}
-function changePref(k,v){state.prefs[k]=v;rotation=0;pages[tab==='Wardrobe'?'looks':'browse']=1;save();render(true)}
+function changePref(k,v){state.prefs[k]=v;pages[tab==='Wardrobe'?'looks':'browse']=1;save();render(true)}
 function exportBackup(){const file=new Blob([JSON.stringify({version:3,...state},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download='Backseat-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);toast('Progress exported')}
 document.addEventListener('click',e=>{
  const btn=e.target.closest('[data-act]');if(!btn)return;
  const [cmd,id,extra]=btn.dataset.act.split(':');
  if(['save','complete','hide','bought','sessionFinish','sessionSkip','sessionSwap','buyset','saveTrip','step'].includes(cmd))snapshot19();
  switch(cmd){
- case 'refresh19':location.reload();break;
  case 'wideMap':setWide(btn);break;
  case 'allSearch':findEverything();break;
  case 'reading':readingRoom();break;
@@ -829,19 +817,16 @@ document.addEventListener('click',e=>{
  case 'category':resetMap('atlas-main');district=id;atlasPage=1;render(true);break;
  case 'savedOnly':localOnly=!localOnly;resetMap('atlas-main');atlasPage=1;render(true);break;
  
- case 'zoomIn':scale=scale==='fit'?1:Math.min(4,scale*2);render(true);break;
- case 'zoomOut':scale=scale==='fit'?'fit':scale<=.25?'fit':scale/2;render(true);break;
- case 'wide':scale=scale==='fit'?1:'fit';render(true);break;
  case 'returnPlace':{placeTrail=[];const origin=mapReturn;if(!origin)break;mapReturn=null;tab=origin.tab;view=origin.view;detail=origin.detail;modeRide=origin.modeRide;planMode=origin.planMode;restoreScroll=origin.restoreScroll;historyStack=origin.historyStack;sessionDetailReturn=origin.sessionDetailReturn||false;render();window.scrollTo(0,origin.scroll);break}
  case 'place':{remember(id);if(tab!=='Atlas'||view!=='list')placeTrail=[];
   clearTimeout(placeSearchTimer);
   if(tab!=='Atlas'||view!=='list'){mapReturn={tab,view,detail,modeRide,planMode,restoreScroll,historyStack:[...historyStack],sessionDetailReturn,scroll:window.scrollY,label:view==='session'?'Play Session':tab==='Wardrobe'?(planMode?'Store run':'Wardrobe'):view==='detail'?'Previous guide':tab};atlasBrowseState=null}
   else if(center&&center!==id)placeTrail.push({center,scroll:window.scrollY,placeQuery,district,atlasPage,localOnly});else if(!center)atlasBrowseState={directory:!!$('.place-directory')?.open,district,placeQuery,localOnly,atlasPage,scroll:window.scrollY,camera:mapCameras.get('atlas-main')};
-  center=id||null;scale=1;placeQuery='';district='All';atlasPage=1;localOnly=false;resetMap('place:'+id);setTab('Atlas');break
+  center=id||null;placeQuery='';district='All';atlasPage=1;localOnly=false;resetMap('place:'+id);setTab('Atlas');break
  }
  case 'previousPin':{const last=placeTrail.pop();if(last){({center,placeQuery,district,atlasPage,localOnly}=last);render();window.scrollTo(0,last.scroll)}break}
  case 'clearPlace':{placeTrail=[];
-  center=null;scale=1;const prior=atlasBrowseState;atlasBrowseState=null;placeQuery=prior?.placeQuery||'';district=prior?.district||'All';atlasPage=prior?.atlasPage||1;localOnly=prior?.localOnly||false;if(prior?.camera)mapCameras.set('atlas-main',prior.camera);else resetMap('atlas-main');setTab('Atlas');if(prior){if(prior.directory&&$('.place-directory'))$('.place-directory').open=true;window.scrollTo(0,prior.scroll)}break
+  center=null;const prior=atlasBrowseState;atlasBrowseState=null;placeQuery=prior?.placeQuery||'';district=prior?.district||'All';atlasPage=prior?.atlasPage||1;localOnly=prior?.localOnly||false;if(prior?.camera)mapCameras.set('atlas-main',prior.camera);else resetMap('atlas-main');setTab('Atlas');if(prior){if(prior.directory&&$('.place-directory'))$('.place-directory').open=true;window.scrollTo(0,prior.scroll)}break
  }
  case 'guide':openGuide();break;
  case 'guideBack':closeGuide();break;
@@ -860,36 +845,32 @@ document.addEventListener('click',e=>{
  case 'bought':{const [fit,i]=id.split('-'),piece=norm(byId[fit].items[i][0]);if(ownedPieces().has(piece))state.bought=state.bought.filter(key=>{const [k,n]=key.split('-');return norm(byId[k]?.items?.[n]?.[0])!==piece});else state.bought.push(id);save()}render(true);break;
  case 'pref':changePref(id,extra);break;
  case 'filters':showFilters=!showFilters;render(true);break;
- case 'shuffle':if(explorePage==='home'){surpriseId=chooseSurprise();render(true);}else{rotation++;render(true)}break;
+ case 'shuffle':if(explorePage==='home'){surpriseId=chooseSurprise();render(true);}else render(true);break;
  case 'choose':openChoices(id);break;
  case 'page':{
   if(id==='atlas')atlasPage=Number(extra);else pages[id]=Number(extra);
   render(true);const section=$('#page-'+id);section?.focus({preventScroll:true});section?.scrollIntoView({block:'start',behavior:motion()});break
  }
- case 'catalog':{if(tab!=='Explore'||view!=='list'){tab='Explore';view='list';explorePage='home';historyStack=[];detail=null;sessionDetailReturn=false;mapReturn=null}const fromHome=explorePage==='home';if(fromHome||id==='Flamingos'||id==='Photography'){query.Explore='';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});save();}explorePage='browse';catalogScope=id;pages[tab==='Wardrobe'?'looks':'browse']=1;rotation=0;render(!fromHome);break;}
+ case 'catalog':{if(tab!=='Explore'||view!=='list'){tab='Explore';view='list';explorePage='home';historyStack=[];detail=null;sessionDetailReturn=false;mapReturn=null}const fromHome=explorePage==='home';if(fromHome||id==='Flamingos'||id==='Photography'){query.Explore='';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});save();}explorePage='browse';catalogScope=id;pages[tab==='Wardrobe'?'looks':'browse']=1;render(!fromHome);break;}
  case 'exploreHome':explorePage='home';query.Explore='';showFilters=false;render();break;
  case 'clearFilters':Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All',exclude:false});pages[tab==='Wardrobe'?'looks':'browse']=1;save();render(true);break;
  case 'clearSearch':query.Explore='';pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);break;
- case 'references':explorePage='browse';catalogScope=catalogScope==='Reference leads'?'All':'Reference leads';rotation=0;pages[tab==='Wardrobe'?'looks':'browse']=1;render();break;
  case 'exclude':pages.browse=1;state.prefs.exclude=!state.prefs.exclude;save();render(true);break;
- case 'resetExplore':catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All',exclude:true});query.Explore='';rotation=0;save();render(true);break;
  case 'resetFits':pages.looks=1;Object.assign(state.prefs,{who:'All',style:'All',budget:'All',photos:'Screenshots'});query.Wardrobe='';sortFits='Curated';save();render(true);break;
  case 'shelf':pages.saved=1;shelf=id;render(true);break;
  case 'hint':dismissHint(id);render(true);break;
  case 'routeLocate':$('#routeMap')?.scrollIntoView({block:'start',behavior:motion()});break;
  case 'routeStop':setRouteStop(id);break;
- case 'routeZoom':routeZoom(id);break;
  case 'sceneStop':{const sc=byId[detail],stops=sc?.stops.map(id=>byId[id]).filter(x=>D.questMaps[x.id]?.length)||[];if(stops[Number(id)])openId(stops[Number(id)].id);break}
  case 'resetAtlas':district='All';placeQuery='';localOnly=false;atlasPage=1;resetMap('atlas-main');render(true);break;
- case 'mapZoom':{let map=$('.map-image');if(map){map.classList.toggle('zoom');btn.textContent=map.classList.contains('zoom')?'Fit':'Zoom';if(map.classList.contains('zoom')){const m=byId[detail]?.map;if(m){map.scrollLeft=map.scrollWidth*m[0]/100-map.clientWidth/2;map.scrollTop=map.scrollHeight*m[1]/100-map.clientHeight/2}}}break}
  case 'export':exportBackup();break;
  case 'import':$('#backup').click();break;
  case 'personal':uploadTarget=id;$('#personalPhoto').click();break;
  case 'removePhoto':delete persistedPhotos[id];try{localStorage.setItem('backseat3-personal-photos',JSON.stringify(persistedPhotos))}catch{}render(true);break;
  }
 });
-document.addEventListener('change',e=>{let el=e.target;if(el.dataset.pref)changePref(el.dataset.pref,el.value);if(el.id==='remote'){state.remote=el.checked;save();render(true)}if(el.id==='sortFits'){sortFits=el.value;render(true)}});
-let searchTimer;document.addEventListener('input',e=>{if(e.target.id!=='search')return;const input=e.target;if(tab==='Explore'&&explorePage==='home'&&input.value.trim()){explorePage='browse';catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});}query[tab]=input.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const caret=input.selectionStart;rotation=0;pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);const next=$('#search');if(next){next.focus({preventScroll:true});try{next.setSelectionRange(caret,caret)}catch{}}},180)});
+document.addEventListener('change',e=>{const el=e.target;if(el.id==='remote'){state.remote=el.checked;save();render(true)}});
+let searchTimer;document.addEventListener('input',e=>{if(e.target.id!=='search')return;const input=e.target;if(tab==='Explore'&&explorePage==='home'&&input.value.trim()){explorePage='browse';catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});}query[tab]=input.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const caret=input.selectionStart;pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);const next=$('#search');if(next){next.focus({preventScroll:true});try{next.setSelectionRange(caret,caret)}catch{}}},180)});
 $('#backup').addEventListener('change',async e=>{try{const incoming=JSON.parse(await e.target.files[0].text());if(!incoming||!Array.isArray(incoming.saved)||!Array.isArray(incoming.done))throw Error('format');if(!confirm('Replace your current Backseat progress with this backup?'))return;state=cleanState(incoming);save();render(true);toast('Backup imported')}catch{toast('Invalid backup file')}finally{e.target.value=''}});
 $('#personalPhoto').addEventListener('change',e=>{const file=e.target.files[0],id=uploadTarget;e.target.value='';if(!file||!byId[id]?.items)return;const url=URL.createObjectURL(file),img=new Image();img.onload=()=>{const can=document.createElement('canvas'),scale=Math.min(1,1000/Math.max(img.width,img.height));can.width=Math.max(1,Math.round(img.width*scale));can.height=Math.max(1,Math.round(img.height*scale));can.getContext('2d').drawImage(img,0,0,can.width,can.height);URL.revokeObjectURL(url);const prior=persistedPhotos[id];persistedPhotos[id]=can.toDataURL('image/jpeg',.78);try{localStorage.setItem('backseat3-personal-photos',JSON.stringify(persistedPhotos));toast('Screenshot stored locally')}catch{if(prior)persistedPhotos[id]=prior;else delete persistedPhotos[id];toast('Storage full; photo was not saved')}render(true)};img.onerror=()=>{URL.revokeObjectURL(url);toast('Could not read that image')};img.src=url});
 // Local discovery tools. Keep the same backup and storage envelope.

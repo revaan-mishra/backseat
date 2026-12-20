@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { D, byId, places, planner, state, resetState } from './helpers.js';
+import { D, byId, planner, state, resetState } from './helpers.js';
 
 const { buildSession, sanitizeSessionConfig, sessionEligible, sessionTravel, sessionTotal, cleanSession, replan, sessionPoint } = planner;
 beforeEach(resetState);

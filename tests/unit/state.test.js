@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { D, byId, model } from './helpers.js';
+import { D, model } from './helpers.js';
 
 const { cleanState, defaults } = model;
 const guide = D.routes.find(r => D.questMaps[r.id]?.length && r.steps.length >= 2);
