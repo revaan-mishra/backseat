@@ -2,6 +2,7 @@
 import {norm,searchText,searchTerms,matchAll} from '../lib/text.js';
 import {prepChips,sortChips} from '../lib/chips.js';
 import {progressOverview} from '../lib/progress.js';
+import {TARGET_KINDS,classifyTarget,targetsByKind,getaway,changeLoot,atRisk,depositCash,sellGoods,emptyLoot,freshLook} from '../lib/score.js';
 import {ATLAS_WIDTH,ATLAS_HEIGHT,ATLAS_M_PER_UNIT,dist,relative,fullBearing} from '../lib/geo.js';
 import {createPlaceIndex} from '../lib/places.js';
 import {createPlanner} from '../lib/planner.js';
@@ -135,6 +136,38 @@ function sessionScreen(){
  if(sessionDraft)out+=sessionDraft.length?'<section class="session-preview"><h2>Choose a plan</h2>'+planPicker()+'<p>~'+sessionTotal(sessionDraft)+' min of '+sessionConfig.minutes+' min · '+sessionDraft.length+' mapped '+(sessionDraft.length===1?'stop':'stops')+'</p>'+sessionSummaryMap(sessionDraft)+sessionStopList(sessionDraft)+b('sessionStart','Start this session →','primary full')+'</section>':'<div class="empty" role="status">No suitable mapped stops match these settings and time. Try more time, another region, a flexible character/time or another interest.</div>';
  return out;
 }
+let scoreKind='Bank',scoreShown=8,scoreWho='Either',scoreSeed=0,scoreEntry=false;
+function openScore(placeId){scoreEntry=Boolean(placeId);tab='Explore';view='score';detail=placeId||null;modeRide=false;historyStack=[];if(placeId){const k=classifyTarget(indexPlaces.get(placeId));if(k)scoreKind=k}render()}
+function scoreScreen(){
+ const target=detail?indexPlaces.get(detail):null;
+ let out=b('scoreClose',target?(scoreEntry?'← Back':'← All targets'):'← Explore','back')+'<div class="eyebrow">SCORE PLANNER</div><h1 class="title">'+(target?h(target.name):'Plan a score.')+'</h1>';
+ if(!target){
+  const from=state.base?indexPlaces.get(state.base):null,list=targetsByKind(gaz,scoreKind,from);
+  out+='<p class="lead">Pick a target to see where to change your look, swap the vehicle and lie low. The app cannot see your game, so the numbers and lists below are yours to keep.</p>';
+  out+='<div class="chipbar" role="group" aria-label="Target type">'+TARGET_KINDS.map(k=>b('scoreKind:'+k,h(k),'chip'+(k===scoreKind?' active':''),'aria-pressed="'+(k===scoreKind)+'"')).join('')+'</div>';
+  out+=section(scoreKind==='Gas station'?'Gas stations':scoreKind+'s','<span>'+list.length+(from?' · nearest to '+h(from.name):'')+'</span>');
+  out+='<div class="score-targets">'+list.slice(0,scoreShown).map(p=>b('scoreTarget:'+p.id,'<strong>'+h(p.name)+'</strong><small>'+h(p.area||'Leonida')+(from?' · '+relative(from,p):'')+'</small>','score-target')).join('')+'</div>';
+  if(list.length>scoreShown)out+=b('scoreMore','Show more','secondary full');
+  if(!from)out+='<p class="small-note">Set a start point in Atlas to sort targets by distance.</p>';
+ }else{
+  out+='<p class="map-place-heading">'+h(target.area||'Leonida')+' · '+h(classifyTarget(target)||'Place')+'</p><div class="row">'+b('place:'+target.id,'Open on the map','secondary')+'</div>';
+  out+=section('Getaway','<span>Straight-line distance</span>')+'<div class="getaway">'+getaway(target,gaz).map(r=>r.place?'<button type="button" class="getaway-row" data-act="place:'+attr(r.place.id)+'"><small>'+h(r.label)+'</small><strong>'+h(r.place.name)+'</strong><span>'+(r.meters>=1000?(r.meters/1000).toFixed(1)+' km':Math.round(r.meters/10)*10+' m')+' · '+h(r.near)+'</span></button>':'<div class="getaway-row"><small>'+h(r.label)+'</small><strong>None mapped</strong></div>').join('')+'</div>';
+  const look=freshLook(D.fits,state.hot,scoreWho,scoreSeed);
+  out+='<div class="panel"><h3>A fresh look</h3><p class="sub">Police remember the face, clothes, vehicle and partner they saw. Wear something you have not used on a job.</p><div class="chipbar">'+['Either','Jason','Lucia'].map(w=>b('scoreWho:'+w,h(w),'chip'+(w===scoreWho?' active':''),'aria-pressed="'+(w===scoreWho)+'"')).join('')+'</div>'+(look?'<div class="score-look"><strong>'+h(look.name)+'</strong><small>'+h(look.who)+' · '+h(look.style)+'</small></div><div class="row">'+b('open:'+look.id,'See the outfit','secondary')+b('scoreLook','Another look','secondary')+b('hotLook:'+look.id,'Mark as used','textbtn')+'</div>':'<p class="sub">Every outfit is marked as used. Clear some below.</p>')+'<p class="sub">Use a vehicle that is not on your marked list, and split from your partner before the change.</p></div>';
+ }
+ return out+lootPanel()+markedPanel()+goesWrongPanel()+'<p class="small-note">Based on community reports about the pre-release game; details may change. Nothing here reads your console.</p>'
+}
+function lootPanel(){
+ const l=state.loot,row=(k,label)=>'<div class="loot-row"><span>'+label+'</span><strong>'+currency(l[k])+'</strong><span class="loot-btns">'+b('lootAdd:'+k,'Add','smallbtn')+b('lootSpend:'+k,'Spend','smallbtn')+'</span></div>';
+ return '<section class="panel loot-panel"><h3>The take</h3>'+row('bank','In the bank')+row('cash','Cash on you')+row('goods','Stolen goods')+'<p class="loot-risk">At risk if you are caught: <strong>'+currency(atRisk(l))+'</strong></p><div class="row">'+(l.cash?b('lootDeposit','Deposit cash','secondary'):'')+(l.goods?b('lootSell','Goods sold…','secondary'):'')+((l.bank||l.cash||l.goods)?b('lootReset','Reset','textbtn'):'')+'</div><p class="sub">Only money in the bank is safe. Goods become cash when you sell them, so enter what the fence actually paid.</p></section>'
+}
+function markedPanel(){
+ const looks=state.hot.looks.map(id=>byId[id]).filter(Boolean),rides=state.hot.rides;
+ return '<section class="panel"><h3>Marked as used</h3><p class="sub">Looks and vehicles the police may recognise. Mark one after a job and avoid it for the next.</p>'+(looks.length||rides.length?'<ul class="marked-list">'+looks.map(f=>'<li><span>'+h(f.name)+'<small>Look</small></span>'+b('hotLookOff:'+f.id,'Clear','textbtn')+'</li>').join('')+rides.map((r,i)=>'<li><span>'+h(r)+'<small>Vehicle</small></span>'+b('hotRideOff:'+i,'Clear','textbtn')+'</li>').join('')+'</ul>':'<p class="sub">Nothing marked.</p>')+'<div class="row">'+b('hotRide','Mark a vehicle','secondary')+'</div></section>'
+}
+function goesWrongPanel(){
+ return '<details class="panel wrong-panel"><summary>If it goes wrong</summary><ol><li>Get out of sight first. Break line of sight before anything else.</li><li>Change one thing the police saw: your outfit or your vehicle, ideally both.</li><li>Split from your partner if you have one.</li><li>Stay away from the scene for a while; crime scenes stay hot.</li><li>Money in your pocket and stolen goods can be lost if you are caught, so bank or sell them when it is safe.</li></ol></details>'
+}
 function openSession(){sessionDetailReturn=false;tab='Explore';view='session';detail=null;modeRide=false;historyStack=[];sessionNotice='';render();}
 function updateSessionPref(k,v){sessionConfig=sanitizeSessionConfig({...sessionConfig,[k]:v});sessionDraft=null;render(true);}
 function sessionRide(){const st=activeSessionStop();if(!st)return;if(byId[st.id].steps){state.active=st.id;save()}openId(st.id,true);}
@@ -214,7 +247,7 @@ function exploreHome(){
  out+='<div id="around19">'+around()+'</div>';
  out+=section('Surprise me',pick?b('shuffle','Show another ↻','textbtn'):'');
  out+=pick?discoveryCard(pick):'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
- out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+'</div></div>';return out
+ out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+b('scoreOpen','<strong>Score planner</strong><span>Banks, stores and getaways →</span>','home-more-link')+'</div></div>';return out
 }
 function filterSummary(p){return [['mode','Type'],['theme','Theme'],['minutes','Duration'],['clock','Time'],['party','Character'],['region','Region']].filter(([k])=>p[k]!=='All').map(([k,label])=>[k,label+': '+(k==='minutes'?'≤'+p[k]+' min':p[k])])}
 function exploreBrowse(){
@@ -683,7 +716,7 @@ function atlas(){
  if(p){
   const associated=allRoutes.filter(r=>D.questMaps[r.id]?.some(m=>m.id===p.id)),here=D.pois.filter(r=>D.questMaps[r.id]?.some(m=>m.id===p.id));
   const outfits=D.fits.filter(f=>f.items.some(i=>i[2].split(', ').some(s=>storeLocations(s).some(q=>q.id===p.id))));
-  out+=(placeTrail.length?b('previousPin','← '+h(indexPlaces.get(placeTrail.at(-1).center)?.name),'back'):'')+(mapReturn?b('returnPlace','← '+h(mapReturn.label),'back'):'')+b('clearPlace','← All locations','back')+'<div class="detail-top"><h1 class="headline">'+h(p.name)+'</h1>'+bookmark(p.id)+'</div><p class="map-place-heading">'+mapSymbol(mapType(p))+' '+h(p.area||'Leonida')+' · '+h(MAP_TYPES[mapType(p)].label)+'</p>'+notePanel(p.id);
+  out+=(placeTrail.length?b('previousPin','← '+h(indexPlaces.get(placeTrail.at(-1).center)?.name),'back'):'')+(mapReturn?b('returnPlace','← '+h(mapReturn.label),'back'):'')+b('clearPlace','← All locations','back')+'<div class="detail-top"><h1 class="headline">'+h(p.name)+'</h1>'+bookmark(p.id)+'</div><p class="map-place-heading">'+mapSymbol(mapType(p))+' '+h(p.area||'Leonida')+' · '+h(MAP_TYPES[mapType(p)].label)+'</p>'+(classifyTarget(p)?'<div class="row">'+b('scoreOpen:'+p.id,'Plan a score here','secondary')+'</div>':'')+notePanel(p.id);
   if(placeStatus(p))out+='<p class="notice">'+h(placeStatus(p))+'. Community map status; in-game access may vary.</p>';
   if(mapPrecision(p)==='area')out+='<p class="notice">Approximate area — not a precise destination pin.</p>';
   out+=miniMap(p,1,candidates)+(mapPrecision(p)==='area'||placeStatus(p)?'<p class="notice">Choose a mapped, usable landmark as a starting point instead of an approximate or unavailable place.</p>':b('sessionFrom:'+p.id,sessionPicking?'Use as session start →':'Plan a session from here →','primary full'))+mapCredit;
@@ -839,6 +872,7 @@ function render(keep=false,persist=null){
  choices.clear();
  const y=window.scrollY;let out;mapObservers.forEach(o=>o.disconnect());mapObservers=[];mapDrawers=[];mapConfigs.clear();
  if(view==='session')out=sessionScreen();
+ else if(view==='score')out=scoreScreen();
  else if(view==='guide')out=glovebox();
  else if(view==='settings')out=settings();
  else if(view==='detail'){const x=byId[detail];out=x?.items?fitDetail(x):x?.stops?sceneDetail(x):x?.poi?poiDetail(x):x?detailRoute(x):explore()}
@@ -896,6 +930,21 @@ document.addEventListener('click',e=>{
 
  case 'sessionOpen':if(!state.session&&!sessionDraft&&!sessionConfig.start&&state.base)sessionConfig={...sessionConfig,start:state.base,clock:state.period,region:'All'};openSession();break;
  case 'sessionClose':setTab('Explore');break;
+ case 'scoreOpen':openScore(id);break;
+ case 'scoreClose':if(detail){detail=null;render()}else setTab('Explore');break;
+ case 'scoreTarget':scoreEntry=false;detail=id;window.scrollTo(0,0);render();break;
+ case 'scoreKind':scoreKind=id;scoreShown=8;render(true);break;
+ case 'scoreMore':scoreShown+=8;render(true);break;
+ case 'scoreWho':scoreWho=id;scoreSeed=0;render(true);break;
+ case 'scoreLook':scoreSeed++;render(true);break;
+ case 'hotLook':if(!state.hot.looks.includes(id))state.hot.looks.push(id);save();render(true);toast('Marked as used');break;
+ case 'hotLookOff':state.hot.looks=state.hot.looks.filter(x=>x!==id);save();render(true);break;
+ case 'hotRide':askText({title:'Mark a vehicle',label:'Vehicle (for example, black sedan)',maxLength:40,confirmLabel:'Mark'}).then(v=>{if(!v)return;if(!state.hot.rides.includes(v)&&state.hot.rides.length<12)state.hot.rides.push(v);save();render(true)});break;
+ case 'hotRideOff':state.hot.rides.splice(Number(id),1);save();render(true);break;
+ case 'lootAdd':case 'lootSpend':askText({title:(cmd==='lootAdd'?'Add to ':'Spend from ')+({bank:'the bank',cash:'cash on you',goods:'stolen goods'}[id]),label:'Amount in dollars',maxLength:10,confirmLabel:cmd==='lootAdd'?'Add':'Spend',validate:v=>/^\d{1,10}$/.test(v.replaceAll(',',''))?'':'Enter a whole number.'}).then(v=>{if(!v)return;const n=Number(v.replaceAll(',',''));state.loot=changeLoot(state.loot,id,cmd==='lootAdd'?n:-n);save();render(true)});break;
+ case 'lootDeposit':state.loot=depositCash(state.loot);save();render(true);toast('Cash deposited');break;
+ case 'lootSell':askText({title:'Goods sold',label:'What the fence paid, in dollars',maxLength:10,confirmLabel:'Record sale',validate:v=>/^\d{1,10}$/.test(v.replaceAll(',',''))?'':'Enter a whole number.'}).then(v=>{if(!v)return;state.loot=sellGoods(state.loot,Number(v.replaceAll(',','')));save();render(true)});break;
+ case 'lootReset':askConfirm({title:'Reset the take?',body:'Clears the bank, cash and goods amounts here.',confirmLabel:'Reset',danger:true}).then(ok=>{if(!ok)return;snapshot19();state.loot=emptyLoot();save();render(true)});break;
  case 'sessionTime':updateSessionPref('minutes',Number(id));break;
  case 'sessionGenerate':makePlans();render(true);requestAnimationFrame(()=>$('.session-preview')?.scrollIntoView({block:'start'}));break;
  case 'sessionStart':if(sessionDraft?.length){state.session={config:{...sessionConfig},stops:sessionDraft.map(x=>({...x})),startedAt:Date.now()};sessionDraft=null;save();openSession()}break;
@@ -1126,11 +1175,11 @@ function installBackNavigation(){
  const history=window.history;
  let idx=history.state?.idx??0; // position in this app's own history stack
  const snapshot=()=>({backseat:true,idx,tab,view,detail,modeRide,center,district,placeQuery,atlasPage,localOnly,explorePage,catalogScope,showFilters,planMode,sessionPicking,guideOverride,query:{...query},pages:{...pages},scroll:window.scrollY});
- const routes=new Set(['place','open','resume','catalog','tab','settings','guide','sessionOpen','sessionChooseMap','plan','atlasHome','pickBase']);
+ const routes=new Set(['scoreOpen','scoreTarget','place','open','resume','catalog','tab','settings','guide','sessionOpen','sessionChooseMap','plan','atlasHome','pickBase']);
  // Every "back" control pops the real browser history, so the in-app button and the system
  // back gesture are the same thing. At the first entry there is nothing to pop: fall through
  // to the legacy handler, which returns to the list.
- const backCmds=new Set(['back','guideBack','sessionClose','sessionPickCancel','returnPlace','clearPlace','previousPin']);
+ const backCmds=new Set(['scoreClose','back','guideBack','sessionClose','sessionPickCancel','returnPlace','clearPlace','previousPin']);
  history.replaceState(snapshot(),'');
  document.addEventListener('click',e=>{
   const cmd=e.target.closest('[data-act]')?.dataset.act.split(':')[0];

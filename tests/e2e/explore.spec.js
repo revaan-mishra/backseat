@@ -90,3 +90,35 @@ test('Saved tab shows overall progress that follows what you mark discovered', a
   await act(page, 'tab:Saved').click();
   await expect(page.locator('.progress-panel')).toContainText('1 of');
 });
+
+test('Score planner: pick a bank, see getaway points, track the take, mark a look, keep it after reload', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'scoreOpen').click();
+  await expect(page.locator('h1.title')).toHaveText('Plan a score.');
+  await page.locator('[data-act^="scoreTarget:"]').first().click();
+  await expect(page.locator('.getaway-row').first()).toBeVisible();
+  await expect(page.locator('.getaway')).toContainText('Change your look');
+  await actStarts(page, 'lootAdd:cash').click();
+  await page.locator('dialog input').fill('12,000');
+  await page.locator('dialog [data-yes]').click();
+  await expect(page.locator('.loot-risk')).toContainText('$12,000');
+  await act(page, 'lootDeposit').click();
+  await expect(page.locator('.loot-risk')).toContainText('$0');
+  await actStarts(page, 'hotLook:').click();
+  await expect(page.locator('.marked-list li')).toHaveCount(1);
+  await page.reload();
+  const s = await stored(page);
+  expect(s.loot).toEqual({ bank: 12000, cash: 0, goods: 0 });
+  expect(s.hot.looks.length).toBe(1);
+});
+
+test('Atlas offers "Plan a score here" on banks only, and Back returns step by step', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'tab:Atlas').click();
+  await act(page, 'category:Banks').click();
+  await page.locator('[data-act^="place:"]', { hasText: 'Druthers State Bank' }).first().click();
+  await actStarts(page, 'scoreOpen:').click();
+  await expect(page.locator('.getaway-row').first()).toBeVisible();
+  await act(page, 'scoreClose').click();
+  await expect(page.locator('h1.headline')).toContainText('Druthers State Bank');   // back to where you came from
+});

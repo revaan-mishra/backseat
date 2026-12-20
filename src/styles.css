@@ -308,11 +308,33 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .progress-head b{font-family:Georgia,'Times New Roman',serif;font-size:1.2rem;font-weight:400;color:var(--ivory)}
 .progress-pct{font-family:Georgia,serif;font-size:2rem;color:var(--accent);line-height:1}
 .progress-rows{display:grid;gap:10px}
-.progress-row{display:grid;grid-template-columns:minmax(96px,34%) 1fr auto;align-items:center;gap:10px;font-size:.88rem;color:var(--muted)}
+.progress-row{display:grid;grid-template-columns:minmax(96px,34%) 1fr 3.4rem;align-items:center;gap:10px;font-size:.88rem;color:var(--muted)}
 .progress-row .progress-track{margin:0}
-.progress-row em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--ivory)}
+.progress-row em{text-align:right;font-style:normal;font-variant-numeric:tabular-nums;color:var(--ivory)}
 
 /* Personal notes */
 .note-panel .note-text{white-space:pre-wrap;color:var(--ivory);margin:0 0 6px}
 
 .plan-options .plan-name{display:block;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+
+/* Score planner */
+.score-targets{display:grid;gap:8px;margin:8px 0 12px}
+.score-target{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:13px 16px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);color:var(--ivory)}
+.score-target strong{font-weight:600}
+.score-target small{color:var(--muted)}
+.getaway{display:grid;gap:8px;margin:8px 0 14px}
+.getaway-row{display:grid;gap:2px;text-align:left;padding:12px 16px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);color:var(--ivory)}
+.getaway-row small{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.getaway-row span{color:var(--muted);font-size:.9rem}
+.score-look{margin:12px 0}
+.score-look small{display:block;color:var(--muted)}
+.loot-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)}
+.loot-row strong{font-variant-numeric:tabular-nums;color:var(--ivory)}
+.loot-btns{display:flex;gap:6px}
+.loot-risk{margin:12px 0;color:var(--muted)}
+.loot-risk strong{color:var(--sun)}
+.marked-list{list-style:none;margin:8px 0 12px;padding:0;display:grid;gap:6px}
+.marked-list li{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.marked-list small{display:block;color:var(--muted);font-size:.78rem}
+.wrong-panel ol{margin:10px 0 0;padding-left:1.2rem;display:grid;gap:8px;color:var(--ivory)}
+.wrong-panel summary{font-family:Georgia,'Times New Roman',serif;font-size:1.1rem;cursor:pointer}
