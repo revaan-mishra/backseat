@@ -1,0 +1,64 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n68",
+  "title": "Nancy's Crawler in the Moreau garage",
+  "theme": "Cinema & cars",
+  "region": "Grayson",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A 4x4 sits in a green lock-up on the shore, but the keypad code is hidden at a cell tower first.",
+  "anchor": "Green wooden garage on the Moreau shore, north-east of Grayson, near the MacAlister Gold Mine.",
+  "prep": "Available as soon as free roam opens. Visit the cell tower hut in Manifest Canyon first to read the code.",
+  "steps": [
+   "Visit the fenced cell-tower hut in Manifest Canyon.",
+   "Return to the hut after the in-game days have passed, if the office is still shut on your first visit.",
+   "Read the four-digit code from the monitor inside the office.",
+   "Drive to the green garage on the Moreau shore, north-east of Grayson.",
+   "Enter the code on the keypad, use the switch beside the roll-up door, and drive the Crawler out."
+  ],
+  "finish": "Nancy's Canis Crawler 4x4, with no lock, security or tracker, and cash by the filing cabinets.",
+  "retry": "If you enter the code before visiting the tower, the door opens on an empty garage. Visit the tower first.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/nancys-crawler",
+   "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"
+  ],
+  "kind": "Car hunt",
+  "certainty": "Two guide sites agree on the garage and the code source",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/nancys-crawler",
+    "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "holdtoreset says the tower hut is shut on the first visit and you must sleep two or more in-game days before returning, while gta6choices does not mention a wait.",
+    "holdtoreset places the tower south of Grayson in Kelly County, while gta6choices names only the Manifest Canyon cell tower.",
+    "The registration cost ($2,350 to register) is stated by both pages but the tracker is only confirmed by gta6choices."
+   ],
+   "note": "Pin is an area marker only: Manifest Canyon is in places.tsv, but the garage is not."
+  },
+  "spoiler": "Garage code 6156, read from the monitor at the Manifest Canyon cell tower."
+ },
+ "maps": [
+  {
+   "id": "L1341",
+   "label": "Manifest Canyon (cell tower hut where the code is read)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L1341",
+   "near": "L1341"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,67 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n75",
+  "title": "Vanessa's Growler in La Perle",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A gift left for Vanessa is waiting behind a painted garage door, but you have to solve a laptop puzzle first.",
+  "anchor": "Del Rio Boulevard garage behind Auntie's Place in southern La Perle.",
+  "prep": "Needs access to the Bayside apartment in Chapter 3. The apartment and this reward are lost after the Cartel Heist mission, so do it before then.",
+  "steps": [
+   "Unlock the bedroom laptop in the Bayside apartment and work out its password from the clues in the apartment.",
+   "Open the WhatUp messages on the laptop and read the message from the unknown contact about a gift near Auntie's Place.",
+   "Drive to the Del Rio Boulevard garage in La Perle, opposite Twa Ponya Tattoo, and go into the car park behind Auntie's Place.",
+   "Find the grey garage door with a pink bow painted beside its keypad and enter the code from the message.",
+   "Get into the pink Pfister Growler inside and check that it appears in your vehicles."
+  ],
+  "finish": "A free pink Pfister Growler with no tracker, plus access to the Del Rio Boulevard Garage.",
+  "retry": "If the car does not show as yours after you sit in it, sleep once and check again, or visit a Pay 'n' Spray to register it.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/vanessas-growler",
+   "https://www.keengamer.com/articles/guides/gta-6-la-perle-garage-code-location-and-free-car/",
+   "https://holdtoreset.com/how-to-get-vanessas-growler-in-gta-6/"
+  ],
+  "kind": "Car hunt",
+  "certainty": "Several guides agree on the location and the code; the car's registration step is disputed",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/vanessas-growler",
+    "https://www.keengamer.com/articles/guides/gta-6-la-perle-garage-code-location-and-free-car/",
+    "https://holdtoreset.com/how-to-get-vanessas-growler-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The gta6choices page title calls it the pink Porsche, but its body and the other two pages describe a pink Pfister Growler.",
+    "gta6choices says KeenGamer reports that sitting in the car adds it for free, while AllThingsHow advises a Pay 'n' Spray registration.",
+    "Only holdtoreset says the car and garage are lost after The Cartel Heist, so the deadline is single-source.",
+    "The tracker is listed as none by gta6choices, while KeenGamer does not mention trackers."
+   ],
+   "note": "gta6choices compiles other sites, so it is counted once; KeenGamer and holdtoreset are independent of each other and both agree on location and trigger."
+  },
+  "spoiler": "Laptop password MuffinsQueen15 (dog Muffins, a crowned dog labelled Queen, and Class of '15). Garage keypad code 92665."
+ },
+ "maps": [
+  {
+   "id": "L4610",
+   "label": "Del Rio Boulevard Garage, La Perle",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4610",
+   "near": "L4610"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
