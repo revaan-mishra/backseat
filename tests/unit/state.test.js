@@ -20,6 +20,15 @@ describe('cleanState (progress migration)', () => {
     expect(s.steps[guide.id]).toEqual([0, 1]);
     expect(s.steps.ghost).toBeUndefined();
   });
+  it('keeps tidy personal notes on known guides and places only', () => {
+    const place = D.places[0][0];
+    const s = cleanState({ notes: { [guide.id]: '  Parked   near the dock  ', [place]: 'x'.repeat(400), ghost: 'nope', [fit.id]: '', bad: 5 } });
+    expect(s.notes[guide.id]).toBe('Parked near the dock');
+    expect(s.notes[place].length).toBe(280);
+    expect(Object.keys(s.notes).sort()).toEqual([guide.id, place].sort());
+    expect(cleanState({ notes: [1, 2] }).notes).toEqual({});
+    expect(cleanState(null).notes).toEqual({});
+  });
   it('accepts only well-formed owned-item keys', () => {
     expect(cleanState({ bought: ['f1-2', 'f1-', '../x', 5, 'f10-0'] }).bought).toEqual(['f1-2', 'f10-0']);
   });

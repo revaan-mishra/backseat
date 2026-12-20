@@ -301,3 +301,18 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .ride-mode .primary{flex:2}
 .ride-speak{display:block;margin:-6px 0 14px;color:var(--accent)}
 .ride-speak[aria-pressed="true"]{color:var(--sea)}
+
+/* Progress overview (Saved tab) */
+.progress-panel{margin:14px 0 18px}
+.progress-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+.progress-head b{font-family:Georgia,'Times New Roman',serif;font-size:1.2rem;font-weight:400;color:var(--ivory)}
+.progress-pct{font-family:Georgia,serif;font-size:2rem;color:var(--accent);line-height:1}
+.progress-rows{display:grid;gap:10px}
+.progress-row{display:grid;grid-template-columns:minmax(96px,34%) 1fr auto;align-items:center;gap:10px;font-size:.88rem;color:var(--muted)}
+.progress-row .progress-track{margin:0}
+.progress-row em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--ivory)}
+
+/* Personal notes */
+.note-panel .note-text{white-space:pre-wrap;color:var(--ivory);margin:0 0 6px}
+
+.plan-options .plan-name{display:block;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}

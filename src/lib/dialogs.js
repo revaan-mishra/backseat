@@ -28,7 +28,7 @@ export function askConfirm({ title, body = '', confirmLabel = 'Confirm', cancelL
 }
 
 // Resolves to the trimmed text, or null if cancelled. `validate` returns an error string or ''.
-export function askText({ title, label, value = '', maxLength = 48, confirmLabel = 'Save', validate = () => '' }) {
+export function askText({ title, label, value = '', maxLength = 48, confirmLabel = 'Save', validate = () => '', allowEmpty = false }) {
   return new Promise(resolve => {
     const d = sheet('<form method="dialog" class="ask-form"><header><h2 id="ask-title"></h2></header><label class="ask-field"><span></span><input type="text" autocomplete="off" enterkeyhint="done"></label><p class="ask-error" role="alert" hidden></p><div class="row stretch"><button type="button" class="secondary" data-no>Cancel</button><button type="submit" class="primary" data-yes></button></div></form>');
     d.querySelector('#ask-title').textContent = title;
@@ -41,7 +41,7 @@ export function askText({ title, label, value = '', maxLength = 48, confirmLabel
     d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-no]')) d.close(); });
     d.querySelector('form').addEventListener('submit', e => {
       e.preventDefault();
-      const v = input.value.trim(), problem = !v ? 'Enter a name.' : validate(v);
+      const v = input.value.trim(), problem = !v ? (allowEmpty ? '' : 'Enter a name.') : validate(v);
       if (problem) { err.textContent = problem; err.hidden = false; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
       answer = v; d.close();
     });

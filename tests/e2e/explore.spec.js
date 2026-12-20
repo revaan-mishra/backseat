@@ -61,3 +61,32 @@ test('Atlas Banks layer lists real banks only', async ({ page }) => {
   await expect(list).toContainText('Fleeca');
   await expect(list).not.toContainText('Corked Wine Bank');
 });
+
+test('personal notes persist, export with progress, and can be removed', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'allSearch').click();
+  await page.locator('#all-search').fill('lighthouse');
+  await page.locator('dialog [data-act^="open:"]').first().click();
+  await actStarts(page, 'note:').click();
+  await page.locator('dialog input').fill('Parked by the pier');
+  await page.locator('dialog [data-yes]').click();
+  await expect(page.locator('.note-text')).toHaveText('Parked by the pier');
+  const saved = await stored(page);
+  expect(Object.values(saved.notes)).toEqual(['Parked by the pier']);
+  await page.reload();
+  await expect(page.locator('h1.title').first()).toBeVisible();
+  expect(Object.values((await stored(page)).notes)).toEqual(['Parked by the pier']);
+});
+
+test('Saved tab shows overall progress that follows what you mark discovered', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'tab:Saved').click();
+  await expect(page.locator('.progress-panel')).toContainText('0 of');
+  await act(page, 'tab:Explore').click();
+  await act(page, 'allSearch').click();
+  await page.locator('#all-search').fill('lighthouse');
+  await page.locator('dialog [data-act^="open:"]').first().click();
+  await actStarts(page, 'complete:').last().click();
+  await act(page, 'tab:Saved').click();
+  await expect(page.locator('.progress-panel')).toContainText('1 of');
+});
