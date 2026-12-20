@@ -103,3 +103,38 @@ test('works offline after the first visit', async ({ page, context }) => {
   await expect(page.locator('.navmap').first()).toBeVisible();
   await context.setOffline(false);
 });
+
+// 1x1 PNG, drawn onto a canvas by the app and re-encoded as JPEG.
+const PIXEL = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+const idbPhotos = page => page.evaluate(() => new Promise(res => {
+  const r = indexedDB.open('backseat-photos', 1);
+  r.onsuccess = () => { const t = r.result.transaction('photos'), q = t.objectStore('photos').getAllKeys(); q.onsuccess = () => res(q.result); };
+  r.onerror = () => res(null);
+}));
+
+test('personal photos live in IndexedDB, not localStorage', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'tab:Wardrobe').click();
+  await page.locator('.fit-card [data-act^="open:"]').first().click();
+  const [chooser] = await Promise.all([page.waitForEvent('filechooser'), actStarts(page, 'personal:').click()]);
+  await chooser.setFiles({ name: 'look.png', mimeType: 'image/png', buffer: PIXEL });
+  await expect(page.locator('#toast')).toContainText('stored locally');
+  await expect.poll(() => idbPhotos(page)).toHaveLength(1);
+  expect(await page.evaluate(() => localStorage.getItem('backseat3-personal-photos'))).toBeNull();
+  await page.reload();                                                   // survives a restart
+  await expect.poll(() => idbPhotos(page)).toHaveLength(1);
+  await act(page, 'tab:Wardrobe').click();
+  await page.locator('.fit-card [data-act^="open:"]').first().click();
+  await expect(page.locator('img[alt$="your photo"]').first()).toBeVisible();
+  await actStarts(page, 'removePhoto:').click();
+  await expect.poll(() => idbPhotos(page)).toHaveLength(0);
+});
+
+test('photos saved by older versions are migrated, then cleared from localStorage', async ({ page }) => {
+  const url = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/wAALCAABAAEBAREA/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8AKp//2Q==';
+  await page.addInitScript(u => { if (!localStorage.getItem('seeded')) { localStorage.setItem('seeded', '1'); localStorage.setItem('backseat3-personal-photos', JSON.stringify({ f0: u })); } }, url);
+  await openApp(page);
+  await expect.poll(() => idbPhotos(page)).toEqual(['f0']);
+  expect(await page.evaluate(() => localStorage.getItem('backseat3-personal-photos'))).toBeNull();
+});

@@ -5,11 +5,13 @@ import {createPlaceIndex} from '../lib/places.js';
 import {createPlanner} from '../lib/planner.js';
 import {createStoreResolver} from '../lib/stores.js';
 import {createStateModel} from '../lib/state.js';
+import {loadPhotos,putPhoto,deletePhoto} from '../lib/photos.js';
 const D=BACKSEAT_DATA;
 const $=s=>document.querySelector(s);
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const attr=h;
 const sourceURL=u=>{try{return new URL(u).protocol==='https:'?u:''}catch{return ''}};
+const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return 'source'}};
 const currency=n=>'$'+Number(n).toLocaleString('en-US');
 const allRoutes=[...D.routes,...D.references];
 const all=[...allRoutes,...D.fits,...D.scenes,...D.places.map(([id])=>({id}))];
@@ -19,7 +21,8 @@ const {rank,sanitizeSessionConfig,cleanSession,sessionClockMatches,sessionPoint,
 const {defaults,cleanState}=createStateModel({D,byId,cleanSession});
 const {STORE_ALIASES,resolveStore,storeLocations}=createStoreResolver({gaz,placeStatus});
 let state=structuredClone(defaults),storageOK=true,persistedPhotos={},hasPriorProgress=false;
-try{const raw=localStorage.getItem('backseat3')||localStorage.getItem('backseat1'),photos=localStorage.getItem('backseat3-personal-photos');hasPriorProgress=Boolean(raw||photos);if(raw)state=cleanState(JSON.parse(raw));persistedPhotos=JSON.parse(photos||'{}')}catch(e){storageOK=false}
+try{const raw=localStorage.getItem('backseat3')||localStorage.getItem('backseat1'),photos=localStorage.getItem('backseat3-personal-photos');hasPriorProgress=Boolean(raw||photos);if(raw)state=cleanState(JSON.parse(raw));}catch(e){storageOK=false}
+loadPhotos().then(p=>{if(Object.keys(p).length){persistedPhotos=p;render(true)}}).catch(()=>toast('Personal photos are unavailable in this browser.'));
 function save(){try{localStorage.setItem('backseat3',JSON.stringify(state));storageOK=true}catch{storageOK=false;toast('Storage unavailable. Export before closing.');}}
 function has(k,id){return state[k].includes(id)}
 function toggle(k,id){state[k]=has(k,id)?state[k].filter(x=>x!==id):[...state[k],id];save()}
@@ -207,7 +210,7 @@ function exploreBrowse(){
 function explore(){return explorePage==='browse'?exploreBrowse():exploreHome()}
 function nearbyDiscoveries(p,excluded=[],limit=4){if(!p||mapPrecision(p)==='area'||placeStatus(p))return [];return D.routes.filter(r=>mappedDiscovery(r)&&!r.conditional&&r.category!=='Flamingos'&&!excluded.includes(r.id)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<=3500).sort((a,b)=>a.d-b.d||rank(b.r)-rank(a.r)).slice(0,limit)}
 function nearbyCards(p,excluded=[]){const hits=nearbyDiscoveries(p,excluded);return hits.length?section('Discoveries nearby','<span>Straight-line distance</span>')+'<div class="nearby-discoveries">'+hits.map(({r,d})=>b('open:'+r.id,tone(r)+'<span><strong>'+h(r.title)+'</strong><small>'+h(r.category||r.theme)+' · ~'+r.minutes+' min</small></span><em>'+h(d<1000?Math.round(d)+' m':(d/1000).toFixed(1)+' km')+' ›</em>','nearby-discovery')).join('')+'</div>':''}
-function sources(x){return '<details><summary>Sources & reliability</summary><p>'+h(x.certainty||'Community guide')+'. '+(x.sources?.length>1?'Multiple listed guide links; not necessarily independent.':'One listed source; check reported conditions.')+' Durations are estimates, not in-game verification.</p><ul class="source-list">'+(x.sources||[]).map(u=>'<li><a href="'+attr(sourceURL(u))+'" target="_blank" rel="noopener noreferrer">'+h(new URL(u).hostname.replace(/^www\./,''))+' ↗</a></li>').join('')+'</ul></details>'}
+function sources(x){return '<details><summary>Sources & reliability</summary><p>'+h(x.certainty||'Community guide')+'. '+(x.sources?.length>1?'Multiple listed guide links; not necessarily independent.':'One listed source; check reported conditions.')+' Durations are estimates, not in-game verification.</p><ul class="source-list">'+(x.sources||[]).map(u=>'<li><a href="'+attr(sourceURL(u))+'" target="_blank" rel="noopener noreferrer">'+h(hostOf(u))+' ↗</a></li>').join('')+'</ul></details>'}
 const questMapState=new Map();
 const MAP_TIPS_KEY='backseat-hints-v1';
 let seenHints={};
@@ -866,13 +869,13 @@ document.addEventListener('click',e=>{
  case 'export':exportBackup();break;
  case 'import':$('#backup').click();break;
  case 'personal':uploadTarget=id;$('#personalPhoto').click();break;
- case 'removePhoto':delete persistedPhotos[id];try{localStorage.setItem('backseat3-personal-photos',JSON.stringify(persistedPhotos))}catch{}render(true);break;
+ case 'removePhoto':delete persistedPhotos[id];deletePhoto(id).catch(()=>toast('Could not remove the stored photo.'));render(true);break;
  }
 });
 document.addEventListener('change',e=>{const el=e.target;if(el.id==='remote'){state.remote=el.checked;save();render(true)}});
 let searchTimer;document.addEventListener('input',e=>{if(e.target.id!=='search')return;const input=e.target;if(tab==='Explore'&&explorePage==='home'&&input.value.trim()){explorePage='browse';catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});}query[tab]=input.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const caret=input.selectionStart;pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);const next=$('#search');if(next){next.focus({preventScroll:true});try{next.setSelectionRange(caret,caret)}catch{}}},180)});
 $('#backup').addEventListener('change',async e=>{try{const incoming=JSON.parse(await e.target.files[0].text());if(!incoming||!Array.isArray(incoming.saved)||!Array.isArray(incoming.done))throw Error('format');if(!confirm('Replace your current Backseat progress with this backup?'))return;state=cleanState(incoming);save();render(true);toast('Backup imported')}catch{toast('Invalid backup file')}finally{e.target.value=''}});
-$('#personalPhoto').addEventListener('change',e=>{const file=e.target.files[0],id=uploadTarget;e.target.value='';if(!file||!byId[id]?.items)return;const url=URL.createObjectURL(file),img=new Image();img.onload=()=>{const can=document.createElement('canvas'),scale=Math.min(1,1000/Math.max(img.width,img.height));can.width=Math.max(1,Math.round(img.width*scale));can.height=Math.max(1,Math.round(img.height*scale));can.getContext('2d').drawImage(img,0,0,can.width,can.height);URL.revokeObjectURL(url);const prior=persistedPhotos[id];persistedPhotos[id]=can.toDataURL('image/jpeg',.78);try{localStorage.setItem('backseat3-personal-photos',JSON.stringify(persistedPhotos));toast('Screenshot stored locally')}catch{if(prior)persistedPhotos[id]=prior;else delete persistedPhotos[id];toast('Storage full; photo was not saved')}render(true)};img.onerror=()=>{URL.revokeObjectURL(url);toast('Could not read that image')};img.src=url});
+$('#personalPhoto').addEventListener('change',e=>{const file=e.target.files[0],id=uploadTarget;e.target.value='';if(!file||!byId[id]?.items)return;const url=URL.createObjectURL(file),img=new Image();img.onload=()=>{const can=document.createElement('canvas'),scale=Math.min(1,1000/Math.max(img.width,img.height));can.width=Math.max(1,Math.round(img.width*scale));can.height=Math.max(1,Math.round(img.height*scale));can.getContext('2d').drawImage(img,0,0,can.width,can.height);URL.revokeObjectURL(url);const prior=persistedPhotos[id],next=can.toDataURL('image/jpeg',.78);persistedPhotos[id]=next;putPhoto(id,next).then(()=>toast('Screenshot stored locally')).catch(()=>{if(prior)persistedPhotos[id]=prior;else delete persistedPhotos[id];toast('Storage full; photo was not saved');render(true)});render(true)};img.onerror=()=>{URL.revokeObjectURL(url);toast('Could not read that image')};img.src=url});
 // Local discovery tools. Keep the same backup and storage envelope.
 let guideOverride='',compare=[],searchPage=1,searchKind='All',searchQuery='',plans=[],undoState=null;
 const guideLevels=['Discover','Guide','Reveal'];
