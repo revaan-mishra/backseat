@@ -1,0 +1,59 @@
+{
+ "id": "p4-easter-egg-159",
+ "set": {
+  "prep": "Nothing needed. The report notes no loot.",
+  "steps": [
+   "Go to the pin about 90 m east of Wesley Lyndhurst Donation Center. Treat it as an orientation landmark.",
+   "Approach the house with both characters and look for the three Rottweilers inside.",
+   "Pause by the house and listen to Jason and Lucia."
+  ],
+  "finish": "Mark this stop once you have heard the pair react; the report says there is no loot.",
+  "retry": "If you cannot find the house, check the map pin again. Another map listing puts the same egg near Sycamore Ave, so the exact house is unsettled.",
+  "spoiler": "Three Rottweilers are locked in a filthy house, and Jason and Lucia comment on the smell."
+ },
+ "addSources": [
+  "https://gta6.fbritoferreira.com/l/easter-egg-159/",
+  "https://gta6.fbritoferreira.com/d/ambrosia/",
+  "https://progressbar.gg/gta6/easter-eggs/"
+ ],
+ "changes": [
+  "Removed the claims that access depends on your save and that unlock conditions are unconfirmed; no page read mentions either.",
+  "Added the spoiler: three Rottweilers in a filthy house, with the pair commenting on the smell.",
+  "Added that the report notes there is no loot.",
+  "The Wesley Lyndhurst Donation Center distance could not be verified; the marker page does not list it."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A Rottweiler House easter egg in Ambrosia on the map; progressbar.gg lists it with no area named.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/easter-egg-159/",
+    "https://gta6.fbritoferreira.com/d/ambrosia/",
+    "https://progressbar.gg/gta6/easter-eggs/"
+   ]
+  },
+  "trigger": {
+   "summary": "Visit the house; three Rottweilers are inside and Jason and Lucia comment on the smell. No other trigger is given.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/easter-egg-159/",
+    "https://progressbar.gg/gta6/easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.fbritoferreira.com/l/easter-egg-159/",
+   "https://gta6.fbritoferreira.com/d/ambrosia/",
+   "https://progressbar.gg/gta6/easter-eggs/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": true,
+  "conflicts": [
+   "progressbar.gg gives no location or party requirement, so the Ambrosia placement rests on the map.",
+   "The Ambrosia page also lists a Dog Garage random event with three barking dogs behind a garage; it may be a different event.",
+   "A search listing mentioned other map sites placing it near Sycamore Ave; that page was not read."
+  ],
+  "note": "The wording on progressbar.gg matches the map marker, so they are treated as one origin."
+ }
+}

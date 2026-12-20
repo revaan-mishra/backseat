@@ -10,23 +10,47 @@
   "party": "Either",
   "hook": "A blue iguana has been reported by Bobcat Creek.",
   "anchor": "Watson Bay area · About 120 m west of Bobcat Creek",
-  "prep": "A sighting is possible, never guaranteed.",
+  "prep": "A sighting is possible, never guaranteed. A Wortham W-22 small-game rifle is the recommended weapon if you hunt it; binoculars are enough to log it.",
   "steps": [
-   "About 120 m west of Bobcat Creek. Use the pin for the final approach.",
-   "Stop short of the marker and use the camera to inspect the ground.",
-   "Look for a vivid blue body rather than a green one."
+   "Go to the pin about 120 m west of Bobcat Creek. It is an orientation landmark, not a confirmed spawn.",
+   "Stop short of the marker and scan the water edges and banks, where iguanas gather.",
+   "Zoom in with binoculars and look for a vivid blue body among the green iguanas."
   ],
-  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "retry": "Leave the area and revisit another time. Guides call the Bobcat Creek area a recommended search area, not a guaranteed spawn, and several iguana types share the habitat, so check the name through binoculars before shooting.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6.fbritoferreira.com/l/hunting-049/",
+   "https://gta6.fbritoferreira.com/d/watson-bay/",
+   "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+   "https://paradrew.com/en/gta-6/animals/blue-axanthic-iguana/"
   ],
   "kind": "Wildlife sighting",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Wildlife",
-  "finish": "Mark this stop when you find Electric blue.",
+  "finish": "Mark this stop once you have identified the blue iguana.",
   "variable": true,
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gta6.fbritoferreira.com/l/hunting-049/",
+    "https://gta6.fbritoferreira.com/d/watson-bay/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://paradrew.com/en/gta-6/animals/blue-axanthic-iguana/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "keengamer.com gives no distances and calls the Bobcat Creek area only a search area; the 120 m figure is not on any page.",
+    "paradrew.com lists different areas (Bobcat Key, Henry J Edwards Airport, Grassrivers) and says nothing about Watson Bay or Bobcat Creek.",
+    "The map marker says Watson Bay; the 'shallow water' wording on that district page belongs to a different blue iguana marker."
+   ],
+   "note": "Location agreement is loose (Bobcat Creek area only); treat as approximate even if scored verified."
+  }
  },
  "maps": [
   {

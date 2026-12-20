@@ -1,0 +1,64 @@
+{
+ "id": "field-random-event-414",
+ "set": {
+  "anchor": "River bridge in Frogswater, Kelly County (random event, no map icon in game)",
+  "prep": "Bring Jason and Lucia together; guides place this in Chapter 2, once you can drive together. Use a car you can afford to lose.",
+  "steps": [
+   "Drive to the river bridge at Frogswater in Kelly County, using the marker as a guide.",
+   "Stop near the pair at the bridge railing and talk to them.",
+   "Agree to the dare, leave the car, and jump together with your partner."
+  ],
+  "finish": "Mark discovered when you have taken the jump. The only reported reward is a relationship boost for Jason and Lucia.",
+  "retry": "It is a random event, so there is no icon and driving past does nothing; stop and talk to the pair. Whether it can repeat after you finish is unconfirmed. One list puts it in Emerald Springs, which games.gg calls unconfirmed.",
+  "spoiler": "While you swim, one of the locals drives off in your car. Guides say an ATV or bike is parked on the bank under the bridge, and the car is usually found crashed nearby."
+ },
+ "addSources": [
+  "https://gta6.fbritoferreira.com/l/random-event-414/",
+  "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+  "https://gta6encounters.com/encounters/frogswater-bridge-jump/"
+ ],
+ "changes": [
+  "Anchor was just Kelly County; games.gg and gta6encounters.com both place the dare on a river bridge in Frogswater, Kelly County.",
+  "Added the Chapter 2 and Jason-and-Lucia-together requirement from games.gg and gta6encounters.com.",
+  "Replaced the unsupported advice to confirm you are on the road deck with the reported behaviour: it is a random event with no icon.",
+  "Corrected the spoiler: the locals (not Jason and Lucia) take the car while you are in the water, then a short chase or search follows; the map marker says the same.",
+  "Added the relationship-boost reward and the note that no cash or loot is reported."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Two separate guides place the dare on a river bridge in Frogswater, Kelly County; the map marker lists it as a Leonida bridge random event.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+    "https://gta6encounters.com/encounters/frogswater-bridge-jump/",
+    "https://gta6.fbritoferreira.com/l/random-event-414/"
+   ]
+  },
+  "trigger": {
+   "summary": "Stop and talk to the pair at the bridge, agree to the jump, jump together as Jason and Lucia, and the locals steal your car.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+    "https://gta6encounters.com/encounters/frogswater-bridge-jump/",
+    "https://gta6.fbritoferreira.com/l/random-event-414/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.fbritoferreira.com/l/random-event-414/",
+   "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+   "https://gta6encounters.com/encounters/frogswater-bridge-jump/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "games.gg mentions an unconfirmed list that puts the bridge in Emerald Springs instead of Frogswater.",
+   "gta6encounters.com says the exact bridge is approximate, and the map marker coordinates were not matched to Frogswater.",
+   "gta.wiki lists three separate bridge entries (Bridge Jumpers, Bridge Jumping, Bridge Jump & Car Chase); it is unclear whether they are one event.",
+   "Whether the encounter can repeat after completion is unconfirmed on all pages."
+  ],
+  "note": "games.gg and gta6encounters.com are different sites with different structure; neither credits the other or the map."
+ }
+}

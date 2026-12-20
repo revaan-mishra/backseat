@@ -1,0 +1,61 @@
+{
+ "id": "p4-random-event-036",
+ "set": {
+  "prep": "Bring cash. Prices run from $1 to $1,000 across five tiers.",
+  "steps": [
+   "Head to the pin near RE:NU Dermatology & Cosmetic Surgery in Key Lento. It is an orientation landmark, not a confirmed spawn.",
+   "Look for the fortune teller; one guide says she appears on foot and at night.",
+   "Pick a price tier. You can stop at any step; $1 buys the cheapest advice."
+  ],
+  "spoiler": "Tiers: $1 bad advice, $5 good advice, $10 great advice, $100 a secret, $1,000 your future (reported as a joke where she says you will go broke).",
+  "retry": "She is a random event with no icon. Guides disagree on the exact spot (Route 1 in Key Lento versus a Millport corner), so search the area on foot. Random events usually do not return once finished."
+ },
+ "addSources": [
+  "https://gta6.fbritoferreira.com/l/random-event-036/",
+  "https://gta6.fbritoferreira.com/d/key-lento/",
+  "https://playgta6.co.uk/gta-6-fortune-teller-location/",
+  "https://gta.wiki/w/Random_Events_in_GTA_VI"
+ ],
+ "changes": [
+  "The pin label RE:NU Dermatology is not named on the map marker (its nearby list shows Barnacle Beauties salon), so it is now flagged as an orientation landmark only.",
+  "Spelled out the five price tiers in the spoiler; the original gave only the $1 and $1,000 ends.",
+  "Added that playgta6.co.uk reports she shows up on foot at night and that her location is disputed.",
+  "Removed the hint to start with $1 to hear the pitch; the pages say only that $1 is the bad-advice tier."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Fortune Teller random event in Key Lento on the map and gta.wiki; playgta6.co.uk repeats Key Lento (Route 1) but notes a Millport claim.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-036/",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI",
+    "https://playgta6.co.uk/gta-6-fortune-teller-location/"
+   ]
+  },
+  "trigger": {
+   "summary": "Random event; approach on foot and choose a paid advice tier from $1 to $1,000.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-036/",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI",
+    "https://playgta6.co.uk/gta-6-fortune-teller-location/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.fbritoferreira.com/l/random-event-036/",
+   "https://gta6.fbritoferreira.com/d/key-lento/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI",
+   "https://playgta6.co.uk/gta-6-fortune-teller-location/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": true,
+  "conflicts": [
+   "playgta6.co.uk says one source puts her on a Millport street corner in Lummox County and another on Route 1 in Key Lento.",
+   "Only playgta6.co.uk says she appears at night; the map pages give no time of day.",
+   "The RE:NU pin is not named on any page read."
+  ],
+  "note": "The tier list is word-for-word the same on all three pages, so they are treated as one origin."
+ }
+}

@@ -9,23 +9,51 @@
   "clock": "Any",
   "party": "Either",
   "hook": "A surprising gaming reference hidden beneath the water.",
-  "anchor": "\"The Wizards Ruin\" Arcade Machine · Gloriana Key",
-  "prep": "Bring a boat and suitable in-game diving gear if going offshore; check access before diving.",
+  "anchor": "Seabed behind the kraken-and-plane sculpture, off the Keys (the map marker lists it only as Leonida)",
+  "prep": "Bring a boat and a scuba tank; the arcade cabinet sits deep underwater.",
   "steps": [
-   "Mark the offshore position shown on the map and approach by boat. The marker identifies the reported seabed site.",
-   "With suitable in-game diving gear, inspect the seabed behind the kraken-and-plane sculpture."
+   "Mark the offshore position shown on the map and approach by boat. Treat the marker as the reported seabed site.",
+   "Put on scuba gear and dive down to the kraken sculpture that is holding a plane.",
+   "Look on the seabed behind the sculpture for the sunken arcade cabinet."
   ],
   "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
   "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6.fbritoferreira.com/l/easter-egg-259/",
+   "https://progressbar.gg/gta6/easter-eggs/",
+   "https://www.gamebyte.com/gta-6-ocean-floor/",
+   "https://gta6vcity.com/en/guides/gta6-kraken-location/",
+   "https://gta6.fbritoferreira.com/d/gloriana-key/"
   ],
   "kind": "Underwater discovery",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Underwater",
   "mapPhoto": null,
-  "type": "Activity"
+  "type": "Activity",
+  "spoiler": "The cabinet is a \"The Wizards Ruin\" machine, a nod to an arcade game playable in GTA Online.",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gta6.fbritoferreira.com/l/easter-egg-259/",
+    "https://gta6.fbritoferreira.com/d/gloriana-key/",
+    "https://progressbar.gg/gta6/easter-eggs/",
+    "https://www.gamebyte.com/gta-6-ocean-floor/",
+    "https://gta6vcity.com/en/guides/gta6-kraken-location/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "Gloriana Key is not confirmed: the marker says Leonida and the Gloriana Key district page lists no such item.",
+    "gamebyte.com gives no location, and gta6vcity.com mentions neither the plane nor the cabinet, so the exact seabed spot is single-site.",
+    "gamebyte.com lists two kraken sculptures (one with a plane, one with a tram) while gta6vcity.com describes one kraken at a wreck; which one has the cabinet is unclear."
+   ],
+   "note": "progressbar.gg wording matches the map marker, so they are treated as one origin."
+  }
  },
  "maps": [
   {

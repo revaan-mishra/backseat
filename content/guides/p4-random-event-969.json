@@ -12,13 +12,17 @@
   "anchor": "La Perle, Vice City · About 50 m east of Jeudy's Food Depot",
   "prep": "Carry a cigarette for the exchange.",
   "steps": [
-   "About 50 m east of Jeudy's Food Depot. Use the pin for the final approach.",
-   "Approach on foot and wait for the request.",
-   "If you have a cigarette, accept and listen to the reply."
+   "Go to the pin about 50 m east of Jeudy's Food Depot in La Perle. Treat it as the final approach; the marker page lists the supermarket as a nearby place.",
+   "Approach on foot and wait for the man to ask for a cigarette.",
+   "If you have one, hand it over and listen to his tip."
   ],
-  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known; it is a random event, so a sighting is not guaranteed.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6.fbritoferreira.com/l/random-event-969/",
+   "https://exploregta6.com/locations/random-event",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI",
+   "https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event"
   ],
   "kind": "Local encounter",
   "certainty": "Community map report",
@@ -26,7 +30,28 @@
   "category": "Locals",
   "finish": "Mark this stop when you find A small favour.",
   "variable": true,
-  "type": "Encounter"
+  "type": "Encounter",
+  "spoiler": "The map marker says only that he gives you a tip in return; another listing says a similar Vice City cigarette man tells you about a San4San studio.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gta6.fbritoferreira.com/l/random-event-969/",
+    "https://exploregta6.com/locations/random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
+   ],
+   "unreadable": [
+    "https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "exploregta6.com lists an Old Man Asks for a Cigarette event about 35 m from Caledonia Boulevard Garage, not near Jeudy's Food Depot; it may be a different spawn.",
+    "gta.wiki lists only Cigarette Trick (a man performs a trick), not a tip-off.",
+    "mapmaster.io could not be read for this entry."
+   ],
+   "note": "Single-source for this marker."
+  }
  },
  "maps": [
   {

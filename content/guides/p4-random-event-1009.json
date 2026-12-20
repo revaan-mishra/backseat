@@ -12,21 +12,43 @@
   "anchor": "Washington Beach, Vice Beach · By Y Hotel Indoor Bar",
   "prep": "Chapter 4 and access to the Y Hotel apartment required.",
   "steps": [
-   "By Y Hotel Indoor Bar. Use the pin for the final approach.",
-   "Start inside the Y Hotel apartment suite.",
-   "Take its lift down to the lobby and listen as the doors open."
+   "Go to the Y Hotel indoor bar area; the pin is an orientation landmark for the hotel.",
+   "Start inside the Y Hotel apartment suite during Chapter 4.",
+   "Take the lift down to the ground-floor lobby and watch who is there."
   ],
-  "retry": "If you no longer have suite access, skip this lead. Later availability is unknown.",
+  "retry": "The report says Chapter 4 only, and it only says you may meet someone. If you no longer have suite access, skip this lead; later availability is unknown.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6.fbritoferreira.com/l/random-event-1009/",
+   "https://gta6.fbritoferreira.com/d/vice-beach/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI"
   ],
   "kind": "Interior",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Interiors",
-  "finish": "Mark this stop when you find The lobby ride.",
+  "finish": "Mark this stop once you have ridden down to the lobby; the meeting is a chance, not a guarantee.",
   "conditional": true,
-  "type": "Easter egg"
+  "type": "Easter egg",
+  "spoiler": "The report says you may meet a creepy tourist on the way down.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gta6.fbritoferreira.com/l/random-event-1009/",
+    "https://gta6.fbritoferreira.com/d/vice-beach/",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "No second independent readable page describes this event; gta.wiki has only a similar Elevator Guy entry that matches the map dataset's wording.",
+    "Search listings (videos) mention an Andre Ye elevator scene at the Y Hotel in Chapter 4, but they could not be read, so the identity of the person met is unconfirmed."
+   ],
+   "note": "Single-source; do not promote."
+  }
  },
  "maps": [
   {
