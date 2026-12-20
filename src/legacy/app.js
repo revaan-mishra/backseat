@@ -6,6 +6,7 @@ import {createPlanner} from '../lib/planner.js';
 import {createStoreResolver} from '../lib/stores.js';
 import {createStateModel} from '../lib/state.js';
 import {loadPhotos,putPhoto,deletePhoto} from '../lib/photos.js';
+import {askConfirm,askText} from '../lib/dialogs.js';
 const D=BACKSEAT_DATA;
 const $=s=>document.querySelector(s);
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -789,7 +790,7 @@ function exportBackup(){const file=new Blob([JSON.stringify({version:3,...state}
 document.addEventListener('click',e=>{
  const btn=e.target.closest('[data-act]');if(!btn)return;
  const [cmd,id,extra]=btn.dataset.act.split(':');
- if(['save','complete','hide','bought','sessionFinish','sessionSkip','sessionSwap','buyset','saveTrip','step'].includes(cmd))snapshot19();
+ if((cmd==='complete'&&has('done',id))||cmd==='sessionSkip'||cmd==='sessionSwap')snapshot19(); // destructive only: un-discover, skip or swap a stop
  switch(cmd){
  case 'wideMap':setWide(btn);break;
  case 'allSearch':findEverything();break;
@@ -806,9 +807,9 @@ document.addEventListener('click',e=>{
  case 'updates':checkUpdate();break;
  case 'shareItem':shareItem(id);break;
  case 'toList':editLists(id);break;
- case 'createList':{const name=prompt('Collection name')?.trim().slice(0,48);if(!name)break;if(state.lists.some(l=>l.name===name)){toast('That name is already in use');break}state.lists.push({name,ids:id?[id]:[]});save();render(true);toast('Collection created');break}
+ case 'createList':askText({title:'New collection',label:'Collection name',confirmLabel:'Create',validate:v=>state.lists.some(l=>l.name===v)?'That name is already in use.':''}).then(name=>{if(!name)return;state.lists.push({name,ids:id?[id]:[]});save();render(true);toast('Collection created')});break
  case 'removeList':snapshot19();state.lists.splice(Number(id),1);save();render(true);break;
- case 'inList':{snapshot19();const l=state.lists[Number(id)];l.ids=l.ids.includes(extra)?l.ids.filter(x=>x!==extra):[...l.ids,extra];save();render(true);toast('Collection updated');break}
+ case 'inList':{const l=state.lists[Number(id)];l.ids=l.ids.includes(extra)?l.ids.filter(x=>x!==extra):[...l.ids,extra];save();render(true);toast('Collection updated');break}
  case 'undo19':if(undoState){state=undoState;undoState=null;$('#undo19').hidden=true;save();render(true)}break;
  case 'compare':compare=compare.includes(id)?compare.filter(v=>v!==id):[...compare.slice(-1),id];render(true);if(compare.length===2)compareLooks();else toast(compare.length?'Choose another look to compare':'Comparison cleared');break;
  case 'showCompare':compareLooks();break;
@@ -819,7 +820,7 @@ document.addEventListener('click',e=>{
  case 'sessionTime':updateSessionPref('minutes',Number(id));break;
  case 'sessionGenerate':makePlans();render(true);requestAnimationFrame(()=>$('.session-preview')?.scrollIntoView({block:'start'}));break;
  case 'sessionStart':if(sessionDraft?.length){state.session={config:{...sessionConfig},stops:sessionDraft.map(x=>({...x}))};sessionDraft=null;save();openSession()}break;
- case 'sessionNew':if(!activeSessionStop()||confirm('End this itinerary? Completed discoveries and ride progress will stay saved.')){if(state.session&&state.active===activeSessionStop()?.id)state.active=null;sessionConfig={...(state.session?.config||sessionConfig),...(state.base?{start:state.base,region:'All'}:{})};state.session=null;sessionDraft=null;save();openSession()}break;
+ case 'sessionNew':{const end=()=>{if(state.session&&state.active===activeSessionStop()?.id)state.active=null;sessionConfig={...(state.session?.config||sessionConfig),...(state.base?{start:state.base,region:'All'}:{})};state.session=null;sessionDraft=null;save();openSession()};if(!activeSessionStop())end();else askConfirm({title:'End this itinerary?',body:'Completed discoveries and ride progress stay saved.',confirmLabel:'End session',danger:true}).then(ok=>{if(ok){snapshot19();end()}});break}
  case 'sessionRide':sessionRide();break;
  case 'sessionFinish':finishSessionStop('done');break;
  case 'sessionSkip':finishSessionStop('skipped');break;
@@ -894,7 +895,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('change',e=>{const el=e.target;if(el.id==='remote'){state.remote=el.checked;save();render(true)}});
 let searchTimer;document.addEventListener('input',e=>{if(e.target.id!=='search')return;const input=e.target;if(tab==='Explore'&&explorePage==='home'&&input.value.trim()){explorePage='browse';catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});}query[tab]=input.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{pages[tab==='Wardrobe'?'looks':'browse']=1;render(true,'#search')},180)});
-$('#backup').addEventListener('change',async e=>{try{const incoming=JSON.parse(await e.target.files[0].text());if(!incoming||!Array.isArray(incoming.saved)||!Array.isArray(incoming.done))throw Error('format');if(!confirm('Replace your current Backseat progress with this backup?'))return;state=cleanState(incoming);save();render(true);toast('Backup imported')}catch{toast('Invalid backup file')}finally{e.target.value=''}});
+$('#backup').addEventListener('change',async e=>{try{const incoming=JSON.parse(await e.target.files[0].text());if(!incoming||!Array.isArray(incoming.saved)||!Array.isArray(incoming.done))throw Error('format');if(!await askConfirm({title:'Replace your progress?',body:'This backup replaces the saved places, discoveries and settings on this device. You can export your current progress first.',confirmLabel:'Replace progress',danger:true}))return;state=cleanState(incoming);save();render(true);toast('Backup imported')}catch{toast('Invalid backup file')}finally{e.target.value=''}});
 $('#personalPhoto').addEventListener('change',e=>{const file=e.target.files[0],id=uploadTarget;e.target.value='';if(!file||!byId[id]?.items)return;const url=URL.createObjectURL(file),img=new Image();img.onload=()=>{const can=document.createElement('canvas'),scale=Math.min(1,1000/Math.max(img.width,img.height));can.width=Math.max(1,Math.round(img.width*scale));can.height=Math.max(1,Math.round(img.height*scale));can.getContext('2d').drawImage(img,0,0,can.width,can.height);URL.revokeObjectURL(url);const prior=persistedPhotos[id],next=can.toDataURL('image/jpeg',.78);persistedPhotos[id]=next;putPhoto(id,next).then(()=>toast('Screenshot stored locally')).catch(()=>{if(prior)persistedPhotos[id]=prior;else delete persistedPhotos[id];toast('Storage full; photo was not saved');render(true)});render(true)};img.onerror=()=>{URL.revokeObjectURL(url);toast('Could not read that image')};img.src=url});
 // Local discovery tools. Keep the same backup and storage envelope.
 let guideOverride='',compare=[],searchPage=1,searchKind='All',searchQuery='',plans=[],undoState=null;

@@ -86,8 +86,8 @@ test('export then import restores progress exactly', async ({ page }) => {
   await page.locator('#firstRide [data-act="intro:skip"]').first().click();
   expect((await stored(page))?.saved ?? []).toEqual([]);
   await act(page, 'settings').click();
-  page.once('dialog', d => d.accept());
   await page.locator('#backup').setInputFiles(file);
+  await page.locator('.ask-sheet [data-yes]').click();
   await expect.poll(async () => (await stored(page))?.saved).toEqual(original.saved);
   expect(JSON.parse(fs.readFileSync(file, 'utf8')).version).toBe(3);
 });
@@ -106,6 +106,7 @@ test('works offline after the first visit', async ({ page, context }) => {
 
 // 1x1 PNG, drawn onto a canvas by the app and re-encoded as JPEG.
 const PIXEL = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+const openCollections = page => page.locator('summary', { hasText: 'My collections' }).first().click();
 const idbPhotos = page => page.evaluate(() => new Promise(res => {
   const r = indexedDB.open('backseat-photos', 1);
   r.onsuccess = () => { const t = r.result.transaction('photos'), q = t.objectStore('photos').getAllKeys(); q.onsuccess = () => res(q.result); };
@@ -167,8 +168,9 @@ test('open sections stay open when their counts change', async ({ page }) => {
   const mine = () => page.locator('details', { has: page.locator(':scope > summary', { hasText: 'My collections' }) }).first();
   await mine().locator('> summary').click();
   await expect(mine()).toHaveJSProperty('open', true);
-  page.once('dialog', d => d.accept('Night drives'));
-  await act(page, 'createList').click();                              // summary text becomes "My collections · 1"
+  await act(page, 'createList').click();
+  await page.locator('.ask-sheet input').fill('Night drives');
+  await page.locator('.ask-sheet [data-yes]').click();                              // summary text becomes "My collections · 1"
   await expect(mine().locator('> summary')).toContainText('My collections · 1');
   await expect(mine()).toHaveJSProperty('open', true);                // used to collapse: the key was the whole summary text
 });
@@ -181,4 +183,67 @@ test('detail screens keep Back and the share/collection tools together', async (
   const bar = page.locator('.detail-wrap > .row.between').first();
   await expect(bar.locator('[data-act="back"]')).toBeVisible();
   await expect(bar.locator('[data-act^="shareItem:"]')).toBeVisible();
+});
+
+test('native alert/prompt/confirm are never used', async ({ page }) => {
+  page.on('dialog', d => { throw new Error('native dialog: ' + d.type()); });
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'tab:Saved').click();
+  await openCollections(page);
+  await act(page, 'createList').click();
+  await expect(page.locator('.ask-sheet')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('.ask-sheet')).toHaveCount(0);
+});
+
+test('collection names are validated in the sheet', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'tab:Saved').click();
+  await openCollections(page);
+  const make = async name => { await act(page, 'createList').click(); await page.locator('.ask-sheet input').fill(name); await page.locator('.ask-sheet [data-yes]').click(); };
+  await make('Road trip');
+  await act(page, 'createList').click();
+  await page.locator('.ask-sheet [data-yes]').click();                       // empty
+  await expect(page.locator('.ask-error')).toHaveText('Enter a name.');
+  await page.locator('.ask-sheet input').fill('Road trip');
+  await page.locator('.ask-sheet [data-yes]').click();                       // duplicate
+  await expect(page.locator('.ask-error')).toContainText('already in use');
+  await page.locator('.ask-sheet [data-no]').click();
+  expect((await stored(page)).lists.map(l => l.name)).toEqual(['Road trip']);
+});
+
+test('ending a session asks first, cancel keeps it, and Undo brings it back', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'sessionOpen').click();
+  await act(page, 'sessionTime:60').click();
+  await act(page, 'sessionGenerate').click();
+  await act(page, 'sessionStart').click();
+  await act(page, 'sessionNew').click();
+  await page.locator('.ask-sheet [data-no]').click();                        // cancel
+  await expect(page.locator('.ask-sheet')).toHaveCount(0);
+  expect((await stored(page)).session).not.toBeNull();
+  await act(page, 'sessionNew').click();
+  await page.locator('.ask-sheet [data-yes]').click();                       // confirm
+  await expect.poll(async () => (await stored(page)).session).toBeNull();
+  await act(page, 'undo19').click();
+  await expect.poll(async () => (await stored(page)).session).not.toBeNull();
+});
+
+test('Undo is offered for destructive actions only', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await actStarts(page, 'catalog:Guided outings').click();
+  await page.locator('.route-card [data-act^="open:"]').first().click();
+  await actStarts(page, 'ride:').click();
+  await actStarts(page, 'step:').click();                                    // tick a step
+  await page.locator('.detail-wrap [data-act^="save:"]').first().click();    // bookmark
+  await actStarts(page, 'complete:').last().click();                         // mark discovered
+  await expect(page.locator('#undo19')).toBeHidden();
+  await actStarts(page, 'complete:').last().click();                         // un-discover = destructive
+  await expect(page.locator('#undo19')).toBeVisible();
+  await act(page, 'undo19').click();
+  expect((await stored(page)).done.length).toBe(1);
 });

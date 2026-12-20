@@ -267,3 +267,10 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .expand19{min-height:40px;align-self:flex-end}
 .large19 body{font-size:18px}.large19 :is(p,small,.sub,.chip,.tool-link,.step-copy,.placeLine small,.choice strong){font-size:17px;line-height:1.55}.contrast19{--muted:#e0f0ef;--border:#7b9999;--bg:#061012;--ivory:white;--sea:#bbffea}
 .quiet19 *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.ask-sheet .ask-body{margin:0;color:var(--muted);line-height:1.45}
+.ask-sheet .row.stretch{gap:10px}.ask-sheet .row.stretch>button{flex:1;min-height:46px}
+.ask-field{display:grid;gap:6px}.ask-field span{font-size:13px;color:var(--muted)}
+.ask-field input{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--ivory);padding:0 12px}
+.ask-field input[aria-invalid="true"]{border-color:var(--sun)}
+.ask-error{margin:0;color:var(--sun);font-size:13px}
+.danger{background:var(--sun);color:#1b100c;border-radius:12px;font-weight:650}
