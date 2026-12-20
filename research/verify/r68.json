@@ -1,0 +1,55 @@
+{
+ "id": "r68",
+ "set": {
+  "clock": "Any",
+  "prep": "Jet ski, boat or helicopter; no dive needed (swimming back is slow)",
+  "steps": [
+   "Head southwest from Capri across Capri Sound to Belpoint Island, a small wooded island; a jet ski from Capri's southern beaches works well.",
+   "Go to the island's southern tip and find the yacht lying on its side in the shallows.",
+   "Wade to the stern where the deck stands upright and enter the open doorway into the shallow flooded cabin.",
+   "Find the small compartment with a green painting and look near the board's top-left corner for the handwritten code.",
+   "Interact with the safe, enter the code from the spoiler and confirm, then collect the contents."
+  ],
+  "finish": "The safe is open and its contents collected.",
+  "retry": "If the code fails, re-read the number on the wall; a code of 4242 circulating elsewhere is reported to belong to another safe. Make sure you are at Belpoint's southern tip.",
+  "spoiler": "Safe code 731997. Inside: the B&G Ark Royal Ashore watch (cannot be sold) and a small amount of cash (one player reported $153)."
+ },
+ "addSources": [
+  "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360747-gta-6-how-to-open-the-safe-on-belpoint-s-stranded-yacht"
+ ],
+ "changes": [
+  "Boat/swim prep corrected: pages say jet ski or helicopter and no diving.",
+  "Steps now include the stern doorway, green-painting compartment and where the code is written.",
+  "Daylight suggestion removed; neither page mentions time of day.",
+  "Spoiler expanded with the watch and cash, and the 4242 mix-up."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Capsized yacht at the southern tip of Belpoint Island in Capri Sound, southwest of Capri.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360747-gta-6-how-to-open-the-safe-on-belpoint-s-stranded-yacht"
+   ]
+  },
+  "trigger": {
+   "summary": "Enter via the stern doorway, find the green-painting compartment and enter the handwritten code on the safe.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360747-gta-6-how-to-open-the-safe-on-belpoint-s-stranded-yacht"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck",
+   "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360747-gta-6-how-to-open-the-safe-on-belpoint-s-stranded-yacht"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Some code lists give 4242; both pages attribute that to another safe.",
+   "howtogta6 cites cash of $153 from one player; sortiraparis only says a small amount."
+  ],
+  "note": "Sortiraparis read only first 100k characters; the two pages are very similar and neither credits the other."
+ }
+}

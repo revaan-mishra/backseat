@@ -9,25 +9,46 @@
   "clock": "Any",
   "party": "Solo",
   "hook": "A bathroom poster is the recruitment point for a truly peculiar side story.",
-  "anchor": "Ajax Gym QR flyer; Frank’s Waffles in Tequesta",
-  "prep": "Scan poster • phone text • alone",
+  "anchor": "Ajax Gym bathroom flyer; Frank's Waffles in Tequesta (Vice City)",
+  "prep": "Scan a flyer with WAiNK • phone text • play as one character (Jason or Lucia)",
   "steps": [
-   "Visit the mapped Ajax Gym bathroom and scan the No Flusher flyer with WAiNK. Other flyers can initiate the same chain.",
-   "When the strange text arrives, reply TRUTH. Open the newly marked Frank’s Waffles meeting in Tequesta.",
-   "Arrive solo and meet Dr. Merle. Get into the van, follow the coastal waypoint, then follow him into the facility.",
-   "Stay with the marked tasks until the sequence resolves."
+   "Find a No Flushers flyer, usually in or near a bathroom (the Ajax Gym one is mapped), and scan it with the WAiNK app. Other flyers start the same chain.",
+   "Walk away and wait for the automated text from the movement. Reply TRUTH (one guide says to follow with OKAY) so the Frank's Waffles meeting is marked on the map.",
+   "Go to Frank's Waffles in Tequesta at night and talk to Dr. Merle, giving him the code from the text (see spoiler).",
+   "After the cutscene, go outside and get in his van. There is no route marker, so follow his spoken directions to the sewage treatment plant.",
+   "At the fence, let Merle open the gate; if a worker arrives, pick the Defuse option. Sneak into the marked building past the workers.",
+   "Use the console on the upper walkway until all three lights are green, then pull the lever (details in spoiler).",
+   "Follow the on-screen prompts to send Merle into the chamber, then step in yourself before security arrives."
   ],
-  "finish": "The Final Flush appears as completed.",
-  "retry": "A poster must be scanned, not just read. If you have already registered it, look for Dr. Merle’s message in Contacts.",
+  "finish": "You wake at your house with the No Flushers questline complete; it also counts toward Strangers & Freaks.",
+  "retry": "A poster must be scanned, not just read. If Frank's Waffles shows a padlock or Merle is absent, return at night or after your next story mission. Only one character can complete it, and there is no follow-up mission.",
   "sources": [
-   "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
+   "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
+   "https://holdtoreset.com/gta-6-the-final-flush-guide/"
   ],
   "kind": "Side story",
   "certainty": "Walkthrough",
-  "spoiler": "An underground facility and a reported stamina increase.",
+  "spoiler": "Code given to Merle: 00-00-02. The reward is a permanent Max Stamina increase. Facility is a sewage treatment plant; guides disagree on where (see conflicts).",
   "mode": "Side stories",
   "category": "Easter eggs",
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
+    "https://holdtoreset.com/gta-6-the-final-flush-guide/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "PowerPyx places the plant in Gloriana Key and parks at its southwest corner, while Holdtoreset says under the bridge near the plant without naming the island.",
+    "Only Holdtoreset says the meeting is night-only and gives the OKAY reply and code 00-00-02; PowerPyx does not mention them.",
+    "Poster locations differ: PowerPyx cites a Watson Bay campground, Holdtoreset lists a gym, Nine1Nine, Corsair Key and Port Gellhorn; the Ajax Gym flyer is only from the map data, not these pages.",
+    "Console wording differs: PowerPyx presses buttons until lights are green; Holdtoreset says it is hidden in an apparent dead-end room and opens a staircase."
+   ],
+   "note": "Two independent sites agree on the flow; the exact poster and facility locations vary between them."
+  }
  },
  "maps": [
   {

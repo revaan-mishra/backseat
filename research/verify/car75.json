@@ -1,0 +1,54 @@
+{
+ "id": "car75",
+ "set": {
+  "steps": [
+   "West of Manifest Canyon, turn off SR-73 into Father Scrumpy's Red Apple Orchard and find the red barn beside the farmhouse.",
+   "Climb the tractor, then the awning, to the open loft window.",
+   "Take the magazine from the barrel and check its cover for the issue, month and year.",
+   "Tell the farmer at the farmhouse door you found it if you want the confirmation, then combine the digits as in the spoiler.",
+   "Enter the code at the keypad right of the garage roll-up door."
+  ],
+  "spoiler": "ManlyGaze issue 36, July 1982 gives 360782.",
+  "retry": "The magazine is in the barn loft on the whiskey barrel."
+ },
+ "addSources": [
+  "https://rarethief.com/gta-vi-garage-codes-guide/",
+  "https://www.gta-companion.com/guides/hidden-cars",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+ ],
+ "changes": [
+  "Code moved from steps into spoiler; added magazine details and the farmer conversation from rarethief.",
+  "Retry text corrected: magazine sits on the barrel in the loft."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Red Apple Orchard off SR-73, west of Manifest Canyon; garage beside farmhouse.",
+   "urls": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://www.gta-companion.com/guides/hidden-cars",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Magazine in barn loft gives code 360782 for the keypad by the garage.",
+   "urls": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://www.gta-companion.com/guides/hidden-cars"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://rarethief.com/gta-vi-garage-codes-guide/",
+   "https://www.gta-companion.com/guides/hidden-cars",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Gta-companion says climb the blue tractor to the roof and drop in; rarethief says tractor then awning to the window.",
+   "Farmer conversation appears on one read page only."
+  ],
+  "note": "Two sites agree."
+ }
+}

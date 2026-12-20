@@ -1,0 +1,41 @@
+{
+ "id": "x01",
+ "set": {
+  "prep": "Chapter 2+ • finish the roadside UFO abduction near the Starlet Motel first • stay as the same character",
+  "steps": [
+   "Sleep at a safehouse as the abducted character, repeating as needed, until the alien-ship dream begins.",
+   "In the dream, crouch slowly past the egg room (moving fast breaks eggs). Note the four-digit code shown as bars above the keypad.",
+   "Still in the dream, press the console buttons until every light is white, then pull the lever.",
+   "Take milk from the left room, skip the middle door, and put the milk in the machine in the right room.",
+   "After waking, go to the fenced compound at the north end of the long airstrip south of Hamlet, beside a lattice radio mast. Climb the fence's left section or ram the gate, then climb to the roof hatch or go around the right side to the stairs.",
+   "Enter your own dream code at the keypad and take the lift down.",
+   "Repeat the console, lever and milk steps, then carry the small alien out via the lift promptly."
+  ],
+  "finish": "The alien is set down outside the compound and the UFO takes it.",
+  "retry": "Codes vary by dream; common results include 2314, 3142 and 2341, so use your own. Wall codes do not work until you have had the dream. Do not switch protagonists. Keep the airfield location in mind: the pin is approximate, so use the radio mast and airstrip as landmarks.",
+  "spoiler": "A permanent increase to max Health, Stamina and Focus; one guide also lists the trophy The Truth Is Out There.",
+  "party": "Solo"
+ },
+ "addSources": [],
+ "changes": [
+  "Replaced prerequisite 'Complete Lights on the backroad', a mission name no read page uses, with the roadside UFO abduction near the Starlet Motel (around 2 AM on the back road).",
+  "Added the actual ways into the compound (left fence section, ramming the gate, roof hatch) and that the gas fills tunnels so you must exit fast.",
+  "Replaced vague 'sources disagree' retry with specific code examples and that codes only work after the dream."
+ ],
+ "evidence": {
+  "location": {"summary": "Restricted compound at the north end of a long airstrip south of Hamlet, near a radio mast (South Point Airfield).", "urls": ["https://www.gta6choices.com/locations/easter-eggs/alien-rescue-south-point-airfield", "https://howtogta6.com/secrets/alien-rescue"]},
+  "trigger": {"summary": "After the roadside UFO abduction (Chapter 2+), sleep until the dream; solve console/milk puzzle, use dream code at the airfield keypad and repeat.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/alien-rescue-south-point-airfield", "https://howtogta6.com/secrets/alien-rescue"]}
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/easter-eggs/alien-rescue-south-point-airfield", "https://howtogta6.com/secrets/alien-rescue"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Keypad code differs between sources (2314, 3142, 2341) and may be randomized per save.",
+   "choices says the airfield is east of the Manatee Motel and notes one source only says south of the state; howtogta6 says between Hamlet and Cottonmouth Lake.",
+   "Only howtogta6 gives the trophy name and a specific button order (4, 3, 4, 3, 1); the Morse-code UFO detail is unconfirmed.",
+   "The abduction road and bunker pins are approximate per howtogta6."
+  ],
+  "note": "Neither page credits the other."
+ }
+}

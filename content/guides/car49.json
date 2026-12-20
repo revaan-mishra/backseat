@@ -5,26 +5,41 @@
   "title": "Honeycomb Emerus",
   "region": "Vice City",
   "anchor": "Dolos Exotic Car Rental, North Vice Ave",
-  "prep": "Chapter 3 onward.",
+  "prep": "Chapter 3 onward; the Key Cloner from the mission \"Clonin' Keys, Makin' Gs\" is needed to take it.",
   "steps": [
-   "In Crosstown locate the hospital on North Vice Avenue.",
-   "Cross the road to the exotic rental business and follow the boundary of its small lot.",
-   "Search the outdoor parking behind the gate for the Honeycomb car."
+   "Head to Dolos Exotic Car Rental on North Vice Avenue in Crosstown, across from the hospital.",
+   "Search the small gated lot and open parking area for the Honeycomb Emerus.",
+   "Use the Key Cloner on it and drive away."
   ],
-  "retry": "Check the exposed parking area before searching interiors.",
+  "retry": "The car does not always spawn. Leave the area and come back later, or reload a nearby save.",
   "hook": "Dolos Exotic Car Rental, North Vice Ave",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
   "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus"
+   "https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Key Cloner requirement and the not-always-spawning note appear only on gta6choices; allthings.how says only that the car is found at Dolos."
+   ],
+   "note": "meowdb and gamebrief do not list this car."
+  }
  },
  "maps": [
   {

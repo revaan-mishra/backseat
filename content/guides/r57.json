@@ -10,17 +10,20 @@
   "party": "Jason",
   "hook": "An unexpected character gives away a little secret behind a shop.",
   "anchor": "Three Sheets Liquor, Key Lento, wooden shop with pirate flag",
-  "prep": "Jason • save before approaching",
+  "prep": "Jason • stock up on health and ammo; the yard has armed guards",
   "steps": [
-   "Locate Three Sheets Liquor (also marked by Shirley’s rum errand). Look for its pirate flag.",
-   "Walk down the side alley to the fenced rear yard and enter through the broken fence or wall. Follow the in-game interactions in the guarded yard.",
-   "Speak to the red parrot at the back. Listen carefully to what it says about the generator.",
-   "Inspect the vent panel next to the generator, then the back-office safe."
+   "Find Three Sheets Liquor on Key Lento (the pirate-flag shack; also visited for Shirley's rum errand).",
+   "Walk down the side alley to the fenced back yard and climb over the broken fence or wall.",
+   "Clear the armed guards in the yard.",
+   "Talk to the red parrot at the back until it says the word generator.",
+   "Open the small vent panel in the wall beside the generator.",
+   "Go into the back office behind the cages and break open the small safe by the desk."
   ],
-  "finish": "The one-time backyard discovery is complete.",
-  "retry": "If empty, it may already have been resolved; the guide lists this as a one-time find.",
+  "finish": "The vent stash and the back-office safe have been collected.",
+  "retry": "Reported as one-time only by howtogta6; the other page does not say. Expect armed guards, so heal and restock first.",
   "sources": [
-   "https://howtogta6.com/secrets/talking-parrot-stash"
+   "https://howtogta6.com/secrets/talking-parrot-stash",
+   "https://techwiser.com/gta-6-talking-parrot-location/"
   ],
   "map": [
    56.7,
@@ -30,7 +33,22 @@
   "kind": "Hidden interaction",
   "certainty": "Location guide",
   "mode": "Free roam",
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/secrets/talking-parrot-stash",
+    "https://techwiser.com/gta-6-talking-parrot-location/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Only howtogta6 says Jason in Chapter 1 and one-time only; techwiser does not state either.",
+    "Cash totals differ: about $2,000-2,400 on one page versus about $2,500 on the other.",
+    "Techwiser says to finish Shirley's rum errand first; howtogta6 does not require it."
+   ]
+  }
  },
  "maps": [
   {

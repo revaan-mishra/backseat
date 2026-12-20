@@ -1,0 +1,50 @@
+{
+ "set": {
+  "steps": [
+   "At the Oceanarium entrance on Catalan Key, find the protesters and talk to Rosebud. Agree to give her your details.",
+   "Wait about a day for her message, then go solo to the marked spot south of the Oceanarium buildings.",
+   "After nightfall, follow Rosebud into the Oceanarium, knock out the guard who spots you, and sneak through the bushes she points to.",
+   "Optionally dive into the tank to fetch her crystal, then keep following her past the vending machines.",
+   "Outside, scare off the workers loading the orca, steal the truck and drive it to the marked drop-off in Corsair Key without stopping for police."
+  ],
+  "finish": "Sisters of the Sea ends (no cash reward); Twin Flames needs this and Bring Out the Chimp both done.",
+  "prep": "Either character, solo for the meeting • give Rosebud your details"
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+ ],
+ "changes": [
+  "Replaced 'automatic night mission' with the actual beats: wait for nightfall, stealth, optional crystal, truck theft and drive to Corsair Key.",
+  "Corrected the finish: the next chapter (Twin Flames) needs both opening missions, not only this one."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Rosebud's protest is outside the Vice City Oceanarium on Catalan Key.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Agree to give Rosebud your details, then follow her text to the marker; the mission runs at night and ends with the orca truck.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only powerpyx gives the one-day delay, the solo marker south of the buildings and the Corsair Key drop-off; keengamer only says to wait for a text.",
+   "keengamer says the orca release goes badly and Rosebud dies, which powerpyx does not mention; left out of the guide."
+  ],
+  "note": "Independent sites; keengamer covers the whole questline."
+ },
+ "id": "m140"
+}

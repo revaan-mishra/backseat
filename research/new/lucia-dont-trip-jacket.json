@@ -1,0 +1,69 @@
+{
+ "slug": "lucia-dont-trip-jacket",
+ "group": "guide",
+ "title": "Lucia's skeleton-and-palm leather jacket",
+ "hook": "A story-reward jacket that can vanish from the wardrobe if you do not lock it in.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Outfit unlock",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Lucia",
+ "anchor": "Handed to Lucia at the end of the Chapter 1 mission Home Sweet Home; saved later at any clothing store with a wardrobe.",
+ "prep": "Keep a separate manual save before the Chapter 2 mission Girls' Trip.",
+ "steps": [
+  "Play Lucia through the Chapter 1 mission Home Sweet Home until the hospital sequence ends.",
+  "Check Lucia's wardrobe to confirm the leather jacket is on her.",
+  "Finish the Chapter 2 mission Girls' Trip, but do not return to the motel yet.",
+  "Visit a clothing store that has a wardrobe.",
+  "Save Lucia's current look as a custom outfit and check the jacket shows in the preview.",
+  "Make a separate manual save, then continue the story."
+ ],
+ "finish": "Lucia's Don't Trip Jacket, kept in a custom outfit.",
+ "retry": "One guide says it can still disappear after the motel cutscene even with the saved outfit; if so, reload the earlier manual save and repeat. Being spotted by police during the escape forces another route.",
+ "spoiler": "The jacket is given after Lucia escapes the burning house, calls Andy and rides to Vice City Hospital. The motel cutscene is at the Starlet Motel.",
+ "certainty": "Two guides agree; the keep-it method is not guaranteed",
+ "sessionExcluded": false,
+ "sources": [
+  "https://gamesfuze.com/guides/gta-6-how-to-get-and-permanently-keep-lucias-dont-trip-jacket/",
+  "https://www.keengamer.com/articles/guides/gta-6-best-outfits-for-lucia-and-jason-and-where-to-get-them/"
+ ],
+ "pins": [
+  {
+   "id": "L2760",
+   "label": "Vice City Hospital, end of the Home Sweet Home sequence",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Story reward late in Chapter 1 for Lucia.",
+   "urls": [
+    "https://gamesfuze.com/guides/gta-6-how-to-get-and-permanently-keep-lucias-dont-trip-jacket/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-outfits-for-lucia-and-jason-and-where-to-get-them/"
+   ]
+  },
+  "trigger": {
+   "summary": "Given automatically by the story; save it to a custom outfit before it can be lost in Chapter 2.",
+   "urls": [
+    "https://gamesfuze.com/guides/gta-6-how-to-get-and-permanently-keep-lucias-dont-trip-jacket/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-outfits-for-lucia-and-jason-and-where-to-get-them/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gamesfuze.com/guides/gta-6-how-to-get-and-permanently-keep-lucias-dont-trip-jacket/",
+   "https://www.keengamer.com/articles/guides/gta-6-best-outfits-for-lucia-and-jason-and-where-to-get-them/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Keengamer says save the outfit early in Chapter 2; gamesfuze says after Girls' Trip but before the motel.",
+   "Only gamesfuze gives the mission steps and the vanish-after-save warning."
+  ],
+  "note": "Pin is the hospital only as an orientation landmark; the jacket is not picked up anywhere."
+ }
+}

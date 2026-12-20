@@ -1,0 +1,52 @@
+{
+ "id": "car38",
+ "set": {
+  "prep": "Needs the Key Cloner from Randy's Chapter 3 mission. Two reported spawns. Alarm and advanced tracker.",
+  "steps": [
+   "Try Crimson Palms Condominiums first, in northern Washington Beach; check the covered upper-level parking behind the building. The second map pin marks the Ocean Beach alternative.",
+   "If empty, head to Shore Drive in eastern Ocean Beach and inspect the parking outside Cirque de Cuisine.",
+   "Scan the car with WAiNK to confirm it is the Gold Rush edition."
+  ],
+  "finish": "Confirm the Gold Rush Tempesta. Registering it to keep costs 38,750."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+  "https://meowdb.com/gta6/rare-cars"
+ ],
+ "changes": [
+  "Added the covered upper-level parking detail and Key Cloner requirement, per keengamer.",
+  "Added registration cost, single-source (keengamer)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "keengamer lists Crimson Palms (primary) and Cirque de Cuisine, Ocean Beach (backup); gamebrief says outside an Ocean Beach restaurant.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/gold-rush-tempesta",
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "keengamer says Key Cloner plus WAiNK scan; gamebrief says use Key Cloner for keyless cars and scan with WAiNK.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://meowdb.com/gta6/rare-cars"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gamebrief and meowdb mention only the Ocean Beach restaurant spawn; Crimson Palms appears in keengamer and gta6choices.",
+   "Registration cost 38,750 is from keengamer only."
+  ],
+  "note": ""
+ }
+}

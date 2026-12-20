@@ -1,0 +1,44 @@
+{
+ "id": "car35",
+ "set": {
+  "prep": "The car is locked and alarmed with a standard tracker. Bring a camera for the livery; registering to keep it costs about 14,000 (meowdb says 14,250).",
+  "finish": "Confirm the Annis Elegy drift build. It is locked and alarmed, so remove the tracker and register it to keep it."
+ },
+ "addSources": [
+  "https://meowdb.com/gta6/rare-cars",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+ ],
+ "changes": [
+  "Added that the car is locked, alarmed and has a standard tracker, plus the registration fee, per meowdb and gamebrief."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "meowdb and gamebrief both place the drift Elegy in a garage at the Gellhorn raceway/dragway.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/drifter-elegy",
+    "https://meowdb.com/gta6/rare-cars",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Both say the car is locked with an alarm and a standard tracker; neither describes the shutter or side door.",
+   "urls": [
+    "https://meowdb.com/gta6/rare-cars",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://meowdb.com/gta6/rare-cars",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "meowdb says Gellhorn Dragway in Kelly County while gamebrief says the Port Gellhorn raceway; both agree on a garage there.",
+   "Shutter, side door and trailer-strip details are single-source (gta6choices)."
+  ],
+  "note": ""
+ }
+}

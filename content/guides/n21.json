@@ -1,0 +1,59 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n21",
+  "title": "Mask choice at Andrea's table in Credit Check",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "During a Chapter 3 heist prep you pick one of two mask pairs, and the choice locks out the other.",
+  "anchor": "Andrea's planning room during the Chapter 3 mission Credit Check.",
+  "prep": "This is tied to a story mission, so you cannot get it in free roam before reaching Chapter 3.",
+  "steps": [
+   "Start the Chapter 3 mission Credit Check.",
+   "Get into the planning room and talk to Andrea.",
+   "Go to the mask table by the mirror.",
+   "Look over both pairs: old faces or grinning faces.",
+   "Aim at the old faces pair and press the prompt to take the old people masks.",
+   "Equip the mask from the Items wheel before entering the first bank."
+  ],
+  "finish": "Old People Masks",
+  "retry": "You can only take one pair; taking the grinning-faces (caricature) pair means you miss the old people masks.",
+  "sources": [
+   "https://rankedboost.com/gta/clothes/secret/",
+   "https://xboxplay.games/gta-6/gta-6-all-masks-where-to-get-them-complete-list-77887",
+   "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-credit-check",
+   "https://www.keengamer.com/articles/guides/gta-6-all-mask-locations-and-where-to-buy-masks/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Story mission choice; guides agree on the choice",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://rankedboost.com/gta/clothes/secret/",
+    "https://xboxplay.games/gta-6/gta-6-all-masks-where-to-get-them-complete-list-77887",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-credit-check",
+    "https://www.keengamer.com/articles/guides/gta-6-all-mask-locations-and-where-to-buy-masks/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Other pair is called caricature masks by xboxplay but smiling or grinning faces by rankedboost and gtaboss.",
+    "gtaboss does not name Andrea's table or an equip step; only rankedboost gives the Items wheel step.",
+    "No map pin for the mission location."
+   ],
+   "note": "keengamer does not cover this item."
+  },
+  "spoiler": "Story context: the masks are for the bank jobs that follow in the mission; one guide says the choice does not change how the mission plays.",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

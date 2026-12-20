@@ -1,3 +1,10 @@
+## 20 December 2026 — Faster research pipeline, 16 more guides, 57 guides re-checked
+
+- Research now runs through a protocol and scripts (`research/PROTOCOL.md`, `scripts/research/`): researchers write structured records, and code decides the status. “Verified” requires pages from two different sites that each support both the location and the trigger; a new entry with a single supporting site becomes a lead; a pin must be a real map place.
+- 57 existing guides re-checked in one pass (76 guides are now verified). Unsupported details were removed and disagreements are listed on each guide. Seven guides are marked “unconfirmed” because no readable page supports them; they rank lower in recommendations.
+- New guides: Strangers & Freaks strands (Andy’s Cellerica, Randy’s Wish List, Bret Vogel, Kenton’s dives, Eddie Acosta’s party, Shirley’s rum, Yasmani, Shayna, Bermudez’s bunkers), rare outfit unlocks (Luchador mask, Scared Shit coveralls, Lucia’s Don’t Trip jacket, the Gator Howling Moon tee, and others) and a radio-mast Easter egg. Items without a findable map place or two supporting sites are leads (63 now).
+- A GitHub Actions workflow builds, checks and deploys the site.
+
 ## 20 December 2026 — New guides from web research
 
 - Added 8 guides and 1 lead that were missing, each found by searching and then read against 2–5 independent pages before being written: the Peewees billboard outfit challenge, the Mario and Luigi caps, the three Washington Beach sniper rifles, the experimental drug (permanent max health), the dog on the jet ski, and three Strangers & Freaks strands (Yago’s Brother to Brother, Papa Audacity and the Dacity Coin, Pilot Pete’s The Last Mile). The werewolf-in-the-mine rumour is a lead because only one page supports it.

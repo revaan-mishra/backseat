@@ -10,13 +10,13 @@
   "party": "Either",
   "hook": "An unusual object drifting offshore.",
   "anchor": "The Freedom Raft",
-  "prep": "Bring a boat and suitable in-game diving gear if going offshore; check access before diving.",
+  "prep": "No readable page documents this raft; treat it as an unconfirmed map report.",
   "steps": [
-   "Mark the offshore position shown on the map. Approach by boat; the raft is a reported sighting, not a guaranteed spawn.",
-   "Use a boat and look for the abandoned raft near the position; it may move or fail to appear."
+   "Mark the offshore position on the map.",
+   "Approach by boat and look for a drifting raft."
   ],
   "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
-  "retry": "If the reported feature is absent or inaccessible, leave it for another visit. Backseat has not independently tested the encounter.",
+  "retry": "Searches found no article describing a Freedom Raft, so it may not exist or may not be where marked.",
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
@@ -25,7 +25,20 @@
   "mode": "Free roam",
   "category": "Easter eggs",
   "mapPhoto": null,
-  "type": "Easter egg"
+  "type": "Easter egg",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "No readable article mentions a Freedom Raft."
+   ],
+   "note": "Evidence failed: only the unreadable interactive map lists it."
+  }
  },
  "maps": [
   {

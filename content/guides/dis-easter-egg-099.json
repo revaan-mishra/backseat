@@ -6,20 +6,22 @@
   "theme": "Hidden places",
   "region": "Kelly County",
   "minutes": 10,
-  "clock": "Thunderstorm",
+  "clock": "Any",
   "party": "Either",
-  "hook": "Watch the globe over the four horses when lightning reaches the canyon.",
+  "hook": "Inspect a monument of four horses and a globe in Manifest Canyon.",
   "anchor": "Four Horses Monument (globe) · Kelly County",
-  "prep": "Requires a local thunderstorm. Save this for when you see lightning above the monument.",
+  "prep": "No read page confirms any storm requirement; the monument itself can be visited at any time.",
   "steps": [
-   "In northern Manifest Canyon locate the Monument of Leonidan Supremacy. Confirm four horses below a globe.",
-   "Frame the globe with the camera and watch during lightning strikes."
+   "Go to the north side of Manifest Canyon in Kelly County, near the SR-73 highway.",
+   "Find the Monument of Leonidan Supremacy and confirm the four horses around a pillar and globe.",
+   "Read the plaque and note the details for the puzzle discussion."
   ],
   "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
-  "retry": "Rain alone may not be enough. If the storm moves off, leave this saved for another visit. No guaranteed timing.",
+  "retry": "No readable page supports a lightning trigger; treat the storm idea as unconfirmed.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
-   "https://gtaafterdark.com/guides/easter-egg-099/"
+   "https://gtaafterdark.com/guides/easter-egg-099/",
+   "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
   ],
   "kind": "Easter egg",
   "certainty": "Community map report",
@@ -32,8 +34,24 @@
    "storm",
    "lightning"
   ],
-  "spoiler": "Reports describe an opening high inside the globe after a strike. An aircraft may be needed for access.",
-  "type": "Easter egg"
+  "spoiler": "Players link the monument to a four-part numeric code puzzle where this monument supplies the digit 4, but no solution is confirmed.",
+  "type": "Easter egg",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/",
+    "https://gtaafterdark.com/guides/easter-egg-099/"
+   ],
+   "conflicts": [
+    "The lightning and globe-opening claims have no readable support."
+   ],
+   "note": "Single readable source (gtaboss.gg, location only); rockstarintel result was not fetched."
+  }
  },
  "maps": [
   {

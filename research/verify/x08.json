@@ -1,0 +1,38 @@
+{
+ "id": "x08",
+ "set": {
+  "prep": "Go alone as Jason or Lucia (a partner reportedly stops the unit opening) • separate save • optionally do the Haymarket balloon elevator prank first for different dialogue",
+  "steps": [
+   "Find the pistol icon north of the expressway and west of Panos Plaza; Big House Storage Inc. is the block just east. Walk round to the rear glass entrance.",
+   "At the reception counter take the doorway to its right to the elevators and select Storage Units.",
+   "When the doors open, turn left, turn left again at the ladder leaning against the blue storage units, walk past the metal stairs, then turn right at the end.",
+   "Open the second blue shutter on your left. Look for the SMILE / YOU'RE ON CAMERA sign and use the Drink prompt on the cup or drink on the stand.",
+   "When control returns you are already falling: press the Parachute prompt immediately and steer to clear ground."
+  ],
+  "retry": "Guides disagree on the unit (second on the left vs right of the elevator) and whether the storage floor is up or down, so follow the blue-shutter corridor and the camera sign. Waiting too long to open the parachute can end in a Wasted screen.",
+  "spoiler": "A prank in which you pass out and wake up falling from an aircraft. gta6.house says the Scared Shit Coveralls are added to your Wardrobe; GTA BOOM does not mention this."
+ },
+ "addSources": ["https://gta6.house/guides/gta-6-big-house-storage-helicopter-prank"],
+ "changes": [
+  "Replaced the unsupported prerequisite 'complete The wrong elevator' with the Haymarket balloon elevator prank, described as optional and giving extra dialogue.",
+  "Corrected the corridor/shutter wording (Open prompt on the second blue shutter; sign reads on camera) and made the floor direction neutral since guides differ.",
+  "Added go-alone requirement and parachute urgency; removed claim that the retry hinges on 'left-left-right' only, as the unit position is disputed."
+ ],
+ "evidence": {
+  "location": {"summary": "Big House Storage Inc. in southern Crosstown, rear entrance, reception, elevator to Storage Units, left-left-right to the second blue shutter on the left.", "urls": ["https://www.gtaboom.com/gta-6-helicopter-prank-storage-unit-easter-egg-96c2", "https://gta6.house/guides/gta-6-big-house-storage-helicopter-prank"]},
+  "trigger": {"summary": "Drink what is in the unit, black out, wake while falling, open the parachute at once.", "urls": ["https://www.gtaboom.com/gta-6-helicopter-prank-storage-unit-easter-egg-96c2", "https://gta6.house/guides/gta-6-big-house-storage-helicopter-prank"]}
+ },
+ "verification": {
+  "read": ["https://www.gtaboom.com/gta-6-helicopter-prank-storage-unit-easter-egg-96c2", "https://gta6.house/guides/gta-6-big-house-storage-helicopter-prank"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Drink item: GTA BOOM says a small white cup on a stand; gta6.house says purple liquid on a table.",
+   "Floor direction: gta6.house notes some players say the unit floor is upstairs; GTA BOOM says downstairs.",
+   "A search snippet (not read) said one guide places the unit to the right of the elevator; not used.",
+   "Whether a parachute is provided is unverified (GTA BOOM); coverall reward appears only on gta6.house.",
+   "Whether the Haymarket elevator prank changes anything is a hint only."
+  ],
+  "note": "The two pages share the same route wording in places but differ on details and neither credits the other."
+ }
+}

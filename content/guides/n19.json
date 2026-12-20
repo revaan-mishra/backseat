@@ -1,0 +1,64 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n19",
+  "title": "Lucia's skeleton-and-palm leather jacket",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Lucia",
+  "hook": "A story-reward jacket that can vanish from the wardrobe if you do not lock it in.",
+  "anchor": "Handed to Lucia at the end of the Chapter 1 mission Home Sweet Home; saved later at any clothing store with a wardrobe.",
+  "prep": "Keep a separate manual save before the Chapter 2 mission Girls' Trip.",
+  "steps": [
+   "Play Lucia through the Chapter 1 mission Home Sweet Home until the hospital sequence ends.",
+   "Check Lucia's wardrobe to confirm the leather jacket is on her.",
+   "Finish the Chapter 2 mission Girls' Trip, but do not return to the motel yet.",
+   "Visit a clothing store that has a wardrobe.",
+   "Save Lucia's current look as a custom outfit and check the jacket shows in the preview.",
+   "Make a separate manual save, then continue the story."
+  ],
+  "finish": "Lucia's Don't Trip Jacket, kept in a custom outfit.",
+  "retry": "One guide says it can still disappear after the motel cutscene even with the saved outfit; if so, reload the earlier manual save and repeat. Being spotted by police during the escape forces another route.",
+  "sources": [
+   "https://gamesfuze.com/guides/gta-6-how-to-get-and-permanently-keep-lucias-dont-trip-jacket/",
+   "https://www.keengamer.com/articles/guides/gta-6-best-outfits-for-lucia-and-jason-and-where-to-get-them/"
+  ],
+  "kind": "Outfit unlock",
+  "certainty": "Two guides agree; the keep-it method is not guaranteed",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gamesfuze.com/guides/gta-6-how-to-get-and-permanently-keep-lucias-dont-trip-jacket/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-outfits-for-lucia-and-jason-and-where-to-get-them/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Keengamer says save the outfit early in Chapter 2; gamesfuze says after Girls' Trip but before the motel.",
+    "Only gamesfuze gives the mission steps and the vanish-after-save warning."
+   ],
+   "note": "Pin is the hospital only as an orientation landmark; the jacket is not picked up anywhere."
+  },
+  "spoiler": "The jacket is given after Lucia escapes the burning house, calls Andy and rides to Vice City Hospital. The motel cutscene is at the Starlet Motel."
+ },
+ "maps": [
+  {
+   "id": "L2760",
+   "label": "Vice City Hospital, end of the Home Sweet Home sequence",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2760",
+   "near": "L2760"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

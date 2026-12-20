@@ -9,25 +9,46 @@
   "clock": "Any",
   "party": "Either",
   "hook": "A prepper’s first challenge is finding his front door.",
-  "anchor": "Freddie’s compound, north shore of Lake Leonida",
-  "prep": "Any chapter • save • approach on east side",
+  "anchor": "Freddie's compound, north of Lake Leonida in North Leonard County",
+  "prep": "Any chapter • manual save • automatic weapon for the retest",
   "steps": [
-   "Find the compound north of Lake Leonida in North Leonard County. The first visit is unmarked.",
-   "On its east side locate the shipping containers and loader. Get in the loader and shift the single ground-level container to expose stairs.",
-   "Use the tunnel into the compound. Meet Freddie and finish the first interaction.",
-   "Wait for the invitation to retest the compound. Return to its marker and work through the new bunker objectives."
+   "Find the unmarked compound north of Lake Leonida in North Leonard County, a fenced property with shipping containers and construction equipment.",
+   "The main gate intercom refuses entry. On the east side, get in the bulldozer or loader and push the ground-level container aside to reveal stairs and a tunnel.",
+   "Go through the tunnel into the compound, avoiding the proximity mines (red lights, beeping) and shooting down the two explosive drones.",
+   "Reach the bunker door and hear Freddie out; he adds himself to your contacts and says to come back later.",
+   "Keep playing until Freddie texts after several in-game days, then go to the marker at the compound to start Retest Freddie's Defenses.",
+   "The tunnel is now sealed. Climb the water tower in the northeast corner, drop onto the nearby building, and enter the compound.",
+   "Cross the minefield again, shoot down the drones (two, then three), and reach the bunker door.",
+   "Follow Freddie inside, have the drink, take part in the podcast, then choose to stay or leave when the hurricane warning appears; both finish the mission."
   ],
-  "finish": "The retest is completed when Freddie’s mission ends.",
-  "retry": "If no retest marker exists, complete the initial tunnel visit before waiting for the new invite.",
+  "finish": "The retest ends when you pick stay or leave during the hurricane warning; hurricane weather then unlocks and it counts toward Strangers & Freaks.",
+  "retry": "Make a manual save first. If no retest marker or text appears, make sure you reached the bunker door on the first visit and keep playing for several in-game days; repeated sleeping may not trigger it. If the water tower route is blocked, another guide suggests a bulldozer ramp against the fence.",
   "sources": [
-   "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/"
+   "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/"
   ],
   "kind": "Side story",
   "certainty": "Walkthrough",
-  "spoiler": "A prepper’s challenge with a cash reward.",
+  "spoiler": "Reward is cash from Freddie (PowerPyx says $10,000; other guides give other amounts) and hurricane weather unlock.",
   "mode": "Side stories",
   "category": "Easter eggs",
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "PowerPyx gives a $10,000 reward; KeenGamer mentions only the hurricane unlock and a Benefactor Dubsta, and search summaries of other sites give different cash amounts.",
+    "PowerPyx says the first visit ends at the bunker intercom, while KeenGamer says Freddie refuses entry at the bunker door; only KeenGamer mentions an alternate fence-jump route on the retest.",
+    "A search summary says the loader first-visit route and the water tower route differ by guide; the pages read here agree on container then tower."
+   ],
+   "note": "Two independent readable sites agree on location and trigger; reward amounts and minor details differ."
+  }
  },
  "maps": [
   {

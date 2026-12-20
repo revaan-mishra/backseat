@@ -1,0 +1,86 @@
+{
+ "slug": "kenton-dive-sites",
+ "group": "guide",
+ "title": "Kenton's dive sites",
+ "hook": "A Key Lento boat-charter owner pays for treasure pulled from wrecks, then needs help of a different kind.",
+ "theme": "Odd jobs",
+ "type": "Side mission",
+ "kind": "Strangers & Freaks questline",
+ "mode": "Side stories",
+ "region": "Key Lento",
+ "minutes": 90,
+ "clock": "Any",
+ "party": "Jason",
+ "anchor": "Kenton's counter at Island Dreams Boat Charters, Key Lento.",
+ "prep": "Take a boat with scuba gear and use the metal detector from the item wheel underwater; watch the oxygen bar on deep dives.",
+ "steps": [
+  "Finish the Chapter 1 mission Island Dreams as Jason; Nuestra Senora de la Noche and Etica Laxa are marked on the map.",
+  "Dive both sites with the metal detector and sell the treasures to Kenton ($200 each).",
+  "Wait for Kenton's message and check in with him; Urca de Cinco Torres, Nuestra Senora Lujuriosa and Urca de Santa Sierra open.",
+  "Dive those three sites and return the treasure.",
+  "In Chapter 3, start Maritime Dispute when Kenton contacts Jason: go to Gambit Bay, board the cargo ship, and dive to the sunken plane.",
+  "Recover the crates with balloons, swim back killing two underwater enemies with the speargun, and board through the side opening.",
+  "Enter cargo bay D, rescue Kenton, follow him out and surface.",
+  "Dive Belpoint Strait and the Bobcat Dive Site, then turn in the treasure."
+ ],
+ "finish": "Kenton's sets completed; at least 5 of 7 sets count toward 100%, and the mission gives a trophy.",
+ "retry": "If Belpoint Strait or Bobcat Dive Site is missing from the map in Chapter 3, finish Maritime Dispute first. Partial sets can be sold without losing progress.",
+ "spoiler": "Maritime Dispute earns the bronze trophy This Was No Boat Accident. Full sets pay a bonus (amount not stated).",
+ "certainty": "Several guides; fixed questline",
+ "sessionExcluded": true,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+  "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+  "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-treasure-locations-shipwreck-dive-sites/"
+ ],
+ "pins": [
+  {
+   "id": "L4394",
+   "label": "Island Dreams Boat Charters, Kenton's counter",
+   "kind": "landmark"
+  },
+  {
+   "id": "L3450",
+   "label": "Gambit Bay, Maritime Dispute cargo ship",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Kenton's shop is Island Dreams Boat Charters in Key Lento; seven sites around Key Lento, Belpoint and Bobcat Key; Maritime Dispute at Gambit Bay.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-treasure-locations-shipwreck-dive-sites/",
+    "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Island Dreams in Chapter 1 unlocks the first two sites; later sets follow Kenton's messages; Maritime Dispute in Chapter 3.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+    "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-treasure-locations-shipwreck-dive-sites/",
+    "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+   "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+   "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-treasure-locations-shipwreck-dive-sites/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Games.gg says Belpoint and Bobcat open in Chapter 3 via Maritime Dispute; keengamer says the dives begin in Chapter 1 and does not say which later sets unlock when.",
+   "Powerpyx says Kenton checks in after the first two sets while one note says after three sites; the exact trigger may vary.",
+   "Powerpyx lists Santa Sierra with Cinco Torres; keengamer says it joins later in the questline.",
+   "The mission is called Maritime Dispute on powerpyx and Maritime Disputes on games.gg.",
+   "No page states a reward for completing a full set beyond an unspecified bonus."
+  ],
+  "note": "Powerpyx pages count as one source; keengamer and games.gg are independent."
+ }
+}

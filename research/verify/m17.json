@@ -1,0 +1,55 @@
+{
+ "set": {
+  "clock": "Any",
+  "anchor": "Scarlet's roadside stand on the main road through Grayson, Lummox County (southern East Lummox per one guide)",
+  "prep": "Any chapter • have an aura reading from Scarlet first",
+  "steps": [
+   "Find Scarlet's roadside aura-reading stand; she has no map icon, so spot her purple-lit table by the road. Get a first reading and pay or take her tip.",
+   "Play on for a few in-game days until Scarlet texts you a photo and a location.",
+   "Go alone to the Return to Scarlet marker and agree to the second reading.",
+   "Use the Sit prompt on the empty chair and stay still through the reading."
+  ],
+  "finish": "Scarlet leaves after the second reading (no reward).",
+  "spoiler": "Mid-reading she looks past your character straight into the camera, panics and drives off, leaving her table behind.",
+  "retry": "The second reading depends on her text; if it has not come, keep playing a few more game days."
+ },
+ "addSources": [
+  "https://www.gtaboom.com/gta-6-scarlet-sun-both-encounters-db7f"
+ ],
+ "changes": [
+  "Removed 'Day suggested' and the 'mobile psychic stands with multiple setups' claim; the pages show one stand on the Grayson road.",
+  "Clarified that a first reading is required and the second reading is reached through her text.",
+  "Moved the camera-look payoff to spoiler."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Scarlet's roadside stand sits by the main road in Grayson in Lummox County.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+    "https://www.gtaboom.com/gta-6-scarlet-sun-both-encounters-db7f"
+   ]
+  },
+  "trigger": {
+   "summary": "After a first reading and a few in-game days, her text adds the Return to Scarlet marker for the second reading.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+    "https://www.gtaboom.com/gta-6-scarlet-sun-both-encounters-db7f"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+   "https://www.gtaboom.com/gta-6-scarlet-sun-both-encounters-db7f"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx puts her on the main road in Grayson; gtaboom says a lot north of a fork in southern East Lummox County.",
+   "Only powerpyx says to go alone and that the tip jar holds $30; gtaboom gives a $10 tip and no amount for the jar.",
+   "Neither page gives the exact delay beyond a few days (gtaboom gives none)."
+  ],
+  "note": "Independent sites."
+ },
+ "id": "m17"
+}

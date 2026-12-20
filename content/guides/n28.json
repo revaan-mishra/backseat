@@ -1,0 +1,66 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n28",
+  "title": "Tyrone's Kitty Litter labs",
+  "theme": "Odd jobs",
+  "region": "Across Leonida",
+  "minutes": 60,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "A chain of lab raids for a dealer named Tyrone, ending in one big finale.",
+  "anchor": "Starts with Tyrone in La Perle after the Chapter 3 story mission Here, Kitty Kitty; labs are spread across the city and the finale starts at a diner outside Grayson.",
+  "prep": "Bring body armor and a long gun for the finale. Inspect the clues in the Balsero, Salton and Vice-Dale labs or the finale marker may not show.",
+  "steps": [
+   "Finish the Chapter 3 story mission Here, Kitty Kitty, then talk to Tyrone as Jason.",
+   "Do the tutorial lab Destroy Synthetics Lab (East La Perle trailer park) and the following Take Out Kitty Litter lab jobs.",
+   "Hunt more labs using locations from Tyrone or Dook, or by exploring; clear each one.",
+   "Keep clearing labs until Tyrone calls about the finale Spin On This (one guide says 15 labs; others give no number).",
+   "Meet Tyrone and Dook at the diner outside Grayson and drive to the motel to the east.",
+   "Take the left stairs to the green door, deal with the guard, and get the trapdoor key from the clerk.",
+   "Open the trapdoor, clear the lab, and plant explosives on the two vats upstairs.",
+   "Hold off the second wave, regroup with Tyrone at the pipe hatch, and run through to the end.",
+   "Kill Rocky outside, then return to Tyrone to finish."
+  ],
+  "finish": "Each lab pays $2,000 or $2,500; Spin On This pays $10,000 and the Spin On This! trophy.",
+  "retry": "If the finale call does not come, check you inspected the clues in the Balsero, Salton and Vice-Dale labs. Labs are not missable and can be done in free roam after the story.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+   "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
+   "https://finalboss.io/gta-6-kitty-litter-labs",
+   "https://thedroidguy.com/gta-6-kitty-litter-spin-on-this-1294278",
+   "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Several guides; lab count and pins unresolved",
+  "mode": "Side stories",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+    "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
+    "https://finalboss.io/gta-6-kitty-litter-labs",
+    "https://thedroidguy.com/gta-6-kitty-litter-spin-on-this-1294278"
+   ],
+   "unreadable": [
+    "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/"
+   ],
+   "conflicts": [
+    "Lab count differs: PowerPyx says 14 (lists 13), finalboss.io says 20, droidguy lists 13.",
+    "Labs needed for the finale: finalboss.io says 15; others give no number.",
+    "Follow-up reward: finalboss.io mentions the W-10 SMG; other pages do not.",
+    "Only finalboss.io states Jason is needed for the unlock; PowerPyx lists Jason only for the finale."
+   ],
+   "note": "No map pin found for a diner outside Grayson or the labs, so stored as a lead."
+  },
+  "spoiler": "The Balsero central garage keypad code is 1999. After the finale, a follow-up visit to Tyrone's home may give his gold W-10 SMG and his best narcotics rate (one guide). Rocky dies from any hit, a headshot is quickest.",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

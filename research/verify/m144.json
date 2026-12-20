@@ -1,0 +1,41 @@
+{
+ "id": "m144",
+ "set": {
+  "prep": "Chapter 2 after Coffee Break or Chapter 3 (sources disagree) • separate save • on foot in Capri",
+  "steps": [
+   "At the Beacon Circle pavilion by the Bean Machine, find the gold-painted street performer and the police near them.",
+   "Get arrested without fighting: bump the performer and wait for officers, provoke an officer, or take a 1-2 star wanted level in central Capri and surrender.",
+   "After the cutscene you wake in a cage. Wait for officers to leave, then break the cage door.",
+   "Sneak up on the guard by the garage door from behind and search him for the cage keys.",
+   "Open the police car boot to take your gear and the unique shotgun before leaving.",
+   "Clear the remaining officers and free the other prisoners with keys or by shooting the locks.",
+   "Leave by car or by the boat at the dock."
+  ],
+  "finish": "You escape the compound by car or boat.",
+  "retry": "If you get the normal Busted screen, reload and try the stop again; do not run or fight. Players say cheap or swimwear outfits draw more attention and expensive ones may prevent it (single report). No time of day has been reported.",
+  "spoiler": "A hidden police compound north of town. The CPD Moreland 850 pump shotgun is in the car boot and is not given automatically."
+ },
+ "addSources": [],
+ "changes": [
+  "Rewrote the steps from the pages: the player is arrested and wakes in a cage, breaks out, takes the guard's keys, and escapes (the old steps had no cage or escape detail).",
+  "Named the item: the CPD Moreland 850 shotgun in the boot, which must be collected before leaving.",
+  "Removed 'follow the escape objectives inside the new location' vagueness and added the car or boat exit.",
+  "Added the dispute on the Chapter 2 (Coffee Break) vs Chapter 3 unlock."
+ ],
+ "evidence": {
+  "location": {"summary": "Start at the Beacon Circle Park pavilion by the Bean Machine in central Capri; the hideout is outside town to the north.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only", "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"]},
+  "trigger": {"summary": "Get arrested by Capri police (provoke, interrupt the performer stop, or surrender after a minor crime) and wake in a cage.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only", "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"]}
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only", "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Unlock point: Game8 says after Coffee Break (Chapter 2); GTABase says Chapter 3 (reported by choices); howtogta6 says Chapter 3.",
+   "A gold living-statue prisoner: VGC says savable if quick; other outlets cited by choices say she dies.",
+   "Outfit effect and the surrender route rest on player reports (howtogta6).",
+   "howtogta6 mentions two other prisoners and a trainee whose outcome is unconfirmed."
+  ],
+  "note": "Both pages agree on location and trigger; the choices page summarizes other outlets."
+ }
+}

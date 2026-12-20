@@ -1,0 +1,41 @@
+{
+ "id": "r69",
+ "set": {
+  "retry": "Players disagree on whether the garage opens. If it is locked, come back later or try the other character.",
+  "finish": "You have found a red-and-white Albany Devanity with the P05 ESD plate; scanning it with WAiNK gives its description."
+ },
+ "changes": [
+  "Replaced the 'excavator discriminator' retry with the reported door problem (howtogta6).",
+  "Noted that the exact driveway is not pinned by either page."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A farm in North Leonard County north of Lake Leonida; small garage opposite the farmhouse, near an excavator.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/christine-driveshaft-devanity",
+    "https://howtogta6.com/news/gta-6-christine-easter-egg-where-to-find-the-haunted-looking-driveshaft-devanity"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam, no mission or time requirement; open the garage door.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/christine-driveshaft-devanity",
+    "https://howtogta6.com/news/gta-6-christine-easter-egg-where-to-find-the-haunted-looking-driveshaft-devanity"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/christine-driveshaft-devanity",
+   "https://howtogta6.com/news/gta-6-christine-easter-egg-where-to-find-the-haunted-looking-driveshaft-devanity"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Both pages say the exact spot is not pinned precisely.",
+   "Only howtogta6 mentions whether the garage opens; gta6choices says garage or barn, howtogta6 garage (some call it barn).",
+   "The excavator is attributed to a community map by howtogta6, and to the guide by gta6choices."
+  ],
+  "note": "Exact farm spot is approximate."
+ }
+}

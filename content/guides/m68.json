@@ -9,18 +9,20 @@
   "clock": "Any",
   "party": "Either",
   "hook": "Help a very odd entrepreneur film a stunt on the beachfront.",
-  "anchor": "Park at south end of Ocean Beach",
-  "prep": "Any chapter • optional Bayside apartment lobby poster",
+  "anchor": "Park at the south end of Ocean Beach, near the port cranes",
+  "prep": "Chapter 3 • read the AudaCity ad on the apartment lobby bulletin board",
   "steps": [
-   "Go to the beachfront park at the southern tip of Ocean Beach. Look for the ramp and stuntman in white.",
-   "Speak to Papa Audacity to start his pitch.",
-   "Follow the marked ramp-side interaction at the end of the track, then return to the stuntman.",
-   "Stay until the stunt sequence completes and the objective clears."
+   "Read the AudaCity ad in your apartment lobby to add the map marker.",
+   "Go to the promo area in the park at the south end of Ocean Beach and talk to Papa Audacity in the white stunt suit.",
+   "Interact with the gas canister to fix the ramp, then run to the far end and use the canister there.",
+   "Return to the start of the ramp and interact with the front of the bike to light the fuse.",
+   "Talk to the AudaCity engineer nearby and choose Give Details."
   ],
-  "finish": "The Unknown Stuntman interaction resolves.",
-  "retry": "If the park is empty, read the related poster in the Bayside Apartment lobby or check the completed mission list.",
+  "finish": "The first of six Papa Audacity missions is done; there is no cash reward, but it counts toward Strangers & Freaks.",
+  "retry": "If the park is empty, read the ad on the lobby bulletin board first. Next, Meet the AudaCity Engineer unlocks a few in-game days later and needs the same character.",
   "sources": [
-   "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/"
+   "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
+   "https://holdtoreset.com/gta-6-the-unknown-stuntman-guide/"
   ],
   "kind": "Side story",
   "certainty": "Walkthrough",
@@ -48,7 +50,23 @@
    ]
   ],
   "type": "Side mission",
-  "next": "n07"
+  "next": "n07",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
+    "https://holdtoreset.com/gta-6-the-unknown-stuntman-guide/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Poster location: PowerPyx says the Bayside Apartment lobby, HoldToReset says VC Heights Apts lobby.",
+    "Only HoldToReset says the next mission needs the same character and that you light the canister at the ramp's far end for the fire platform.",
+    "HoldToReset puts the engineer at the promo tent; the existing followup says La Perle for the next mission, which neither page confirms."
+   ],
+   "note": "Two independent sites agree on location and steps."
+  }
  },
  "maps": [
   {

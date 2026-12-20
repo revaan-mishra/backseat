@@ -12,21 +12,41 @@
   "anchor": "Woodhatch gun store, southern Capri",
   "prep": "None",
   "steps": [
-   "Mark Woodhatch in southern Capri. From there walk about 70 m northwest to the park opposite the hospital Emergency entrance.",
-   "Look for the gazebo with the dark roof. Stand by the spout of the stone fountain.",
-   "Use the Drink prompt and inspect the temporary status effect."
+   "Set a waypoint on the Woodhatch gun store in southern Capri, then walk about 70 m northwest to the small park opposite the hospital.",
+   "Find the gazebo with the dark roof and the stone fountain with a metal spout.",
+   "Stand at the spout and use the Drink prompt.",
+   "Check the Health, Stamina and Focus buffs."
   ],
   "finish": "You have tried the fountain.",
-  "retry": "If the prompt is absent, move around the spout. The benefit is reported as temporary.",
+  "retry": "Guides disagree slightly on direction from Woodhatch (northwest vs a short way west), so look for the hospital and the dark-roofed gazebo. The buff is temporary, and the fountain reportedly needs a few in-game days before it works again.",
   "sources": [
-   "https://www.gta6choices.com/locations/easter-eggs/capri-fountain-of-youth"
+   "https://www.gta6choices.com/locations/easter-eggs/capri-fountain-of-youth",
+   "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc",
+   "https://gta6info.com/wiki/Fountain_of_Youth"
   ],
   "kind": "Local interaction",
   "certainty": "Several guides",
-  "spoiler": "Temporary boost to health, stamina and focus.",
+  "spoiler": "Drinking gives a temporary boost to Health, Stamina and Focus (both protagonists). A night-time floor hatch beside it (1-5 AM) is a single unconfirmed player report.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/capri-fountain-of-youth",
+    "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc",
+    "https://gta6info.com/wiki/Fountain_of_Youth"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Direction from Woodhatch: GTA BOOM says northwest, Space4Games (via choices) says a short way west.",
+    "Buff duration is not specified on any read page; some videos claim a permanent effect, which pages contradict.",
+    "A 1-5 AM floor hatch beside the fountain is reported by one player only (gta6info) and is unconfirmed; not added to steps."
+   ],
+   "note": "choices credits GTA BOOM for the direction, but gta6info is separate and agrees on area and trigger."
+  }
  },
  "maps": [
   {

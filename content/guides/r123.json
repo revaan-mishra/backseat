@@ -5,13 +5,13 @@
   "title": "Ghosts Exposed wagon",
   "region": "Capri",
   "anchor": "Fortuna Street",
-  "prep": "Look up at the roofline first.",
+  "prep": "",
   "steps": [
-   "Follow Fortuna Street at low speed. Search for oversized Halloween decorations.",
-   "Use the giant skeleton as the landmark and approach the driveway underneath.",
-   "Look for the Ghosts Exposed lettering on the wagon."
+   "Drive to Fortuna Street in Capri at low speed and look for a house decorated for Halloween.",
+   "Spot the giant skeleton on the roof and approach the driveway below.",
+   "Check the driveway for the Parkland wagon with the Ghosts Exposed paint job."
   ],
-  "retry": "The driveway is the destination. You do not need to enter the house.",
+  "retry": "The wagon is parked in the driveway and unlocked; you do not need to go inside.",
   "hook": "Fortuna Street",
   "minutes": 15,
   "party": "Either",
@@ -26,7 +26,22 @@
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
   "category": "Easter eggs",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/ghosts-exposed-parkland",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Fortuna Street and the giant skeleton appear on gtaside only.",
+    "gta6choices pin is at the Woodhatch gunsmith, an approximation."
+   ],
+   "note": "Agreement is on Capri and the Halloween house."
+  }
  },
  "maps": [
   {

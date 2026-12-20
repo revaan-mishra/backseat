@@ -1,0 +1,61 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n27",
+  "title": "Free Surgical Mask in northern Capri",
+  "theme": "Hidden places",
+  "region": "Capri",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A free mask is sitting on a workbench in a waterfront building in north-east Capri.",
+  "anchor": "A boat shed or workshop at the harbour in north-east Capri, with a workbench inside.",
+  "prep": "Be ready to lose a wanted level after grabbing it (one guide says pickup draws police).",
+  "steps": [
+   "Head to the north-east harbour area of Capri.",
+   "Look for the boat shed or workshop near a sign reading \"Land Ho\".",
+   "Go inside and find the red workbench with a wrench on it.",
+   "Press the pickup prompt at the workbench to take the Surgical Mask.",
+   "Escape any police response if a wanted level appears.",
+   "Equip it from a safehouse wardrobe (Accessories, Masks, Unique) or from the loadout wheel Items tab."
+  ],
+  "finish": "Surgical Mask",
+  "retry": "Guides disagree on the building type (boat shed, workshop, hangar); if the first building is empty, check the neighbouring waterfront sheds in north-east Capri.",
+  "sources": [
+   "https://patchcrazy.co.uk/how-to-get-gas-mask-and-surgical-mask-in-gta-6/",
+   "https://rankedboost.com/gta/clothes/secret/",
+   "https://xboxplay.games/gta-6/gta-6-all-masks-where-to-get-them-complete-list-77887",
+   "https://www.ezg.com/blog/gta-6-free-rare-masks-locations",
+   "https://www.keengamer.com/articles/guides/gta-6-all-mask-locations-and-where-to-buy-masks/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Several guides; description of the building varies",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://patchcrazy.co.uk/how-to-get-gas-mask-and-surgical-mask-in-gta-6/",
+    "https://rankedboost.com/gta/clothes/secret/",
+    "https://xboxplay.games/gta-6/gta-6-all-masks-where-to-get-them-complete-list-77887",
+    "https://www.keengamer.com/articles/guides/gta-6-all-mask-locations-and-where-to-buy-masks/"
+   ],
+   "unreadable": [
+    "https://www.ezg.com/blog/gta-6-free-rare-masks-locations"
+   ],
+   "conflicts": [
+    "Building is described as a boatyard shed (rankedboost), harbour workshop near Land Ho sign (patchcrazy) and hangar (xboxplay).",
+    "Only patchcrazy says pickup causes a wanted level and gives equip steps.",
+    "No matching named place in the pin list, so no pin."
+   ],
+   "note": "ezg.com is a blocked host and was not fetched; keengamer does not cover this mask."
+  },
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

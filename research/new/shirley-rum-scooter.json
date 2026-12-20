@@ -1,0 +1,84 @@
+{
+ "slug": "shirley-rum-scooter",
+ "group": "guide",
+ "title": "Shirley's neighbourhood errands",
+ "hook": "A neighbour in Key Lento has two small favours, and they will not wait forever.",
+ "theme": "Odd jobs",
+ "type": "Side mission",
+ "kind": "Side story",
+ "mode": "Side stories",
+ "region": "Key Lento",
+ "minutes": 20,
+ "clock": "Any",
+ "party": "Jason",
+ "anchor": "Shirley calls out near Jason's house in Key Lento once four Chapter 1 missions are done.",
+ "prep": "Finish Gear Up, Lab Fees, Just a Scratch and Unwanted Attention first. Save manually before starting Tourist Trap.",
+ "steps": [
+  "Walk near Jason's house or drive his street until Shirley calls out, then agree to fetch her rum.",
+  "Go to Three Sheets Liquor, south of Jason's house, and ask the clerk for the rum.",
+  "Optionally ask the clerk about the bird noises; this marks the Exotic Animals Front for later.",
+  "Take the bottle back to Shirley to finish Get Shirley's Rum.",
+  "About a day later, accept Steal the Scooter and cross to Peggy's house behind Shirley's, by swimming or driving round.",
+  "Take the scooter from Peggy's driveway beside the stairs; answer or ignore Peggy if she comes out.",
+  "Ride the scooter back by road while Peggy chases on foot.",
+  "Drive the scooter through Shirley's porch door into her house to finish."
+ ],
+ "finish": "Both errands are done, which completes Shirley's questline. The rum errand gives a Focus increase and a Professional Criminal rating increase; the scooter gives no stat reward. Neither is needed for trophies or 100%.",
+ "retry": "If Shirley does not call out, confirm the four Chapter 1 missions are finished and walk along Jason's street. Steal the Scooter only unlocks about a day after the rum delivery.",
+ "spoiler": "The scooter is meant to cheer up Peggy, and Peggy falls over partway through the chase, so there is no real danger. The clerk's bird-noise answer unlocks the Exotic Animals Front illegal operation behind the store.",
+ "certainty": "Several guides; fixed questline, missable",
+ "sessionExcluded": true,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-shirley-missions-how-to-complete-get-shirleys-rum-and-steal-the-scooter/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-shirleys-rum-mission-walkthrough/",
+  "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+  "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/"
+ ],
+ "pins": [
+  {
+   "id": "L266",
+   "label": "Jason's House, Key Lento",
+   "kind": "landmark"
+  },
+  {
+   "id": "L3176",
+   "label": "Three Sheets Liquor",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Shirley lives near Jason's house in Key Lento; the rum is bought at Three Sheets Liquor to the south.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-shirley-missions-how-to-complete-get-shirleys-rum-and-steal-the-scooter/",
+    "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-shirleys-rum-mission-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Four Chapter 1 missions unlock Shirley; the scooter job follows a day after the rum; both vanish when Tourist Trap starts.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-shirley-missions-how-to-complete-get-shirleys-rum-and-steal-the-scooter/",
+    "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+    "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-shirleys-rum-mission-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-shirley-missions-how-to-complete-get-shirleys-rum-and-steal-the-scooter/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-shirleys-rum-mission-walkthrough/",
+   "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+   "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "games.gg says the rum errand has no cash payout while keengamer and powerpyx list a Focus and criminal rating increase.",
+   "powerpyx says Shirley appears once Pipework unlocks, while keengamer and games.gg name four missions as the prerequisite.",
+   "Whether the cash rewards differ is not stated by any page."
+  ],
+  "note": "Powerpyx pages count as one site; keengamer and games.gg are separate."
+ }
+}

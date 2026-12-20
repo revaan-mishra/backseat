@@ -1,0 +1,68 @@
+{
+ "slug": "randys-wish-list",
+ "group": "guide",
+ "title": "Randy's Wish List",
+ "hook": "Randy keeps a running list of cars he wants stolen and delivered, and the list grows as you work through it.",
+ "theme": "Cinema & cars",
+ "type": "Side mission",
+ "kind": "Side story",
+ "mode": "Side stories",
+ "region": "Vice City",
+ "minutes": 90,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Starts from Randy's call in Chapter 3 after the mission Clonin' Keys, Makin' Gs; deliveries go to Randy's showroom in Balsero.",
+ "prep": "Finish Clonin' Keys, Makin' Gs (Chapter 3) first; it gives you the Key Cloner. Expect advanced trackers on many cars, so keep moving and lose any wanted level before delivering. Either Jason or Lucia can do it.",
+ "steps": [
+  "Finish the Chapter 3 mission Clonin' Keys, Makin' Gs, where you steal the Granforma Zorrusso from Hathaway Apartments in Ocean Beach for Randy and receive the Key Cloner.",
+  "Open Map > Robberies to track Randy's Wish List and see the car he currently wants.",
+  "Go to the listed spot for each car (Pegassi Vitello, Pegassi Infernus, Buckingham Windsor Drop, Pegassi Toros, Pegassi Tempesta and so on) and steal it; spawns vary, so leave and return or save and reload if a car is missing.",
+  "Drive each car to Randy's showroom in Balsero before the tracker gets you caught; yellow trackers punish stopping and advanced ones punish driving slowly.",
+  "Keep the car undamaged (a gas station just north of the showroom can repair it) for the condition bonus.",
+  "After the main list, take Randy's extra requests such as the Invetero Coquette D10, the Declasse '64 Mamba GT and the Truffade Thrax, then follow his next call."
+ ],
+ "finish": "The Wish List is cleared and Randy's chain moves on; delivery payments are paid per car and reduced by damage.",
+ "retry": "No formal deadline is listed, but cars with advanced trackers force a chase if you linger. If a car does not appear, leave the area and come back, or save and reload. Some cars only show at certain times of day.",
+ "spoiler": "Sixteen listed cars pay between about $3,150 (Bravado Banshee) and $21,250 (Granforma Zorrusso); a perfect-condition delivery can add up to $10,000. The Banshee theft from the showroom gives the Capitol Offense trophy. The Dale Mamba special request (Leaf Links mansion, need the physical key inside) pays $12,110 and unlocks advanced tracker registration; the Mansion Thrax request needs the Waxman Island ferry to Dalton Island. One guide says the Wish List ends with Steal the Coquette D10; the other describes a final Delivery Day mission ($25,000, Millport port) after which Randy gives you Raul's Pegassi Tempesta permanently and access to the Domestic Timbers garage. Code for the Infernus lockup: 5270 at the south stairwell door, 7th floor.",
+ "certainty": "Two readable guides agree on start and delivery; per-car spots and the ending differ in detail",
+ "sessionExcluded": true,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/",
+  "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+  "https://games.gg/grand-theft-auto-vi/guides/all-randys-car-locations-gta-6/"
+ ],
+ "pins": [
+  {"id": "L54", "label": "Hathaway Apartments, Ocean Beach (first car, Zorrusso)", "kind": "landmark"}
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both guides place the opening theft at Hathaway Apartments/Ocean Beach and deliveries at Randy's showroom in Balsero; the list is tracked under Map > Robberies.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/",
+    "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both guides say it opens in Chapter 3 after Clonin' Keys, Makin' Gs, playable as either character.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/",
+    "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/",
+   "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Keengamer says the Wish List leads into Dale Mamba, Mansion Thrax and Delivery Day, while PowerPyx says the next quest is Steal the Coquette D10.",
+   "Keengamer places the Pegassi Tempesta and Piccia Furia on a Vespucci Island driveway with alternate spots; PowerPyx gives only house-position directions on Vespucci Island.",
+   "Keengamer gives a Zorrusso payout of $21,250 while PowerPyx lists it as no reward; the mission name is spelled Clonin' Keys, Makin' GS vs Gs.",
+   "Neither guide gives a delivery time limit; only time-of-day windows for some cars (Keengamer)."
+  ],
+  "note": "Items other than the opening mission were not checked on games.gg, which was not read."
+ }
+}

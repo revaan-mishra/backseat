@@ -1,0 +1,70 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n25",
+  "title": "The Blue Shutter Prank",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Solo",
+  "hook": "A storage unit in Crosstown holds a prank that ends somewhere high above the city.",
+  "anchor": "Big House Storage in south Crosstown, west of Panos Plaza.",
+  "prep": "Go alone, without a partner. Save before you start.",
+  "steps": [
+   "Go to the Big House Storage building in south Crosstown, west of Panos Plaza.",
+   "Enter at the rear and ride the lift up to the storage floor.",
+   "Find the blue shutter with a small SCARED SHIT sticker above the keypad.",
+   "Crouch and lift the shutter, then walk inside.",
+   "Drink from the cup on the stool.",
+   "When you wake mid-fall, open the parachute as soon as the prompt shows and land safely.",
+   "Open your Wardrobe and equip the new coveralls."
+  ],
+  "finish": "Scared Shit Coveralls (red jumpsuit) added to your Wardrobe. No cash or trophy.",
+  "retry": "The unit will not open if a partner is with you, so go alone. If the landing goes wrong, reload your save and try the fall again.",
+  "sources": [
+   "https://holdtoreset.com/how-to-get-the-scared-shit-coveralls-in-gta-6/",
+   "https://rankedboost.com/gta/clothes/secret/",
+   "https://www.magicgameworld.com/gta-6-scared-shit-coveralls-guide-big-house-storage-and-the-purple-cup/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-heist-outfit-how-to-get-red-jumpsuit/"
+  ],
+  "kind": "Outfit unlock",
+  "certainty": "Two guides agree; fixed location",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://holdtoreset.com/how-to-get-the-scared-shit-coveralls-in-gta-6/",
+    "https://rankedboost.com/gta/clothes/secret/"
+   ],
+   "unreadable": [
+    "https://www.magicgameworld.com/gta-6-scared-shit-coveralls-guide-big-house-storage-and-the-purple-cup/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-heist-outfit-how-to-get-red-jumpsuit/"
+   ],
+   "conflicts": [
+    "Only holdtoreset gives the in-building route and the Chapter 3 requirement; rankedboost text was truncated before the full steps.",
+    "holdtoreset places the unit between Rockridge and Panos Plaza while rankedboost says west of Panos Plaza."
+   ],
+   "note": "Rankedboost summary confirmed the trigger but its detailed section was not readable."
+  },
+  "spoiler": "The cup is drugged, you black out and wake up in free fall wearing the jumpsuit; not opening the parachute is fatal."
+ },
+ "maps": [
+  {
+   "id": "L1540",
+   "label": "Big House, Crosstown (likely the storage building; unconfirmed)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1540",
+   "near": "L1540"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

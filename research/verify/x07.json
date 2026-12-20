@@ -1,0 +1,42 @@
+{
+ "id": "x07",
+ "set": {
+  "prep": "Chapter 3 (after Meet the Heders) • Cut-Off Tool from that chapter",
+  "steps": [
+   "Go to the Lake Bonner estate after midnight in-game; no map marker appears and a chime plays near each body.",
+   "At the south end, behind the house with the red-painted wall, read the note by the first victim.",
+   "Go to the house further north with blood by its garage; open the shutter or side door and read the note.",
+   "At the pool behind a house in the southwest of the estate, read the notebook or note by the victim.",
+   "At the building site southwest of the estate, cut the padlock of the SCOOP shipping container beside the construction vehicle with the Cut-Off Tool and read the fourth note (it appears only after the other three).",
+   "Go to the northwest house near the end of the street; the front door stays locked, so use the open side door, turn left and read the HOA rulebook or notebook.",
+   "Fight Karen, who uses pepper spray then a knife, and finish the encounter."
+  ],
+  "finish": "Karen is defeated and the house can be searched.",
+  "retry": "Bodies appear only at night, so return after midnight if scenes are empty. If the container victim is missing, read the other three notes first. Guides differ on the exact time window (after midnight vs 9 PM-5 AM).",
+  "spoiler": "A fictional HOA killer in the northwest house. Rewards are disputed: some guides report none, others about $400-420 and a dirt bike (Maibatsu Memorial Sanchez)."
+ },
+ "addSources": ["https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"],
+ "changes": [
+  "Added the fight details (pepper spray then knife, kill her) in place of 'follow the encounter'.",
+  "Clarified the fourth victim only appears after the other three and that the first three can be done in any order (choices).",
+  "Replaced 'reward reports differ' detail with the actual conflict: none vs cash and a dirt bike; cash is $420 (choices) vs $400 (holdtoreset).",
+  "Added no-marker and chime hints and the note-vs-notebook wording difference for the pool victim."
+ ],
+ "evidence": {
+  "location": {"summary": "Lake Bonner estate in southern Waning Sands: four victims south, north, southwest and a construction site, then a northwest house near the street end.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/killer-karen-lake-bonner", "https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"]},
+  "trigger": {"summary": "Visit after midnight, read all four victims' notes (Cut-Off Tool for the container), then enter the northwest house via the open side door to trigger Karen.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/killer-karen-lake-bonner", "https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"]}
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/easter-eggs/killer-karen-lake-bonner", "https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Rewards: none vs cash and a dirt bike; cash $420 in a drawer (choices) vs $400 in a box in the garage (holdtoreset).",
+   "Time window: most say after midnight, one source says 9 PM to 5 AM.",
+   "Pool victim: by or in the pool; notebook vs note wording; one guide says the garage victim is in the northern section, another gives a different position.",
+   "One guide says sitting on the dirt bike starts the fight and may skip needing all four notes; others say all four first.",
+   "Chapter 3 requirement: choices says after Meet the Heders; holdtoreset only says the Cut-Off Tool comes from Chapter 3 and no mission trigger is needed."
+  ],
+  "note": "Two sites read directly; holdtoreset does not credit gta6choices."
+ }
+}

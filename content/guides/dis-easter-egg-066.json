@@ -10,15 +10,16 @@
   "party": "Either",
   "hook": "Check how a Grayson property changes between visits.",
   "anchor": "Burning House · Grayson",
-  "prep": "Multiple visits. No fixed interval is established.",
+  "prep": "Only the location is documented; the behavior is unconfirmed.",
   "steps": [
-   "Find the property about 30 m from Williams Guest House in Grayson. Frame the front of the house so you can recognise it later.",
-   "If you witness a fire here, leave and check the same facade on later trips."
+   "Go to Grayson and find the Burning House, close to the Williams Guest House.",
+   "Frame the front of the house so you can recognise it on later visits."
   ],
   "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
-  "retry": "An intact house is possible. The initial event is random. There is no confirmed trigger.",
+  "retry": "No readable page describes how or when the house changes, so it may look unchanged.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://libertycity.net/map/gta6/5613-burning-house.html"
   ],
   "kind": "Easter egg",
   "certainty": "Community map report",
@@ -32,8 +33,23 @@
    "construction",
    "fire"
   ],
-  "spoiler": "Community reports describe gradual rebuilding after the fire.",
-  "type": "Easter egg"
+  "spoiler": "",
+  "type": "Easter egg",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://libertycity.net/map/gta6/5613-burning-house.html"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "The rebuilding behavior is not supported by any readable page."
+   ],
+   "note": "Single readable source, location only; no trigger evidence found."
+  }
  },
  "maps": [
   {

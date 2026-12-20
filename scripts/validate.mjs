@@ -36,14 +36,16 @@ const TYPES = ['Side mission', 'Easter egg', 'Mystery', 'Collectible', 'Activity
 for (const r of data.routes) assert(TYPES.includes(r.type), `Guide ${r.id} has type "${r.type}"`);
 for (const r of data.references) assert(r.type === 'Lead', `Lead ${r.id} has type "${r.type}"`);
 // Verification records: what was read, how many independent sources agree, and what conflicts.
-const STATUSES = ['verified', 'agreed', 'single-source', 'disputed'], verifiedCount = {};
+const STATUSES = ['verified', 'agreed', 'single-source', 'disputed', 'unconfirmed'], verifiedCount = {};
 for (const r of routes) {
   const v = r.verification; if (!v) continue;
   assert(STATUSES.includes(v.status), `${r.id}: bad verification status "${v.status}"`);
   assert(/^\d{4}-\d{2}-\d{2}$/.test(v.checked), r.id + ': verification.checked must be YYYY-MM-DD');
-  assert(Array.isArray(v.read) && v.read.length >= 1, r.id + ': verification.read lists the pages actually read');
+  if (v.status !== 'unconfirmed') assert(Array.isArray(v.read) && v.read.length >= 1, r.id + ': verification.read lists the pages actually read');
+  assert(Array.isArray(v.read), r.id + ': verification.read must be an array');
   for (const u of [...v.read, ...(v.unreadable || [])]) { https(u); assert(r.sources.includes(u), `${r.id}: ${u} is read/unreadable but not in sources[]`); }
-  assert(Number.isInteger(v.independent) && v.independent >= 1 && v.independent <= v.read.length, r.id + ': independent must be 1..pages read');
+  if (v.status === 'unconfirmed') assert(v.independent === 0, r.id + ': unconfirmed means 0 supporting sources');
+  else assert(Number.isInteger(v.independent) && v.independent >= 1 && v.independent <= v.read.length, r.id + ': independent must be 1..pages read');
   assert(Array.isArray(v.conflicts) && v.conflicts.every(c => typeof c === 'string' && c.length > 8), r.id + ': conflicts must be descriptive strings');
   if (v.status === 'verified') assert(v.independent >= 2, r.id + ': "verified" needs 2+ independent sources');
   if (v.status === 'single-source') assert(v.independent === 1, r.id + ': single-source means exactly one');

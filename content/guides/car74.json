@@ -4,27 +4,51 @@
   "id": "car74",
   "title": "Spiderweb Coquette",
   "region": "Keys",
-  "anchor": "Dolphin Drive, party house south of the bridge",
-  "prep": "Snap Gun useful. Keep the leading zero.",
+  "anchor": "Dolphin Drive, raised yellow house, Key Lento",
+  "prep": "Snap Gun useful for the locked front door. Keep the leading zero.",
   "steps": [
-   "East of the gas station find the seal mailbox wearing a traffic cone. Take the outside stairs.",
-   "Look near the upstairs kitchen for a framed car photo. Read its date in US order.",
-   "Downstairs use 092319 on the grey pedestrian door beside the garage. Operate the shutter switch inside."
+   "Find the raised yellow house on Dolphin Drive in Key Lento.",
+   "Take the outside stairs; use a Snap Gun or break the locked front door.",
+   "Find the framed photo of a red car on the beach near the kitchen and read its date.",
+   "Downstairs, use the keypad by the grey door (not the roll-up) with the date digits from the spoiler.",
+   "Flip the switch by that door to raise the shutter."
   ],
-  "retry": "Use the keypad on the smaller door, away from the roll-up shutter.",
+  "retry": "Use the keypad on the smaller grey door, not the roll-up shutter.",
   "hook": "Dolphin Drive, party house south of the bridge",
   "minutes": 25,
   "party": "Either",
   "clock": "Any",
   "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/spiderweb-coquette-party-house"
+   "https://www.gta6choices.com/locations/hidden-cars/spiderweb-coquette-party-house",
+   "https://rarethief.com/gta-vi-garage-codes-guide/",
+   "https://www.gta-companion.com/guides/hidden-cars",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "spoiler": "Photo date 09/23/19 gives code 092319, including the leading zero.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://www.gta-companion.com/guides/hidden-cars",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Rarethief puts the house at the north end of Key Lento, gta-companion says south-east Key Lento.",
+    "Gta-companion does not mention a Snap Gun."
+   ],
+   "note": "Verified by two sites on location and code."
+  }
  },
  "maps": [
   {

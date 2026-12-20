@@ -4,19 +4,21 @@
   "id": "r124",
   "title": "Brian’s Penumbra FF",
   "region": "Vice City",
-  "anchor": "Neptune Circle, Vespucci Island",
-  "prep": "Bring the Snap Gun and Slim Jim if unlocked.",
+  "anchor": "Neptune Circle, Vespucci Island, Rialto Islands",
+  "prep": "A Slim Jim (from Moses in Chapter 2) or a way to smash the window; a Snap Gun is optional for the side door. Have about $6,750 if you want to register it.",
   "steps": [
-   "Cross Catalan Island to the central oval island. Look north of the through road for a villa midway along the block.",
-   "Follow the hedge to the small gate. Go up the driveway to the door beside the wide garage shutter.",
-   "Inside, check the alarm panel and raise the shutter. Look for the green tuner."
+   "Cross Catalan Island to Vespucci Island, the middle oval island of the Rialto Islands.",
+   "Look on the north side of the through road, near the middle of the island, for a large villa off Neptune Circle.",
+   "Hop the hedge, go through the small gate and up the driveway to the side door beside the wide garage door.",
+   "Inside the garage, switch off the alarm at the wall panel, then open the main garage door from inside.",
+   "Get into the lime-green Penumbra FF (Slim Jim or smashed window) and drive out."
   ],
-  "retry": "If you reach the easternmost island, turn back one bridge.",
-  "hook": "Neptune Circle, Vespucci Island",
+  "retry": "Switch the alarm off before leaving or police are called. If you miss the island, you want the middle oval one, not the others.",
+  "hook": "A lime-green coupe from a street-racing film sits in a villa garage.",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "You have the lime-green Penumbra FF, a fast but fragile early-game car; registering costs about $6,750 or is free on your first registration with Moses.",
   "sources": [
    "https://www.gta6choices.com/locations/hidden-cars/brians-penumbra-ff",
    "https://howtogta6.com/secrets/paul-walker-eclipse"
@@ -25,7 +27,23 @@
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/brians-penumbra-ff",
+    "https://howtogta6.com/secrets/paul-walker-eclipse"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 calls it Paul Walker's Eclipse rather than Penumbra FF.",
+    "howtogta6 requires the Slim Jim (Chapter 2); gta6choices says a Slim Jim or a smashed window works.",
+    "howtogta6 says you can pick the lock or break the door with the Snap Gun; gta6choices calls the Snap Gun optional."
+   ],
+   "note": "Two independent sites agree on place and access; neither mentions Neptune Circle together except gta6choices."
+  }
  },
  "maps": [
   {

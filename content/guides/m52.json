@@ -9,17 +9,20 @@
   "clock": "Any",
   "party": "Either",
   "hook": "A local character has a string of small, specific jobs.",
-  "anchor": "Yasmani’s phone requests; Casa De Empeno first recommended",
-  "prep": "Boobie Time complete • active job",
+  "anchor": "Yasmani's call after Boobie Time; Casa de Empeno is the recommended first store",
+  "prep": "Boobie Time complete (Chapter 3)",
   "steps": [
-   "Check Yasmani’s message and select the Casa De Empeno job in the in-game map.",
-   "Complete the marked in-game robbery objective and return the requested item to Yasmani.",
-   "Collect the Snap Gun unlock after the first delivery. Choose another available job from the map."
+   "After Boobie Time, wait for Yasmani's call; the job lists three store objectives.",
+   "Pick Casa de Empeno first: park outside, enter, and go to the back office.",
+   "Destroy the footage at the security box left of the safe, open the safe and take the Buffalo Skull Chain, then escape police.",
+   "Deliver it to Yasmani at Tropik Haze to get the Snap Gun.",
+   "Use the Snap Gun on the back doors of the other two stores in any order, then deliver those pieces."
   ],
-  "finish": "One of Yasmani’s requests is resolved; the rest remain selectable.",
-  "retry": "Return after the first job before taking another so you unlock the relevant tool. If no marker, check Boobie Time and messages.",
+  "finish": "All three pieces are delivered for about $20,000 plus extra loot you sold; the Snap Gun is yours.",
+  "retry": "The stores can be done in any order, but starting with Casa de Empeno (no back door) lets you earn the Snap Gun first. If no objective appears, check that Boobie Time is complete and look in the Story list.",
   "sources": [
-   "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+   "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/"
   ],
   "kind": "Repeatable job",
   "certainty": "Walkthrough",
@@ -50,7 +53,23 @@
     "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/"
    ]
   ],
-  "type": "Side mission"
+  "type": "Side mission",
+  "spoiler": "Safe codes: Casa de Empeno 1680, Richardson Jewelry 6815, Donovan Banks & Co. 0104.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "PowerPyx says the Snap Gun comes after the first delivery; KeenGamer says by selling the chain at Tropik Haze, consistent but only KeenGamer names the location.",
+    "PowerPyx says the Snap Gun makes police slower; KeenGamer says the alarm stays armed and you must still disarm the panel."
+   ],
+   "note": "Existing guide's 'repeatable job' kind is not supported by either page; kind field left unchanged."
+  }
  },
  "maps": [
   {

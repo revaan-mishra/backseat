@@ -10,25 +10,45 @@
   "party": "Either",
   "hook": "The local police are hiding an unusual optional mission.",
   "anchor": "Beacon Circle Park pavilion near Bean Machine, Capri",
-  "prep": "Chapter 3 recommended • separate save",
+  "prep": "Chapter 2 after Coffee Break or Chapter 3 (sources disagree) • separate save • on foot in Capri",
   "steps": [
-   "Walk around the pavilion and look for local police with the street performer. Interact if the stop occurs.",
-   "Follow the in-game encounter until arrested, rather than fleeing. A minor offence in Capri followed by surrender may also trigger it.",
-   "Wait for the next scene; follow the escape objectives inside the new location.",
-   "Search the open police-car boot before leaving, recover your equipment and inspect the optional unique item. Complete the remaining marked objectives."
+   "At the Beacon Circle pavilion by the Bean Machine, find the gold-painted street performer and the police near them.",
+   "Get arrested without fighting: bump the performer and wait for officers, provoke an officer, or take a 1-2 star wanted level in central Capri and surrender.",
+   "After the cutscene you wake in a cage. Wait for officers to leave, then break the cage door.",
+   "Sneak up on the guard by the garage door from behind and search him for the cage keys.",
+   "Open the police car boot to take your gear and the unique shotgun before leaving.",
+   "Clear the remaining officers and free the other prisoners with keys or by shooting the locks.",
+   "Leave by car or by the boat at the dock."
   ],
-  "finish": "The secret mission resolves when you escape; make sure you collected the item before leaving.",
-  "retry": "Sources disagree whether it starts after Coffee Break or from Chapter 3. If you just get a normal Busted screen, reload the save and try the street stop another time.",
+  "finish": "You escape the compound by car or boat.",
+  "retry": "If you get the normal Busted screen, reload and try the stop again; do not run or fight. Players say cheap or swimwear outfits draw more attention and expensive ones may prevent it (single report). No time of day has been reported.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only",
    "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"
   ],
   "kind": "Secret mission",
   "certainty": "Community guides; trigger disputed; missable",
-  "spoiler": "A hidden police compound and optional unique item.",
+  "spoiler": "A hidden police compound north of town. The CPD Moreland 850 pump shotgun is in the car boot and is not given automatically.",
   "mode": "Free roam",
   "crossover": true,
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/capri-cops-by-invitation-only",
+    "https://howtogta6.com/news/gta-6-capri-cops-secret-mission-how-to-start-by-invitation-only-and-get-the-cpd-"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Unlock point: Game8 says after Coffee Break (Chapter 2); GTABase says Chapter 3 (reported by choices); howtogta6 says Chapter 3.",
+    "A gold living-statue prisoner: VGC says savable if quick; other outlets cited by choices say she dies.",
+    "Outfit effect and the surrender route rest on player reports (howtogta6).",
+    "howtogta6 mentions two other prisoners and a trainee whose outcome is unconfirmed."
+   ],
+   "note": "Both pages agree on location and trigger; the choices page summarizes other outlets."
+  }
  },
  "maps": [
   {

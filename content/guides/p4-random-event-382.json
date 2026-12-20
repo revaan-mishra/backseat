@@ -6,20 +6,22 @@
   "theme": "Odd jobs",
   "region": "Hamlet",
   "minutes": 10,
-  "clock": "Return days later",
+  "clock": "Any",
   "party": "Either",
-  "hook": "Look for a speaker with an unusual invitation.",
-  "anchor": "Hamlet · About 180 m northwest of Boone Speedway Grandstands",
-  "prep": "A sighting is possible, never guaranteed.",
+  "hook": "A map record lists a woman who talks about nature.",
+  "anchor": "Hamlet; the pin is about 180 m northwest of Boone Speedway Grandstands (unconfirmed map report)",
+  "prep": "Treat this as an unconfirmed map report; no readable guide describes it in Hamlet.",
   "steps": [
-   "About 180 m northwest of Boone Speedway Grandstands. Use the pin for the final approach.",
-   "Listen for a conversation about nature.",
-   "If invited, return to this spot a few game days later."
+   "Go to the pin near Boone Speedway Grandstands in Hamlet.",
+   "Look and listen for a woman talking about nature.",
+   "If an invitation or follow-up is offered, return a few game days later."
   ],
-  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "retry": "No readable page confirms a Hamlet spawn or a respawn interval. If nothing appears, try again at another time.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
-   "https://gta6help.com/map/?place=game%3Arandom-events-71f841c6"
+   "https://gta6help.com/map/?place=game%3Arandom-events-71f841c6",
+   "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/",
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
   ],
   "kind": "Chance encounter",
   "certainty": "Community map report",
@@ -28,7 +30,24 @@
   "finish": "Mark this stop when you find The nature talk.",
   "variable": true,
   "conditional": true,
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Arandom-events-71f841c6",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+   ],
+   "conflicts": [
+    "Search snippets of Dexerto (unreadable) list Woman of Nature as another name of the Swamp Witch near Cottonmouth Lake, while this map record places it in Hamlet by Boone Speedway.",
+    "Games.gg says no other name for the swamp witch has been reported and describes no Hamlet encounter."
+   ],
+   "note": "No readable article confirms this exact Hamlet event; it may be the swamp-witch encounter mislocated, or a separate one."
+  }
  },
  "maps": [
   {

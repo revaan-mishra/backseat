@@ -1,0 +1,55 @@
+{
+ "slug": "andy-cellerica",
+ "group": "guide",
+ "title": "Andy's Cellerica questline",
+ "hook": "A friend's wellness side hustle pulls Lucia through five missions, from deliveries to a very odd boardroom.",
+ "theme": "Odd jobs", "type": "Side mission", "kind": "Side story",
+ "mode": "Side stories", "region": "Belville", "minutes": 90, "clock": "Any", "party": "Lucia",
+ "anchor": "Starts at Andy's new house in Belville after her phone call and address text; later stages use Belville and Cecilia's mansion.",
+ "prep": "Chapter 3, Lucia only (Jason cannot start or finish these). Finish the story missions Mami Knows Best and Car Service first. Have $5,000 for the fee. Bring ammo and body armor for the last mission. No time limits are listed.",
+ "steps": [
+  "As Lucia, wait for Andy's call and address text, then go to her house in Belville to start Climbing the Cellerichain.",
+  "Take the welcome kit (a Cellerica Cap and a Pure Manifestick) and make the three deliveries: Waning Sands, a market stall in Vice City, and a garage in Ambrosia.",
+  "Wait for Andy's call, then send the $5,000 initiation fee through the BuckMe app on Lucia's phone for Pay the Cellerica Fee. You can do this from anywhere.",
+  "When Andy texts, go to the Join the Cellerica Initiation marker at the Cellerica compound in Belville and follow her through the ceremony in Peach!.",
+  "Visit Cecilia's mansion afterwards, accept the Cloud Manifestick and hand it to Andy to finish Peach!.",
+  "Keep playing as Lucia until Cecilia contacts you, then start Read the Label at the northern Vice City marker: recover the stolen Cellerica van and park it at the Belville warehouse for $1,800 via BuckMe.",
+  "Wait for Cecilia's next message, then meet Felix at the Paper Boys warehouse in Belville to start Puff Puff Pass.",
+  "Follow Felix through the facility, protect Andy in the firefight, then go to Cecilia's mansion to finish the mission."
+ ],
+ "finish": "Rewards across the strand: Cellerica membership, $1,800 from Read the Label, then $10,000 plus the $5,000 fee refunded and the Road to Rehabilitation trophy/achievement from Puff Puff Pass.",
+ "retry": "Calls and texts can take a while: stay as Lucia and keep doing other things. The questline stays available after the main story. Choices in the initiation reportedly do not block progress.",
+ "spoiler": "Pay the Cellerica Fee is refunded at the end. In Puff Puff Pass the Manifesticks are revealed to contain crack cocaine; Andy is held in the warehouse; the final target is Cecilia at her mansion. Cecilia turns out to be an AI-disguised user addicted to her own product. Andy, Bailey and Felix take over and plan to remove the addictive ingredient. Andy survives regardless of choices.",
+ "certainty": "Several walkthroughs agree on mission order and rules; minor details differ",
+ "sessionExcluded": true,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-andy-questline-cellerica-side-quest-walkthrough/",
+  "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
+ ],
+ "pins": [
+  {"id": "L3583", "label": "Cellerica Empowerment Center, Belville (orientation landmark for the compound)", "kind": "landmark"},
+  {"id": "L3826", "label": "Paper Boys Paper Company Warehouse, Belville", "kind": "landmark"},
+  {"id": "L3829", "label": "Cecilia Richardson's Mansion, Leonard County", "kind": "landmark"}
+ ],
+ "evidence": {
+  "location": {"summary": "Andy's house in Belville starts it; the warehouse is in Belville and Cecilia's mansion is in Leonard County.", "urls": ["https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/", "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-andy-questline-cellerica-side-quest-walkthrough/", "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"]},
+  "trigger": {"summary": "Chapter 3, Lucia only; Andy calls after her story missions, then each stage is triggered by a call or text from Andy or Cecilia.", "urls": ["https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/", "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-andy-questline-cellerica-side-quest-walkthrough/", "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"]}
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-andy-questline-cellerica-side-quest-walkthrough/",
+   "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The second delivery is placed in the Decor District by KeenGamer but at a northern Vice City market stall by games.gg.",
+   "Only games.gg says the questline stays available after the main story and that Jason cannot take part.",
+   "No page lists time limits for any mission.",
+   "The existing guide m47 covers only the first mission of this strand; this record covers the whole questline."
+  ],
+  "note": "Three different sites; the powerpyx page was read only for the final mission."
+ }
+}

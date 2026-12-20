@@ -1,0 +1,57 @@
+{
+ "id": "car37",
+ "set": {
+  "prep": "Needs the Key Cloner from Randy's Chapter 3 mission. The car has an alarm and an advanced tracker.",
+  "steps": [
+   "Cross to Casanova Island, the easternmost Rialto island, and follow the southern road to its midpoint.",
+   "Find a mansion with a black gate and SUVs lined along the driveway.",
+   "Get over the gate or hedge and open the white garage door on the mansion's left side.",
+   "Confirm the gold SUV by its CASHTLKS plate."
+  ],
+  "retry": "Other gold SUVs can look similar. Check the plate before taking it. Do not hand it to Randy, since a regular Toros fills his request.",
+  "finish": "Confirm the gold Toros. Registering it to keep costs 29,900."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+  "https://meowdb.com/gta6/rare-cars",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+ ],
+ "changes": [
+  "Rewrote steps: the gold car is inside the garage and needs the Key Cloner, per keengamer.",
+  "Added the registration fee (keengamer, meowdb agree) and the tip not to deliver it to Randy (keengamer)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "keengamer and gamebrief place it in a Casanova Island mansion garage; meowdb says a house garage off Rialto Causeway in the Rialto Islands.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus",
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+    "https://meowdb.com/gta6/rare-cars"
+   ]
+  },
+  "trigger": {
+   "summary": "keengamer and meowdb say a Key Cloner opens it; gamebrief says sources disagree on the cloner.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "https://meowdb.com/gta6/rare-cars",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+   "https://meowdb.com/gta6/rare-cars",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "meowdb names Rialto Causeway rather than Casanova Island.",
+   "gamebrief notes channels disagree on whether a Key Cloner and advanced tracker apply; keengamer and meowdb say yes.",
+   "The CASHTLKS plate and mansion description are confirmed only by keengamer and gta6choices."
+  ],
+  "note": ""
+ }
+}

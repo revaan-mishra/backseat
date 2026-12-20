@@ -8,25 +8,41 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
-  "hook": "A Tuff baseball cap sits above a skate ramp.",
-  "anchor": "Hamlet · By Al's Food Store",
-  "prep": "Community pin. Access can depend on your save.",
+  "hook": "A Tuff baseball cap pickup is mapped on Cicada Ave in Hamlet.",
+  "anchor": "Hamlet, Cicada Ave; near Al's Food Store",
+  "prep": "Community map pin; a one-off pickup or purchase is not stated.",
   "steps": [
-   "By Al's Food Store. Use the pin for the final approach.",
-   "Find the point where the ramp meets the roof.",
-   "Check the metal platform at that corner."
+   "Go to Cicada Ave in Hamlet and find Al's Food Store.",
+   "Use the map pin for the exact spot; nearby places include Mariana's Caféteria and Deandra's Beauty Salon & Spa.",
+   "Look for the cap pickup at the pin."
   ],
-  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "retry": "No page describes the exact spot or any access conditions. Recheck the pin on the map.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
-   "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042"
+   "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042",
+   "https://libertycity.net/map/gta6/5899-tuff-baseball-cap.html"
   ],
   "kind": "Gear find",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Gear",
   "finish": "Mark this stop when you find The rooftop ramp.",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://libertycity.net/map/gta6/5899-tuff-baseball-cap.html"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042"
+   ],
+   "conflicts": [
+    "The libertycity.net map is a community map entry like the original source and gives no step-by-step directions, so the 'rooftop ramp' is unsupported."
+   ],
+   "note": "A map-database page only; no article describes it."
+  }
  },
  "maps": [
   {

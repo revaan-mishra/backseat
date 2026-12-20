@@ -1,0 +1,44 @@
+{
+ "id": "dis-easter-egg-066",
+ "set": {
+  "prep": "Only the location is documented; the behavior is unconfirmed.",
+  "steps": [
+   "Go to Grayson and find the Burning House, close to the Williams Guest House.",
+   "Frame the front of the house so you can recognise it on later visits."
+  ],
+  "retry": "No readable page describes how or when the house changes, so it may look unchanged.",
+  "spoiler": ""
+ },
+ "addSources": [
+  "https://libertycity.net/map/gta6/5613-burning-house.html"
+ ],
+ "changes": [
+  "Removed the 30 m distance and the fire-then-rebuild description; the page I read only places a Burning House near Grayson and says nothing of its behavior.",
+  "Cleared the spoiler about gradual rebuilding as unsupported."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A Burning House easter egg is mapped near Grayson, close to Williams Guest House.",
+   "urls": [
+    "https://libertycity.net/map/gta6/5613-burning-house.html"
+   ]
+  },
+  "trigger": {
+   "summary": "No readable page describes the trigger or behavior.",
+   "urls": []
+  }
+ },
+ "verification": {
+  "read": [
+   "https://libertycity.net/map/gta6/5613-burning-house.html"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The rebuilding behavior is not supported by any readable page."
+  ],
+  "note": "Single readable source, location only; no trigger evidence found."
+ }
+}

@@ -8,18 +8,21 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
-  "hook": "Visit the mapped Rusty Anchor pool-table site.",
+  "hook": "Play a round of pool at a Key Lento dive bar.",
   "anchor": "Pool - Rusty Anchor · Key Lento",
-  "prep": "Bring a partner or check for an opponent. Practice and matches can have different requirements.",
+  "prep": "Pool here is played against an NPC, and a small entry fee is reported when you take a cue. It can be played before or after the related story mission.",
   "steps": [
-   "Enter the Rusty Anchor in northwest Key Lento. Check the left side of the bar for the table.",
-   "Look for the cue rack on the wall, then approach the table to see available play options."
+   "Enter the Rusty Anchor, the seafront dive bar in Key Lento.",
+   "Head toward the back of the bar near the band stage and find the pool table and cue rack.",
+   "At the cue rack, press L1 when the POOL CUE prompt appears to start a game."
   ],
   "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
-  "retry": "If no challenge appears, check for a cue and a partner. A table by itself does not guarantee a match.",
+  "retry": "If no prompt appears, move closer to the cue rack by the table. One guide mentions a small fee for taking a cue, so check your cash.",
   "sources": [
    "https://gta6help.com/map/?place=game%3Apool-9b80437d",
-   "https://playermanual.com/guides/gta-6-activities-minigames-nightlife/"
+   "https://playermanual.com/guides/gta-6-activities-minigames-nightlife/",
+   "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+   "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/"
   ],
   "kind": "Activity",
   "certainty": "Game-file map record (GTAVIMap)",
@@ -31,7 +34,23 @@
    "repeatable",
    "recreation"
   ],
-  "type": "Activity"
+  "type": "Activity",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+    "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Apool-9b80437d"
+   ],
+   "conflicts": [
+    "allthings.how mentions no fee or opponent while xboxplay.games reports an NPC opponent and small entry fee."
+   ],
+   "note": "Two independent readable sites; the xboxplay page gave no exact spot inside the bar."
+  }
  },
  "maps": [
   {

@@ -7,25 +7,44 @@
   "anchor": "Sunlite Motel; The Savannah on Waxman Island (boatyard orientation)",
   "prep": "Trigger Motel matinee first. Arrive at noon.",
   "steps": [
-   "After the motel sequence let the convertible leave. Then use the Savannah landmark pin to orient yourself on Waxman Island; the exact boatyard vehicle spawn is not independently pinned.",
-   "Go to the boatyard near The Savannah Restaurant & Bar on Waxman Island’s southeastern waterfront.",
-   "Check between boat trailers and open the convertible’s trunk for the shirt before driving away."
+   "Complete the Sunlite Motel scene on Shore Drive, Ocean Beach (Apartment 3C); the motel door only opens between noon and 1 PM in-game.",
+   "After the scene, let the red convertible drive off.",
+   "Go to the southeast corner of Waxman Island, the boatyard by the water near The Savannah Restaurant & Bar.",
+   "Open the convertible's trunk to take Tony's red Hawaiian shirt, then drive or register the car."
   ],
-  "retry": "If absent, check that you saw the motel scene before heading to Waxman.",
+  "retry": "If the car is absent, make sure you watched the motel scene first; one guide suggests switching characters and returning.",
   "hook": "Sunlite Motel, then southeast Waxman Island",
   "minutes": 25,
   "party": "Either",
   "clock": "12:00 – 13:00",
   "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/tony-montana-cereza-manana"
+   "https://www.gta6choices.com/locations/hidden-cars/tony-montana-cereza-manana",
+   "https://holdtoreset.com/where-to-find-the-scarface-easter-eggs-in-gta-6/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
   "category": "Easter eggs",
-  "type": "Collectible"
+  "type": "Collectible",
+  "spoiler": "The shirt is the Red Tiger Print Hawaiian shirt; the car is an Albany Cereza Manana. Registering at a Pay 'n' Spray costs about $4,900.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://holdtoreset.com/where-to-find-the-scarface-easter-eggs-in-gta-6/",
+    "https://www.gta6choices.com/locations/hidden-cars/tony-montana-cereza-manana"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Paint is maroon on holdtoreset and red on gta6choices.",
+    "holdtoreset says the car is unlocked, gta6choices says to hotwire it.",
+    "The boat-trailer detail is on gta6choices only."
+   ],
+   "note": "Pins unchanged."
+  }
  },
  "maps": [
   {

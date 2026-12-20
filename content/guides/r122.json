@@ -5,13 +5,14 @@
   "title": "Jurassic tour car",
   "region": "Lummox",
   "anchor": "Millport homes along the highway",
-  "prep": "Photo stop. The vehicle may be locked.",
+  "prep": "A Slim Jim or a way to smash the window; the doors are locked.",
   "steps": [
-   "Leave the highway at the residential dirt road in Millport.",
-   "Look for a screened porch, a greenhouse and a small paddling pool on the same lot.",
-   "Check the lawn for the yellow-green SUV with a red roof and RAWWRR plate."
+   "Set a waypoint on the Millport houses next to the highway.",
+   "Follow the dirt road through the houses.",
+   "Find the house with a screened porch, a greenhouse and a paddling pool.",
+   "Check the front lawn for the yellow-green SUV with a red roof and the RAWWRR plate, and get in with a Slim Jim or smashed window."
   ],
-  "retry": "If you see shipping containers, return to the residential side.",
+  "retry": "The doors are locked, so bring a Slim Jim or smash a window. Make sure you are in the residential side of Millport.",
   "hook": "Millport homes along the highway",
   "minutes": 15,
   "party": "Either",
@@ -26,7 +27,22 @@
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
   "category": "Easter eggs",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/jurassic-park-montagne",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices places Millport in Leonard County, gtaside has no county for it; guide region says Lummox.",
+    "gta6choices calls it a Vapid Montagne XL; gtaside calls it an off-roader."
+   ],
+   "note": "gtaside is short and does not give the landmark houses."
+  }
  },
  "maps": [
   {

@@ -1,0 +1,54 @@
+{
+ "set": {
+  "prep": "Daily Driver (Chapter 2) complete • Moses' text",
+  "steps": [
+   "After Daily Driver, open Moses' text. The first job in the powerpyx list is the Declasse Yosemite 1500 on Bastion Street in southwest Port Gellhorn.",
+   "In the search area, find the pickup hooked to a tow truck in a driveway on the east side. Knock out the tow driver and lower the pickup from the hook.",
+   "Drive it to Moses' drop-off in Port Gellhorn; condition affects the payout, so avoid damage.",
+   "Check for Moses' next text; later cars unlock after earlier deliveries."
+  ],
+  "finish": "A delivered car is paid at its base price, with a bonus if it is in good shape; Moses then offers more cars.",
+  "retry": "If no car appears, check which request is currently active; each next location comes only after the current car is delivered.",
+  "anchor": "Port Gellhorn drop-off; first car on Bastion Street, southwest Port Gellhorn"
+ },
+ "addSources": [
+  "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f"
+ ],
+ "changes": [
+  "Removed 'inspect cars before taking the requested one' and the unsupported 'repeatable' framing; pages describe a one-time chain of cars.",
+  "Added the tow-truck method and the condition bonus the pages describe.",
+  "Softened the drop-off place name because pages differ (see conflicts)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The Yosemite 1500 is on Bastion Street in southwest Port Gellhorn, hooked to a tow truck; delivery is in Port Gellhorn.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+    "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f"
+   ]
+  },
+  "trigger": {
+   "summary": "Moses' vehicle jobs unlock after Daily Driver; delivering earlier cars unlocks the later ones.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+    "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+   "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says deliver to Moses' shop; gtaboom says a bay at Watkins Auto Parts, both in Port Gellhorn.",
+   "powerpyx says the Yosemite is first; gtaboom says the Futo and Yosemite are the first two jobs and delivering both unlocks the rest.",
+   "Vehicle count differs: powerpyx lists six, a search summary also mentioned a seven-drop-off tracker.",
+   "gtaboom says Moses' story mission unlocks the jobs, powerpyx says Daily Driver in Chapter 2."
+  ],
+  "note": "Independent sites."
+ },
+ "id": "m33"
+}

@@ -1,0 +1,52 @@
+{
+ "set": {
+  "prep": "Either character can start; go solo for the meeting • give Noah your details",
+  "steps": [
+   "Find the protesters by the road south of Vice City International Airport and talk to Noah. Agree to give him your details.",
+   "Wait about an in-game day for Noah's message, then go solo to the marked spot by the river in the northwest corner of Southside.",
+   "After the boat ride, follow Noah into the sanctuary. Knock out guards in melee and photograph the monkeys and chimps with your phone when prompted.",
+   "When Noah directs you, take the forklift, lift the chimp cage and follow Noah back to the boat to end the mission.",
+   "To continue the questline, meet the other group outside the Oceanarium (Sisters of the Sea)."
+  ],
+  "finish": "Bring Out the Chimp is complete (no cash reward); Twin Flames later needs this and Sisters of the Sea both done.",
+  "retry": "If the marker is absent, wait longer and check Noah's message; you must have agreed to give your details first and be playing solo."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+ ],
+ "changes": [
+  "Removed the claim not to search the sanctuary before agreeing to the contact; no page says this.",
+  "Replaced the vague 'follow prompts' step with the photo, guard, and forklift beats both pages describe.",
+  "Corrected the follow-on mission name to Sisters of the Sea and noted Twin Flames needs both openers."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Noah's protest is on the road south of Vice City International Airport; the mission is at a chimp sanctuary in Southside.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Agree to give Noah your details, then his text sends you to the Southside marker after about a day; photos and a forklift rescue follow.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only powerpyx states the solo requirement and the marker by the river in northwest Southside; keengamer does not mention it or any delay.",
+   "A search summary mentioned that sources differ on whether the start marker is by the river or at a boat under a bridge; not read directly."
+  ],
+  "note": "keengamer is an independent site; its page covers the whole questline."
+ },
+ "id": "m13"
+}

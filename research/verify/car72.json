@@ -1,0 +1,52 @@
+{
+ "id": "car72",
+ "set": {
+  "prep": "Save first. No clue is needed for the code.",
+  "steps": [
+   "Find the wooden garage just west of Ambrosia, between the town and Frogswater.",
+   "Go to the keypad beside the grey side door, not the roll-up door.",
+   "Enter the code from the spoiler and check the Stallion inside."
+  ],
+  "spoiler": "Code 120113 opens the keypad.",
+  "retry": "Use the small door keypad, not the roll-up door."
+ },
+ "addSources": [
+  "https://rarethief.com/gta-vi-garage-codes-guide/",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+  "https://www.gta-companion.com/guides/hidden-cars"
+ ],
+ "changes": [
+  "Removed the 'neglected house' and walking around the back; read pages describe a wooden garage between Ambrosia and Frogswater.",
+  "Code moved out of the steps into the spoiler."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Wooden garage west of Ambrosia toward Frogswater.",
+   "urls": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Enter 120113 on the keypad by the grey side door.",
+   "urls": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://rarethief.com/gta-vi-garage-codes-guide/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://www.gta-companion.com/guides/hidden-cars"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Gamebrief and gta-companion do not cover this car.",
+   "Code is confirmed by only one read page."
+  ],
+  "note": "Trigger single-source."
+ }
+}

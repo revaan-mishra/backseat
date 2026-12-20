@@ -1,0 +1,52 @@
+{
+ "id": "qd-pool-9b80437d",
+ "set": {
+  "prep": "Pool here is played against an NPC, and a small entry fee is reported when you take a cue. It can be played before or after the related story mission.",
+  "steps": [
+   "Enter the Rusty Anchor, the seafront dive bar in Key Lento.",
+   "Head toward the back of the bar near the band stage and find the pool table and cue rack.",
+   "At the cue rack, press L1 when the POOL CUE prompt appears to start a game."
+  ],
+  "retry": "If no prompt appears, move closer to the cue rack by the table. One guide mentions a small fee for taking a cue, so check your cash.",
+  "hook": "Play a round of pool at a Key Lento dive bar."
+ },
+ "addSources": [
+  "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+  "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/"
+ ],
+ "changes": [
+  "Removed the unsupported 'northwest Key Lento' and 'left side of the bar' placement; pages put the table toward the back near the stage.",
+  "Removed the claim that a partner is needed; pages describe an NPC opponent and a small fee instead.",
+  "Added the L1 / POOL CUE prompt at the cue rack from allthings.how."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Rusty Anchor is a seafront bar in Key Lento with a pool table toward the back near the stage.",
+   "urls": [
+    "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/",
+    "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477"
+   ]
+  },
+  "trigger": {
+   "summary": "Take a cue from the wall or rack at the table to begin a game against an NPC.",
+   "urls": [
+    "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/",
+    "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+   "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/"
+  ],
+  "unreadable": [
+   "https://gta6help.com/map/?place=game%3Apool-9b80437d"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "allthings.how mentions no fee or opponent while xboxplay.games reports an NPC opponent and small entry fee."
+  ],
+  "note": "Two independent readable sites; the xboxplay page gave no exact spot inside the bar."
+ }
+}

@@ -5,7 +5,7 @@
   "title": "Bourbon Windsor",
   "region": "Vice City",
   "anchor": "Sound4Sound Studio, Stockyard",
-  "prep": "Save first. Expect hostile NPCs.",
+  "prep": "Save first. Expect hostile guards, possibly a dog, at the back gate.",
   "steps": [
    "Follow the road to the bridge towards Penmarch Isle and look for Sound4Sound in northern Stockyard.",
    "Go around to the back gate. Once inside, use the right-hand doorway.",
@@ -18,13 +18,30 @@
   "clock": "Any",
   "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/bourbon-windsor-sound4sound"
+   "https://www.gta6choices.com/locations/hidden-cars/bourbon-windsor-sound4sound",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Trigger details (unlocked, no tracker) come from only one read page; the second read page gives location only.",
+    "Exact room and backdrop details come from one source only."
+   ],
+   "note": "Second site confirms location; trigger single-source."
+  }
  },
  "maps": [
   {

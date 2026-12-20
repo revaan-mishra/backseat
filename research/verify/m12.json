@@ -1,0 +1,42 @@
+{
+ "id": "m12",
+ "set": {
+  "prep": "Any chapter • manual save • automatic weapon for the retest",
+  "steps": [
+   "Find the unmarked compound north of Lake Leonida in North Leonard County, a fenced property with shipping containers and construction equipment.",
+   "The main gate intercom refuses entry. On the east side, get in the bulldozer or loader and push the ground-level container aside to reveal stairs and a tunnel.",
+   "Go through the tunnel into the compound, avoiding the proximity mines (red lights, beeping) and shooting down the two explosive drones.",
+   "Reach the bunker door and hear Freddie out; he adds himself to your contacts and says to come back later.",
+   "Keep playing until Freddie texts after several in-game days, then go to the marker at the compound to start Retest Freddie's Defenses.",
+   "The tunnel is now sealed. Climb the water tower in the northeast corner, drop onto the nearby building, and enter the compound.",
+   "Cross the minefield again, shoot down the drones (two, then three), and reach the bunker door.",
+   "Follow Freddie inside, have the drink, take part in the podcast, then choose to stay or leave when the hurricane warning appears; both finish the mission."
+  ],
+  "finish": "The retest ends when you pick stay or leave during the hurricane warning; hurricane weather then unlocks and it counts toward Strangers & Freaks.",
+  "retry": "Make a manual save first. If no retest marker or text appears, make sure you reached the bunker door on the first visit and keep playing for several in-game days; repeated sleeping may not trigger it. If the water tower route is blocked, another guide suggests a bulldozer ramp against the fence.",
+  "spoiler": "Reward is cash from Freddie (PowerPyx says $10,000; other guides give other amounts) and hurricane weather unlock.",
+  "anchor": "Freddie's compound, north of Lake Leonida in North Leonard County"
+ },
+ "addSources": ["https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/"],
+ "changes": [
+  "Steps rewritten as a full array: the old version skipped the first-visit mines and drones and treated the retest as one visit; both pages say the tunnel is sealed on the retest and you climb the northeast water tower instead.",
+  "Retry note corrected: the retest invite arrives after several in-game days and the pages say nothing about a retest marker depending on the tunnel visit alone.",
+  "Replaced 'cash reward' spoiler with the specific amount from PowerPyx and the hurricane weather unlock both pages state.",
+  "Added the manual save and automatic weapon tips from KeenGamer; removed 'approach on east side' as a general prep item."
+ ],
+ "evidence": {
+  "location": {"summary": "Unmarked compound north of Lake Leonida in North Leonard County; container and tunnel entry on the east side.", "urls": ["https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/", "https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/"]},
+  "trigger": {"summary": "Push the container with the bulldozer, take the tunnel and reach the bunker, wait several days for Freddie's text, then retest via the water tower.", "urls": ["https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/", "https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/"]}
+ },
+ "verification": {
+  "read": ["https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/", "https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "PowerPyx gives a $10,000 reward; KeenGamer mentions only the hurricane unlock and a Benefactor Dubsta, and search summaries of other sites give different cash amounts.",
+   "PowerPyx says the first visit ends at the bunker intercom, while KeenGamer says Freddie refuses entry at the bunker door; only KeenGamer mentions an alternate fence-jump route on the retest.",
+   "A search summary says the loader first-visit route and the water tower route differ by guide; the pages read here agree on container then tower."
+  ],
+  "note": "Two independent readable sites agree on location and trigger; reward amounts and minor details differ."
+ }
+}

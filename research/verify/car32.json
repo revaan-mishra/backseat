@@ -1,0 +1,44 @@
+{
+ "id": "car32",
+ "set": {
+  "prep": "Expect restricted airport access. Look for the Love Fist Shamal jet in the same hangar; the van is along the workshop wall beside it.",
+  "finish": "Confirm the Bravado Love Fist Youga. Register it to keep it: an unregistered car can be lost, and a registered one can be recalled with the Scooter Bros app."
+ },
+ "addSources": [
+  "https://meowdb.com/gta6/rare-cars",
+  "https://allthings.how/gta-6-love-fist-youga-location/"
+ ],
+ "changes": [
+  "Added the Shamal jet as a landmark inside the hangar and the registration/recall note, per allthings.how.",
+  "Marked the north-side and southeast-corner entrance details as single-source."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "meowdb and allthings.how both place the Youga in a hangar at VCIA; allthings adds it shares the hangar with the Love Fist Shamal.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/love-fist-youga",
+    "https://meowdb.com/gta6/rare-cars",
+    "https://allthings.how/gta-6-love-fist-youga-location/"
+   ]
+  },
+  "trigger": {
+   "summary": "allthings.how says break in and hotwire it; no page I read confirms the side door or inner shutter.",
+   "urls": [
+    "https://allthings.how/gta-6-love-fist-youga-location/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://meowdb.com/gta6/rare-cars",
+   "https://allthings.how/gta-6-love-fist-youga-location/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Which hangar side and the pedestrian entrance at the southeast corner appear only on gta6choices; allthings.how and meowdb give no entrance details.",
+   "Hangar door operation from inside is not confirmed by any page I read."
+  ],
+  "note": ""
+ }
+}

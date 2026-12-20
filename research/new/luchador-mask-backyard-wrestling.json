@@ -1,0 +1,37 @@
+{
+ "slug": "luchador-mask-backyard-wrestling",
+ "group": "guide",
+ "title": "A backyard bout for a rare mask",
+ "hook": "A makeshift ring behind some Hamlet houses hides a challenger and a collectible disguise.",
+ "theme": "Hidden places", "type": "Encounter", "kind": "Outfit unlock",
+ "mode": "Free roam", "region": "Hamlet", "minutes": 15, "clock": "Any", "party": "Jason",
+ "anchor": "A backyard ring with a trailer behind houses on the west side of Hamlet, just east of Boone Speedway.",
+ "prep": "Save first. Eat or drink something for a stamina boost (a protein bar or coffee). Do not fire a gun near the trailer, as it can bring the police.",
+ "steps": [
+  "Save your game and eat or drink something for a stamina buff.",
+  "Drive into western Hamlet and find the backyard ring just east of Boone Speedway.",
+  "Knock on the trailer door; the first knock gets no answer.",
+  "Throw a few empty bottles or cans at the trailer, then knock again to start the fight.",
+  "Follow the on-screen prompts to break out of the holds and avoid the top-rope finisher.",
+  "After winning, walk into the trailer and pick up the Luchador Mask before leaving.",
+  "Equip the mask from your loadout."
+ ],
+ "finish": "The Luchador Mask is added to your loadout as a rare cosmetic that hides your identity.",
+ "retry": "The knock prompt may not appear in Chapter 1, so try again later in the story. A wrong prompt or empty stamina loses the bout; reload your save and retry. Gunfire near the trailer can interrupt the encounter.",
+ "spoiler": "The opponent is a wrestler called The Gentrifier. The mask is inside his trailer after you beat him; the finisher can kill Jason if you miss the prompt.",
+ "certainty": "Several guides; a fixed location with a scripted fight",
+ "sessionExcluded": false,
+ "sources": ["https://games.gg/grand-theft-auto-vi/guides/how-to-find-backyard-wrestling-in-gta-6/", "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"],
+ "pins": [{"id": "L1570", "label": "Boone Speedway, Hamlet (orientation landmark; the ring is just east of it)", "kind": "landmark"}],
+ "evidence": {
+  "location": {"summary": "All three place the ring in Hamlet near Boone Speedway, behind houses with a trailer.", "urls": ["https://games.gg/grand-theft-auto-vi/guides/how-to-find-backyard-wrestling-in-gta-6/", "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"]},
+  "trigger": {"summary": "Knock on the trailer twice, win the prompt-based match, then take the mask from the trailer.", "urls": ["https://games.gg/grand-theft-auto-vi/guides/how-to-find-backyard-wrestling-in-gta-6/", "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"]}
+ },
+ "verification": {
+  "read": ["https://games.gg/grand-theft-auto-vi/guides/how-to-find-backyard-wrestling-in-gta-6/", "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": ["The street is named Grisette Ave by games.gg but Greysat Avenue by Power Up Gaming.", "Only games.gg mentions throwing cans at the trailer before the second knock.", "Whether Lucia can also get the mask is not stated by the pages read; the eligibility is only implied as Jason."],
+  "note": "Three different sites with no visible crediting of each other."
+ }
+}

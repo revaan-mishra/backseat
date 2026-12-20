@@ -1,0 +1,57 @@
+{
+ "id": "car74",
+ "set": {
+  "prep": "Snap Gun useful for the locked front door. Keep the leading zero.",
+  "steps": [
+   "Find the raised yellow house on Dolphin Drive in Key Lento.",
+   "Take the outside stairs; use a Snap Gun or break the locked front door.",
+   "Find the framed photo of a red car on the beach near the kitchen and read its date.",
+   "Downstairs, use the keypad by the grey door (not the roll-up) with the date digits from the spoiler.",
+   "Flip the switch by that door to raise the shutter."
+  ],
+  "spoiler": "Photo date 09/23/19 gives code 092319, including the leading zero.",
+  "retry": "Use the keypad on the smaller grey door, not the roll-up shutter.",
+  "anchor": "Dolphin Drive, raised yellow house, Key Lento"
+ },
+ "addSources": [
+  "https://rarethief.com/gta-vi-garage-codes-guide/",
+  "https://www.gta-companion.com/guides/hidden-cars",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+ ],
+ "changes": [
+  "Removed the seal mailbox with traffic cone and gas station directions; no read page mentions them.",
+  "Photo, snap gun and switch details now match the read page; code moved to spoiler."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Garage under a yellow house on Dolphin Dr, Key Lento (aftermath of a house party).",
+   "urls": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://www.gta-companion.com/guides/hidden-cars",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Code 092319 from a framed photo date upstairs; keypad beside grey door.",
+   "urls": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://www.gta-companion.com/guides/hidden-cars"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://rarethief.com/gta-vi-garage-codes-guide/",
+   "https://www.gta-companion.com/guides/hidden-cars",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Rarethief puts the house at the north end of Key Lento, gta-companion says south-east Key Lento.",
+   "Gta-companion does not mention a Snap Gun."
+  ],
+  "note": "Verified by two sites on location and code."
+ }
+}

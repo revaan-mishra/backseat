@@ -1,0 +1,35 @@
+{
+ "slug": "half-respirator-capri",
+ "group": "guide",
+ "title": "The Paint-Splattered Workbench",
+ "hook": "A mask is sitting out in a backyard on Capri, no fight required.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Outfit unlock",
+ "mode": "Free roam", "region": "Capri", "minutes": 10, "clock": "Any", "party": "Either",
+ "anchor": "Paint-covered house on Vela Rota Drive, northwest Capri.",
+ "prep": "",
+ "steps": [
+  "Travel to Vela Rota Drive in northwest Capri and find the paint-covered two-story house.",
+  "Take the narrow side passage between the house wall and the hedge to the backyard.",
+  "Pass the pool to the covered back porch.",
+  "Go to the wooden workbench and press the button at the MASK prompt.",
+  "Equip it from the wardrobe's Accessories tab under Masks, or from the loadout wheel Items tab."
+ ],
+ "finish": "Half Respirator mask added to your clothing.",
+ "retry": "One guide says it is exclusive to Lucia; if no prompt appears, check which character you are playing. A paint-covered Pegassi Vitello in the driveway helps confirm the house.",
+ "spoiler": "",
+ "certainty": "Two guides agree; fixed location",
+ "sessionExcluded": false,
+ "sources": ["https://patchcrazy.co.uk/how-to-get-gas-mask-and-surgical-mask-in-gta-6/", "https://rankedboost.com/gta/clothes/secret/", "https://nerdschalk.com/free-body-armor-hazardous-materials-gta-6/", "https://www.gamingdeputy.com/france/gta-6-masque-demi-respirateur/"],
+ "pins": [],
+ "evidence": {
+  "location": {"summary": "Backyard workbench behind a paint-splattered house on Vela Rota Drive, Capri.", "urls": ["https://patchcrazy.co.uk/how-to-get-gas-mask-and-surgical-mask-in-gta-6/", "https://rankedboost.com/gta/clothes/secret/"]},
+  "trigger": {"summary": "Walk to the workbench under the porch and press the MASK prompt.", "urls": ["https://patchcrazy.co.uk/how-to-get-gas-mask-and-surgical-mask-in-gta-6/", "https://rankedboost.com/gta/clothes/secret/"]}
+ },
+ "verification": {
+  "read": ["https://patchcrazy.co.uk/how-to-get-gas-mask-and-surgical-mask-in-gta-6/", "https://rankedboost.com/gta/clothes/secret/"],
+  "unreadable": ["https://nerdschalk.com/free-body-armor-hazardous-materials-gta-6/", "https://www.gamingdeputy.com/france/gta-6-masque-demi-respirateur/"],
+  "sharedOrigin": false,
+  "conflicts": ["Only patchcrazy says the mask is Lucia-exclusive; rankedboost does not mention it.", "Neither page mentions the Black Paint Stained variant name; the exact item name is unconfirmed.", "Nerdschalk did not cover this item at all."],
+  "note": "No suitable place in places.tsv, so no pin."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "dis-easter-egg-145",
+ "set": {
+  "prep": "No readable page documents this raft; treat it as an unconfirmed map report.",
+  "steps": [
+   "Mark the offshore position on the map.",
+   "Approach by boat and look for a drifting raft."
+  ],
+  "retry": "Searches found no article describing a Freedom Raft, so it may not exist or may not be where marked."
+ },
+ "addSources": [],
+ "changes": [
+  "Removed the diving-gear prep and 'may move' claims; no page I found mentions this raft at all.",
+  "Searches for Freedom Raft returned no readable article, so nothing here is independently supported."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "No readable page confirms a Freedom Raft.",
+   "urls": []
+  },
+  "trigger": {
+   "summary": "No readable page confirms a trigger.",
+   "urls": []
+  }
+ },
+ "verification": {
+  "read": [],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "No readable article mentions a Freedom Raft."
+  ],
+  "note": "Evidence failed: only the unreadable interactive map lists it."
+ }
+}

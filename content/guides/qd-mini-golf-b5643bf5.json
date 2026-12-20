@@ -8,17 +8,19 @@
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
-  "hook": "Visit the mapped mini-golf site and see whether you can play a round.",
-  "anchor": "Dino Golf · Kelly County",
-  "prep": "Some players report the club is missing after the story. Check for a usable club before starting.",
+  "hook": "Play an abandoned dinosaur-themed mini-golf course near Frogswater.",
+  "anchor": "Dino Golf · Frogswater, Kelly County",
+  "prep": "Free to play, with no ticket and no story progression needed.",
   "steps": [
-   "Set your in-game waypoint at the highlighted pin in Kelly County. The map also shows a nearby named landmark for orientation.",
-   "Visit the mapped mini-golf site and see whether you can play a round."
+   "Go to Frogswater in Kelly County and head to the farmland just south of town, near the Thrillbilly Mud Club.",
+   "Enter the abandoned dinosaur-themed Dino Golf course.",
+   "Play the 18 holes in any order; a driving range and a WAiNK location are also here."
   ],
   "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
-  "retry": "If the site or interaction is unavailable, skip or revisit later. Do not assume that a map record proves availability.",
+  "retry": "No readable page supports the claim that the club goes missing after the story.",
   "sources": [
-   "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5"
+   "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5",
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
   ],
   "kind": "Activity",
   "certainty": "Game-file map record (GTAVIMap)",
@@ -26,7 +28,22 @@
   "mapPhoto": null,
   "category": "Activities",
   "conditional": true,
-  "type": "Activity"
+  "type": "Activity",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5"
+   ],
+   "conflicts": [
+    "keengamer gives no start steps for Dino Golf specifically."
+   ],
+   "note": "Single readable source; a second search snippet agreed but was not read."
+  }
  },
  "maps": [
   {

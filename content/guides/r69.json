@@ -11,12 +11,12 @@
    "Look for an excavator beside a small garage facing the main farmhouse.",
    "Open that garage and inspect the red-and-white car. Look for the P05 ESD plate."
   ],
-  "retry": "Use the excavator as the discriminator between similar farm buildings.",
+  "retry": "Players disagree on whether the garage opens. If it is locked, come back later or try the other character.",
   "hook": "Farm north of Lake Leonida",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "You have found a red-and-white Albany Devanity with the P05 ESD plate; scanning it with WAiNK gives its description.",
   "sources": [
    "https://www.gta6choices.com/locations/hidden-cars/christine-driveshaft-devanity",
    "https://howtogta6.com/news/gta-6-christine-easter-egg-where-to-find-the-haunted-looking-driveshaft-devanity"
@@ -26,7 +26,23 @@
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
   "category": "Easter eggs",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/christine-driveshaft-devanity",
+    "https://howtogta6.com/news/gta-6-christine-easter-egg-where-to-find-the-haunted-looking-driveshaft-devanity"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Both pages say the exact spot is not pinned precisely.",
+    "Only howtogta6 mentions whether the garage opens; gta6choices says garage or barn, howtogta6 garage (some call it barn).",
+    "The excavator is attributed to a community map by howtogta6, and to the guide by gta6choices."
+   ],
+   "note": "Exact farm spot is approximate."
+  }
  },
  "maps": [
   {

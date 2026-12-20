@@ -1,0 +1,70 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n15",
+  "title": "Ms. Sharleen's yard sale shirt",
+  "theme": "Slow living",
+  "region": "Key Lento",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "A cheap graphic tee sold at a Key Lento yard sale that closes for good.",
+  "anchor": "Ms. Sharleen's yard sale at her home on Calypso Avenue, Key Lento.",
+  "prep": "Bring a little cash; items are cheap. Do this before finishing Chapter 1.",
+  "steps": [
+   "Travel to Key Lento and head for Calypso Avenue.",
+   "Follow the yard sale signs and balloons to Ms. Sharleen's house.",
+   "Approach the tables as Jason and browse the clothing.",
+   "Buy the Gator Howling Moon T-shirt.",
+   "Optionally buy the sneakers and round tinted glasses too.",
+   "Equip the shirt and save it to a custom outfit."
+  ],
+  "finish": "Gator Howling Moon T-shirt, plus optional retro sneakers and round shades.",
+  "retry": "The sale reportedly disappears after Chapter 1 ends, so do not leave it. Her pet gator may react badly if you greet him wrongly.",
+  "sources": [
+   "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+   "https://gta.wiki/w/Ms._Sharleen",
+   "https://vulkk.com/2026/11/24/how-to-get-the-gator-howling-moon-t-shirt-and-meet-gary-the-gator-in-gta-6/",
+   "https://fandomwire.com/gta-6-yard-sale-locations-what-you-can-find/"
+  ],
+  "kind": "Outfit unlock",
+  "certainty": "Two readable sources on the sale; timing and price from snippets only",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+    "https://gta.wiki/w/Ms._Sharleen"
+   ],
+   "unreadable": [
+    "https://vulkk.com/2026/11/24/how-to-get-the-gator-howling-moon-t-shirt-and-meet-gary-the-gator-in-gta-6/",
+    "https://fandomwire.com/gta-6-yard-sale-locations-what-you-can-find/"
+   ],
+   "conflicts": [
+    "The wiki page does not name the shirt, only that Jason can buy a t-shirt.",
+    "Chapter 1 end-of-sale timing and prices come only from search snippets, not pages I read.",
+    "Powerup gives no timing window for the sale."
+   ],
+   "note": "Pin is a Key Lento landmark chosen for orientation; the exact house has no pin."
+  },
+  "spoiler": "One guide lists the shirt at about $12, shades $2 and sneakers $7. The pet gator is Gary, in a cowboy hat."
+ },
+ "maps": [
+  {
+   "id": "L761",
+   "label": "Donovan Roeder Jr. Community Center, Key Lento (area orientation only)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L761",
+   "near": "L761"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
