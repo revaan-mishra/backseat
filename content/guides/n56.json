@@ -1,0 +1,61 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n56",
+  "title": "The Volatus inside the airport hangar",
+  "theme": "Cinema & cars",
+  "region": "Vice City International Airport",
+  "minutes": 5,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A helicopter sits in a hangar at the main Vice City airport, not on a pad.",
+  "anchor": "Inside an airport hangar at Vice City International Airport; one guide puts it in the north-east corner.",
+  "prep": "Nothing required.",
+  "steps": [
+   "Go to Vice City International Airport.",
+   "Find the hangar, in the north-east corner per one guide.",
+   "Walk inside and find the Buckingham Atlantic Volatus.",
+   "Scan it with the WAiNK app or drive it once to add it to your vehicle progress."
+  ],
+  "finish": "The Atlantic Volatus is added to your vehicle progress.",
+  "retry": "If you cannot find it, search the airport hangars; the north-east corner is the only location detail given.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+   "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+  ],
+  "kind": "Rare ride",
+  "certainty": "Two guides agree it is in an airport hangar",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Powerpyx names the north-east corner of the airport; theclick only says a hangar at the airport.",
+    "The hangar is not named on either page, so the exact building is unconfirmed."
+   ],
+   "note": "Two different sites; neither credits the other."
+  }
+ },
+ "maps": [
+  {
+   "id": "L345",
+   "label": "VCIA Control Tower, Vice City International Airport (orientation landmark; the hangar is nearby)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L345",
+   "near": "L345"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
