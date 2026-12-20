@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Catalogue size: 182 guides, 77 leads, 187 map stops, 2784 atlas places, 135 outfit recipes, 119 verified guides">
+<style>
+ .n{font-family:Georgia, 'Times New Roman', serif;fill:#fcf4e5;font-size:50px}
+ .k{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#aebdc0;font-size:12px;letter-spacing:2.2px}
+ .tile{animation:up .7s ease-out both}
+ .bar{transform-origin:left;animation:grow 1.2s ease-out both}
+ @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+ @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(0,0)"><g class="tile" style="animation-delay:0s">
+ <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
+ <text class="n" x="22" y="84">182</text>
+ <text class="k" x="22" y="112">GUIDES</text>
+ <rect class="bar" style="animation-delay:0.4s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
+<g transform="translate(204,0)"><g class="tile" style="animation-delay:0.12s">
+ <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
+ <text class="n" x="22" y="84">77</text>
+ <text class="k" x="22" y="112">LEADS</text>
+ <rect class="bar" style="animation-delay:0.52s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
+<g transform="translate(408,0)"><g class="tile" style="animation-delay:0.24s">
+ <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
+ <text class="n" x="22" y="84">187</text>
+ <text class="k" x="22" y="112">MAP STOPS</text>
+ <rect class="bar" style="animation-delay:0.64s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
+<g transform="translate(612,0)"><g class="tile" style="animation-delay:0.36s">
+ <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
+ <text class="n" x="22" y="84">2,784</text>
+ <text class="k" x="22" y="112">ATLAS PLACES</text>
+ <rect class="bar" style="animation-delay:0.76s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
+<g transform="translate(816,0)"><g class="tile" style="animation-delay:0.48s">
+ <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
+ <text class="n" x="22" y="84">135</text>
+ <text class="k" x="22" y="112">OUTFIT RECIPES</text>
+ <rect class="bar" style="animation-delay:0.88s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
+<g transform="translate(1020,0)"><g class="tile" style="animation-delay:0.6s">
+ <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
+ <text class="n" x="22" y="84">119</text>
+ <text class="k" x="22" y="112">VERIFIED GUIDES</text>
+ <rect class="bar" style="animation-delay:1s" x="22" y="126" width="148" height="4" rx="2" fill="#b5e2d4"/></g></g>
+</svg>

@@ -1,3 +1,12 @@
+## 21 December 2026 — Releases v1.1.0 to v1.9.0
+
+- **v1.1.0:** nickname and typo search; an "I've already done all of these" action with Undo; requirement chips and a "sources disagree" line on guides; Atlas Guides and Banks layers, nearest-first from your start point; Ride mode with a screen wake lock, larger text and optional read-aloud; progress overview, personal notes, named plan options with an elapsed timer; the Score Planner; 14 Easter egg guides, robbery entries, and 10 car guides re-verified.
+- **v1.2.0 to v1.3.0:** six weapons entries and re-checks of the last unchecked guides.
+- **v1.4.0:** a rewritten README with screenshots.
+- **v1.5.0 to v1.7.0:** 20 more vehicle finds: helicopters from the map guides, and hidden cars A to Z.
+- **v1.8.0 to v1.9.0:** all 57 older leads re-checked against the pages they cite.
+- The catalogue is now 182 guides and 77 leads.
+
 ## 20 December 2026 — Simpler Explore home
 
 - The Explore home is rebuilt around one question, “What are you after?”: Something quick, A mystery, A side story, Something to collect, or Look at the map. Search and Plan a play session sit above it, with Around Me and Surprise me below and a small More row (Scenes, All guides, Research leads, Field collections). About fifteen competing shortcuts are gone.
