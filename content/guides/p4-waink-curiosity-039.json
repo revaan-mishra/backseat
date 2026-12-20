@@ -8,25 +8,27 @@
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
-  "hook": "Return to Jason’s first home after Chapter 1.",
+  "hook": "Return to Jason's burned house in Key Lento after Chapter 1.",
   "anchor": "Key Lento · By Jason's House",
-  "prep": "After Chapter 1. Two different markers are available on this map.",
+  "prep": "Available after the Chapter 1 escape. Both guides advise waiting until about mid-Chapter 3 (around the mission Top Billing) when the police red zone clears; do not collect while police are chasing you.",
   "steps": [
-   "By Jason's House. Use the pin for the final approach.",
-   "At the house in Key Lento, look under the steps before entering.",
-   "Aim WAiNK at the snake and eggs to check for a curiosity scan.",
-   "For a second find, move to the stash and inspect the metal box."
+   "Go to Jason's House in Key Lento once the police red zone has cleared.",
+   "Look under the back staircase beside the basketball area for Dolores the snake and her eggs.",
+   "Go upstairs to Jason's bedroom and check the floorboards beside the bed.",
+   "Open the metal lockbox to collect the Rainy Day Fund and the photographs."
   ],
-  "retry": "Check that you are at the original house. If you already visited the stash, it may be empty.",
+  "retry": "Make sure you are at the original house. The lockbox is a one-time pickup, so it is empty after you take both items. Cash you stashed under the floorboards in Chapter 1 burns and is lost.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-return-to-jason-house-in-gta-6/",
+   "https://www.theclick.gg/gta-6-rainy-day-fund/"
   ],
   "kind": "Wildlife sighting",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Wildlife",
   "finish": "Mark this stop when you find Under the steps.",
-  "spoiler": "The scan is for Dolores. A separately reported cash stash is in the metal box.",
+  "spoiler": "Dolores survived the fire and nests under the staircase; she cannot be fed or moved. The lockbox holds $5,000 and photographs.",
   "variable": false,
   "conditional": true,
   "tags": [
@@ -36,7 +38,24 @@
    "stash",
    "environment"
   ],
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-return-to-jason-house-in-gta-6/",
+    "https://www.theclick.gg/gta-6-rainy-day-fund/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "Neither page mentions a WAiNK scan of the snake, so the original curiosity-scan claim is unsupported.",
+    "Some players reportedly got in during Chapter 2, but both pages advise waiting for Chapter 3."
+   ],
+   "note": "Two independent sites agree on the location, timing and lockbox contents."
+  }
  },
  "maps": [
   {

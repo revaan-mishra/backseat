@@ -10,22 +10,42 @@
   "party": "Either",
   "hook": "A basketball hoop sits above street level.",
   "anchor": "Vice-Dale County · About 100 m northwest of Docks",
-  "prep": "Community pin. Access can depend on your save.",
+  "prep": "Community pin. No guide I read matches it exactly.",
   "steps": [
-   "About 100 m northwest of Docks. Use the pin for the final approach.",
-   "Look for access to the second storey of the marked building.",
-   "Locate the open rooftop court and try a shot."
+   "Go to the pin about 100 m northwest of Docks in Balsero.",
+   "Look for the car park stairs and climb them.",
+   "Go through the open door and continue to the far end.",
+   "Find a basketball near the hoop and throw it through."
   ],
-  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "retry": "theclick.gg describes the Balsero hoop as reached by car park stairs, not a rooftop court. Rooftop courts described by the guides are elsewhere: Vice Beach (large exterior staircase) and Washington Beach (helicopter access).",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+   "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
   ],
   "kind": "Activity",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Activities",
   "finish": "Mark this stop when you find Above the docks.",
-  "type": "Activity"
+  "type": "Activity",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+    "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "The guide said a rooftop court, but theclick.gg describes the Balsero hoop as reached via car park stairs and powerpyx.com never mentions Balsero.",
+    "Matching this pin to the car park hoop is an inference, not stated by either page."
+   ],
+   "note": "powerpyx.com was read up to about character 100,000 of 107,000."
+  }
  },
  "maps": [
   {

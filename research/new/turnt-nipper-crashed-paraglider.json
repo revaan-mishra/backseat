@@ -1,0 +1,72 @@
+{
+ "slug": "turnt-nipper-crashed-paraglider",
+ "group": "guide",
+ "title": "A pistol hanging in the pines",
+ "hook": "A crashed aircraft dangles from a tree with something still on the seat.",
+ "theme": "Hidden places",
+ "type": "Collectible",
+ "kind": "Weapon find",
+ "mode": "Free roam",
+ "region": "Mariana County",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A crashed paramotor or paraglider rig caught in a pine tree at Bobcat Bight, Mariana County.",
+ "prep": "Any firearm and a way to reach the shore, such as a boat or vehicle. No combat.",
+ "steps": [
+  "Travel to Bobcat Bight and land on the sandy shore.",
+  "Walk inland through the low bushes to the tall pines.",
+  "Look up to find the rig hanging by its chute lines.",
+  "Shoot the lines until the rig falls.",
+  "Search the wreck and pick up the pistol."
+ ],
+ "finish": "The Turnt Nipper .38 is unlocked as a unique variant.",
+ "retry": "The spawn is fixed according to one guide, so check the pines near the shore again before assuming it is missing.",
+ "spoiler": "The weapon is the Turnt Nipper .38, a unique version of the Nipper .38 compact pistol.",
+ "certainty": "Three guides agree on place and method; wording differs on the island",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+  "https://rankedboost.com/gta/weapon/turnt-nipper-38/"
+ ],
+ "pins": [
+  {
+   "id": "L3443",
+   "label": "Bobcat Bight (search area)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Crashed rig in a tree at Bobcat Bight on the Mariana County coast.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://rankedboost.com/gta/weapon/turnt-nipper-38/"
+   ]
+  },
+  "trigger": {
+   "summary": "Shoot the chute lines so the rig falls, then pick up the pistol from the wreck.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://rankedboost.com/gta/weapon/turnt-nipper-38/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://rankedboost.com/gta/weapon/turnt-nipper-38/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The rig is called a paramotor (keengamer), a paraglider (games.gg) and a rig under a chute (rankedboost).",
+   "keengamer places Bobcat Bight on Capri Island, while rankedboost says a small island off the west coast of Mariana County; games.gg only names Bobcat Bight.",
+   "games.gg says only to collect it from the tree and does not mention shooting the lines."
+  ],
+  "note": "Three different sites."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "swamp-cabin-akulus-and-sm69",
+ "group": "guide",
+ "title": "Two guns in a ruined swamp cabin",
+ "hook": "A half-collapsed cabin deep in the marsh holds a revolver and a rifle with no one guarding them.",
+ "theme": "Hidden places",
+ "type": "Collectible",
+ "kind": "Weapon find",
+ "mode": "Free roam",
+ "region": "Mariana County",
+ "minutes": 20,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "The larger of two shacks in the Pelican Valley swamp, Mariana County, south of Hamlet: an open-front cabin with vines on the roof.",
+ "prep": "A boat or other vehicle for the swamp route, and care around alligators.",
+ "steps": [
+  "Travel into the Pelican Valley swamp south of Hamlet by boat.",
+  "Find the larger of the two shacks, the half-collapsed cabin with vines on its roof.",
+  "Search the floor inside for the revolver.",
+  "Walk round to the wooden side deck near the carcasses for the sniper rifle and its ammo."
+ ],
+ "finish": "Two unique variants are unlocked from one stop.",
+ "retry": "If nothing is there, check you have the larger shack, not the smaller one.",
+ "spoiler": "Swamp Bait Akulus (heavy revolver) is on the cabin floor. Cruel Huntsman's SM-69 (sniper rifle) is on the side deck. It is a different variant from the standard SM-69 at the Key Lento radio tower.",
+ "certainty": "Two guides agree; Chapter 1 spot",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://www.altchar.com/guides/grand-theft-auto-6-all-unique-weapons-and-their-locations-aFx9t7u4EV7n"
+ ],
+ "pins": [
+  {
+   "id": "L609",
+   "label": "Pelican Valley Observation Tower (area orientation only; the cabin is in the surrounding swamp)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Ruined cabin in the Pelican Valley swamp; revolver inside, sniper rifle on the back or side deck.",
+   "urls": [
+    "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "No fight or puzzle: walk in and pick the revolver from the floor, then the rifle from the deck.",
+   "urls": [
+    "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://www.altchar.com/guides/grand-theft-auto-6-all-unique-weapons-and-their-locations-aFx9t7u4EV7n"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "altchar lists both guns under Grassrivers, while gtaboom and keengamer say the Pelican Valley swamp in Mariana County; altchar gives no exact spot.",
+   "Only gtaboom says there are two shacks and that this is the larger, vine-covered one.",
+   "The map pin is an orientation landmark, not the cabin itself."
+  ],
+  "note": "altchar is cited for region only, not for the trigger."
+ }
+}

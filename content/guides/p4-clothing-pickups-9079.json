@@ -10,22 +10,43 @@
   "party": "Either",
   "hook": "Look for a hut decorated with python skins.",
   "anchor": "Leonida · About 500 m north of Wetman Bay",
-  "prep": "Community pin. Access can depend on your save.",
+  "prep": "Community pin. Guides give no unlock conditions; it is collected on foot.",
   "steps": [
-   "About 500 m north of Wetman Bay. Use the pin for the final approach.",
-   "Use the hanging hides to identify the correct hut.",
-   "Inspect the tabletop inside for a bucket hat."
+   "Go to the pin about 500 m north of Wetman Bay.",
+   "Look for the hut with python skins hanging up.",
+   "Go inside and check the table for the Snakeskin Bucket Hat."
   ],
-  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "retry": "Make sure you are at the hut with the hanging python skins. No guide I read lists an unlock or repeat condition; if the hat is gone, check your wardrobe.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://gtacompanion.com/gta6/collectibles/clothing-pickups/",
+   "https://exploregta6.com/locations/outfit-pickups",
+   "https://gtahub.games/guides/clothing-pickups/"
   ],
   "kind": "Gear find",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Gear",
   "finish": "Mark this stop when you find The snakeskin hut.",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtacompanion.com/gta6/collectibles/clothing-pickups/",
+    "https://exploregta6.com/locations/outfit-pickups",
+    "https://gtahub.games/guides/clothing-pickups/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "exploregta6.com lists the region as Leonida Keys, while this guide gives Leonida and a Wetman Bay offset (Wetman Bay is in Mariana County in the places list).",
+    "No page names Wetman Bay, so the 500 m offset is a single-source map report."
+   ],
+   "note": "The three pages are short and similar in wording but none credits another; treat the item description as agreed and the exact position as unconfirmed."
+  }
  },
  "maps": [
   {

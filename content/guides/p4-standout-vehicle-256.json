@@ -8,24 +8,47 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
-  "hook": "A band-branded aircraft has been spotted at the airport.",
+  "hook": "Two band-branded vehicles sit inside an airport hangar.",
   "anchor": "Vice City International Airport · By Autograph Aviation Hangar 2",
-  "prep": "Airport access may provoke a wanted level. Storage is unverified.",
+  "prep": "Guides say airport security and police respond once you take the jet. Registering the jet as a personal vehicle is not possible per one guide and unverified per another.",
   "steps": [
-   "By Autograph Aviation Hangar 2. Use the pin for the final approach.",
-   "Locate Autograph Aviation Hangar 2 on the airfield.",
-   "Check the aircraft body for Love Fist graphics."
+   "Go to Autograph Aviation Hangar 2 on the northern side of the airfield at Vice City International Airport.",
+   "Use the small grey personnel door on the southeast side, marked EMPLOYEES ONLY, instead of forcing the aircraft shutters from outside.",
+   "Inside, find the Buckingham Love Fist Shamal in the open space and the Bravado Love Fist Youga van along the wall.",
+   "Use the wall controls inside to open the shutters if you want to take a vehicle out."
   ],
-  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "retry": "If you cannot get in, try the side door rather than the shutters. The van is older, so break in and hotwire it; scan it with WAiNK first. Whether the jet can be stored permanently is not confirmed.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://www.gtaboss.gg/gta-6/vehicles/buckingham-love-fist-shamal",
+   "https://allthings.how/gta-6-love-fist-youga-location/",
+   "https://www.theclick.gg/gta-6-love-fist-vehicle-locations/"
   ],
   "kind": "Rare ride",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Rare rides",
   "finish": "Mark this stop when you find Rock tour runway.",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gtaboss.gg/gta-6/vehicles/buckingham-love-fist-shamal",
+    "https://allthings.how/gta-6-love-fist-youga-location/",
+    "https://www.theclick.gg/gta-6-love-fist-vehicle-locations/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "Only theclick.gg names the hangar as Autograph Hangar 2; gtaboss.gg and allthings.how name no hangar number.",
+    "gtaboss.gg says the Shamal cannot be registered as a personal vehicle, while theclick.gg says permanent storage is unverified.",
+    "Only gtaboss.gg mentions airport security and police responding."
+   ],
+   "note": "Three separate sites agree on the hangar and entry; the pin comes from the interactive map, which was unreadable."
+  }
  },
  "maps": [
   {

@@ -1,0 +1,53 @@
+{
+ "id": "p4-clothing-pickups-9079",
+ "set": {
+  "prep": "Community pin. Guides give no unlock conditions; it is collected on foot.",
+  "steps": [
+   "Go to the pin about 500 m north of Wetman Bay.",
+   "Look for the hut with python skins hanging up.",
+   "Go inside and check the table for the Snakeskin Bucket Hat."
+  ],
+  "retry": "Make sure you are at the hut with the hanging python skins. No guide I read lists an unlock or repeat condition; if the hat is gone, check your wardrobe."
+ },
+ "addSources": [
+  "https://gtacompanion.com/gta6/collectibles/clothing-pickups/",
+  "https://exploregta6.com/locations/outfit-pickups",
+  "https://gtahub.games/guides/clothing-pickups/"
+ ],
+ "changes": [
+  "Named the item as the Snakeskin Bucket Hat; all three pages put it on a table inside a hut hung with python skins.",
+  "Replaced 'Access can depend on your save' with the fact that no page lists access conditions."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "exploregta6.com lists it under the Leonida Keys region; the other two pages name no region or landmark, so Wetman Bay is unconfirmed.",
+   "urls": [
+    "https://exploregta6.com/locations/outfit-pickups"
+   ]
+  },
+  "trigger": {
+   "summary": "All three pages say the Snakeskin Bucket Hat sits on a table inside a hut with python skins hanging up.",
+   "urls": [
+    "https://gtacompanion.com/gta6/collectibles/clothing-pickups/",
+    "https://exploregta6.com/locations/outfit-pickups",
+    "https://gtahub.games/guides/clothing-pickups/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtacompanion.com/gta6/collectibles/clothing-pickups/",
+   "https://exploregta6.com/locations/outfit-pickups",
+   "https://gtahub.games/guides/clothing-pickups/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "exploregta6.com lists the region as Leonida Keys, while this guide gives Leonida and a Wetman Bay offset (Wetman Bay is in Mariana County in the places list).",
+   "No page names Wetman Bay, so the 500 m offset is a single-source map report."
+  ],
+  "note": "The three pages are short and similar in wording but none credits another; treat the item description as agreed and the exact position as unconfirmed."
+ }
+}

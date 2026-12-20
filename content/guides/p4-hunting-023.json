@@ -8,17 +8,21 @@
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
-  "hook": "Look for an albino alligator near Cottonmouth Lake.",
+  "hook": "Look for a rare pale alligator in wetland water.",
   "anchor": "Mariana County · About 450 m northeast of Cottonmouth Lake",
-  "prep": "A sighting is possible, never guaranteed.",
+  "prep": "A rare variant, so a sighting is possible but never guaranteed. Keep your distance, as it is dangerous up close.",
   "steps": [
-   "About 450 m northeast of Cottonmouth Lake. Use the pin for the final approach.",
-   "Stay on the bank and zoom across the shallows.",
-   "Look for a white shape against the darker water."
+   "Go to the pin about 450 m northeast of Cottonmouth Lake in Mariana County; this spot comes from a community map report that no guide I read confirms.",
+   "Scan the water and banks from a distance for a pale or white alligator.",
+   "If you plan to hunt it, use a long-range weapon such as the Shrewsbury SM-69 rather than closing in."
   ],
-  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "retry": "Leave the area and revisit later; guides call it rare and give no respawn interval. Guides also point to other wetlands, such as near the Hamlet fishing area, so try those if this one is empty.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://www.gtaboss.gg/gta-6/animals/albino-american-alligator",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
+   "https://www.gtaboom.com/Alligators",
+   "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
   ],
   "kind": "Wildlife sighting",
   "certainty": "Community map report",
@@ -26,7 +30,26 @@
   "category": "Wildlife",
   "finish": "Mark this stop when you find White in the shallows.",
   "variable": true,
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gtaboss.gg/gta-6/animals/albino-american-alligator",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
+    "https://www.gtaboom.com/Alligators"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+   ],
+   "conflicts": [
+    "No readable guide places an albino alligator at Cottonmouth Lake; the pin is a single-source map report.",
+    "games.gg points to the Hamlet fishing area, while gtaboom.com only describes alligators in the Grassrivers wetlands and does not mention the albino variant."
+   ],
+   "note": "The interactive map was empty to the fetcher; the guides confirm habitat and rarity only."
+  }
  },
  "maps": [
   {
