@@ -138,3 +138,47 @@ test('photos saved by older versions are migrated, then cleared from localStorag
   await expect.poll(() => idbPhotos(page)).toEqual(['f0']);
   expect(await page.evaluate(() => localStorage.getItem('backseat3-personal-photos'))).toBeNull();
 });
+
+test('typing in search never replaces the input (focus, caret and node survive)', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await actStarts(page, 'catalog:All').click();
+  const box = page.locator('#search');
+  await box.evaluate(el => { el.__mine = true; });
+  await box.click();
+  await page.keyboard.type('light', { delay: 40 });
+  await expect(page.locator('.route-card').first()).toBeVisible();
+  expect(await page.evaluate(() => document.activeElement.id)).toBe('search');
+  expect(await page.locator('#search').evaluate(el => el.__mine === true && el.value === 'light' && el.selectionStart === 5)).toBe(true);
+  // same guarantee in the Atlas
+  await act(page, 'tab:Atlas').click();
+  const place = page.locator('#placeSearch');
+  await place.evaluate(el => { el.__mine = true; });
+  await place.click();
+  await page.keyboard.type('hotel', { delay: 40 });
+  await expect(page.locator('.atlas-browser-head')).toContainText('matching places');
+  expect(await page.locator('#placeSearch').evaluate(el => el.__mine === true && document.activeElement === el && el.value === 'hotel')).toBe(true);
+});
+
+test('open sections stay open when their counts change', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'tab:Saved').click();
+  const mine = () => page.locator('details', { has: page.locator(':scope > summary', { hasText: 'My collections' }) }).first();
+  await mine().locator('> summary').click();
+  await expect(mine()).toHaveJSProperty('open', true);
+  page.once('dialog', d => d.accept('Night drives'));
+  await act(page, 'createList').click();                              // summary text becomes "My collections · 1"
+  await expect(mine().locator('> summary')).toContainText('My collections · 1');
+  await expect(mine()).toHaveJSProperty('open', true);                // used to collapse: the key was the whole summary text
+});
+
+test('detail screens keep Back and the share/collection tools together', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await actStarts(page, 'catalog:Guided outings').click();
+  await page.locator('.route-card [data-act^="open:"]').first().click();
+  const bar = page.locator('.detail-wrap > .row.between').first();
+  await expect(bar.locator('[data-act="back"]')).toBeVisible();
+  await expect(bar.locator('[data-act^="shareItem:"]')).toBeVisible();
+});

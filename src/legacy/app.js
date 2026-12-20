@@ -45,6 +45,7 @@ const icons={
 const colors={'Supernatural':['#44363e','#ffc3ad'],'Hidden places':['#234644','#b5e2d4'],'Odd jobs':['#493b32','#f7bd87'],'Cinema & cars':['#3c414e','#c9c9f9'],'Slow living':['#394a39','#dbe8aa'],Music:['#493644','#fbc0e0']};
 function svg(name){return '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+((name==='Atlas'?icons.map:icons[name])||icons['Hidden places'])+'</svg>'}
 const b=(act,text,cls='secondary',extra='')=>'<button type="button" class="'+cls+'" data-act="'+attr(act)+'" '+extra+'>'+text+'</button>';
+const detailBar=id=>'<div class="row between">'+b('back','← Back','back')+toolsFor(id)+'</div>';
 const bookmark=(id,cls='icon-button')=>b('save:'+id,svg('Saved'),cls+(has('saved',id)?' on':''),'aria-label="'+(has('saved',id)?'Remove from saved':'Save')+'" aria-pressed="'+has('saved',id)+'"');
 function toast(s){const t=$('#toast');t.textContent=s;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),2400)}
 function chips(values,key,current){return '<div class="chipbar">'+values.map(x=>b('pref:'+key+':'+x,h(key==='photos'?({'Screenshots':'In-game photos','All recipes':'All outfits'}[x]||x):x),'chip'+(x===current?' active':''),'aria-pressed="'+(x===current)+'"')).join('')+'</div>'}
@@ -251,7 +252,7 @@ function fact(label,val){return '<div class="fact"><label>'+h(label)+'</label><s
 function detailRoute(x){
  const level=guideOverride||state.level;const checks=state.steps[x.id]||[],current=x.steps.findIndex((_,i)=>!checks.includes(i));
  const count=checks.length,total=x.steps.length,done=has('done',x.id),inSession=activeSessionStop()?.id===x.id;
- let content='<div class="detail-wrap">'+b('back','← Back','back')+'<div class="eyebrow">'+h(x.kind)+' · '+h(x.theme)+'</div><div class="detail-top"><h1 class="title">'+h(x.title)+'</h1>'+bookmark(x.id)+'</div><p class="lead">'+h(level==='Discover'?x.theme+' · '+x.region:x.hook)+'</p><div class="factgrid">'+fact('Session','~'+x.minutes+' min')+fact('In-game time',x.clock)+fact('Area',x.region)+fact('Play as',x.party)+'</div>';
+ let content='<div class="detail-wrap">'+detailBar(x.id)+'<div class="eyebrow">'+h(x.kind)+' · '+h(x.theme)+'</div><div class="detail-top"><h1 class="title">'+h(x.title)+'</h1>'+bookmark(x.id)+'</div><p class="lead">'+h(level==='Discover'?x.theme+' · '+x.region:x.hook)+'</p><div class="factgrid">'+fact('Session','~'+x.minutes+' min')+fact('In-game time',x.clock)+fact('Area',x.region)+fact('Play as',x.party)+'</div>';
  content+=segment19(guideLevels,level,'override');
  if(level==='Discover'&&!modeRide)return content+'<div class="panel"><h3>'+h(x.region)+'</h3><p>Choose Guide for a map and directions, or Reveal for available answers.</p></div>'+rabbit(x)+'</div>';
  if(inSession)content+='<div class="session-route-actions"><b>Current Play Session stop</b><p>Finish only when you have actually reached the discovery.</p><div class="row">'+b('sessionOpen','← Itinerary','secondary')+b('sessionSkip','Skip stop','textbtn')+'</div></div>';
@@ -324,7 +325,7 @@ function shopPlan(f){const inventory=ownedPieces();
 function fitDetail(f){
  const stats=fitStats(f);let owned=stats.count;
  const wardrobeOwned=ownedPieces();
- let s='<div class="look-detail">'+b('back','← Back','back')+'<div class="eyebrow">'+h(f.who)+' · '+h(f.style)+'</div><div class="detail-top"><h1 class="title">'+h(f.name)+'</h1>'+bookmark(f.id)+'</div>'+photograph(f,true)+'<div class="credit"><span>'+h(persistedPhotos[f.id]?'Your photo (local)':f.photo?f.photoType+' · '+f.by:'No verified photo for this recipe')+'</span><a target="_blank" rel="noopener noreferrer" href="'+attr(f.url)+'">Creator ↗</a></div>'+b('personal:'+f.id,persistedPhotos[f.id]?'Replace personal screenshot':'Add my screenshot','textbtn')+(persistedPhotos[f.id]?b('removePhoto:'+f.id,'Remove local photo','textbtn'):'');
+ let s='<div class="look-detail">'+detailBar(f.id)+'<div class="eyebrow">'+h(f.who)+' · '+h(f.style)+'</div><div class="detail-top"><h1 class="title">'+h(f.name)+'</h1>'+bookmark(f.id)+'</div>'+photograph(f,true)+'<div class="credit"><span>'+h(persistedPhotos[f.id]?'Your photo (local)':f.photo?f.photoType+' · '+f.by:'No verified photo for this recipe')+'</span><a target="_blank" rel="noopener noreferrer" href="'+attr(f.url)+'">Creator ↗</a></div>'+b('personal:'+f.id,persistedPhotos[f.id]?'Replace personal screenshot':'Add my screenshot','textbtn')+(persistedPhotos[f.id]?b('removePhoto:'+f.id,'Remove local photo','textbtn'):'');
  s+='<div class="factgrid">'+fact('Tagged pieces',f.items.length)+fact('Estimated total',fitCost(f))+fact('Owned',owned+'/'+f.items.length)+fact('Remaining known cost',currency(stats.cost))+'</div><div class="progress-track"><div style="width:'+owned/f.items.length*100+'%"></div></div>';
  if(stats.unknown)s+='<p class="small-note">Total is incomplete: some prices vary, items are unlocks, or the creator did not list a price.</p>';
  if(f.who==='Duo')s+='<div class="notice">The source lists pieces across both protagonists. The photo is the reference for who wears each piece; Backseat does not invent assignments.</div>';
@@ -340,8 +341,8 @@ function fitDetail(f){
 }
 function sceneCard(sc){const f=byId[sc.fit];return '<button class="scene-card" data-act="open:'+sc.id+'"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">'+h(sc.clock)+'</div><h3 class="headline">'+h(sc.title)+'</h3><p>'+h(sc.hook)+'</p></div></div><div class="scene-foot"><span>'+sc.stops.length+' stops · '+h(f.name)+'</span><span>→</span></div></button>'}
 function scenes(){return '<div class="eyebrow">LEONIDA • NIGHT DRIVE</div><h1 class="title">Set the scene.</h1><p class="lead">Choose a cinematic outing for a look, a suggested ride and a mapped set of stops. Open any stop to get its directions.</p><div class="spacer"></div>'+pageBlock(D.scenes,'scenes',sceneCard,'scene-grid')+'<p class="small-note">Music is a listening suggestion for your own soundtrack. These are not claimed to be on the in-game radio.</p>'}
-function sceneDetail(sc){const f=byId[sc.fit],stops=sc.stops.map(id=>byId[id]).filter(Boolean);return '<div class="detail-wrap">'+b('back','← Back','back')+'<div class="eyebrow">Cinematic outing · '+h(sc.clock)+'</div><div class="detail-top"><h1 class="title">'+h(sc.title)+'</h1>'+bookmark(sc.id)+'</div><p class="lead">'+h(sc.hook)+'</p><div class="panel"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">Wear this</div><h2 class="headline">'+h(f.name)+'</h2><p>'+h(f.who)+' · '+h(f.by)+'</p>'+b('open:'+f.id,'Shop the look →','textbtn')+'</div></div></div><div class="factgrid">'+fact('Ride',sc.ride)+fact('Soundtrack suggestion',sc.song)+'</div>'+sceneRouteMap(stops)+section('The route','<span>~'+stops.reduce((n,x)=>n+x.minutes,0)+' min + travel</span>')+'<div class="cards">'+stops.map(routeCard).join('')+'</div><div class="panel"><h3>Make it your own</h3><p class="sub">Use Photo Studio for a wide shot at the first stop. Leave time to drive between the locations; change the plan if the in-game clock makes a stop impractical.</p></div></div>'}
-function saved(){let list=(shelf==='Saved'?state.saved:shelf==='Discovered'?state.done:state.hidden).map(id=>byId[id]).filter(Boolean);return '<div class="eyebrow">YOUR BACKSEAT</div><h1 class="title">Saved & discoveries</h1><p class="lead">Return to saved outfits and places, or review what you’ve already discovered.</p><div class="segment">'+['Saved','Discovered','Hidden'].map(v=>b('shelf:'+v,h(v),v===shelf?'active':'')).join('')+'</div>'+(list.length?'':'<div class="empty">'+({Saved:'Save a place, quest or outfit to find it again.',Discovered:'Mark an outing discovered after you visit it.',Hidden:'Items hidden from recommendations will appear here.'}[shelf])+' '+b('tab:Explore','Browse discoveries','secondary')+'</div>')+pageBlock(list,'saved',x=>indexPlaces.has(x.id)?placeLine(indexPlaces.get(x.id)):x.steps?routeCard(x):x.items?fitCard(x):sceneCard(x),'saved-grid')}
+function sceneDetail(sc){const f=byId[sc.fit],stops=sc.stops.map(id=>byId[id]).filter(Boolean);return '<div class="detail-wrap">'+detailBar(sc.id)+'<div class="eyebrow">Cinematic outing · '+h(sc.clock)+'</div><div class="detail-top"><h1 class="title">'+h(sc.title)+'</h1>'+bookmark(sc.id)+'</div><p class="lead">'+h(sc.hook)+'</p><div class="panel"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">Wear this</div><h2 class="headline">'+h(f.name)+'</h2><p>'+h(f.who)+' · '+h(f.by)+'</p>'+b('open:'+f.id,'Shop the look →','textbtn')+'</div></div></div><div class="factgrid">'+fact('Ride',sc.ride)+fact('Soundtrack suggestion',sc.song)+'</div>'+sceneRouteMap(stops)+section('The route','<span>~'+stops.reduce((n,x)=>n+x.minutes,0)+' min + travel</span>')+'<div class="cards">'+stops.map(routeCard).join('')+'</div><div class="panel"><h3>Make it your own</h3><p class="sub">Use Photo Studio for a wide shot at the first stop. Leave time to drive between the locations; change the plan if the in-game clock makes a stop impractical.</p></div></div>'}
+function saved(){let list=(shelf==='Saved'?state.saved:shelf==='Discovered'?state.done:state.hidden).map(id=>byId[id]).filter(Boolean);return '<div class="eyebrow">YOUR BACKSEAT</div><h1 class="title">Saved & discoveries</h1>'+collections19()+'<p class="lead">Return to saved outfits and places, or review what you’ve already discovered.</p><div class="segment">'+['Saved','Discovered','Hidden'].map(v=>b('shelf:'+v,h(v),v===shelf?'active':'')).join('')+'</div>'+(list.length?'':'<div class="empty">'+({Saved:'Save a place, quest or outfit to find it again.',Discovered:'Mark an outing discovered after you visit it.',Hidden:'Items hidden from recommendations will appear here.'}[shelf])+' '+b('tab:Explore','Browse discoveries','secondary')+'</div>')+pageBlock(list,'saved',x=>indexPlaces.has(x.id)?placeLine(indexPlaces.get(x.id)):x.steps?routeCard(x):x.items?fitCard(x):sceneCard(x),'saved-grid')}
 function settings(){return '<div class="detail-wrap">'+b('back','← Back','back')+'<h1 class="title">Settings</h1><div class="panel"><h3>Local & private</h3><div class="setting-row"><div><b>Online outfit and reference images</b><p class="sub">Loads images directly from the source host. Routes, outfits and the interactive Atlas are built in.</p></div><input type="checkbox" id="remote" '+(state.remote?'checked':'')+' aria-label="Load online images"></div><div class="setting-row"><div><b>Device storage</b><p class="sub">'+(storageOK?'Your progress is stored in this browser.':'Browser storage is unavailable.')+' No account or telemetry.</p></div></div>'+b('export','Export progress','secondary full')+'<div class="spacer"></div>'+b('import','Import progress','secondary full')+'</div><div class="panel"><h3>Catalogue</h3><p>'+D.routes.filter(r=>r.kind!=='Quick discovery').length+' guided routes · '+D.routes.filter(r=>r.kind==='Quick discovery').length+' quick discoveries · '+D.references.length+' reference leads · '+D.fits.length+' outfits · '+D.scenes.length+' scenes.</p><p class="small-note">Navigation data updated 18 December 2026. Community pins are distinguished from landmarks and area estimates. No live console state or automatic GPS. Community guides can disagree and chance encounters can fail. Open sources only if you want to inspect evidence; they may contain spoilers.</p></div><div class="panel"><h3>iPhone access</h3><p class="small-note">Open Backseat in Safari and choose Share → Add to Home Screen. The app caches its guide and atlas on HTTPS. Community images need a connection.</p></div><p class="small-note">Independent personal fan companion. GTA VI, its map and game footage belong to their owners. Outfit imagery is attributed at each look. No affiliation with Rockstar Games.</p></div>'}
 let district='All',placeQuery='',center=null,atlasPage=1,planMode=false,localOnly=false,mapReturn=null;
 const mapCredit='<div class="map-caption">GTA VI Landmarks Data and Map Tiles © <a href="https://map.gtadb.org" target="_blank" rel="noreferrer">GTADB.org and contributors</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a> · cropped, filtered and annotated. Approximate game positions.</div>';
@@ -644,7 +645,7 @@ function atlas(){
  return out+mapCredit
 }
 let placeSearchTimer;
-document.addEventListener('input',e=>{if(e.target.id!=='placeSearch')return;const input=e.target;placeQuery=input.value;clearTimeout(placeSearchTimer);placeSearchTimer=setTimeout(()=>{resetMap('atlas-main');atlasPage=1;const pos=input.selectionStart;render(true);const next=$('#placeSearch');if(next){next.focus({preventScroll:true});try{next.setSelectionRange(pos,pos)}catch{}}},160)});
+document.addEventListener('input',e=>{if(e.target.id!=='placeSearch')return;const input=e.target;placeQuery=input.value;clearTimeout(placeSearchTimer);placeSearchTimer=setTimeout(()=>{resetMap('atlas-main');atlasPage=1;render(true,'#placeSearch')},160)});
 
 // First Ride state is intentionally independent of progress, backups, and app version.
 const FIRST_RIDE_KEY='backseat-first-ride-v1';
@@ -735,10 +736,26 @@ function jumpFromGuide(target){
 }
 
 const motion=()=>state.quiet||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'instant':'smooth';
-function render(keep=false){
+// Replace everything around a live element without touching it, so focus, caret and IME
+// composition survive. Both trees must have the same ancestor chain; returns false if they don't.
+function patchAround(oldEl,newEl,newRoot){
+ const chain=(el,root)=>{const c=[];for(let n=el;n&&n!==root;n=n.parentNode)c.push(n.nodeName);return c};
+ if(chain(oldEl,MAIN).join()!==chain(newEl,newRoot).join())return false;
+ for(let o=oldEl,n=newEl;o!==MAIN;o=o.parentNode,n=n.parentNode){
+  const op=o.parentNode;
+  while(o.previousSibling)op.removeChild(o.previousSibling);
+  while(o.nextSibling)op.removeChild(o.nextSibling);
+  let ref=o;while(n.previousSibling){const m=n.previousSibling;op.insertBefore(m,ref);ref=m}
+  while(n.nextSibling)op.appendChild(n.nextSibling);
+ }
+ return true;
+}
+// Stable key for a <details>: summary text up to the first ' · ' (counts change), plus its ordinal.
+function detailKeys(root){const seen={};return [...root.querySelectorAll('details')].map(el=>{const k=(el.querySelector('summary')?.textContent||'').split(' · ')[0].trim();seen[k]=(seen[k]||0)+1;return [el,k+'#'+seen[k]]})}
+function render(keep=false,persist=null){
  clearTimeout(searchTimer);clearTimeout(placeSearchTimer);
  document.documentElement.classList.toggle('large19',state.large);document.documentElement.classList.toggle('contrast19',state.contrast);document.documentElement.classList.toggle('quiet19',state.quiet);document.body?.classList.remove('locked');
- const expanded=keep?[...MAIN.querySelectorAll('details[open]')].map(el=>el.querySelector('summary')?.textContent):[];
+ const expanded=new Set(keep?detailKeys(MAIN).filter(([el])=>el.open).map(([,k])=>k):[]);
  const focus=keep?document.activeElement?.dataset?.act:null;
  choices.clear();
  const y=window.scrollY;let out;mapObservers.forEach(o=>o.disconnect());mapObservers=[];mapDrawers=[];mapConfigs.clear();
@@ -747,11 +764,14 @@ function render(keep=false){
  else if(view==='settings')out=settings();
  else if(view==='detail'){const x=byId[detail];out=x?.items?fitDetail(x):x?.stops?sceneDetail(x):x?detailRoute(x):explore()}
  else out=tab==='Atlas'?atlas():tab==='Wardrobe'&&planMode?shopping():tab==='Explore'?explore():tab==='Wardrobe'?wardrobe():tab==='Scenes'?scenes():saved();
- if(view==='list'&&tab==='Saved')out=out.replace('</h1>','</h1>'+collections19());
  if(view==='settings')out+=options19();
- if(view==='detail'&&detail)out=out.replace(/(<button [^>]*data-act="back"[^>]*>.*?<\/button>)/,'<div class="row between">$1'+toolsFor(detail)+'</div>');
- MAIN.innerHTML=firstRideInvite()+out;
- if(expanded.length)MAIN.querySelectorAll('details').forEach(el=>{if(expanded.includes(el.querySelector('summary')?.textContent))el.open=true});
+ const html=firstRideInvite()+out,liveInput=persist&&MAIN.querySelector(persist);
+ let patched=false;
+ if(liveInput){const tpl=document.createElement('template');tpl.innerHTML=html;const fresh=tpl.content.querySelector(persist);
+  const oldBox=liveInput.closest('.search'),newBox=fresh?.closest('.search');
+  if(oldBox&&newBox)patched=patchAround(oldBox,newBox,tpl.content)}
+ if(!patched)MAIN.innerHTML=html;
+ if(expanded.size)detailKeys(MAIN).forEach(([el,k])=>{if(expanded.has(k))el.open=true});
  if(focus)Array.from(MAIN.querySelectorAll('[data-act]')).find(el=>el.dataset.act===focus)?.focus({preventScroll:true});
  mountNavigationMaps();
  $('.header-guide')?.setAttribute('aria-current',view==='guide'?'page':'false');
@@ -873,7 +893,7 @@ document.addEventListener('click',e=>{
  }
 });
 document.addEventListener('change',e=>{const el=e.target;if(el.id==='remote'){state.remote=el.checked;save();render(true)}});
-let searchTimer;document.addEventListener('input',e=>{if(e.target.id!=='search')return;const input=e.target;if(tab==='Explore'&&explorePage==='home'&&input.value.trim()){explorePage='browse';catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});}query[tab]=input.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const caret=input.selectionStart;pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);const next=$('#search');if(next){next.focus({preventScroll:true});try{next.setSelectionRange(caret,caret)}catch{}}},180)});
+let searchTimer;document.addEventListener('input',e=>{if(e.target.id!=='search')return;const input=e.target;if(tab==='Explore'&&explorePage==='home'&&input.value.trim()){explorePage='browse';catalogScope='All';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});}query[tab]=input.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{pages[tab==='Wardrobe'?'looks':'browse']=1;render(true,'#search')},180)});
 $('#backup').addEventListener('change',async e=>{try{const incoming=JSON.parse(await e.target.files[0].text());if(!incoming||!Array.isArray(incoming.saved)||!Array.isArray(incoming.done))throw Error('format');if(!confirm('Replace your current Backseat progress with this backup?'))return;state=cleanState(incoming);save();render(true);toast('Backup imported')}catch{toast('Invalid backup file')}finally{e.target.value=''}});
 $('#personalPhoto').addEventListener('change',e=>{const file=e.target.files[0],id=uploadTarget;e.target.value='';if(!file||!byId[id]?.items)return;const url=URL.createObjectURL(file),img=new Image();img.onload=()=>{const can=document.createElement('canvas'),scale=Math.min(1,1000/Math.max(img.width,img.height));can.width=Math.max(1,Math.round(img.width*scale));can.height=Math.max(1,Math.round(img.height*scale));can.getContext('2d').drawImage(img,0,0,can.width,can.height);URL.revokeObjectURL(url);const prior=persistedPhotos[id],next=can.toDataURL('image/jpeg',.78);persistedPhotos[id]=next;putPhoto(id,next).then(()=>toast('Screenshot stored locally')).catch(()=>{if(prior)persistedPhotos[id]=prior;else delete persistedPhotos[id];toast('Storage full; photo was not saved');render(true)});render(true)};img.onerror=()=>{URL.revokeObjectURL(url);toast('Could not read that image')};img.src=url});
 // Local discovery tools. Keep the same backup and storage envelope.
