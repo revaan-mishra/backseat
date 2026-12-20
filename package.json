@@ -10,9 +10,12 @@
     "preview": "vite preview",
     "validate": "node scripts/validate.mjs",
     "test": "vitest run",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "lint": "eslint src scripts tests",
+    "check": "npm run lint && npm run validate && npm test"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "lit-html": "^3.3.3",
