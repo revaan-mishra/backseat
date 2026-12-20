@@ -1,0 +1,72 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n38",
+  "title": "Six bottles from a trapped sailor",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 40,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Six bottled notes on tiny islands tell one man's story, if you read them all.",
+  "anchor": "Small sandy islands in the Shoeless Keys, west and northwest of Key Lento, above Gambit Bay.",
+  "prep": "A jet ski or boat (a helicopter from the Mile Zero Air Station helipad also works). A gun helps, since some guides say the bottle must be shot before it can be read. No diving needed.",
+  "steps": [
+   "Reach the islands west and northwest of Key Lento by jet ski, boat or helicopter.",
+   "Land on each small island and look for a bottle in the sand next to a beach object (red bucket, boat wreck, fin, ball, toy shovel, flying disc).",
+   "Aim the camera down at the bottle until the Examine prompt appears (some guides say to shoot it first).",
+   "Read the note, then put it back down so the pickup counts.",
+   "Repeat on the remaining islands in any order; the notes are numbered, so keep track of the order.",
+   "Check the Messages in Bottles entry in the Exploration or Collection menu to confirm six of six."
+  ],
+  "finish": "All six bottles are marked collected, and a set-complete notification appears. No cash, item or weapon reward is reported.",
+  "retry": "A bottle that cannot be examined may need to be shot first. Guides label the islands under different region names, so match the landmark object, not the name. If the count does not rise, release the note after reading it.",
+  "sources": [
+   "https://patchcrazy.co.uk/all-6-messages-in-a-bottle-locations-in-gta-6/",
+   "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+   "https://beatcopgame.com/gta-6-all-bottled-notes-locations-guide-6-messages-bottles/",
+   "https://theclick.gg/gta-6-messages-in-bottles"
+  ],
+  "kind": "Collectible set",
+  "certainty": "Several guides agree on area and method; exact island-by-island order varies by guide",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 4,
+   "checked": "2026-12-20",
+   "read": [
+    "https://patchcrazy.co.uk/all-6-messages-in-a-bottle-locations-in-gta-6/",
+    "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+    "https://beatcopgame.com/gta-6-all-bottled-notes-locations-guide-6-messages-bottles/",
+    "https://theclick.gg/gta-6-messages-in-bottles"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "PatchCrazy calls the area the Shoreline Keys, while the other three guides say Shoeless Keys.",
+    "PatchCrazy and BeatCop say to shoot the bottle before it can be examined; ItemLevel and TheClick only mention the Examine prompt.",
+    "The guides number and order the six bottles differently, and describe different islands for each.",
+    "BeatCop says guides disagree on whether the set counts toward 100% completion; TheClick says it is not a separate requirement.",
+    "Only BeatCop says the last note reveals the boat sank about 300 metres from shore near a house."
+   ],
+   "note": "Four separate sites, none crediting another; per-bottle details vary but area and method agree."
+  },
+  "spoiler": "The notes are by Yordanis Castillo Perez (signs YCP), who believes he is trapped in a sunken boat between Vice City and Cuba. Per one guide, the last letter says the boat sank roughly 300 metres from shore near a house. No boat location has been confirmed.",
+  "sessionExcluded": true
+ },
+ "maps": [
+  {
+   "id": "L326",
+   "label": "Brian's Boat Works & Marina, Key Lento (orientation landmark; the bottles are on islands to the west and northwest)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L326",
+   "near": "L326"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

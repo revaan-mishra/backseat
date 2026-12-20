@@ -1,0 +1,75 @@
+{
+ "slug": "terminator-npc-radio-tower",
+ "group": "guide",
+ "title": "The pedestrian who will not stay down",
+ "hook": "A sniper scope, a lone passer-by and a stare that means trouble.",
+ "theme": "Supernatural",
+ "type": "Easter egg",
+ "kind": "Hidden hunter encounter",
+ "mode": "Free roam",
+ "region": "Key Lento",
+ "minutes": 20,
+ "clock": "Any (day is easier)",
+ "party": "Either",
+ "anchor": "Badger R&D radio tower in northern Key Lento, near Jason's home in Chapter 1.",
+ "prep": "Save first. Bring plenty of ammo and a plan to fight at close range; Molotovs are suggested by one guide.",
+ "steps": [
+  "Climb the Badger R&D radio tower and pick up the sniper rifle left near the top.",
+  "Scope in on pedestrians who are alone and carrying nothing (no phone, cigarette or vape).",
+  "Hold your aim for a second or two, then move to the next person if nothing happens.",
+  "Wait for a sound cue and for one pedestrian to look up at you and draw a finger across the throat.",
+  "Fight when he arrives: back into a corner so he cannot appear behind you, and shoot at close range.",
+  "Loot the body once he is down."
+ ],
+ "finish": "You have survived, or at least ended, the chase.",
+ "retry": "If the scoped pedestrian does nothing, try another lone person. Dying ends the chase. One guide is unsure the encounter can repeat, so save first.",
+ "spoiler": "He ignores long-range bullets, reappears next to you when you lose sight of him, and one punch kills. Close-range shooting, fire, melee or making him fall (for example from a blocked ladder) work. A loot of $2,000 is reported. One guide says surviving about 90 seconds ends his hostile phase and that a parachute from the top lets you escape.",
+ "certainty": "Several guides agree; random pedestrian trigger",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/",
+  "https://www.noobfeed.com/articles/gta-6-terminator-easter-egg",
+  "https://powerupgaming.co.uk/2026/12/02/gta-6-how-to-find-and-kill-the-unkillable-terminator-npc/"
+ ],
+ "pins": [
+  {
+   "id": "Qx03-1",
+   "label": "Badger R&D Tower, Key Lento",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "All three name the Badger R&D radio tower in Key Lento as the place to start.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/",
+    "https://www.noobfeed.com/articles/gta-6-terminator-easter-egg",
+    "https://powerupgaming.co.uk/2026/12/02/gta-6-how-to-find-and-kill-the-unkillable-terminator-npc/"
+   ]
+  },
+  "trigger": {
+   "summary": "Aim a sniper scope at lone pedestrians until one looks up and makes a throat-cut gesture, then he charges.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/",
+    "https://www.noobfeed.com/articles/gta-6-terminator-easter-egg",
+    "https://powerupgaming.co.uk/2026/12/02/gta-6-how-to-find-and-kill-the-unkillable-terminator-npc/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-terminator-npc-in-gta-6/",
+   "https://www.noobfeed.com/articles/gta-6-terminator-easter-egg",
+   "https://powerupgaming.co.uk/2026/12/02/gta-6-how-to-find-and-kill-the-unkillable-terminator-npc/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Rifle is called SM-59 by games.gg and noobfeed but SM-69 by powerupgaming, and its spot differs (near the top railing versus a balcony part-way up).",
+   "Only games.gg says any lone pedestrian elsewhere on the map can trigger it.",
+   "Only powerupgaming reports the roughly 90-second hostile phase, the parachute escape and the Criminal Profile warning.",
+   "Whether the encounter can repeat is unclear (powerupgaming)."
+  ],
+  "note": "playnews.gg (fourth candidate URL) was not read."
+ }
+}

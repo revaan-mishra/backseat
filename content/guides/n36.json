@@ -1,0 +1,64 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n36",
+  "title": "From stash bag to bank balance",
+  "theme": "Odd jobs",
+  "region": "Across Leonida",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Stolen loot, carried cash and banked money are three different things, and only one survives a bad night.",
+  "anchor": "Fences in Key Lento, Port Gellhorn, La Perle and Little Cuba (Vice City), plus ATMs for deposits.",
+  "prep": "Have the Dye Pack Jammer before you carry marked bills. Know which fence has unlocked for your chapter.",
+  "steps": [
+   "After a score, lose the police before you do anything with the loot.",
+   "Check the map for fence prices and pick the best buyer for the loot type.",
+   "Drive to the fence and hand over the bag, or use a drop box where one exists.",
+   "If you have unlocked Yasmani, optionally leave goods in your garage for pickup, accepting an extra cut.",
+   "Optionally put the bag in your car trunk and order your partner to fence it; it can pay less and is not always offered.",
+   "Deposit carried cash at an ATM before your next job."
+  ],
+  "finish": "Spendable money: fence payouts arrive as cash or transfer, and deposited cash is safe from death or arrest.",
+  "retry": "If the partner fence option is missing, use a direct drop-off or garage pickup. If a fence marker disappears, use another buyer.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/",
+   "https://noobfeed.com/news/gta-6-robbery-system-money-heist",
+   "https://www.altchar.com/guides/grand-theft-auto-6-11-robbery-tips-for-the-perfect-score-aW0Pl7Y7pb12"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Four sites agree on fences and the bag rule; deposit details come from one site",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/",
+    "https://noobfeed.com/news/gta-6-robbery-system-money-heist",
+    "https://www.altchar.com/guides/grand-theft-auto-6-11-robbery-tips-for-the-perfect-score-aW0Pl7Y7pb12"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "KeenGamer says seven fences exist (five for goods, two for vehicles); Games.gg says five fences buy jewellery and does not total the vehicle buyers, so the counts are only partly comparable.",
+    "Single source (Games.gg): carried cash is capped at $20,000 per character, and ATM deposits go to a safer shared account after the BuckMe account unlocks.",
+    "Single source (Games.gg): marked bills and bags in a trunk cannot be deposited at an ATM and are at risk until sold.",
+    "Single source (Games.gg): early in Chapter 1 fence payment arrives by mail, and by bank transfer once a digital account unlocks.",
+    "Single source (KeenGamer): fences will not accept marked bills until you have the Dye Pack Jammer from Credit Check.",
+    "KeenGamer does not cover depositing as a mechanic, and NoobFeed (pre-release, hedged) is the only other page to say banked money survives death.",
+    "Partner fencing is called sometimes unavailable by Games.gg and is described without that caveat by KeenGamer."
+   ],
+   "note": "Stored as a lead: the fences are city-level, so no honest pin exists."
+  },
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

@@ -8,43 +8,56 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
-  "hook": "Watch for two people approaching your car.",
-  "anchor": "Hamlet · About 50 m south of Hamlet Traders",
-  "prep": "A sighting is possible, never guaranteed. No readable article describes this encounter in detail.",
+  "hook": "A couple who look strangely familiar stop you on the road.",
+  "anchor": "Hamlet area (community map pin; exact spot unconfirmed)",
+  "prep": "Random roadside event; no reliable trigger conditions are known. If you hand over your car, they reportedly drive off with it.",
   "steps": [
-   "Go to the pin near Hamlet Traders in Hamlet.",
-   "Wait near your car and watch for two people approaching it.",
-   "Choose your response when they confront you."
+   "Drive the roads around Hamlet, using the map pin as a rough start; one guide places it at night.",
+   "Watch for a car cutting in front of yours and a couple dressed like Jason and Lucia stopping you at gunpoint.",
+   "Pick a response: Defuse, Threaten, fight, or hand over the car."
   ],
-  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "retry": "It is a random event with no known trigger, so it may not appear. Sources place it near Hamlet, in the northern Keys or at a roadside in Port Gellhorn, so keep driving rather than waiting. Leave the area and try another time.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=game%3Arandom-events-66562a55",
    "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/jason-and-lucia-lookalikes/",
-   "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer"
+   "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer",
+   "https://gtascoop.com/guides/gta-6-random-encounters/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI",
+   "https://gtaforever.com/gta-6/random-events/",
+   "https://vicepedium.com/en/trivia/jason-and-lucia-lookalikes",
+   "https://www.iggm.com/news/gta-6-2022-leak-jason-lucia-easter-egg"
   ],
   "kind": "Chance encounter",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Chance encounters",
-  "finish": "Mark this stop when you find Familiar faces in Hamlet.",
+  "finish": "No reward is known.",
   "variable": true,
   "type": "Encounter",
   "verification": {
-   "status": "unconfirmed",
-   "independent": 0,
+   "status": "verified",
+   "independent": 3,
    "checked": "2026-12-20",
-   "read": [],
+   "read": [
+    "https://gtascoop.com/guides/gta-6-random-encounters/",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI",
+    "https://gtaforever.com/gta-6/random-events/",
+    "https://vicepedium.com/en/trivia/jason-and-lucia-lookalikes"
+   ],
    "unreadable": [
+    "https://gta6.fbritoferreira.com/",
     "https://gta6help.com/map/?place=game%3Arandom-events-66562a55",
     "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/jason-and-lucia-lookalikes/",
-    "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer"
+    "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer",
+    "https://www.iggm.com/news/gta-6-2022-leak-jason-lucia-easter-egg"
    ],
    "conflicts": [
-    "Search snippets of Dexerto (unreadable) describe a couple with guns who block your path and demand your car, in a Hamlet version dressed like Jason and Lucia; the map record only says two people approach.",
-    "Metaforge returned 403, so a second site could not be read."
+    "No readable page mentions Hamlet Traders, so the 50 m south placement is unsupported.",
+    "vicepedium says Dexerto places the encounter at a roadside in Port Gellhorn and EZG says no location is verified (community reports say northern Leonida Keys and Hamlet), while the other pages say Hamlet.",
+    "gtascoop says the event is on a road at night and starts with a red car blocking the way, a detail no other page gives."
    ],
-   "note": "No readable article found; the guide stays single-source map data."
+   "note": "vicepedium cites GTA Wiki, EZG and Dexerto, so it is not counted as independent evidence."
   }
  },
  "maps": [

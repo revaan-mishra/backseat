@@ -6,17 +6,17 @@
   "theme": "Hidden places",
   "region": "Leonida",
   "minutes": 10,
-  "clock": "Multiple visits",
+  "clock": "Any",
   "party": "Either",
-  "hook": "Check how a Grayson property changes between visits.",
+  "hook": "A mapped easter egg near Grayson; what makes it notable is not documented.",
   "anchor": "Burning House · Grayson",
-  "prep": "Only the location is documented; the behavior is unconfirmed.",
+  "prep": "Only the location is documented. No readable page says what the house does.",
   "steps": [
    "Go to Grayson and find the Burning House, close to the Williams Guest House.",
-   "Frame the front of the house so you can recognise it on later visits."
+   "Look the property over and note anything unusual; no page says what to look for."
   ],
-  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
-  "retry": "No readable page describes how or when the house changes, so it may look unchanged.",
+  "finish": "Mark discovered once you have found the listed spot; no reward or special behavior is documented.",
+  "retry": "No readable page describes any change, rebuilding or fire, so the house may simply look static.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://libertycity.net/map/gta6/5613-burning-house.html"
@@ -46,9 +46,10 @@
     "https://gta6.fbritoferreira.com/"
    ],
    "conflicts": [
-    "The rebuilding behavior is not supported by any readable page."
+    "No readable page supports the idea that the house changes between visits; the map entry has no description at all.",
+    "A web search for the Burning House returned no article beyond the single map entry."
    ],
-   "note": "Single readable source, location only; no trigger evidence found."
+   "note": "One readable source, location only. The interactive map returns only its page title."
   }
  },
  "maps": [

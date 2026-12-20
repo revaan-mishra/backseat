@@ -1,44 +1,57 @@
 {
  "id": "car31",
  "set": {
-  "finish": "Confirm the car by its red paint, two black stripes and the blower sticking through the hood. Taking it is free, but you must pay at a Pay 'n' Spray to keep it.",
-  "retry": "If the house lacks the arch, continue to the end of the coastal road. Ignore the supercars on the driveway; the target is in the garage."
+  "prep": "Chapter 2 onward, after the Moses mission (the same mission that gives the Slim Jim). Save before entering private property.",
+  "steps": [
+   "Follow the coastal residential road along western Capri to its dead-end turning circle.",
+   "Find the cream two-storey mansion with the arched entrance and sports cars parked outside.",
+   "Force open the brown garage door on the left of the entrance and look inside for the red-and-black classic.",
+   "If the car is locked, use a Slim Jim to get in. Move one of the parked cars if it blocks your exit."
+  ],
+  "finish": "Confirm the red-and-black classic muscle car, which already has nitrous fitted. Register it to keep it.",
+  "retry": "If the house lacks the arch, continue to the end of the coastal road. Do not confuse it with the keypad-locked Vamos near Grayson."
  },
  "addSources": [
-  "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/"
+  "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/",
+  "https://www.theclick.gg/?p=134183"
  ],
  "changes": [
-  "Added identification (red, two black stripes, hood blower) and that the car is unlocked in a mansion garage with registration at Pay 'n' Spray, per games.gg.",
-  "Noted the supercars outside are not the target."
+  "Steps now say to force the garage door and use a Slim Jim if the car is locked; gta6choices and theclick agree on this.",
+  "Added identification (red paint with black stripes, nitrous already fitted) and the keypad-locked Grayson Vamos warning from gta6choices.",
+  "Finish now says to register the car to keep it, which games.gg and theclick both say; they name different places, so no place is stated."
  ],
  "evidence": {
   "location": {
-   "summary": "Both pages put the red classic in a mansion garage in Capri, not on the street.",
+   "summary": "All three pages put the car in a house or mansion garage in Capri with sports or supercars on the driveway; gta6choices and theclick place it in western Capri.",
    "urls": [
     "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
-    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/"
+    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/",
+    "https://www.theclick.gg/?p=134183"
    ]
   },
   "trigger": {
-   "summary": "Both say walk up to the mansion garage and take it; games.gg lists no story requirement and says registration is needed to keep it.",
+   "summary": "gta6choices and theclick both say force the garage door open and use a Slim Jim on the car, with registration opening in Chapter 2 after the Moses mission; games.gg says the car is unlocked.",
    "urls": [
     "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
-    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/"
+    "https://www.theclick.gg/?p=134183"
    ]
   }
  },
  "verification": {
   "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/",
-   "https://beebom.com/gta-6-declasse-74-vamos/"
+   "https://www.theclick.gg/?p=134183"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "Beebom and allthings describe a different '74 Vamos in a code-locked Grayson garage and a rusted one in Bonanza; neither covers the Capri car.",
-   "The cream mansion, arch and brown-garage details come only from gta6choices; games.gg gives no house description.",
-   "gta6choices says Chapter 2 onward; games.gg lists no requirement."
+   "games.gg says the car is unlocked and needs no tool, while gta6choices and theclick say to break in with a Slim Jim.",
+   "games.gg calls it a Chevelle, while gta6choices and theclick call it a red-and-black Declasse '74 Vamos.",
+   "The cream mansion, arch and brown garage on the left come only from gta6choices; theclick says only a house with a supercar in the driveway and does not mention the arch.",
+   "Registration place differs: games.gg says Pay 'n' Spray, theclick says Watkins Auto Parts in Port Gellhorn.",
+   "A Beebom page describes a different Vamos in other places; it was not read this pass and is not used."
   ],
-  "note": "gta6choices was not re-fetched this session; its claims are taken from the existing guide."
+  "note": "gta6choices lists KeenGamer as its only source; games.gg and theclick credit no outside sites."
  }
 }

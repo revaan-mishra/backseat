@@ -2,13 +2,13 @@
 
 Read this first in a fresh session. It says what exists, how to work on it safely, and what is left, in small independently shippable steps.
 
-## State at handoff (20 Dec 2026)
+## State at handoff (21 Dec 2026)
 
 - **Live:** https://revaan-mishra.github.io/backseat/ (GitHub Pages, source = GitHub Actions). Repo: `revaan-mishra/backseat`, default branch `main`.
 - **Pushing to `main` deploys.** `.github/workflows/pages.yml` runs lint, validate, unit tests, build, then publishes `dist/`. Work on a branch and open a PR if you are not ready to ship.
-- **Catalogue:** 151 guides, 63 leads, 187 points of interest (map-only pins), 135 outfits, 14 scenes, 2,784 map places.
-- **Done:** Vite + service worker (Phase 1), bug fixes and dead-code removal (2), POI split (3), verification pipeline and ~80 guides checked (4), simplified Explore home (first piece of 5).
-- **Not done:** the rest of the UI redesign (below), weapons, more Easter eggs, the lit-html port and router.
+- **Catalogue:** 165 guides, 68 leads, 187 points of interest (map-only pins), 135 outfits, 14 scenes, 2,784 map places.
+- **Done:** Vite + service worker, bug fixes, POI split, verification pipeline and ~90 guides checked, simplified Explore home, then (branch `finish-plan`, 21 Dec): nickname + typo search (`src/lib/synonyms.js`, `text.js`), "I've already done all of these" bulk action, requirement chips on guides (`src/lib/chips.js`), "sources disagree" line, Atlas Guides/Banks layers and nearest-first ordering from your start point, trimmed repeated disclaimers plus a Glovebox "How accurate is this?" topic, Ride mode (wake lock, larger text, optional read-aloud), progress overview on Saved (`progress.js`), personal notes, named plan alternatives with an elapsed timer, wardrobe shows all outfits by default, and the **Score Planner** (`score.js`: banks, jewellers, stores, diners, gas stations; getaway points; loot ledger; marked looks/vehicles; escape checklist).
+- **Not done:** tiered hints per step, chapter-based spoiler gate, weapons, the rest of the unchecked guides (see below). The lit-html port, router, 4-tab navigation and "Co-Pilot" redesign were dropped on the owner's instruction.
 
 ## Run it
 
@@ -48,12 +48,11 @@ node scripts/build-content.mjs && node scripts/validate.mjs
 Rules are enforced in `scripts/research/lib.mjs`, not by trust: **verified** needs pages from 2+ different sites that each support both location and trigger; one supporting site becomes a lead (new items) or `single-source`; nothing readable supporting it is `unconfirmed`. Pins must be real ids from `research/places.tsv`. `research/blocked-hosts.json` lists sites that refuse automated reading (skip them).
 
 Open research items:
-- **10 car patches were rejected** for citing pages that were never re-read: car31, car32, car35, car37, car38, car40, car54, car55, car62, car63. Their agents must fetch the gta6choices page for each car, then rewrite the patch.
-- **Easter egg candidates not yet researched:** `research/candidates/easter-eggs.json` (14 items: merman, Terminator-style NPC, Tootsie the cow, stranded delivery van, turtles in the drain, Gliding Man, crashed plane and yacht, message bottles, Dolores, robot warehouse, boat GPS, polar bear protest, pineapple bus stop, spy boat).
+- Done 21 Dec: the 10 rejected car patches were redone from pages actually read and applied; the 14 Easter egg candidates were researched (14 guides added); 7 unconfirmed guides were re-checked; 5 robbery entries added (1 guide, 4 leads) with `research/robbery-notes.md`.
 - **Weapons:** not started (Dexerto's wiki returns only navigation text to the fetcher; find other list pages).
-- **Still unchecked:** list them with `python3 -c` over `src/generated/catalogue.json` where `verification` is missing (27 guides besides the 24 Flamingos cards, which were checked structurally, plus 57 of 63 leads). Use `unconfirmed` guides first: dis-easter-egg-066/099/145, field-arcade-002, p4-clothing-pickups-042, p4-random-event-235/382.
+- **Still unchecked:** about 100 guides and leads; list them with `python3 -c` over `src/generated/catalogue.json` where `verification` is missing (27 guides besides the 24 Flamingos cards, which were checked structurally, plus 57 of 63 leads). Use `unconfirmed` guides first: dis-easter-egg-066/099/145, field-arcade-002, p4-clothing-pickups-042, p4-random-event-235/382.
 
-## UI redesign: remaining steps (do one per sitting; each ships on its own)
+## UI: what is left (the earlier eight-step list is mostly done; see State above)
 
 Each step: edit, `npm run lint && npm run e2e`, look at it at 375px width, commit, push.
 

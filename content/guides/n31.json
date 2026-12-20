@@ -1,0 +1,78 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n31",
+  "title": "The crashed plane and the yacht it points to",
+  "theme": "Hidden places",
+  "region": "Grassrivers",
+  "minutes": 30,
+  "clock": "Night helps",
+  "party": "Either",
+  "hook": "A pilot's last to-do list points out to sea.",
+  "anchor": "A downed small plane in the Pelican Valley swamp, between Gullet Marsh and Wetman Bay, then a yacht out to sea west of Bobcat Key.",
+  "prep": "An airboat for the swamp, a boat for the open sea, and diving gear if you want to search underwater.",
+  "steps": [
+   "Take an airboat into the Pelican Valley swamp between Gullet Marsh and Wetman Bay.",
+   "Find the plane wreck on the western bank and check the cockpit.",
+   "Read the notepad beside the pilot.",
+   "Travel to Bobcat Key on the Grassrivers west coast and take a boat.",
+   "Head straight west into open water until you see the yacht (a night run helps, as it shows no lights).",
+   "Board the yacht and search the lower and upper decks."
+  ],
+  "finish": "You have followed the pilot's route to its end.",
+  "retry": "Swamp mud and vegetation make walking slow; an airboat is easier. If you cannot see the yacht, keep west and use your boat's headlight at night.",
+  "sources": [
+   "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV",
+   "https://gameriv.com/gta-6-crashed-plane-note-double-cross-vatra-location/"
+  ],
+  "kind": "Two-stage trail",
+  "certainty": "Two guides agree on the trail; loot details differ",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV",
+    "https://gameriv.com/gta-6-crashed-plane-note-double-cross-vatra-location/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Loot differs: five cocaine bricks and cash (altchar) versus three packages on the upper deck, packages by the plane and an SMG underwater (gameriv).",
+    "The sale price of $1,600 per brick in Chapter 4 is from altchar only.",
+    "Gameriv calls the plane a fixed location; altchar says you may also see it during the Swamped mission.",
+    "Whether the note must be read before the yacht is available is not confirmed by either page."
+   ],
+   "note": "The games.gg and gtaboom.com candidate pages were read but cover the exploding boat and a different wreck (Drug Mule KZ-59), so they are not cited. A search snippet mentioned a different payout but was not read."
+  },
+  "spoiler": "The yacht is called the Undaunted, planned meeting point with Colombian buyers. Altchar reports cash below deck and five cocaine bricks in total; gameriv reports cash, three packages on the upper deck and packages by the plane, plus the Double Cross Vatra SMG under the floating bodies."
+ },
+ "maps": [
+  {
+   "id": "L3447",
+   "label": "Gullet Marsh (search area for the plane wreck)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L3447",
+   "near": "L3447"
+  },
+  {
+   "id": "Qr110-1",
+   "label": "Bobcat Key offshore area (yacht west of the key)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aunderwater-0121bdb4",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:underwater-0121bdb4",
+   "near": "L4473",
+   "sourceName": "Bobcat Key Carcass",
+   "offset": 0
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

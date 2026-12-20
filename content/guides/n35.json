@@ -1,0 +1,74 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n35",
+  "title": "Glass and gold: jewellery and pawn jobs",
+  "theme": "Odd jobs",
+  "region": "Port Gellhorn",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "The order you do things in a jewellery shop decides how loud the job gets.",
+  "anchor": "Buck's Jewelry & Pawn Shop on US-9 in Port Gellhorn is the one shop with a full walkthrough; other jewellery and pawn shops exist elsewhere.",
+  "prep": "A mask, a quiet weapon, a getaway vehicle and bags. A partner is reported to help clear witnesses.",
+  "steps": [
+   "Unlock the jobs: guides say pawn shops open in Chapter 2 and jewellery stores after Yasmani's Jewelry Jobs in Chapter 3.",
+   "Scout the back room for the alarm panel and any security recorder.",
+   "Choose your order: either disarm the alarm first, or take the register cash first before any glass breaks.",
+   "Smash the display cases for jewellery once your plan for the alarm is settled.",
+   "Check the back office or stockroom for a cash box or safe.",
+   "Leave by the rear, break line of sight and take the jewellery to a fence."
+  ],
+  "finish": "Jewellery and register cash; jewellery needs a fence before it turns into money.",
+  "retry": "Breaking display glass sets off the alarm. Disarming the alarm does not erase footage already recorded. Safe codes change, so do not rely on one copied from elsewhere.",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-bucks-pawn-shop-walkthrough-4cf3",
+   "https://www.powerpyx.com/gta-6-all-robbery-types/",
+   "https://www.altchar.com/guides/grand-theft-auto-6-11-robbery-tips-for-the-perfect-score-aW0Pl7Y7pb12",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
+   "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "One full walkthrough plus general advice from three other guides; unlock order is disputed",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gtaboom.com/gta-6-bucks-pawn-shop-walkthrough-4cf3",
+    "https://www.powerpyx.com/gta-6-all-robbery-types/",
+    "https://www.altchar.com/guides/grand-theft-auto-6-11-robbery-tips-for-the-perfect-score-aW0Pl7Y7pb12",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fences-where-to-sell-stolen-jewelry/",
+    "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "GTA BOOM says take the register cash first because breaking display glass sets off the alarm; PowerPyx, AltChar and Games.gg advise disarming the back-room alarm first.",
+    "GTA BOOM says Buck's opens after the Avery Pawn robbery; PowerPyx says pawn shops open after Coffee Break in Chapter 2 and jewellery stores after Yasmani's Jewelry Jobs in Chapter 3, and Buck's is both.",
+    "Single source (PowerPyx): with both characters present, security may usually give up and nobody calls the police.",
+    "Single source (KeenGamer): jewellery robberies pay roughly $10,000 to $25,000 each.",
+    "Only GTA BOOM names Buck's, and its escape details come from the author's own run, so they are anecdotal.",
+    "AltChar calls jewellery stores the most profitable target, which is the author's judgment with no data."
+   ],
+   "note": "Stored as a lead: only one site names a specific shop and the unlock order is disputed."
+  },
+  "reference": true
+ },
+ "maps": [
+  {
+   "id": "L286",
+   "label": "Buck'$ Jewelry & Pawn Shop, the shop in the one full walkthrough",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L286",
+   "near": "L286"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

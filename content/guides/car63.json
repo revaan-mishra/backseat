@@ -5,26 +5,45 @@
   "title": "Anime Akane",
   "region": "Keys",
   "anchor": "Key Lento — reported garage location; separate alternative in Capri",
-  "prep": "WAiNK for identification.",
+  "prep": "None needed. WAiNK is optional, for checking the car's lock and tracker status.",
   "steps": [
-   "Use the Key Lento car pin near Heder’s Residence to find the mapped garage; the second pin is a different reported anime-wrap car in Capri.",
-   "Find a single-storey home with a partly raised attached garage. Crouch under the door.",
-   "Scan the car to confirm its edition before leaving."
+   "Drive to the residential streets off Dolphin Drive in Gambit Bay, north-east Key Lento, just east of Jason's house.",
+   "Find the single-storey house with the attached garage. Ignore the plain Akane that often sits on the street.",
+   "Open the garage door by hand, or crouch under it if it is partly raised.",
+   "Take the anime-wrapped Akane; it is unlocked and needs no tool."
   ],
-  "retry": "If fully closed, look for an open prompt or the interior door from the house.",
+  "retry": "If the car is missing, reload a save, change the time of day, or leave and come back. Avoid the stripe livery options at mod shops, which can overwrite the wrap. Some players report the wrapped car at other houses, including one in Ambrosia.",
   "hook": "Dolphin Drive, northeast Key Lento",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "Confirm the anime-wrapped Declasse Akane. Registering at a Pay 'n' Spray is reported at about 5,250, but one guide flags the price as unconfirmed.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/anime-akane-key-lento"
+   "https://www.gta6choices.com/locations/hidden-cars/anime-akane-key-lento",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-anime-car-location-free-akane/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/anime-akane-key-lento",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-anime-car-location-free-akane/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices says crouch under a partly raised door, while games.gg says open the garage by hand.",
+    "Spot descriptions on gta6choices differ by source: north-east Key Lento, Gambit Bay off Dolphin Drive, north of Kenton, and one source naming Ambrosia.",
+    "The 5,250 registration price is flagged as unconfirmed on gta6choices; games.gg states it without a source.",
+    "The Capri alternative pin in the existing guide is not supported by either page."
+   ],
+   "note": "gta6choices cites Game8, GTA BOOM, Aprasi and ShowGamer; games.gg credits no outside sites."
+  }
  },
  "maps": [
   {

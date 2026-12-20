@@ -1,0 +1,65 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n33",
+  "title": "Dolores after the fire",
+  "theme": "Slow living",
+  "region": "Key Lento",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "A pet in Jason's first house can be looked after early on, and the story of what happens to her carries on after the house is gone.",
+  "anchor": "Jason's first house on Key Lento, then its burned ruins later on.",
+  "prep": "Chapter 1 access to the house. Return after the Chapter 1 fire and, per one guide, after the Meet the Heders mission when Heat in the area has cleared.",
+  "steps": [
+   "In Chapter 1, go to the terrarium next to the kitchen counter in the Key Lento house.",
+   "Stand in front of the terrarium until the feed prompt appears and use it; feeding is optional.",
+   "Continue the story past the fire that ends Chapter 1.",
+   "Later, go back to the burned house on Key Lento.",
+   "Look under the rear staircase for the nest."
+  ],
+  "finish": "You have seen Dolores survive. Feeding her early gives a small Focus buff (one guide says about 3 percent).",
+  "retry": "Guides give different chapters for when the nest first appears (Chapter 2 or 3). Wait until police Heat has cleared and check again. She cannot be picked up or rehomed.",
+  "sources": [
+   "https://gamingpromax.com/gta-6-delores-the-snake/",
+   "https://www.svg.com/2325063/gta-6-dolores-the-snake-location-after-chapter-1-ending/"
+  ],
+  "kind": "Pet callback",
+  "certainty": "Two guides agree on the nest; owner and timing details differ",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gamingpromax.com/gta-6-delores-the-snake/",
+    "https://www.svg.com/2325063/gta-6-dolores-the-snake-location-after-chapter-1-ending/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "GamingProMax calls the snake Jason's pet, while SVG says she is Brian's snake that Jason was asked to look after.",
+    "Only GamingProMax places the terrarium beside the kitchen counter; SVG does not say where in the house she is kept.",
+    "GamingProMax is inconsistent on whether the nest first appears in Chapter 2 or Chapter 3, and suggests waiting until after Meet the Heders; SVG gives no timing.",
+    "Only GamingProMax gives the Focus buff size and says no way exists to bring her back as a companion."
+   ],
+   "note": "Two independent sites; the allthings.how and noping.com pages in the candidate list were not read."
+  },
+  "spoiler": "The house burns down at the end of Chapter 1. Dolores escapes and nests with a few eggs under the rear staircase of the ruins."
+ },
+ "maps": [
+  {
+   "id": "L266",
+   "label": "Jason's House, Key Lento",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L266",
+   "near": "L266"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

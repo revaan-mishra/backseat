@@ -1,0 +1,77 @@
+{
+ "slug": "robot-workshop-ambush",
+ "group": "guide",
+ "title": "The night-only robot warehouse",
+ "hook": "A shuttered warehouse in Vice City opens only after dark, and only for one of the two leads. Adult themes and a rough fight.",
+ "theme": "Supernatural",
+ "type": "Encounter",
+ "kind": "Night encounter",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 15,
+ "clock": "Night (one guide suggests after 22:00)",
+ "party": "Jason",
+ "anchor": "Warehouse on NE 17th Street in the Decor District, near Stockyard, with a half-open shutter, under the Vice Noveltease sign.",
+ "prep": "Play as Jason at night. The scene has adult themes and a fight with a quick-time grab. Bring a gun or melee weapon and keep your health up.",
+ "steps": [
+  "Play as Jason and go to the Decor District in Vice City after dark.",
+  "Head northeast along NE 17th Street from the Stockyard Speedshop icon.",
+  "Find the warehouse with the half-open shutter, near the Vice Noveltease sign.",
+  "Crouch under the shutter to enter.",
+  "Walk past the crates and mash the prompt shown when a robot pins Jason.",
+  "Fight or evade the rest and mash the prompt again if grabbed near the back exit."
+ ],
+ "finish": "You are outside by the back exit; Lucia, if along, comments afterwards.",
+ "retry": "It does not open during the day. If you play as Lucia the shutter stays closed. Failing a button-mash prompt can kill Jason, so retry from the last save.",
+ "spoiler": "Rewards reported: the America's Next Top Hooker card (Chastity) on the workbench and a Zombix in the wall first aid kit.",
+ "certainty": "Several guides agree; exact surrounding landmarks differ",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.noobfeed.com/articles/gta-6-robot-doll-easter-egg",
+  "https://gamingpromax.com/gta-6-secret-robot-warehouse-location/",
+  "https://www.gfinityesports.com/article/gta-6-how-to-find-the-sex-robot-workshop-survive-the-ambush",
+  "https://kotaku.com/beware-the-warehouse-filled-with-creepy-sex-bots-in-gta-6-2000758848"
+ ],
+ "pins": [
+  {
+   "id": "L2402",
+   "label": "Stockyard Speedshop (orientation landmark; warehouse is northeast along NE 17th Street)",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Vice City warehouse under the Vice Noveltease sign, on NE 17th Street in the Decor District.",
+   "urls": [
+    "https://www.noobfeed.com/articles/gta-6-robot-doll-easter-egg",
+    "https://gamingpromax.com/gta-6-secret-robot-warehouse-location/",
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-sex-robot-workshop-survive-the-ambush"
+   ]
+  },
+  "trigger": {
+   "summary": "Night only, Jason only; duck under the shutter, which closes behind him, then dolls attack.",
+   "urls": [
+    "https://www.noobfeed.com/articles/gta-6-robot-doll-easter-egg",
+    "https://gamingpromax.com/gta-6-secret-robot-warehouse-location/",
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-sex-robot-workshop-survive-the-ambush"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.noobfeed.com/articles/gta-6-robot-doll-easter-egg",
+   "https://gamingpromax.com/gta-6-secret-robot-warehouse-location/",
+   "https://www.gfinityesports.com/article/gta-6-how-to-find-the-sex-robot-workshop-survive-the-ambush",
+   "https://kotaku.com/beware-the-warehouse-filled-with-creepy-sex-bots-in-gta-6-2000758848"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "NoobFeed locates it near a giant pink pistol statue across the lot from where the first Yago mission ends; the other guides use NE 17th Street and Stockyard.",
+   "GFinity says near MVP Parking beside a green ATM; GamingProMax lists a foreclosure notice and a Loading Area sign instead.",
+   "Only GFinity suggests after 10:00 PM; NoobFeed says it works right after the Yago mission and GamingProMax says exact hours are unconfirmed.",
+   "Kotaku says only that it is in Vice City near the industrial area, with no exact spot."
+  ],
+  "note": "Three independent sites agree; Kotaku confirms the encounter but gives no location."
+ }
+}

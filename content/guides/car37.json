@@ -5,26 +5,49 @@
   "title": "Lustrous Toros",
   "region": "Vice City",
   "anchor": "Casanova Island, south road",
-  "prep": "Chapter 3 suggested. Spawn details vary.",
+  "prep": "Chapter 3, after the mission 'Clonin' Keys, Makin' Gs', which gives the Key Cloner. The car has an alarm and an Advanced tracker. A taxi to the island saves a long walk back.",
   "steps": [
-   "Cross to the easternmost Rialto island and follow the southern road to its midpoint.",
-   "Find a mansion with a black gate and SUVs lined along the driveway.",
-   "Check the white shutter on the left. Confirm the gold vehicle by its CASHTLKS plate."
+   "Cross to Casanova Island, the easternmost of the Rialto Islands, and take the southern road to the island's middle.",
+   "Find the mansion with the black metal gate and SUVs lined along the driveway.",
+   "Climb the gate or hedge, pass the SUVs, and lift the white garage door on the left side of the house.",
+   "Confirm the gold finish and the CASHTLKS plate, then clone the key and drive off."
   ],
-  "retry": "Other gold SUVs can look similar. Check the plate before taking it.",
+  "retry": "Other gold SUVs can look similar. Check the plate before taking it. Do not hand it to Randy for his wish list; a plain Toros fills that request.",
   "hook": "Casanova Island, south road",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "Confirm the gold Pegassi Lustrous Toros. Registering it to keep it costs 29,900 and needs Advanced-tracker registration; guides disagree on whether that is at a Pay 'n' Spray or Randy's garage.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus"
+   "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus",
+   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-gold-pegassi-lustrous-toros-in-gta-6/",
+   "https://meowdb.com/gta6/rare-cars"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 4,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus",
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-gold-pegassi-lustrous-toros-in-gta-6/",
+    "https://meowdb.com/gta6/rare-cars"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "meowdb says a house garage off Rialto Causeway in the Rialto Islands rather than Casanova Island.",
+    "The mansion is described as pale yellow (keengamer), large yellow (games.gg) and light-coloured (gta6choices); the colour is disputed.",
+    "Registration place differs: keengamer says a Pay 'n' Spray after Randy's Advanced-tracker unlock, games.gg says Randy's garage, and the unlock is tied to the Mamba GT job by keengamer.",
+    "games.gg and gta6choices say the gate must be hopped; keengamer says gate or hedge."
+   ],
+   "note": "gta6choices lists KeenGamer, Insider Gaming and Fextralife as sources, so keengamer is not counted as independent of it; meowdb and games.gg credit no outside sites. The games.gg all-gold page closely tracks keengamer and is not used as separate evidence."
+  }
  },
  "maps": [
   {

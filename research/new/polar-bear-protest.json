@@ -1,0 +1,80 @@
+{
+ "slug": "polar-bear-protest",
+ "group": "guide",
+ "title": "The bear in the truck",
+ "hook": "Protesters have stopped a truck on a Vice City highway, and you get to decide how it ends.",
+ "theme": "Hidden places",
+ "type": "Encounter",
+ "kind": "Random event",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Random roadside event on Vice City highways, most often reported on the central highway or beneath the elevated sections.",
+ "prep": "No set time or location. Drive the main highways and watch for backed-up traffic. Violent outcomes; expect possible Heat.",
+ "steps": [
+  "Drive the main highways of Vice City and look for backed-up traffic around a stopped white box truck marked Live Animals.",
+  "Pull over and get out.",
+  "Talk to the driver or the protesters at the back doors.",
+  "Choose between Open the Doors and Run Them Over (or help break the lock yourself).",
+  "Study the bear if it is freed and you want the animal entry."
+ ],
+ "finish": "The event resolves one way. Freed outcome: the bear escapes into the city.",
+ "retry": "It is random, with no map marker. Driving past again can respawn an unfinished scene; finished events reportedly do not return. Run Them Over is final for that playthrough.",
+ "spoiler": "Open the Doors: the bear kills two protesters and escapes. Run Them Over: the driver hits the crowd and the bear stays locked in. Studying the bear adds an animal entry; one guide reports about 10,000 dollars from a hunter (Bret Vogel) after Veteran Hunted, though some players got nothing.",
+ "certainty": "Random spawn; outcomes from one detailed guide",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/",
+  "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+  "https://meowdb.com/gta6/easter-eggs",
+  "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-polar-bear",
+  "https://metaforge.app/gta-6/gta-6-polar-bear-location-free-the-bear-sell-to-bret"
+ ],
+ "pins": [
+  {
+   "id": "L190",
+   "label": "NINE1NINE, Downtown (area where games.gg reports sightings: under the highway to the west)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A random roadside event on Vice City highways, with no fixed marker.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+    "https://meowdb.com/gta6/easter-eggs"
+   ]
+  },
+  "trigger": {
+   "summary": "A truck carrying a polar bear is stopped by protesters; stop and engage to choose to free the bear or run protesters over.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+    "https://meowdb.com/gta6/easter-eggs"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/",
+   "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+   "https://meowdb.com/gta6/easter-eggs"
+  ],
+  "unreadable": [
+   "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-polar-bear",
+   "https://metaforge.app/gta-6/gta-6-polar-bear-location-free-the-bear-sell-to-bret"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only games.gg names specific repeat spots (under the highway west of NINE1NINE and the north end of Salton).",
+   "Only games.gg describes the three-way choice and the Bret Vogel photo payout; Gamertag Mythras attributes the choices to Game Rant alone and says outlets disagree on rewards.",
+   "MeowDB says protesters cannot be hurt until the bear is loose, which does not match games.gg, where Run Them Over is available.",
+   "Reported rewards differ: a hunter buys the dead bear (Kotaku via Gamertag Mythras) versus no known reward (Game Rant and gamer.org via the same page).",
+   "Some players reported a wanted star, others no police response."
+  ],
+  "note": "Gamertag Mythras is a roundup of other outlets, so it is independent of games.gg and MeowDB but not of the outlets it cites."
+ }
+}

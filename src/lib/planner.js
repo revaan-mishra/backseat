@@ -11,7 +11,8 @@ export function createPlanner({D,byId,indexPlaces,placeStatus,state:S}){
   if(!v||!Array.isArray(v.stops))return null;
   const config=sanitizeSessionConfig(v.config),seen=new Set(),stops=[];
   for(const stop of v.stops.slice(0,3)){if((!byId[stop?.id]?.steps&&!byId[stop?.id]?.poi)||byId[stop.id].reference||!D.questMaps[stop.id]?.length||seen.has(stop.id))continue;seen.add(stop.id);stops.push({id:stop.id,travel:Math.min(90,Math.max(0,Number(stop.travel)||0)),status:['done','skipped'].includes(stop.status)?stop.status:'pending'});}
-  return stops.length?{config,stops}:null;
+  const startedAt=Number.isFinite(v.startedAt)&&v.startedAt>0&&v.startedAt<=Date.now()+60000?Math.floor(v.startedAt):0;
+  return stops.length?{config,stops,...(startedAt?{startedAt}:{})}:null;
  }
  function sessionClockMatches(r,c){
   if(c.clock==='Flexible')return true;

@@ -8,15 +8,15 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
-  "hook": "A Tuff baseball cap pickup is mapped on Cicada Ave in Hamlet.",
+  "hook": "A Tuff baseball cap is listed as a clothing pickup on Cicada Ave in Hamlet.",
   "anchor": "Hamlet, Cicada Ave; near Al's Food Store",
-  "prep": "Community map pin; a one-off pickup or purchase is not stated.",
+  "prep": "Community map listing only; how the cap is obtained is not described.",
   "steps": [
    "Go to Cicada Ave in Hamlet and find Al's Food Store.",
-   "Use the map pin for the exact spot; nearby places include Mariana's Caféteria and Deandra's Beauty Salon & Spa.",
+   "Use the map pin for the exact spot; the listing names Joyería Empeños, Zekes Gadgets, Mariana's Caféteria and Deandra's Beauty Salon & Spa nearby.",
    "Look for the cap pickup at the pin."
   ],
-  "retry": "No page describes the exact spot or any access conditions. Recheck the pin on the map.",
+  "retry": "No readable page describes the exact spot, a rooftop, a ramp or any access conditions. Recheck the pin on the map.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042",
@@ -26,22 +26,24 @@
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Gear",
-  "finish": "Mark this stop when you find The rooftop ramp.",
+  "finish": "Mark this stop when you find the Tuff baseball cap pickup.",
   "type": "Collectible",
   "verification": {
-   "status": "unconfirmed",
-   "independent": 0,
+   "status": "single-source",
+   "independent": 1,
    "checked": "2026-12-20",
    "read": [
     "https://libertycity.net/map/gta6/5899-tuff-baseball-cap.html"
    ],
    "unreadable": [
+    "https://gta6.fbritoferreira.com/",
     "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042"
    ],
    "conflicts": [
-    "The libertycity.net map is a community map entry like the original source and gives no step-by-step directions, so the 'rooftop ramp' is unsupported."
+    "Only one site lists this pickup; a web search found no other page that mentions a Tuff cap.",
+    "The listing names a nearby BMX Stunt Video easter egg, but no page links it to this cap or to a rooftop ramp."
    ],
-   "note": "A map-database page only; no article describes it."
+   "note": "Single readable map entry; no article describes it."
   }
  },
  "maps": [

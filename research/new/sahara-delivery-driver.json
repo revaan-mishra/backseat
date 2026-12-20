@@ -1,0 +1,71 @@
+{
+ "slug": "sahara-delivery-driver",
+ "group": "guide",
+ "title": "The stranded delivery van",
+ "hook": "A broken-down courier needs someone to finish her last three drops.",
+ "theme": "Odd jobs",
+ "type": "Encounter",
+ "kind": "Random encounter",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 25,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A damaged Sahara delivery van by a Vice City roadside; the spawn spot varies and it appears from Chapter 3.",
+ "prep": "Any car with a trunk will do. Save before the mansion drop if you want to avoid the tigers.",
+ "steps": [
+  "Drive the Vice City roads from Chapter 3 and watch for a damaged Sahara van with a flustered driver.",
+  "Park close to the van and talk to the driver, choosing to help.",
+  "Load the three packages into your vehicle.",
+  "Deliver each to the address she gives and take the photo at the door.",
+  "Chase and tackle the thief at the duplex stop to recover the package.",
+  "Leave the mansion right after the photo."
+ ],
+ "finish": "The driver's deliveries are done and she pays you by phone.",
+ "retry": "Wandering far from the van may end the encounter. Leaving before a photo registers can leave the job unfinished. Killing the thief or the tigers can bring police. The spawn is random, so cruise other roads if it is not at the first spot.",
+ "spoiler": "Stops: a yellow house in Southside Duplex (a porch thief grabs the parcel), the Paterson Fruit Farm farmhouse (a firecracker stunt), and the Peacock Bay mansion (the owner may release tigers). Reward about $400 (one guide reports $438 or $700), a Focus boost, a positive Criminal Profile change, and a later cap reward (one guide).",
+ "certainty": "Several guides; random spawn",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.noobfeed.com/articles/gta-6-sahara-delivery-easter-egg",
+  "https://gamingpromax.com/gta-6-sahara-driver-encounter-guide/",
+  "https://playday.one/2026/11/25/gta-6-sahara-delivery-driver-guide/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {
+   "summary": "A damaged Sahara van and its driver at the roadside somewhere in Leonida, with Vice City highway spots reported; no fixed spawn point.",
+   "urls": [
+    "https://www.noobfeed.com/articles/gta-6-sahara-delivery-easter-egg",
+    "https://gamingpromax.com/gta-6-sahara-driver-encounter-guide/",
+    "https://playday.one/2026/11/25/gta-6-sahara-delivery-driver-guide/"
+   ]
+  },
+  "trigger": {
+   "summary": "Find the van, talk to the driver, agree to help, then complete three package drops with door photos.",
+   "urls": [
+    "https://www.noobfeed.com/articles/gta-6-sahara-delivery-easter-egg",
+    "https://gamingpromax.com/gta-6-sahara-driver-encounter-guide/",
+    "https://playday.one/2026/11/25/gta-6-sahara-delivery-driver-guide/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.noobfeed.com/articles/gta-6-sahara-delivery-easter-egg",
+   "https://gamingpromax.com/gta-6-sahara-driver-encounter-guide/",
+   "https://playday.one/2026/11/25/gta-6-sahara-delivery-driver-guide/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Spawn spots differ: highway near Yasmani's shop (noobfeed); Little Cuba-Downtown highway, roads near Peacock Bay station and Hamlet (gamingpromax); unspecified (playday).",
+   "Payout differs: about $400 (noobfeed, playday), $438 or $700 (gamingpromax).",
+   "Playday lists the farmhouse as the first stop; the others list the duplex first.",
+   "Time of day is not stated by noobfeed or playday; gamingpromax says night is not required.",
+   "The Sahara cap reward and its delay are reported by gamingpromax only, which flags them as unconfirmed.",
+   "Theclick.gg (fourth candidate URL) was not read."
+  ],
+  "note": "No fixed spot, so no map pin; this will be stored as a lead."
+ }
+}

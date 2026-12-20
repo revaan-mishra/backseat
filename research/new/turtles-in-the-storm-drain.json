@@ -1,0 +1,69 @@
+{
+ "slug": "turtles-in-the-storm-drain",
+ "group": "guide",
+ "title": "Four turtles in the storm drain",
+ "hook": "A night-time visit to a concrete drain turns up some familiar company and a pizza habit.",
+ "theme": "Cinema & cars",
+ "type": "Easter egg",
+ "kind": "WAiNK scan",
+ "mode": "Free roam",
+ "region": "Lummox",
+ "minutes": 10,
+ "clock": "After 22:00",
+ "party": "Either",
+ "anchor": "A concrete storm drain just south of Lake Tallaloko and north of Millport, below the M7 grow operation in East Lummox County.",
+ "prep": "Have the in-game phone with the WAiNK app. Come after 10 PM in-game.",
+ "steps": [
+  "Travel to the roadside south of Lake Tallaloko, below the M7 grow operation, after 10 PM in-game.",
+  "Hop the guardrail and walk down the embankment to the drain with green water.",
+  "Stay back and watch the east side of the opening, using zoom if needed.",
+  "Open WAiNK and scan the green ooze leaking from the crack above the gathering spot.",
+  "Do not walk close; creep up slowly if you want a better look."
+ ],
+ "finish": "An Intriguing Substance entry is logged in your WAiNK collection.",
+ "retry": "By day you will usually only see empty pizza boxes, so return after 10 PM. Getting too close scares the group away.",
+ "spoiler": "Four small turtles and a rat (a nod to their sensei) sit by two open pizza boxes. The scan counts toward the 100 WAiNK locations for full completion; no other reward is mentioned.",
+ "certainty": "Two guides agree; fixed place",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/",
+  "https://www.altchar.com/guides/grand-theft-auto-6-where-to-find-the-teenage-mutant-ninja-turtles-easter-egg-asYPK4t4vFKm"
+ ],
+ "pins": [
+  {
+   "id": "Qr113-1",
+   "label": "Lake Tallaloko (orientation area; the drain is just south of the lake)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A storm drain south of Lake Tallaloko, north of Millport, below the M7 grow operation in East Lummox.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/",
+    "https://www.altchar.com/guides/grand-theft-auto-6-where-to-find-the-teenage-mutant-ninja-turtles-easter-egg-asYPK4t4vFKm"
+   ]
+  },
+  "trigger": {
+   "summary": "Visit after 10 PM in-game and scan the green ooze with WAiNK; approaching too close scares them off.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/",
+    "https://www.altchar.com/guides/grand-theft-auto-6-where-to-find-the-teenage-mutant-ninja-turtles-easter-egg-asYPK4t4vFKm"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/",
+   "https://www.altchar.com/guides/grand-theft-auto-6-where-to-find-the-teenage-mutant-ninja-turtles-easter-egg-asYPK4t4vFKm"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Games.gg puts the ooze above the gathering spot; altchar says it is under the staircase.",
+   "Only games.gg mentions RydeMe fast travel; only altchar ties the drain to the Tallaloko Dam pumping network.",
+   "The candidate note that some guides say north of Millport is consistent with both pages, which place it south of the lake and north of Millport."
+  ],
+  "note": "The two pages share many specifics (10 PM, M7 grow, guardrail) but neither credits the other; noobfeed and gfinityesports were not read. The pin is the nearest named landmark, not the spot."
+ }
+}

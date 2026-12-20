@@ -5,26 +5,51 @@
   "title": "Turbo Ruiner",
   "region": "Keys",
   "anchor": "Surfside Drive, Key Lento",
-  "prep": "Any chapter.",
+  "prep": "No mission needed; it is available from the start of free roam. The car is locked, so be ready to smash the driver's window.",
   "steps": [
-   "Follow Surfside Drive until you see a row of raised wooden homes.",
+   "Follow Surfside Drive in northern Key Lento until you see a row of raised wooden stilt houses on the water side.",
    "Look across the road for a bicycle leaning on a wooden fence.",
-   "Inspect the concrete pad next to the fence. The car sits sideways to the street."
+   "Inspect the concrete pad next to the fence. The car sits sideways to the street.",
+   "Break the driver's window and drive off."
   ],
-  "retry": "If you reach the shops, return to the stilt houses.",
+  "retry": "If you reach the shops, return to the stilt houses. Other guides place it near the Kahuna souvenir shop or at a driveway near Seagull Ln, so check those if Surfside Drive is empty.",
   "hook": "Surfside Drive, Key Lento",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "Confirm the flame-livery Imponte Ruiner with the exposed supercharger. Registering with Moses (it opens in Chapter 2) keeps it.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/turbo-ruiner"
+   "https://www.gta6choices.com/locations/hidden-cars/turbo-ruiner",
+   "https://timesaver.gg/tools/gta-6/cars/free/turbo-ruiner",
+   "https://www.itechpost.com/articles/237904/20261127/where-find-all-12-standout-vehicles-grand-theft-auto-6s-key-lento.htm",
+   "https://meowdb.com/gta6/rare-cars",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/turbo-ruiner",
+    "https://timesaver.gg/tools/gta-6/cars/free/turbo-ruiner",
+    "https://www.itechpost.com/articles/237904/20261127/where-find-all-12-standout-vehicles-grand-theft-auto-6s-key-lento.htm",
+    "https://meowdb.com/gta6/rare-cars",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Surfside Drive and the bicycle on the fence appear only on gta6choices; timesaver gives no street name.",
+    "itechpost places it near the Kahuna store and meowdb lists a yard and a driveway near Seagull Ln.",
+    "gta6choices says registration with Moses opens in Chapter 2; timesaver says register with Moses or remove the tracker first, while meowdb says the car has no tracker.",
+    "Registration cost: gta6choices about 6,000, meowdb 6,400."
+   ],
+   "note": "gta6choices cites EZG and Middle East Gamer; timesaver cites GTABase and Detonated, so the two pages do not share a credited source."
+  }
  },
  "maps": [
   {

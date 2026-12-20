@@ -1,0 +1,73 @@
+{
+ "slug": "merman-on-the-beach",
+ "group": "guide",
+ "title": "The merman on the camera beach",
+ "hook": "Someone is filming himself on a remote beach, and how you approach changes the scene.",
+ "theme": "Hidden places",
+ "type": "Easter egg",
+ "kind": "Easter egg",
+ "mode": "Free roam",
+ "region": "Keys",
+ "minutes": 20,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A small remote island beach in the Keys, out to sea from Key Lento (guides name different islands).",
+ "prep": "A boat or jet ski to cross open water. Be ready to try a second island if the first is empty.",
+ "steps": [
+  "Take a boat or jet ski out from Key Lento toward the remote islands to the west and north-west.",
+  "Land on a small beach and look for the man in the mermaid tail filming himself near a tent.",
+  "Walk up to him and step into his shot, or tease or taunt him.",
+  "Listen to what he asks of you and choose to accept or decline.",
+  "If nobody is there, leave, do a mission or another activity, then come back."
+ ],
+ "finish": "You have met the merman and made your choice.",
+ "retry": "He may not be on the beach at your first visit; do other activity and return later. Guides disagree on which island, so check the neighbouring islands too.",
+ "spoiler": "He asks you to spray water on his tail. Accepting gives a permanent 3% Focus boost (two guides); declining gets a curt brush-off and no boost. One guide says interrupting him makes him drop the act and answer in a deeper, angrier voice.",
+ "certainty": "Several guides agree on the encounter; the exact island is disputed",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.noobfeed.com/articles/gta-6-merman-easter-egg",
+  "https://xboxplay.games/gta-6/gta-6-merman-easter-egg-location-where-to-find-guide-77597",
+  "https://beebom.com/gta-6-easter-eggs/"
+ ],
+ "pins": [
+  {
+   "id": "L3451",
+   "label": "Shoeless Keys (search area; guides disagree on the island)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "All three place him on a remote island beach in the Keys reached by boat; the exact island differs between pages.",
+   "urls": [
+    "https://www.noobfeed.com/articles/gta-6-merman-easter-egg",
+    "https://xboxplay.games/gta-6/gta-6-merman-easter-egg-location-where-to-find-guide-77597",
+    "https://beebom.com/gta-6-easter-eggs/"
+   ]
+  },
+  "trigger": {
+   "summary": "Approach him on the beach and tease, taunt or interrupt his filming; he then reacts (the request for help is described by two pages).",
+   "urls": [
+    "https://www.noobfeed.com/articles/gta-6-merman-easter-egg",
+    "https://xboxplay.games/gta-6/gta-6-merman-easter-egg-location-where-to-find-guide-77597",
+    "https://beebom.com/gta-6-easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.noobfeed.com/articles/gta-6-merman-easter-egg",
+   "https://xboxplay.games/gta-6/gta-6-merman-easter-egg-location-where-to-find-guide-77597",
+   "https://beebom.com/gta-6-easter-eggs/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Island differs: far west of Key Lento (xboxplay), far west or Shoeless Keys to the north-east (noobfeed), a Gambit Bay beach by Cottonmouth Lake (beebom).",
+   "Only beebom describes the deeper angry-voice reaction and the tripod; the other two describe the water-on-tail request instead.",
+   "Availability from Chapter 1 and the need to return later are stated by noobfeed and xboxplay only."
+  ],
+  "note": "Three different sites; none credits another. The pin is a search area, not a confirmed spot."
+ }
+}

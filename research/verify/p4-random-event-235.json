@@ -1,30 +1,67 @@
 {
  "id": "p4-random-event-235",
  "set": {
-  "prep": "A sighting is possible, never guaranteed. No readable article describes this encounter in detail.",
+  "hook": "A couple who look strangely familiar stop you on the road.",
+  "anchor": "Hamlet area (community map pin; exact spot unconfirmed)",
+  "prep": "Random roadside event; no reliable trigger conditions are known. If you hand over your car, they reportedly drive off with it.",
   "steps": [
-   "Go to the pin near Hamlet Traders in Hamlet.",
-   "Wait near your car and watch for two people approaching it.",
-   "Choose your response when they confront you."
+   "Drive the roads around Hamlet, using the map pin as a rough start; one guide places it at night.",
+   "Watch for a car cutting in front of yours and a couple dressed like Jason and Lucia stopping you at gunpoint.",
+   "Pick a response: Defuse, Threaten, fight, or hand over the car."
   ],
-  "retry": "Leave the area and revisit another time. No reliable respawn interval is known."
+  "finish": "No reward is known.",
+  "retry": "It is a random event with no known trigger, so it may not appear. Sources place it near Hamlet, in the northern Keys or at a roadside in Port Gellhorn, so keep driving rather than waiting. Leave the area and try another time."
  },
+ "addSources": [
+  "https://gtascoop.com/guides/gta-6-random-encounters/",
+  "https://gta.wiki/w/Random_Events_in_GTA_VI",
+  "https://gtaforever.com/gta-6/random-events/",
+  "https://vicepedium.com/en/trivia/jason-and-lucia-lookalikes"
+ ],
  "changes": [
-  "Removed 'expendable car' and 'stay in the driver's seat' advice; no page I could read supports either.",
-  "Soft-edited the steps to what the map record implies only: two people approaching a car."
+  "The 'about 50 m south of Hamlet Traders' position is not supported by any readable page; lists only say Hamlet or near Hamlet, so the anchor now says Hamlet area.",
+  "The event is now described as an armed couple dressed like Jason and Lucia who block your car, not simply two people approaching it, per gtascoop and vicepedium.",
+  "The 'wait near your car' step was removed; no page describes a stationary trigger.",
+  "Response options were added: Defuse and Threaten prompts (gtascoop), fight or hand over the car (vicepedium)."
  ],
  "evidence": {
-  "location": {"summary": "Map record only; no readable article gives the Hamlet spot.", "urls": []},
-  "trigger": {"summary": "No readable article.", "urls": []}
+  "location": {
+   "summary": "Listed in the Hamlet area (a community map near Hamlet; Hamlet version).",
+   "urls": [
+    "https://gta.wiki/w/Random_Events_in_GTA_VI",
+    "https://gtaforever.com/gta-6/random-events/",
+    "https://gtascoop.com/guides/gta-6-random-encounters/"
+   ]
+  },
+  "trigger": {
+   "summary": "A couple dressed like Jason and Lucia stop you on the road at gunpoint to take your car; no trigger conditions are known.",
+   "urls": [
+    "https://gta.wiki/w/Random_Events_in_GTA_VI",
+    "https://gtaforever.com/gta-6/random-events/",
+    "https://gtascoop.com/guides/gta-6-random-encounters/"
+   ]
+  }
  },
  "verification": {
-  "read": [],
-  "unreadable": ["https://gta6help.com/map/?place=game%3Arandom-events-66562a55", "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/jason-and-lucia-lookalikes/", "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer"],
+  "read": [
+   "https://gtascoop.com/guides/gta-6-random-encounters/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI",
+   "https://gtaforever.com/gta-6/random-events/",
+   "https://vicepedium.com/en/trivia/jason-and-lucia-lookalikes"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Arandom-events-66562a55",
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/jason-and-lucia-lookalikes/",
+   "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer",
+   "https://www.iggm.com/news/gta-6-2022-leak-jason-lucia-easter-egg"
+  ],
   "sharedOrigin": false,
   "conflicts": [
-   "Search snippets of Dexerto (unreadable) describe a couple with guns who block your path and demand your car, in a Hamlet version dressed like Jason and Lucia; the map record only says two people approach.",
-   "Metaforge returned 403, so a second site could not be read."
+   "No readable page mentions Hamlet Traders, so the 50 m south placement is unsupported.",
+   "vicepedium says Dexerto places the encounter at a roadside in Port Gellhorn and EZG says no location is verified (community reports say northern Leonida Keys and Hamlet), while the other pages say Hamlet.",
+   "gtascoop says the event is on a road at night and starts with a red car blocking the way, a detail no other page gives."
   ],
-  "note": "No readable article found; the guide stays single-source map data."
+  "note": "vicepedium cites GTA Wiki, EZG and Dexerto, so it is not counted as independent evidence."
  }
 }

@@ -1,0 +1,78 @@
+{
+ "slug": "derelict-spy-boat",
+ "group": "guide",
+ "title": "The derelict fishing boat with a hidden panel",
+ "hook": "A wrecked boat on the edge of the Permit Keys hides something under its deck.",
+ "theme": "Hidden places",
+ "type": "Easter egg",
+ "kind": "Hidden cache",
+ "mode": "Free roam",
+ "region": "Permit Keys",
+ "minutes": 15,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A beached wooden fishing boat with a wheelhouse at the southern tip of the eastern island of the Permit Keys, east of Southwind.",
+ "prep": "A boat, or a swim from the Southwind waterfront (about 0.2 miles per one guide). No scuba gear and no safe code.",
+ "steps": [
+  "Head to the Permit Keys, east of Southwind, and find the long eastern island.",
+  "Go to its southern tip and find the beached wooden boat.",
+  "Climb onto the deck, aim the camera at the planks mid-deck, between the wheelhouse and bow.",
+  "Use the Open prompt on the hatch or panel.",
+  "Optionally hold the scan button on the hull for the WAiNK Curiosity."
+ ],
+ "finish": "You have the cache contents, and the boat is logged as a WAiNK Curiosity if you scanned it.",
+ "retry": "If you only see Examine, point the camera lower on the planks until Open appears. If the prompt does not show, move slightly along the deck.",
+ "spoiler": "Contents: an Assassin Nipper .38 pistol (suppressed). The GTA wiki and MeowDB also describe a half-redacted note to Agent Trogon linked to Joe S. Russo.",
+ "certainty": "Several guides on the pistol; the note appears on two sources",
+ "sessionExcluded": false,
+ "sources": [
+  "https://gta.wiki/w/Derelict_Spy_Vessel",
+  "https://allthings.how/gta-6-assassin-nipper-38-location/",
+  "https://guided.news/en/guides/gta-6-permit-keys-assassin-nipper-smuggler-gorse/",
+  "https://meowdb.com/gta6/easter-eggs"
+ ],
+ "pins": [
+  {
+   "id": "L903",
+   "label": "Ammu Nation, Southwind (orientation landmark; the wreck is a short swim or boat ride east in the Permit Keys)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Wooden wreck at the southern tip of the southeastern/eastern island of the Permit Keys.",
+   "urls": [
+    "https://gta.wiki/w/Derelict_Spy_Vessel",
+    "https://allthings.how/gta-6-assassin-nipper-38-location/",
+    "https://guided.news/en/guides/gta-6-permit-keys-assassin-nipper-smuggler-gorse/"
+   ]
+  },
+  "trigger": {
+   "summary": "Stand on the deck, look at the planks and use the Open prompt on a hidden hatch or panel.",
+   "urls": [
+    "https://gta.wiki/w/Derelict_Spy_Vessel",
+    "https://allthings.how/gta-6-assassin-nipper-38-location/",
+    "https://guided.news/en/guides/gta-6-permit-keys-assassin-nipper-smuggler-gorse/",
+    "https://meowdb.com/gta6/easter-eggs"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta.wiki/w/Derelict_Spy_Vessel",
+   "https://allthings.how/gta-6-assassin-nipper-38-location/",
+   "https://guided.news/en/guides/gta-6-permit-keys-assassin-nipper-smuggler-gorse/",
+   "https://meowdb.com/gta6/easter-eggs"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "GTA Wiki and MeowDB call it a hidden panel or floorboard, while AllThings.how and Guided.news call it a hatch.",
+   "GTA Wiki and MeowDB mention a note to Agent Trogon; AllThings.how and Guided.news mention only the pistol.",
+   "Only GTA Wiki says the pistol and the note are both in the panel; MeowDB lists only the note and does not name the island.",
+   "Guided.news says Chapter 1 and a boat are required and places it between Southwind and Maroon Key; AllThings.how describes a swim from Southwind and lists no story requirement.",
+   "AllThings.how says the minimap label reads Leonida Bay; no other page mentions this."
+  ],
+  "note": "Four independent sites; the GTA Wiki itself warns its page may be incomplete."
+ }
+}

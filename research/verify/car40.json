@@ -1,31 +1,40 @@
 {
  "id": "car40",
  "set": {
-  "prep": "Chapter 3 onward. Needs the Key Cloner; the car has an advanced tracker.",
-  "finish": "Confirm the Gold Rope Infernus. Registering it to keep costs 34,750."
+  "prep": "Chapter 3, after 'Clonin' Keys, Makin' Gs'. Needs the Key Cloner; the car has an alarm and an Advanced tracker.",
+  "steps": [
+   "Head to northern Ambrosia near Lake Leonida and follow Reservoir Street, especially the bend by the canal.",
+   "Check the open carports and exterior garage areas beside the houses on this stretch.",
+   "Look for a black Infernus with gold chain and dollar-sign livery under cover; it blends into the dark at night, so check carefully.",
+   "Clone the key and drive away quickly."
+  ],
+  "finish": "Confirm the Gold Rope Infernus by its gold rims and dollar-sign livery. Registering to keep it costs 34,750 and needs Advanced-tracker registration from Randy.",
+  "retry": "Skip houses with fully enclosed garages on the first pass; the car is under an open carport. If Reservoir Street is empty, one guide places the house in Kelly County, north of Ambrosia and southeast of Ambrosia Speedway, near the west side of Lake Leonida."
  },
  "addSources": [
   "https://meowdb.com/gta6/rare-cars",
   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
  ],
  "changes": [
-  "Key Cloner is required, not optional, per meowdb and keengamer.",
-  "Added registration fee (both agree) and the carport-beside-the-porch detail."
+  "Key Cloner is required, not optional; gta6choices, meowdb and keengamer agree.",
+  "Added the Chapter 3 mission, alarm and Advanced tracker, and the 34,750 fee (gta6choices, meowdb and keengamer agree).",
+  "Added the Reservoir Street bend by the canal (meowdb) and the livery description (gta6choices); added keengamer's alternative placement in Kelly County to retry."
  ],
  "evidence": {
   "location": {
-   "summary": "meowdb: house carport at the bend of Reservoir Street by the canal; keengamer: small house near the west side of Lake Leonida; gamebrief: outside a house in Ambrosia.",
+   "summary": "gta6choices and meowdb both put it at a house carport on Reservoir Street in the Ambrosia area by the lake or canal; keengamer says a small house west of Lake Leonida with the car beside the porch; allthings.how says outside a house in Ambrosia.",
    "urls": [
     "https://www.gta6choices.com/locations/hidden-cars/gold-rope-infernus",
     "https://meowdb.com/gta6/rare-cars",
     "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
    ]
   },
   "trigger": {
-   "summary": "meowdb and keengamer both say locked and alarmed, opened with a Key Cloner.",
+   "summary": "gta6choices, meowdb and keengamer all say the Key Cloner is needed; the car is alarmed with an Advanced tracker and costs 34,750 to register.",
    "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/gold-rope-infernus",
     "https://meowdb.com/gta6/rare-cars",
     "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/"
    ]
@@ -33,16 +42,18 @@
  },
  "verification": {
   "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/gold-rope-infernus",
    "https://meowdb.com/gta6/rare-cars",
    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "keengamer places the house in Kelly County north of Ambrosia and southeast of Ambrosia Speedway, while others say Ambrosia.",
-   "gamebrief mentions a Crosstown police garage for an Infernus but does not tie it to this car."
+   "keengamer puts the house in Kelly County north of Ambrosia and southeast of Ambrosia Speedway, while gta6choices, meowdb and allthings.how say Ambrosia.",
+   "Reservoir Street appears only on gta6choices and meowdb; keengamer gives no street.",
+   "gta6choices says the map pin is only a community suggestion awaiting agreement."
   ],
-  "note": ""
+  "note": "gta6choices cites games.gg, Dexerto, KeenGamer, Game8 and AllThingsHow; meowdb credits no other site and is the independent check."
  }
 }

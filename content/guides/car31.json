@@ -5,26 +5,48 @@
   "title": "Red ’74 Vamos",
   "region": "Capri",
   "anchor": "Western waterfront cul-de-sac",
-  "prep": "Chapter 2 onward. Save before entering private property.",
+  "prep": "Chapter 2 onward, after the Moses mission (the same mission that gives the Slim Jim). Save before entering private property.",
   "steps": [
-   "Follow the residential road hugging the west coast until it loops back on itself.",
-   "Find the cream mansion with two floors, a curved entry arch and cars outside.",
-   "Face the arch and inspect the brown garage on its left for the red classic."
+   "Follow the coastal residential road along western Capri to its dead-end turning circle.",
+   "Find the cream two-storey mansion with the arched entrance and sports cars parked outside.",
+   "Force open the brown garage door on the left of the entrance and look inside for the red-and-black classic.",
+   "If the car is locked, use a Slim Jim to get in. Move one of the parked cars if it blocks your exit."
   ],
-  "retry": "If the house lacks the arch, continue to the end of the coastal road.",
+  "retry": "If the house lacks the arch, continue to the end of the coastal road. Do not confuse it with the keypad-locked Vamos near Grayson.",
   "hook": "Western waterfront cul-de-sac",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "Confirm the red-and-black classic muscle car, which already has nitrous fitted. Register it to keep it.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos"
+   "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
+   "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/",
+   "https://www.theclick.gg/?p=134183"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
+    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/",
+    "https://www.theclick.gg/?p=134183"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "games.gg says the car is unlocked and needs no tool, while gta6choices and theclick say to break in with a Slim Jim.",
+    "games.gg calls it a Chevelle, while gta6choices and theclick call it a red-and-black Declasse '74 Vamos.",
+    "The cream mansion, arch and brown garage on the left come only from gta6choices; theclick says only a house with a supercar in the driveway and does not mention the arch.",
+    "Registration place differs: games.gg says Pay 'n' Spray, theclick says Watkins Auto Parts in Port Gellhorn.",
+    "A Beebom page describes a different Vamos in other places; it was not read this pass and is not used."
+   ],
+   "note": "gta6choices lists KeenGamer as its only source; games.gg and theclick credit no outside sites."
+  }
  },
  "maps": [
   {
