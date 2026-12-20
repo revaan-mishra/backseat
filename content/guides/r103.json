@@ -9,21 +9,42 @@
   "clock": "Day",
   "party": "Open",
   "hook": "Look for a number hiding in plain sight.",
-  "anchor": "Find the monument in Manifest Canyon.",
+  "anchor": "The Monument to Leonidan Supremacy in western Manifest Canyon, beside SR-73.",
   "prep": "",
   "steps": [
-   "Walk around the structure and photograph its markings. Keep the result for the cabin near Lake Tallaloko."
+   "Drive north from Port Gellhorn on SR-73 into western Manifest Canyon to the monument.",
+   "Study the four horse statues and the pedestal glyph of the green horse, which gives the digit in the spoiler.",
+   "Shoot the traffic cone off the green horse's head to reveal the symbol beneath it.",
+   "Keep the digit for the Evergreen Cabin keypad at Lake Tallaloko."
   ],
-  "retry": "The number alone cannot open the cabin. See the offshore research lead.",
-  "finish": "",
+  "retry": "One digit cannot open the cabin. You also need the other three landmarks and the clue emails from the offshore research lead.",
+  "finish": "The fourth digit of the cabin code.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The green horse gives the digit 4. The full cabin code is 7304 and needs all four digits.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside says visiting the monument is not required because the code is the same for everyone; games.gg says the green horse must be read to get the digit.",
+    "gtaside says the monument is one of four clues; games.gg says the code also needs the other three landmarks and both clue emails.",
+    "The green horse's glyph gives the digit 4 on games.gg; gtaside does not name the horse colour."
+   ],
+   "note": "The two read pages are independent of each other."
+  }
  },
  "maps": [
   {

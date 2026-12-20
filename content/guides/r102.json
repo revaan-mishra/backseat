@@ -9,21 +9,43 @@
   "clock": "Any",
   "party": "Jason",
   "hook": "A voice would very much like you to leave.",
-  "anchor": "Head into Manifest Canyon and find the fenced cell tower.",
+  "anchor": "The fenced cell tower compound in Manifest Canyon, Kelly County.",
   "prep": "",
   "steps": [
-   "Step through as Jason and stay after the warning. Answer the incoming call."
+   "Go into the fenced cell tower compound in Manifest Canyon and stay there after the warning voice.",
+   "Answer the call that follows; the woman's voice greets Jason by name.",
+   "Sleep at a safehouse for at least two in-game days, then return to the locked hut.",
+   "Read the code shown on the monitor inside the hut.",
+   "Go to the lock-up on the shore northeast of Grayson and enter the code from the spoiler on its keypad."
   ],
-  "retry": "Sleep twice before returning to the hut. Inspect the monitor.",
-  "finish": "",
+  "retry": "The hut stays locked on the first visit, so sleep and come back later. Sources differ on days versus nights, so sleep at least two in-game days to be safe.",
+  "finish": "Nancy's white Crawler, a custom off-roader you can keep.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "Monitor code 6156 opens Nancy's lock-up, which holds a white Crawler (a custom Jeep Scrambler-style vehicle).",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside says the hut opens after two or more nights of sleep; holdtoreset says at least two in-game days.",
+    "gtaside says the warning is a woman's voice; holdtoreset says a voice on a speaker.",
+    "The Crawler is named Nancy's Crawler on gtaside and a '82 Canis Crawler on holdtoreset; the vehicle name is single-source in each."
+   ],
+   "note": "The two read pages are independent of each other."
+  }
  },
  "maps": [
   {

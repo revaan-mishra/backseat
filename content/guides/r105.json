@@ -9,21 +9,43 @@
   "clock": "Day",
   "party": "Open",
   "hook": "A muddy bank is the first half of a sea story.",
-  "anchor": "Search the margins of Pelican Valley by shallow boat.",
+  "anchor": "The crashed plane on the western bank of Pelican Valley, Grassrivers, reached by airboat or on foot.",
   "prep": "",
   "steps": [
-   "Check the downed plane for clues. Follow up from the inlet on Bobcat Key using the yellow boat heading west."
+   "Search the Pelican Valley swamp, northwest of Key Lento, for the crashed plane on its western bank.",
+   "Check the downed plane and read the dead pilot's notepad, which names Bobcat Key and a yacht.",
+   "Go to the inlet on Bobcat Key's west coast and take a boat due west into open water.",
+   "Find the yacht and collect its cash and cocaine.",
+   "Take the cocaine to a buyer; one source says to hold it for Tyrone."
   ],
-  "retry": "If you already saw the plane, start directly at Bobcat Key.",
-  "finish": "",
+  "retry": "If you already saw the plane, start directly at Bobcat Key. One source suggests going at night, since the yacht's headlight is easier to spot.",
+  "finish": "Cash and cocaine bricks from the yacht, worth a few thousand dollars combined.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The yacht is the Undaunted. It holds some cash on its lower deck and three cocaine bricks on the upper deck; with the two from the plane, that is five bricks.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The yellow boat heading west is on gtaside only; altchar does not mention a yellow boat.",
+    "gtaside gives about $650 in cash on the yacht; altchar does not give a cash figure.",
+    "gtaside says the yacht holds three bricks; altchar also says three bricks on the upper deck, which makes five with the plane bricks."
+   ],
+   "note": "The two read pages are independent of each other."
+  }
  },
  "maps": [
   {
