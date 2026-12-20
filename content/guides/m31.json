@@ -10,14 +10,14 @@
   "party": "Either",
   "hook": "A motel wall sends you hunting for missing people.",
   "anchor": "Starlet Motel office posters, then warehouse opposite Moses’ shop",
-  "prep": "Chapter 2+ • manual save",
+  "prep": "Chapter 2 or later • Jason or Lucia • daylight helps when matching the photos",
   "steps": [
-   "At Starlet Motel enter reception and inspect the missing persons posters until the lead registers.",
-   "Go to the industrial plot across from Moses’ car shop in Port Gellhorn. Look for the overgrown warehouse and enter the investigation location.",
-   "Inspect the materials inside and follow the newly marked objectives. Match the photos against their landmarks in daylight.",
-   "After the next contact, return to the trophy room and respond to the scene. Bring a partner if you prefer a shorter version of the encounter."
+   "Inspect a Missing Persons poster: the Starlet Motel office, or the wall outside the 24/7 south of Delights.",
+   "Go to the overgrown warehouse beside Moses’ shop in Port Gellhorn (directly north of it, or across from it, depending on the guide). Get in through the shutter, a gap between two red barrels, or a hole on the right side.",
+   "Inspect the three picture lockers, then report three bodies in any order from the photos: a pond between the airstrip and town, a junkyard east of the Pay ’n’ Spray, and an abandoned trailer park by a water tower. Matching the photos is easier in daylight.",
+   "After all three, a “Return to the trophy room” objective starts the next mission."
   ],
-  "finish": "The investigation progresses to its conclusion via the in-game quest markers.",
+  "finish": "All three bodies are reported and the trophy-room objective begins the next mission. No cash reward is listed.",
   "retry": "If the entrance is not obvious, check just northeast of Moses too: guides differ on the warehouse/bunker wording. If already scanned, use the latest contact or Trophy Room marker.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/alvan-west-missing-tourists",
@@ -33,7 +33,25 @@
     "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/"
    ]
   ],
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/alvan-west-missing-tourists",
+    "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Warehouse position: directly north of Moses’ shop (PowerPyx) vs across from it, beside Burnout Scooters (the aggregator).",
+    "When the trophy-room step starts: after a tip-line callback (aggregator) vs straight after reporting the third body (PowerPyx).",
+    "Where the pond is: between the airstrip and town (PowerPyx) vs the south-west edge (aggregator); they may be different ponds.",
+    "Solo and duo outcomes (a partner shoots West, or West knocks you out and you rescue them in a mine) and the serial-killer framing come from one guide only; “shorter with a partner”, “manual save” and “until a lead registers” appear in neither.",
+    "The aggregator credits a relationship boost to PowerPyx, whose page lists none."
+   ],
+   "note": "The aggregator lists PowerPyx as a source, so the two pages are not independent."
+  }
  },
  "maps": [
   {

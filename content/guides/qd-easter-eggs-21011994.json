@@ -10,11 +10,11 @@
   "party": "Either",
   "hook": "Follow a ribbon trail to a well and a heart-shaped arch.",
   "anchor": "Wishing Well · Lummox County",
-  "prep": "Bring both characters for the shared version. You can also visit the lookout alone.",
+  "prep": "The WAiNK scanning app • either character; the in-game legend describes a shared wish for a couple, which no guide confirms as a separate result",
   "steps": [
-   "In southwest Mount Kalaga National Park, follow the trail with ribbons to Lovers Lookout. This is separate from Kalaga Lookout.",
-   "At the well, use the interaction prompt. Switch characters and check for a second prompt.",
-   "Continue to the cliff and scan the wooden heart arch with WAiNK."
+   "In the woods of south-west Mount Kalaga National Park near the Kelly County border, follow the ribbon-marked trail (ribbons, hearts, initials) up to Lovers Lookout. Kalaga Lookout is a separate place.",
+   "Interact with the low stone well on the path to toss a coin. The page’s clip shows Jason throwing with Lucia beside him; no guide confirms a different result with both present.",
+   "Continue to the cliff edge and scan the wooden heart-topped arch with WAiNK."
   ],
   "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
   "retry": "If the scan fails, centre the wooden arch instead of the well. A second interaction is unconfirmed.",
@@ -33,8 +33,24 @@
    "Lucia",
    "Lovers Lookout"
   ],
-  "spoiler": "The arch scan adds a curiosity. No relationship boost is established.",
-  "type": "Easter egg"
+  "spoiler": "The arch scan adds Lovers Lookout to your Curiosities. The clip shows no relationship boost.",
+  "type": "Easter egg",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtalab.site/articles/gta-6-lovers-lookout-wishing-well-heart-arch/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994"
+   ],
+   "conflicts": [
+    "Earlier text said that switching characters gives a second prompt and that bringing both characters gives a shared version: neither appears in the page, so both were removed.",
+    "No page states a time of day or chapter requirement."
+   ],
+   "note": "The article credits its location and arch details to another site that could not be checked. The map page is an interactive map with no readable text."
+  }
  },
  "maps": [
   {

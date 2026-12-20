@@ -6,19 +6,19 @@
   "theme": "Supernatural",
   "region": "Lummox",
   "minutes": 30,
-  "clock": "Sightings at dawn/dusk; final ritual night",
+  "clock": "Sightings at random; the final candle at night",
   "party": "Either",
   "hook": "Follow a strange sound at the edge of a small town.",
   "anchor": "Grayson: Pay ’n’ Spray, slope near town, roadside store; then Benson Rentals",
-  "prep": "WAiNK app • night • separate save",
+  "prep": "The WAiNK scanning app • the final candle only works at night • a daytime chase is fine if you return at night",
   "steps": [
-   "Search Grayson for the black cat at three spots: by Pay ’n’ Spray near 06:00, on the slope near 18:00, or left of the roadside store. Approach it and follow until it disappears.",
-   "Sleep one or two days if needed; find the cat a second time. It only appears outside Benson Rentals after two sightings.",
-   "At the open Benson Rentals office, read the agent’s notepad on the reception desk. Scan the magazine near the candles below the Burn to Dust writing, and collect the cash at the back.",
-   "After dark leave via the front door. Follow the waiting cat past the Customer Parking Only sign, down the road and across the grass into the woods.",
-   "When WAiNK detects the cemetery, scan the location using R1. Light the last unlit candle by the stone slab at night."
+   "Look for a black cat (named Bombay in one guide) in Grayson. It appears at random by the Pay ’n’ Spray or on the slope near town, at any time of day. Approach it and follow it until it vanishes.",
+   "You need to see it twice: sleep a day or two if it is gone. The next time it appears outside Benson Rentals.",
+   "Go into the open Benson Rentals office. Read the agent’s notepad on the reception table, scan the magazine near the candles under the Burn to Dust writing, and collect the cash at the back.",
+   "Leave by the front door and follow the cat past the Customer Parking Only sign, down the road and across the grass into the woods.",
+   "When WAiNK detects the cemetery, scan it. At night, light the last unlit candle by the stone slab; in daylight all the candles are unlit and it will not finish."
   ],
-  "finish": "The cemetery curiosity is scanned and the last candle interaction resolves.",
+  "finish": "The cemetery scan adds a Curiosity. Guides also report a Zombie Deer tattoo style, cash, and a Focus buff from petting the cat.",
   "retry": "Do not wait at the office before the two sightings. Cycle the three locations and sleep to reset. The final candle is night-only.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/grayson-pet-cemetery",
@@ -30,7 +30,25 @@
   "spoiler": "A purported pet cemetery curiosity.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Mystery"
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/grayson-pet-cemetery",
+    "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Earlier text gave three cat spots with clock times and a roadside store; the hands-on guide gives two spots (the Pay ’n’ Spray or the slope), random and any time of day.",
+    "Where the tattoo comes from: the Benson magazine (hands-on guide) or a longer route shown in a single video (the aggregator).",
+    "The second guide’s starting point is the Stone Hill shop, which the minimap labels Benson Rentals.",
+    "The index page confirms the cemetery exists but does not cover the cat; no “separate save” advice appears in any page, so it was removed."
+   ],
+   "note": "One guide is a first-hand playthrough; the aggregator cites others but not it."
+  }
  },
  "maps": [
   {

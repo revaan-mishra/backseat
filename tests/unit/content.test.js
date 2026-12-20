@@ -65,3 +65,12 @@ describe('regions', () => {
     for (const alias of Object.keys(aliases)) expect(guides.some(g => g.region === alias)).toBe(false);
   });
 });
+
+describe('hand-edited puzzle data', () => {
+  it('the 2002 portal chain keeps its 12 switches, in the order both guides agree on', () => {
+    const steps = D.routes.find(g => g.id === 'x03').steps;
+    const chain = steps.slice(1, 13).map(t => t.match(/: (\w+) (button|lever)\.$/)).map(m => m && m[1]);
+    expect(chain).toEqual(['D', 'D', 'dot', 'A', 'dot', 'A', 'A', 'A', 'dot', 'W', 'D', 'W']);
+    expect(new Set(steps.slice(1, 13).map(t => t.split(/[:(]/)[0].trim())).size).toBe(12);
+  });
+});

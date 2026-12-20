@@ -10,25 +10,25 @@
   "party": "Jason",
   "hook": "A state-spanning interactive homage. Do this in one sitting.",
   "anchor": "Badger R&D radio tower, northeast of Nifty Threads Island Wear, Key Lento",
-  "prep": "Jason • avoid death, arrest, switching and fast travel • helicopter helpful",
+  "prep": "Jason (Lucia is unconfirmed) • drive every leg yourself: fast travel, RydeMe, auto-drive, character switching, death or arrest cancel the chain • about an hour • a helicopter helps",
   "steps": [
-   "Climb Badger R&D tower into control room. Pull the lever at the door, then press the button beside the TV; listen for a familiar chime.",
+   "Climb the Badger R&D tower into the control room (northeast of Nifty Threads Island Wear, Key Lento). Pull the lever by the door, then press the button beside the TV; the Malibu logo and a familiar chime (one guide) confirm it started.",
    "SW Downtown substation: D button.",
    "West Balsero: D button.",
    "Key Lento: dot button.",
    "North Penmarch Isle: A button.",
-   "West Bayside: dot lever.",
+   "West Bayside (another guide says north Crosstown, under the highway): dot lever.",
    "Port Gellhorn north of Moses: A lever.",
    "Hamlet east of Big Shot Ammu-Nation: A button.",
    "NW Gloriana Key: A button.",
-   "East Hamlet: dot lever.",
-   "Gellhorn northeast of raceway: W lever.",
+   "East Hamlet (another guide says west Hamlet, just north of Boone Speedway): dot lever.",
+   "Gellhorn northeast of the raceway (another guide: south Port Gellhorn, outside the raceway): W lever.",
    "South Hamlet: D lever.",
    "Near Breakwater Quarry: W lever.",
-   "Verify the text U-235 REACTOR2 19-06 arrives. Head to Reactor 2 at LPL Turtle Head Power Station east of Hamlet between 19:00 and 06:00. Pull its switch and enter.",
-   "Follow the final conversation and exit."
+   "Verify the text U-235 REACTOR2 19-06 arrives. Head to Reactor 2 at the Turtle (Tortoise) Head power station east of Hamlet between 19:00 and 06:00. Pull the switch by the big door and enter. LPL staff call the police if they see you.",
+   "Follow the final conversation with Kent Paul and exit through the Malibu Club."
   ],
-  "finish": "The long homage is completed; check your wardrobe and vehicles.",
+  "finish": "The long homage is complete: you have access to the Malibu Club, Tommy’s Hawaiian shirt and the Malibu Zombie Bobber motorcycle. Kent Paul calls later.",
   "retry": "Use the named substation areas in the map to orient yourself and compare them with the current instruction. The source lists geographic points, not a confirmed game-tested route; the guides report a time limit.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/vice-city-portal",
@@ -41,10 +41,28 @@
   ],
   "kind": "Long expedition",
   "certainty": "Multiple guides; time limit disputed",
-  "spoiler": "A Vice City-era club, shirt and motorcycle.",
+  "spoiler": "The Malibu Club, a Hawaiian shirt and a motorcycle. One guide says the bike must be registered at a Pay ’n’ Spray or it is renamed.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Mystery"
+  "type": "Mystery",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/vice-city-portal",
+    "https://howtogta6.com/secrets/vice-city-portal"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Switch locations disagree at two stops: stop 5 (West Bayside vs north Crosstown, under the highway) and stop 9 (East Hamlet vs west Hamlet, north of Boone Speedway). Both are shown in the steps; check them in game.",
+    "Stop 10 is worded differently (northeast of the raceway vs outside it) but is probably the same stop.",
+    "All 12 symbols and the button/lever types match, as do the final text and the reactor.",
+    "Availability: as soon as free roam opens (one guide) vs best from Chapter 3 (the other). One cited source gives 24 in-game hours for the substations, another no limit.",
+    "The Malibu Club is the destination, not a reward item; earlier text implied otherwise."
+   ],
+   "note": "Both guides give the same 12 stops and text, so a shared origin is likely and they count as one."
+  }
  },
  "maps": [
   {

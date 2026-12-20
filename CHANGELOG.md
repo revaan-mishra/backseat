@@ -1,7 +1,7 @@
 ## 20 December 2026 — Guides re-checked against their sources
 
-- The 12 featured guides were re-read against their cited pages. Each now records what was checked, how many independent guides agree, and where they differ. Results: 7 verified, 2 agreed (but possibly sharing a source), 3 single-source.
-- Corrections found by the check: an unsupported “second pin” and wrong wording at the research station, a “do not leave the island” step that both sources contradict (Hyde Island is a hidden encounter, not a mission), “maintenance sign” (it is an out-of-order sign), an “abandoned” car that sources call parked, a missing main reward (the Patriarch DRX pistol at the reservoir), and the first Skunk Ape mission only starting at night.
+- 24 guides (the 12 featured, then 12 more side missions, mysteries and encounters) were re-read against their cited pages. Each now records what was checked, how many independent guides agree, and where they differ. Results so far: 12 verified, 7 agreed (but possibly sharing a source), 5 single-source.
+- Corrections found by the checks include: a research-station “second pin” that does not exist, Hyde Island being a hidden encounter rather than a mission, the reservoir’s main reward (the Patriarch DRX pistol) being missing, the Skunk Ape mission only starting at night, the pet-cemetery cat’s sighting spots and times, the Capri notebook being downstairs, a rescue event’s location that appeared in neither source, the Sunlite Motel sequence (leave and return rather than wait), the mushroom sequence’s real location and its permanent stamina reward, and two switch locations in the 2002 portal chain that guides disagree on.
 - Guide pages show a “Checked” line with the disagreements under Sources & reliability, and verified guides are tagged and ranked higher in recommendations.
 
 ## 20 December 2026 — Points of interest and a new foundation

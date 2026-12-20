@@ -10,17 +10,16 @@
   "party": "Either",
   "hook": "A construction-site curiosity becomes an unexpected playable sequence.",
   "anchor": "East Lummox County — mapped construction camp near Tallaloko Lake Road",
-  "prep": "Save first • open container",
+  "prep": "Either character (stamina and tattoo are per character) • no time requirement (the hands-on run was at 04:18) • the Give Up prompt ends the run without a reward",
   "steps": [
-   "Set a waypoint on the construction camp pin near Tallaloko Lake Road. Look for the construction workers and the orange container.",
-   "Walk past the workers into the orange container through its open doors. At the rear workbench use Triangle on the ??? prompt by the lamp and compost bag.",
-   "After the scene changes, stand with the on-screen prompt. Walk to the gray corridor’s dead end and operate the wall lever.",
-   "Turn back; move through the darker rooms and coloured passages towards the light. Take the partly open door into the large floating-container room.",
-   "Climb across the containers and logs to the glowing red exit sign. Follow the corridor beneath it.",
-   "Drop into the flooded passage, dive with R1 and follow the illuminated jellyfish. Surface with Cross when necessary.",
-   "Continue through the dark room and orange, red and purple halls. At the final container, look down and jump with Cross to complete the sequence."
+   "Go to the construction camp on the south-east shore of Lake Tallaloko, north of Millport. Walk past the locals into the open orange container (one source calls it yellow).",
+   "At the back, interact with the ??? item on the workbench (one guide: beside a lamp and compost bag).",
+   "After the scene changes, walk to the grey corridor’s dead end and operate the wall lever.",
+   "Move through the dark rooms and the hanging-log areas towards the light, into the large floating-container room, and climb across to the glowing red EXIT sign.",
+   "Follow the flooded tunnel (one guide mentions illuminated jellyfish) and carry on through the coloured halls.",
+   "At the end, jump off the ledge towards your double to finish the sequence."
   ],
-  "finish": "The unusual sequence ends and you return to the normal world.",
+  "finish": "The sequence ends and you return to normal. A permanent stamina increase for the character who ran it is reported, plus a tattoo you buy at a parlour.",
   "retry": "If there is no interaction, confirm you have the open orange container rather than another site container. Reload if stuck.",
   "sources": [
    "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
@@ -34,7 +33,26 @@
   "mapCredit": "GTA BOOM / Rockstar Games · construction-site location",
   "mode": "Free roam",
   "crossover": true,
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-mushroom-easter-egg/",
+    "https://www.gta6choices.com/locations/easter-eggs/mushroom-trip-lake-tallaloko",
+    "https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Earlier text said “Tallaloko Lake Road” and “workers”: the pages say the south-east shore of the lake and locals.",
+    "Chapter: no requirement (two guides) vs Chapter 2 in an infobox cited by the third.",
+    "The jellyfish, and the orange, red and purple halls, appear in one guide only; the order of the log and container rooms differs slightly.",
+    "Whether you can drown in the water section: “cannot” (one) vs “breath is unlimited” (another).",
+    "Earlier text omitted the reward entirely."
+   ],
+   "note": "One of the three is a first-hand run (as Lucia and as Jason); none cites another."
+  }
  },
  "maps": [
   {

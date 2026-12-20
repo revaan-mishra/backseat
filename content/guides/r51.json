@@ -9,16 +9,16 @@
   "clock": "00:00 – 04:00",
   "party": "Solo",
   "hook": "A garage with loud music leads somewhere far stranger.",
-  "anchor": "Port Gellhorn — Circles of Hell house",
-  "prep": "Chapter 2+ • solo • separate save",
+  "anchor": "Port Gellhorn — the corner house on Gellhorn Avenue near Draper Bay, painted “Welcome to the Hell hole”, just north of the Kolt & Associates stash house",
+  "prep": "Chapter 2 or later • night only (00:00–04:00; one source says from about 22:00) • alone (one guide) • Jason or Lucia",
   "steps": [
-   "Set your waypoint at the mapped house in northern Port Gellhorn. Look for the open garage and music, then follow the second mapped location only when the game directs you there.",
-   "Walk inside and talk to the two people. Choose the positive response when asked about the music.",
-   "Wait for the van, enter the back and ride to the woodland camp.",
-   "At the campsite, hold L2 while looking into the fire beside the carved throne. Follow the scene and in-game prompts.",
-   "If combat begins, follow the green doorways; watch the health bar to judge attack windows. Search near the throne after the sequence."
+   "Go to the corner house on Gellhorn Avenue in north Port Gellhorn, near Draper Bay. Its garage is open and red-lit with music playing. If the garage is shut, leave and come back another night.",
+   "Talk to the two people inside (Dave and Beelzebub) and stay friendly when they ask about the music; guides quote different lines, so there is no single right answer to memorise.",
+   "Wait for the van, ride in the back to the woodland camp, then hold the aim button while looking into the fire beside the carved throne.",
+   "You wake in Hell with a pump shotgun. Fight through the demon arenas following the green doorways. The boss’s health bar stays dark until the exploding demons are cleared; only shoot him once it turns red.",
+   "You wake at the throne in the morning. Loot the area beside it. If you die, you restart from the food by the throne."
   ],
-  "finish": "The camp sequence has concluded and any dropped items are available.",
+  "finish": "You wake at the throne. A Hellspawn Comshot 12 shotgun, a Circles of Hell top, a demon tattoo and a permanent max-health boost are reported.",
   "retry": "If the garage is closed, leave the neighbourhood and return in the time window. The camp throne can restart a failed sequence.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/circles-of-hell-satan",
@@ -35,7 +35,23 @@
   "mode": "Free roam",
   "crossover": true,
   "category": "Easter eggs",
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/circles-of-hell-satan",
+    "https://howtogta6.com/secrets/satan-boss-fight"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Time window: midnight to 04:00 in both guides; one source cited by the first says from about 22:00.",
+    "The opening dialogue differs between the guides, so none is given here.",
+    "Playing alone is stated by one guide only.",
+    "Earlier text mentioned a “second mapped location” and a separate save: neither is in the pages read, so both were removed."
+   ]
+  }
  },
  "maps": [
   {

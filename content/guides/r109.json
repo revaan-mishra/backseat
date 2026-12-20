@@ -10,24 +10,41 @@
   "party": "Either",
   "hook": "Find an impossibly large silhouette under water.",
   "anchor": "Gloriana Key, open sea to the southeast",
-  "prep": "Boat • scuba • daylight",
+  "prep": "A boat • scuba gear (one guide says it comes from the Chapter 1 mission Island Dreams) • go in daylight",
   "steps": [
-   "Launch a boat from Gloriana Key. Go southeast past the shallows into deep water.",
-   "Equip diving gear before leaving the boat. Scan for a large wreck silhouette on the seabed.",
-   "Swim down to the ship and circle its outer structure to see what is wrapped around it."
+   "Take a boat to the south-east side of Gloriana Key and stop above the spot. The wreck is not visible from the surface.",
+   "Equip your scuba gear and dive straight down; swimming sideways drains your air faster (one guide). Go in daylight: night or storms are too dark.",
+   "Find the large wreck outline on the seabed with tentacles spread over it. It is static and cannot be fought."
   ],
-  "finish": "The underwater landmark has been seen; no mission needs starting.",
+  "finish": "You have seen the kraken. There is no reward beyond the discovery entry.",
   "retry": "The pin is community-mapped to the underwater sculpture. Keep the boat nearby and allow for visibility and depth; exact in-game placement has not been independently checked.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/kraken-shipwreck",
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gtaside.com/tips/gta6/easter-eggs/kraken/"
   ],
   "kind": "Search area",
   "certainty": "Several guides; approximate location",
-  "spoiler": "A giant kraken sculpture around a wreck.",
+  "spoiler": "A giant kraken with metal-plated tentacles holds a sunken ship.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Mystery"
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/kraken-shipwreck",
+    "https://gtaside.com/tips/gta6/easter-eggs/kraken/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Availability: opens with free roam (one guide) vs the gear coming from a Chapter 1 mission (the other).",
+    "“Sculpture” is one guide’s word; the other calls it a sea monster.",
+    "Neither page gives a depth, so none is stated. Sharks are mentioned by one guide only.",
+    "Earlier text said to circle the ship; neither page says that."
+   ]
+  }
  },
  "maps": [
   {
