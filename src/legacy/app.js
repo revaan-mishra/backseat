@@ -503,7 +503,7 @@ function mountNavigationMaps(){
   function xy(p){return {x:W()/2+(p.x-cam.x)*cam.z,y:H()/2+(p.y-cam.y)*cam.z}}
   function draw(){
    if(!W()||!H())return;if(!cam)cam=initial();cam.z=Math.max(worldFit(),Math.min(4,cam.z));clamp();mapCameras.set(key,{...cam});
-   const left=W()/2-cam.x*cam.z,top=H()/2-cam.y*cam.z;plane.style.width=ATLAS_WIDTH*cam.z+'px';plane.style.height=ATLAS_HEIGHT*cam.z+'px';plane.style.transform='translate('+left+'px,'+top+'px)';
+   const left=W()/2-cam.x*cam.z,top=H()/2-cam.y*cam.z;plane.style.width=ATLAS_WIDTH+'px';plane.style.height=ATLAS_HEIGHT+'px';plane.style.transform='translate('+left+'px,'+top+'px) scale('+cam.z+')'; // composited scale: no layout per frame
    const visible=[];
    for(const entry of entries){
     const pt=xy(entry.p);
@@ -620,7 +620,7 @@ function atlas(){
  const words=searchTerms(placeQuery),q=searchText(placeQuery);
  const candidates=gaz.filter(a=>a!==p&&(district==='All'||(district==='Other'?!a.cats.length:a.cats.includes(district)))&&(!localOnly||has('saved',a.id))&&words.every(w=>atlasIndex.get(a.id).includes(w)));
  const score=a=>searchText(a.name)===q?3:searchText(a.name).startsWith(q)?2:searchText(a.address).includes(q)?1:0;
- candidates.sort(p?(a,b)=>dist(a,p)-dist(b,p):(a,b)=>(q?score(b)-score(a):0)||a.name.localeCompare(b.name));
+ candidates.sort(p?(a,b)=>dist(a,p)-dist(b,p):(a,b)=>(q?score(b)-score(a):0)||Number(!!placeStatus(a))-Number(!!placeStatus(b))||a.name.localeCompare(b.name)); // usable places before closed / unconfirmed ones
  let out='<div class="eyebrow">Leonida atlas · '+gaz.length.toLocaleString()+' places</div>';
  if(sessionPicking)out+='<div class="atlas-pick-banner"><div><strong>Choose your starting place</strong><p>Search or tap a pin, then select Use as session start.</p></div>'+b('sessionPickCancel','← Planner','secondary')+'</div>';
  if(p){

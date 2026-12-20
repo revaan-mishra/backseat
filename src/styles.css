@@ -274,3 +274,4 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .ask-field input[aria-invalid="true"]{border-color:var(--sun)}
 .ask-error{margin:0;color:var(--sun);font-size:13px}
 .danger{background:var(--sun);color:#1b100c;border-radius:12px;font-weight:650}
+.navmap-plane{transform-origin:0 0}
