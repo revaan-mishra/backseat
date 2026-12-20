@@ -1,0 +1,60 @@
+{
+ "slug": "mosaic-dibnah-dalton-island",
+ "group": "lead",
+ "title": "The painted yacht on Dalton Island",
+ "hook": "A distinctive painted boat is moored at a marina on a small island, reached by sea.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Rare ride",
+ "mode": "Free roam",
+ "region": "Vice-Dale County",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Moored at the marina on Dalton Island, Vice-Dale County, inside the south-west breakwater.",
+ "prep": "A boat to reach the island and a Key Cloner, per one guide.",
+ "steps": [
+  "Reach Dalton Island by boat.",
+  "Head to the marina inside the south-west breakwater.",
+  "Look for the painted yacht, the Calder Mosaic Dibnah, and use a Key Cloner to take it."
+ ],
+ "finish": "The Mosaic Dibnah is yours to drive or store.",
+ "retry": "No map pin exists for Dalton Island, so search the island marina; the south-west breakwater is the only detail given.",
+ "spoiler": "",
+ "certainty": "Two guides place it on Dalton Island; the trigger details differ",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {
+   "summary": "Both guides place it moored on Dalton Island, one at the south of the island and one in the south-west marina.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Powerpyx says it is docked south of the island; theclick says to reach it by boat and bring a Key Cloner.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+   "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Powerpyx says docked south of the island, while theclick says the south-west breakwater marina.",
+   "Only theclick mentions the Key Cloner requirement."
+  ],
+  "note": "Two different sites; no map pin exists for Dalton Island, so it is stored as a lead."
+ }
+}

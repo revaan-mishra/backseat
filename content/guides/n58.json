@@ -1,0 +1,61 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n58",
+  "title": "The Dragonfly on a downtown roof",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 5,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A helicopter waits on a roof in downtown Vice City, out of sight from the street.",
+  "anchor": "On a rooftop helipad in downtown Vice City; one guide places it on the New Quay Plaza roof.",
+  "prep": "Nothing required.",
+  "steps": [
+   "Go to downtown Vice City.",
+   "Find the rooftop helipad on New Quay Plaza.",
+   "Scan the Buckingham Dragonfly Volatus with the WAiNK app or drive it once."
+  ],
+  "finish": "The Dragonfly Volatus is added to your vehicle progress.",
+  "retry": "Neither guide gives an access route to the roof, so search the rooftops near New Quay Plaza.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+   "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Two guides name a downtown rooftop; only one gives an access route",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Powerpyx gives only a downtown rooftop helipad, while theclick names the New Quay Plaza roof.",
+    "Theclick gives no access steps for the roof, so the trigger is single-source."
+   ],
+   "note": "Two different sites; the trigger is supported by one page only."
+  },
+  "reference": true
+ },
+ "maps": [
+  {
+   "id": "L524",
+   "label": "New Quay Plaza, downtown Vice City",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L524",
+   "near": "L524"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

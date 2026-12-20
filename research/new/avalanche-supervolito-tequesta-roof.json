@@ -1,0 +1,68 @@
+{
+ "slug": "avalanche-supervolito-tequesta-roof",
+ "group": "guide",
+ "title": "The helicopter on a Tequesta roof",
+ "hook": "A parked helicopter waits on top of a Tequesta apartment block, reached from the inside.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Rare ride",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 5,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "On the rooftop helipad of the Neo Paloma apartment building in Tequesta, Vice City.",
+ "prep": "Nothing required; both guides say no special requirement applies.",
+ "steps": [
+  "Go to the Neo Paloma apartment building in Tequesta.",
+  "Enter the building lobby.",
+  "Take the lift up to the roof.",
+  "Use the roof access door to reach the helipad.",
+  "Find the Buckingham Avalanche Supervolito parked there and scan it with the WAiNK app or drive it once."
+ ],
+ "finish": "The Supervolito is added to your vehicle progress.",
+ "retry": "One guide notes a low spawn rate: if it is not there, save and reload the game and check again.",
+ "spoiler": "",
+ "certainty": "Two guides agree on the rooftop helipad and the lobby route",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+ ],
+ "pins": [
+  {
+   "id": "L461",
+   "label": "Neo Paloma Apartments, Tequesta (building with the rooftop helipad)",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both guides place it on the rooftop helipad of a Tequesta apartment building.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both say to reach the roof from the building lobby; one adds a low spawn rate and a save-and-reload fix.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+   "https://www.theclick.gg/gta-6-ultra-luxe-vehicle-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The powerpyx page gives only a rooftop helipad, while theclick names the Neo Paloma roof.",
+   "Powerpyx says the spawn rate is low and suggests save and reload; theclick states no requirement."
+  ],
+  "note": "Two different sites; neither credits the other."
+ }
+}
