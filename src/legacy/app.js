@@ -194,15 +194,23 @@ function exploreHome(){
  const active=byId[state.active],activeCount=active?(state.steps[active.id]||[]).length:0;
  if(!surpriseId||!mappedDiscovery(byId[surpriseId])||byId[surpriseId].conditional||byId[surpriseId].category==='Flamingos')surpriseId=chooseSurprise();
  const pick=byId[surpriseId];
+ // What are you after? Five plain choices instead of a wall of shortcuts.
+ const intents=[
+  ['catalog:POI','Something quick','map','Mapped stops worth a detour',collectionRoutes('POI').length+' stops'],
+  ['catalog:Easter eggs','A mystery','Supernatural','Secrets, puzzles and strange details',collectionRoutes('Easter eggs').length+' guides'],
+  ['catalog:Side stories','A side story','Odd jobs','People, quests and questlines',collectionRoutes('Side stories').length+' guides'],
+  ['catalog:Collectibles','Something to collect','Cinema & cars','Rare rides, outfits and cards',collectionRoutes('Collectibles').length+' guides'],
+  ['atlasHome','Look at the map','map','Browse every place on the Atlas',gaz.length.toLocaleString()+' places']
+ ];
  let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' guides · '+D.pois.length+' map stops</span></div>';
- out+='<div class="row discovery-actions">'+b('allSearch','Search Backseat','secondary')+b('reading','Field collections','secondary')+'</div>';
- out+='<div class="home-launch">'+sessionEntry()+'<div class="home-shortcuts">'+b('atlasHome',svg('Atlas')+'<span><strong>Find a place</strong><small>Interactive Atlas</small></span><em>›</em>','home-shortcut')+b('tab:Scenes',svg('Scenes')+'<span><strong>Set the scene</strong><small>Curated cinematic outings</small></span><em>›</em>','home-shortcut')+'</div></div>';
+ out+=b('allSearch',svg('Explore')+'<span>Search guides, places and looks</span>','home-searchbtn');
+ out+='<div class="home-launch single">'+sessionEntry()+'</div>';
+ if(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
+ out+=section('What are you after?',b('catalog:All','Browse all '+allRoutes.length+' →','textbtn'))+'<div class="home-collections intents">'+intents.map(([act,label,icon,desc,count])=>b(act,'<span class="collection-icon">'+svg(icon)+'</span><span class="collection-copy"><strong>'+h(label)+'</strong><small>'+h(desc)+'</small><span>'+h(count)+'</span></span><em>›</em>','home-collection')).join('')+'</div>';
  out+='<div id="around19">'+around()+'</div>';
- if(active&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
- out+='<div class="home-discovery-grid"><div class="home-browse-column">'+section('Find your next discovery',b('catalog:All','Browse '+allRoutes.length+' →','textbtn'))+'<div class="home-collections">'+collections.slice(0,6).map(([key,label,icon,desc])=>b('catalog:'+key,'<span class="collection-icon">'+svg(icon)+'</span><span class="collection-copy"><strong>'+h(label)+'</strong><small>'+h(desc)+'</small><span>'+collectionRoutes(key).length+' places & guides</span></span><em>›</em>','home-collection')).join('')+'</div>';
- out+='</div><div class="home-surprise-column">'+section('Surprise me',pick?b('shuffle','Show another ↻','textbtn'):'');
+ out+=section('Surprise me',pick?b('shuffle','Show another ↻','textbtn'):'');
  out+=pick?discoveryCard(pick):'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
- out+='</div></div><div class="home-more">'+b('catalog:Guided outings','<strong>Guided outings</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain possibilities →</span>','home-more-link')+'</div></div>';return out
+ out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+'</div></div>';return out
 }
 function filterSummary(p){return [['mode','Type'],['theme','Theme'],['minutes','Duration'],['clock','Time'],['party','Character'],['region','Region']].filter(([k])=>p[k]!=='All').map(([k,label])=>[k,label+': '+(k==='minutes'?'≤'+p[k]+' min':p[k])])}
 function exploreBrowse(){

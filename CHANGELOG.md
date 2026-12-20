@@ -1,3 +1,7 @@
+## 20 December 2026 — Simpler Explore home
+
+- The Explore home is rebuilt around one question, “What are you after?”: Something quick, A mystery, A side story, Something to collect, or Look at the map. Search and Plan a play session sit above it, with Around Me and Surprise me below and a small More row (Scenes, All guides, Research leads, Field collections). About fifteen competing shortcuts are gone.
+
 ## 20 December 2026 — Faster research pipeline, 16 more guides, 57 guides re-checked
 
 - Research now runs through a protocol and scripts (`research/PROTOCOL.md`, `scripts/research/`): researchers write structured records, and code decides the status. “Verified” requires pages from two different sites that each support both the location and the trigger; a new entry with a single supporting site becomes a lead; a pin must be a real map place.
