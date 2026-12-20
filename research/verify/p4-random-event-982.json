@@ -1,0 +1,51 @@
+{
+ "id": "p4-random-event-982",
+ "set": {
+  "prep": "Bring Jason and Lucia. The marker says you get two chances to jump.",
+  "steps": [
+   "Go to the bridge near the pin. Treat the pin as the final approach.",
+   "Bring both characters to the bridge deck.",
+   "When Lucia points out people jumping, agree to the dare and jump together."
+  ],
+  "finish": "Mark this stop once you have taken the jump together; the report says jumping together gives a boost and a special outcome.",
+  "retry": "The report says two chances are offered; if you missed them, leave and return later. No reliable respawn interval is known, and it is unclear whether this is the same event as the Frogswater bridge dare."
+ },
+ "addSources": [
+  "https://gta6.fbritoferreira.com/l/random-event-982/"
+ ],
+ "changes": [
+  "Removed the instruction to time your jump; the marker says Lucia mentions people jumping and that jumping together gives a boost, with nothing about timing.",
+  "Reworded the finish to match the marker: a boost and a special outcome when jumping together.",
+  "Marker lists the district as Leonida, so Kelly County is not confirmed by it; region left as is."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Only the map marker (Leonida, near an Under the Bridge marker for Saputka River East) describes it; no other readable page names this variant.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-982/"
+   ]
+  },
+  "trigger": {
+   "summary": "Lucia mentions people jumping from a bridge; you get two chances to jump, and jumping together gives a boost and a special outcome.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-982/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.fbritoferreira.com/l/random-event-982/",
+   "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+   "https://gta6encounters.com/encounters/frogswater-bridge-jump/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only the map marker describes the two-chances version with Lucia pointing out the jumpers; games.gg and gta6encounters.com describe a stop-and-talk dare in Frogswater instead.",
+   "The marker coordinates differ from the Frogswater dare marker (random-event-414), so it is unclear whether this is the same event or a second bridge."
+  ],
+  "note": "Single-source for the specifics; the general bridge dare is covered under field-random-event-414."
+ }
+}

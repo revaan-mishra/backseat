@@ -1,0 +1,51 @@
+{
+ "id": "p4-random-event-1009",
+ "set": {
+  "steps": [
+   "Go to the Y Hotel indoor bar area; the pin is an orientation landmark for the hotel.",
+   "Start inside the Y Hotel apartment suite during Chapter 4.",
+   "Take the lift down to the ground-floor lobby and watch who is there."
+  ],
+  "finish": "Mark this stop once you have ridden down to the lobby; the meeting is a chance, not a guarantee.",
+  "spoiler": "The report says you may meet a creepy tourist on the way down.",
+  "retry": "The report says Chapter 4 only, and it only says you may meet someone. If you no longer have suite access, skip this lead; later availability is unknown."
+ },
+ "addSources": [
+  "https://gta6.fbritoferreira.com/l/random-event-1009/"
+ ],
+ "changes": [
+  "Removed the unsupported line about listening as the doors open; the marker says only that you may meet a creepy tourist after riding down.",
+  "Added that the meeting is a chance and moved the tourist into the spoiler.",
+  "Reworded the first step: the pin is a nearby bar, not the spot."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Y Hotel apartment suite lift down to the ground-floor lobby, Vice Beach. Only the map marker describes this.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-1009/"
+   ]
+  },
+  "trigger": {
+   "summary": "During Chapter 4, ride the lift from the suite to the lobby and you may meet a creepy tourist.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-1009/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.fbritoferreira.com/l/random-event-1009/",
+   "https://gta6.fbritoferreira.com/d/vice-beach/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "No second independent readable page describes this event; gta.wiki has only a similar Elevator Guy entry that matches the map dataset's wording.",
+   "Search listings (videos) mention an Andre Ye elevator scene at the Y Hotel in Chapter 4, but they could not be read, so the identity of the person met is unconfirmed."
+  ],
+  "note": "Single-source; do not promote."
+ }
+}

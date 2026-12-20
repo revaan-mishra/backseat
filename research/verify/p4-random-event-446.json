@@ -1,0 +1,60 @@
+{
+ "id": "p4-random-event-446",
+ "set": {
+  "prep": "A sighting is possible, never guaranteed. Be aware that one guide uses this performer to start the Capri Cops mission if you bump into her.",
+  "steps": [
+   "Head to the pin by Charlie's Kitchen in Capri. It is an orientation landmark; one guide places the performer outside the Bean Machine on Beacon Circle.",
+   "Find the performer standing still in gold paint.",
+   "Tip her and listen to what she says.",
+   "Stay nearby and watch the street afterwards."
+  ],
+  "spoiler": "She warns you about the police; two officers then arrive and chase her away.",
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known. A second guide reports that bumping into her instead starts the secret Capri Cops mission, which needs the Coffee Break mission done first."
+ },
+ "addSources": [
+  "https://gta6.fbritoferreira.com/l/random-event-446/",
+  "https://gta6.fbritoferreira.com/d/capri/",
+  "https://vicegg.com/en/secrets/event-golden-street-performer",
+  "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/"
+ ],
+ "changes": [
+  "Moved the warning and the police chase into the spoiler, since the marker text describes them as the payoff.",
+  "Added that holdtoreset.com ties the same gold performer to the secret Capri Cops mission, started by bumping into her instead of tipping.",
+  "Noted that the guide's Charlie's Kitchen anchor is not on the marker pages; holdtoreset.com places her outside the Bean Machine."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A gold statue performer in Capri on the map and vicegg.com; holdtoreset.com places her outside the Bean Machine on Beacon Circle.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-446/",
+    "https://vicegg.com/en/secrets/event-golden-street-performer",
+    "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "Tip the performer; she warns about police and two officers chase her off. holdtoreset.com describes a different trigger (bumping into her) for a mission.",
+   "urls": [
+    "https://gta6.fbritoferreira.com/l/random-event-446/",
+    "https://vicegg.com/en/secrets/event-golden-street-performer"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.fbritoferreira.com/l/random-event-446/",
+   "https://gta6.fbritoferreira.com/d/capri/",
+   "https://vicegg.com/en/secrets/event-golden-street-performer",
+   "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": true,
+  "conflicts": [
+   "holdtoreset.com says bumping into the performer starts the Capri Cops mission, while the map and vicegg.com describe tipping and a short police scene; it is unclear whether these are the same event.",
+   "The Capri district page lists two Golden Street Performer markers (446 and 800) and a separate Living Statue marker across from a gun shop.",
+   "None of the pages read names Charlie's Kitchen near the performer."
+  ],
+  "note": "The map and vicegg.com share wording and coordinates; holdtoreset.com is independent but covers a different trigger."
+ }
+}

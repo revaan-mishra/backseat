@@ -9,24 +9,50 @@
   "clock": "Any",
   "party": "Duo",
   "hook": "Bring both characters and look for a pair at the bridge.",
-  "anchor": "Kelly County",
-  "prep": "Bring Jason and Lucia and use a car you can afford to lose.",
+  "anchor": "River bridge in Frogswater, Kelly County (random event, no map icon in game)",
+  "prep": "Bring Jason and Lucia together; guides place this in Chapter 2, once you can drive together. Use a car you can afford to lose.",
   "steps": [
-   "Approach the marked bridge in Kelly County. Stop near the pair on the deck.",
-   "Listen to their challenge. Decide whether to leave the car and jump with your partner."
+   "Drive to the river bridge at Frogswater in Kelly County, using the marker as a guide.",
+   "Stop near the pair at the bridge railing and talk to them.",
+   "Agree to the dare, leave the car, and jump together with your partner."
   ],
-  "finish": "Mark discovered when you see the reported feature.",
-  "retry": "If nobody is there, confirm you are together on the road deck. No fixed spawn time is known.",
+  "finish": "Mark discovered when you have taken the jump. The only reported reward is a relationship boost for Jason and Lucia.",
+  "retry": "It is a random event, so there is no icon and driving past does nothing; stop and talk to the pair. Whether it can repeat after you finish is unconfirmed. One list puts it in Emerald Springs, which games.gg calls unconfirmed.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6.fbritoferreira.com/l/random-event-414/",
+   "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+   "https://gta6encounters.com/encounters/frogswater-bridge-jump/",
+   "https://gta.wiki/w/Random_Events_in_GTA_VI"
   ],
   "kind": "Paired encounter",
   "certainty": "Community report",
   "mode": "Free roam",
   "category": "Together",
   "variable": true,
-  "spoiler": "The pair may drive away in your car, starting a chase.",
-  "type": "Encounter"
+  "spoiler": "While you swim, one of the locals drives off in your car. Guides say an ATV or bike is parked on the bank under the bridge, and the car is usually found crashed nearby.",
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gta6.fbritoferreira.com/l/random-event-414/",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
+    "https://gta6encounters.com/encounters/frogswater-bridge-jump/",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "games.gg mentions an unconfirmed list that puts the bridge in Emerald Springs instead of Frogswater.",
+    "gta6encounters.com says the exact bridge is approximate, and the map marker coordinates were not matched to Frogswater.",
+    "gta.wiki lists three separate bridge entries (Bridge Jumpers, Bridge Jumping, Bridge Jump & Car Chase); it is unclear whether they are one event.",
+    "Whether the encounter can repeat after completion is unconfirmed on all pages."
+   ],
+   "note": "games.gg and gta6encounters.com are different sites with different structure; neither credits the other or the map."
+  }
  },
  "maps": [
   {
