@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r132",
+  "title": "Swamp handicap",
+  "theme": "Sports",
+  "region": "Kelly County",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Make a swamp day out of miniature golf.",
+  "anchor": "Head to Buckskin Swamp.",
+  "prep": "",
+  "steps": [
+   "Choose King Gator Adventure Golf and start the shortest round. Try finishing under par."
+  ],
+  "retry": "If you were here recently, try Frontier Adventure Golf in Waning Sands.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr132-1",
+   "label": "Buckskin Swamp (area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Awaink-scans-db68b0a9",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:waink-scans-db68b0a9",
+   "near": "L2781",
+   "sourceName": "Sculptures: Buckskin Swamp Totem",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr132-1"
+}

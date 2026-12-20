@@ -1,0 +1,66 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r58",
+  "title": "Unlock the club’s radio",
+  "theme": "Music",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Club opening hours",
+  "party": "Either",
+  "hook": "Take the music from a night out into your car.",
+  "anchor": "Downtown, Vice City — The Vault",
+  "prep": "WAiNK phone app • club open",
+  "steps": [
+   "Set a waypoint on The Vault nightclub in Vice City, near Nine1Nine, and head for its main entrance; do not substitute a neighbouring club.",
+   "Go in through the front entrance and find the red poster with a mask on it (it reads The Vault); one source says it is up the first flight of stairs.",
+   "Open WAiNK on your in-game phone, point it at the poster and scan.",
+   "Get into any vehicle; hold D-pad Left to open the radio and check for The Vault."
+  ],
+  "finish": "The Vault station is added to your radio dial and counts toward Unique Playlists.",
+  "retry": "If you cannot get in, try again later: one guide says the club must be open. Poster placement differs between guides, so look around the entrance area and stairs. Progress is tracked under Progress > Collections > Exploration > Unique Playlists.",
+  "sources": [
+   "https://howtogta6.com/secrets/the-vault-radio",
+   "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361288-gta-6-how-to-unlock-the-2-secret-radio-stations-and-find-the-5-posters"
+  ],
+  "map": [
+   69.4,
+   50,
+   "G7"
+  ],
+  "kind": "Music discovery",
+  "certainty": "Location guide",
+  "mode": "Free roam",
+  "type": "Activity",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/secrets/the-vault-radio",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361288-gta-6-how-to-unlock-the-2-secret-radio-stations-and-find-the-5-posters"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 places the club in south Crosstown while the other page says Downtown on NW 7th Street.",
+    "Poster position: howtogta6 gives no spot, the other page says up the first flight of stairs.",
+    "Only howtogta6 says the club must be open; the other page gives no hours.",
+    "Only the first page says the poster reads The Vault; the other quotes OUR SECRET IS SAFE with a gas mask."
+   ],
+   "note": "Second page read only in its first 100k characters."
+  }
+ },
+ "maps": [
+  {
+   "id": "L556",
+   "label": "The Vault",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L556",
+   "near": "L556"
+  }
+ ],
+ "anchor": "L556"
+}

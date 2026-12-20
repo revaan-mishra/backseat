@@ -1,0 +1,6 @@
+{
+ "note": "Hosts observed to refuse automated reading (HTTP 403) or to return only navigation text. Do not spend fetches on them; use the preferred hosts instead. Update this file when you learn something new.",
+ "blocked": ["gtabase.com", "videogameschronicle.com", "pushsquare.com", "radiotimes.com", "ezg.com", "magicgameworld.com", "insider-gaming.com", "dotesports.com", "alcasthq.com", "sportskeeda.com"],
+ "navigation_only": ["dexerto.com", "gta6help.com", "gta6map.net"],
+ "preferred": ["gta6choices.com", "howtogta6.com", "powerpyx.com", "gtaboom.com", "holdtoreset.com", "games.gg", "keengamer.com", "finalboss.io", "noobfeed.com", "altchar.com", "patchcrazy.co.uk", "thedroidguy.com", "gtaboss.gg", "beebom.com", "kotaku.com", "gtaside.com", "xboxplay.games", "meowdb.com", "gamertagmythras.com", "playday.one", "powerupgaming.co.uk"]
+}

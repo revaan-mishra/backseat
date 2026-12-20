@@ -1,0 +1,68 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-waink-curiosity-039",
+  "title": "Under the steps",
+  "theme": "Slow living",
+  "region": "Key Lento",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Return to Jason’s first home after Chapter 1.",
+  "anchor": "Key Lento · By Jason's House",
+  "prep": "After Chapter 1. Two different markers are available on this map.",
+  "steps": [
+   "By Jason's House. Use the pin for the final approach.",
+   "At the house in Key Lento, look under the steps before entering.",
+   "Aim WAiNK at the snake and eggs to check for a curiosity scan.",
+   "For a second find, move to the stash and inspect the metal box."
+  ],
+  "retry": "Check that you are at the original house. If you already visited the stash, it may be empty.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Wildlife sighting",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Wildlife",
+  "finish": "Mark this stop when you find Under the steps.",
+  "spoiler": "The scan is for Dolores. A separately reported cash stash is in the metal box.",
+  "variable": false,
+  "conditional": true,
+  "tags": [
+   "changes",
+   "Dolores",
+   "snake",
+   "stash",
+   "environment"
+  ],
+  "type": "Encounter"
+ },
+ "maps": [
+  {
+   "id": "Qp4-waink-curiosity-039",
+   "label": "Under the steps",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "waink-curiosity-039",
+   "sourceName": "Dolores the Snake",
+   "near": "L266",
+   "offset": 0
+  },
+  {
+   "id": "Qp4-hidden-package-124",
+   "label": "Metal box",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "hidden-package-124",
+   "sourceName": "Jason's Rainy Day Funds",
+   "near": "L266",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

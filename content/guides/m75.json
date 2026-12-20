@@ -1,0 +1,53 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "m75",
+  "title": "Air mail",
+  "theme": "Adventure",
+  "region": "Leonard",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Jason",
+  "hook": "Take an assignment above the highways.",
+  "anchor": "Switch to Jason and check Pete’s call.",
+  "prep": "",
+  "steps": [
+   "Head to Sundown Private Airfield after Pilot Pete calls early in Chapter 4."
+  ],
+  "retry": "Requires Pool Day. Look for the active plane recovery job.",
+  "finish": "",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Side stories",
+  "followups": [
+   [
+    "As Jason, wait for Pete’s call after the recovery. Check Wild Hog Airfield.",
+    "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/"
+   ],
+   [
+    "Wait for Pete to reach out again after the first delivery. Check both Mariana and Kelly County assignments.",
+    "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/"
+   ]
+  ],
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qm75-1",
+   "label": "Pete’s contact",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Acontacts-76b1eedd",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:contacts-76b1eedd",
+   "near": "L3764",
+   "sourceName": "Pete",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm75-1"
+}

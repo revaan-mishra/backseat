@@ -1,0 +1,65 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-clothing-pickups-042",
+  "title": "The rooftop ramp",
+  "theme": "Hidden places",
+  "region": "Hamlet",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A Tuff baseball cap pickup is mapped on Cicada Ave in Hamlet.",
+  "anchor": "Hamlet, Cicada Ave; near Al's Food Store",
+  "prep": "Community map pin; a one-off pickup or purchase is not stated.",
+  "steps": [
+   "Go to Cicada Ave in Hamlet and find Al's Food Store.",
+   "Use the map pin for the exact spot; nearby places include Mariana's Caféteria and Deandra's Beauty Salon & Spa.",
+   "Look for the cap pickup at the pin."
+  ],
+  "retry": "No page describes the exact spot or any access conditions. Recheck the pin on the map.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042",
+   "https://libertycity.net/map/gta6/5899-tuff-baseball-cap.html"
+  ],
+  "kind": "Gear find",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Gear",
+  "finish": "Mark this stop when you find The rooftop ramp.",
+  "type": "Collectible",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://libertycity.net/map/gta6/5899-tuff-baseball-cap.html"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042"
+   ],
+   "conflicts": [
+    "The libertycity.net map is a community map entry like the original source and gives no step-by-step directions, so the 'rooftop ramp' is unsupported."
+   ],
+   "note": "A map-database page only; no article describes it."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qp4-clothing-pickups-042",
+   "label": "The rooftop ramp",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "clothing-pickups-042",
+   "sourceName": "Tuff Baseball Cap",
+   "near": "L5104",
+   "offset": 0,
+   "cross": 0,
+   "other": "openmap:clothing-pickups-042",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

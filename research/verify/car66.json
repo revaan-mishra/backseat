@@ -1,0 +1,51 @@
+{
+ "id": "car66",
+ "set": {
+  "prep": "San4San gang members guard the yard and a dog may attack. Save first.",
+  "steps": [
+   "Start at the La Perle fire station and follow the nearby stretch of NW 10th Avenue.",
+   "Look for the fenced San4San trap house just off the avenue.",
+   "Check the front yard for the yellow customised SUV.",
+   "Deal with the gang, or climb the side or back fence from the neighbouring lot, approach from behind and drive away."
+  ]
+ },
+ "addSources": [
+  "https://gta6.house/library/vehicles/pegassi-charred-toros",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+ ],
+ "changes": [
+  "Added that the car sits in the trap house front yard guarded by San4San and a dog, and can be taken from Chapter 1; old steps implied an unguarded roadside car."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Yellow Toros is in the yard of the San4San La Perle trap house, NW 10th Ave, near the fire station.",
+   "urls": [
+    "https://gta6.house/library/vehicles/pegassi-charred-toros",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Fight or sneak past the gang and drive it away; unlocked with no tracker.",
+   "urls": [
+    "https://gta6.house/library/vehicles/pegassi-charred-toros",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6.house/library/vehicles/pegassi-charred-toros",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Registration price differs between videos cited by one page (about 9k, 8,950, 14k).",
+   "One page says it is a house in La Perle, another calls it the trap house; treated as the same place."
+  ],
+  "note": "gta6.house and gamebrief independent of each other."
+ }
+}

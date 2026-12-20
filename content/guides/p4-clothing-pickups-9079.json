@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-clothing-pickups-9079",
+  "title": "The snakeskin hut",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Look for a hut decorated with python skins.",
+  "anchor": "Leonida · About 500 m north of Wetman Bay",
+  "prep": "Community pin. Access can depend on your save.",
+  "steps": [
+   "About 500 m north of Wetman Bay. Use the pin for the final approach.",
+   "Use the hanging hides to identify the correct hut.",
+   "Inspect the tabletop inside for a bucket hat."
+  ],
+  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Gear find",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Gear",
+  "finish": "Mark this stop when you find The snakeskin hut.",
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-clothing-pickups-9079",
+   "label": "The snakeskin hut",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "clothing-pickups-9079",
+   "sourceName": "Snakeskin Bucket Hat",
+   "near": "L3446",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

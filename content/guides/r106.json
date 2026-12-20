@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r106",
+  "title": "Blue throat",
+  "theme": "Underwater",
+  "region": "Kelly County",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A tiny blue pool opens into a much bigger space.",
+  "anchor": "Search the western edge of Emerald River for Selkie Hole.",
+  "prep": "",
+  "steps": [
+   "Take the light and diving kit at the shack. Follow the yellow line north beneath the surface."
+  ],
+  "retry": "Keep enough air to retrace your route. The unmarked branches can disorient you.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr106-1",
+   "label": "Selkie Hole",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Awaink-scans-0a0ab1ad",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:waink-scans-0a0ab1ad",
+   "near": "L2899",
+   "sourceName": "Curiosities: Selkie Hole",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr106-1"
+}

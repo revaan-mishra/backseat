@@ -1,0 +1,85 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r1",
+  "title": "The midnight passenger",
+  "theme": "Supernatural",
+  "region": "Lummox",
+  "minutes": 25,
+  "clock": "01:00 – 04:00",
+  "party": "Solo",
+  "hook": "Take a lonely mountain drive. Something may come back with you.",
+  "anchor": "Mount Kalaga National Park, east Lummox County — the road just north of the Killtelligence Provisions (Bret’s BV) marker",
+  "prep": "Your own car (a bike did not work) • no wanted level • nobody riding with you • split up from your partner first",
+  "steps": [
+   "Set your waypoint on the Killtelligence Provisions (Bret’s BV) marker in Mount Kalaga National Park, then drive the road just north of it (two guides name Sassafras Road near a railroad crossing). Use the marker as your anchor: guides describe the exact stretch differently.",
+   "Go between 01:00 and 04:00 in your own car, alone and with no wanted level.",
+   "Drive slowly through the bends. Lights flicker and green fog rolls in until the engine dies.",
+   "Get out, use the Call Out prompt on the figure, then get back into the car. The passenger-seat scare follows."
+  ],
+  "finish": "The roadside scene has played and your car is haunted. Guides report further scares later, such as the trunk, the back seat and a car-fire moment.",
+  "retry": "If nothing happens, check the basics: your own car, alone, no wanted level, 01:00–04:00, and the slow stretch just north of the marker. It does not trigger on every pass. One guide says the marker only appears after a Chapter 2 text. Some players advise using a car you do not mind keeping haunted.",
+  "sources": [
+   "https://www.radiotimes.com/technology/gaming/gta-6-ghost-girl-location-explained",
+   "https://www.gta6choices.com/locations/easter-eggs/lummox-ghost-lady",
+   "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f",
+   "https://rarethief.com/gta-vi-ghost-lady-guide/",
+   "https://gta6playertools.com/locations/ghost-woman"
+  ],
+  "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/20/51/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-2-1.jpg",
+  "mapCredit": "GTA BOOM / Rockstar Games · confirmed sighting at railroad crossing",
+  "kind": "Chance encounter",
+  "certainty": "Multiple guides; random spawn",
+  "spoiler": "A woman appears in the passenger seat and may continue to haunt the car.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/lummox-ghost-lady",
+    "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f",
+    "https://rarethief.com/gta-vi-ghost-lady-guide/",
+    "https://gta6playertools.com/locations/ghost-woman"
+   ],
+   "unreadable": [
+    "https://www.radiotimes.com/technology/gaming/gta-6-ghost-girl-location-explained"
+   ],
+   "conflicts": [
+    "Time window: 01:00–04:00 in three guides; one reports it working from 21:00 to 05:00 (found at about 02:00).",
+    "Exact road: three guides place it just north of the marker on Sassafras Road; one places it under a long overpass west of Lake Tallaloko and says the Sassafras road north of the lake never triggered it.",
+    "Trophy: two guides say a trophy is awarded on the first haunting, two say there is none.",
+    "Ending the haunting: repairing the car (two guides), selling or burning it (one), no known cleanse (one).",
+    "Button for Call Out: only one guide names a button, so none is given here."
+   ],
+   "note": "One of the four readable guides credits another of them, so three are counted as independent."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr1-1",
+   "label": "Encounter road",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-042",
+   "near": "L4780",
+   "sourceName": "Ghost (foggy road)",
+   "offset": 0
+  },
+  {
+   "id": "L4780",
+   "label": "Bret’s BV marker",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4780",
+   "near": "L4780"
+  }
+ ],
+ "anchor": "Qr1-1"
+}

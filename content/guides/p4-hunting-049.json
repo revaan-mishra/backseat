@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-hunting-049",
+  "title": "Electric blue",
+  "theme": "Slow living",
+  "region": "Watson Bay",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A blue iguana has been reported by Bobcat Creek.",
+  "anchor": "Watson Bay area · About 120 m west of Bobcat Creek",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 120 m west of Bobcat Creek. Use the pin for the final approach.",
+   "Stop short of the marker and use the camera to inspect the ground.",
+   "Look for a vivid blue body rather than a green one."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Wildlife sighting",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Wildlife",
+  "finish": "Mark this stop when you find Electric blue.",
+  "variable": true,
+  "type": "Encounter"
+ },
+ "maps": [
+  {
+   "id": "Qp4-hunting-049",
+   "label": "Electric blue",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "hunting-049",
+   "sourceName": "Blue Axanthic Iguana",
+   "near": "L4473",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

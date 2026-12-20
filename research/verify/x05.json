@@ -1,0 +1,43 @@
+{
+ "id": "x05",
+ "set": {
+  "prep": "Boat",
+  "clock": "Any",
+  "steps": [
+   "Take a boat from the Watson Bay docks and head west-southwest across Leonida Bay toward the water south of Bobcat Key.",
+   "Look for a low pale-sand island with a few thin palms; slow down in the shallows and swim the last stretch if needed.",
+   "Walk past the #SENDBEER words on the sand to the large SOS letters made of debris, rope and seaweed.",
+   "Find the phone in the sand beside the first S, near a scrap of netting, and play its video.",
+   "Look around the island for the two meteorite fragments, one in the SOS debris and one on the far beach."
+  ],
+  "finish": "You have watched the phone clip. Nothing on the island explains it and no follow-up has been found.",
+  "retry": "Guides place the island slightly differently, so use Bobcat Key as the reference point and check the map. If the first spot is empty, widen the search around the waters south of Bobcat Key.",
+  "spoiler": "The phone shows a stranded couple attacked by something off camera before the clip cuts out; the attacker is unidentified. Two meteorite fragments sit on the island (they glow, easier at night). Reports of cash here conflict.",
+  "anchor": "Unmarked sandbar in Leonida Bay, west-southwest of the Watson Bay docks and south of Bobcat Key"
+ },
+ "addSources": [
+  "https://gta6info.com/wiki/SOS_Island",
+  "https://vicecitydb.org/secrets/sos-send-beer-island"
+ ],
+ "changes": [
+  "Removed 'daylight recommended': no page recommends daylight; the meteorites are easier to spot at night, so clock is Any.",
+  "Removed 'search adjacent sandbars': not supported; pages only say guides disagree slightly on the position, with Bobcat Key the best reference.",
+  "Phone location made specific: beside the first S near the netting; the old step also lacked the meteorite fragments in the steps (now stated as two, one by the SOS and one on the far beach).",
+  "Added that no reward or mission exists for the mystery itself and that the attacker is unidentified."
+ ],
+ "evidence": {
+  "location": {"summary": "An island in Leonida Bay west of the mainland, south of Bobcat Key (choices, gta6info); vicecitydb says far out west of Grassrivers.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/sos-sendbeer-island", "https://gta6info.com/wiki/SOS_Island", "https://vicecitydb.org/secrets/sos-send-beer-island"]},
+  "trigger": {"summary": "No mission; free roam. Pick up the phone beside the SOS letters to watch the video.", "urls": ["https://www.gta6choices.com/locations/easter-eggs/sos-sendbeer-island", "https://gta6info.com/wiki/SOS_Island", "https://vicecitydb.org/secrets/sos-send-beer-island"]}
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/easter-eggs/sos-sendbeer-island", "https://gta6info.com/wiki/SOS_Island", "https://vicecitydb.org/secrets/sos-send-beer-island"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Whether cash can be found on the island: one guide reports some, others found none.",
+   "Island position is described differently across guides; vicecitydb gives only west of Grassrivers and no route.",
+   "vicecitydb does not describe the video; choices and gta6info say a stranded couple is attacked off camera."
+  ],
+  "note": "choices lists vicecitydb among its sources, so the two are not fully independent, but gta6info is a separate wiki."
+ }
+}

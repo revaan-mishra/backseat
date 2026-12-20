@@ -1,0 +1,30 @@
+{
+ "id": "p4-random-event-235",
+ "set": {
+  "prep": "A sighting is possible, never guaranteed. No readable article describes this encounter in detail.",
+  "steps": [
+   "Go to the pin near Hamlet Traders in Hamlet.",
+   "Wait near your car and watch for two people approaching it.",
+   "Choose your response when they confront you."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known."
+ },
+ "changes": [
+  "Removed 'expendable car' and 'stay in the driver's seat' advice; no page I could read supports either.",
+  "Soft-edited the steps to what the map record implies only: two people approaching a car."
+ ],
+ "evidence": {
+  "location": {"summary": "Map record only; no readable article gives the Hamlet spot.", "urls": []},
+  "trigger": {"summary": "No readable article.", "urls": []}
+ },
+ "verification": {
+  "read": [],
+  "unreadable": ["https://gta6help.com/map/?place=game%3Arandom-events-66562a55", "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/jason-and-lucia-lookalikes/", "https://metaforge.app/gta-6/gta-6-random-encounters-carjacker-dumpster-lawyer"],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Search snippets of Dexerto (unreadable) describe a couple with guns who block your path and demand your car, in a Hamlet version dressed like Jason and Lucia; the map record only says two people approach.",
+   "Metaforge returned 403, so a second site could not be read."
+  ],
+  "note": "No readable article found; the guide stays single-source map data."
+ }
+}

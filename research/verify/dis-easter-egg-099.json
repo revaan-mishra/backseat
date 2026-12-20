@@ -1,0 +1,49 @@
+{
+ "id": "dis-easter-egg-099",
+ "set": {
+  "clock": "Any",
+  "prep": "No read page confirms any storm requirement; the monument itself can be visited at any time.",
+  "steps": [
+   "Go to the north side of Manifest Canyon in Kelly County, near the SR-73 highway.",
+   "Find the Monument of Leonidan Supremacy and confirm the four horses around a pillar and globe.",
+   "Read the plaque and note the details for the puzzle discussion."
+  ],
+  "retry": "No readable page supports a lightning trigger; treat the storm idea as unconfirmed.",
+  "spoiler": "Players link the monument to a four-part numeric code puzzle where this monument supplies the digit 4, but no solution is confirmed.",
+  "hook": "Inspect a monument of four horses and a globe in Manifest Canyon."
+ },
+ "addSources": [
+  "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+ ],
+ "changes": [
+  "Removed the lightning/globe-opening and aircraft-access claims; no page I read mentions them.",
+  "Reset clock from Thunderstorm to Any because no storm requirement is supported.",
+  "Location in Manifest Canyon is supported by gtaboss.gg; the horses, plaque and number-code details came only from a search summary and were not read."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Monument of Leonidan Supremacy stands in Manifest Canyon.",
+   "urls": [
+    "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+   ]
+  },
+  "trigger": {
+   "summary": "No trigger is documented on a readable page; the monument is simply visited.",
+   "urls": []
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gtaafterdark.com/guides/easter-egg-099/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The lightning and globe-opening claims have no readable support."
+  ],
+  "note": "Single readable source (gtaboss.gg, location only); rockstarintel result was not fetched."
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "car31",
+ "set": {
+  "finish": "Confirm the car by its red paint, two black stripes and the blower sticking through the hood. Taking it is free, but you must pay at a Pay 'n' Spray to keep it.",
+  "retry": "If the house lacks the arch, continue to the end of the coastal road. Ignore the supercars on the driveway; the target is in the garage."
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/"
+ ],
+ "changes": [
+  "Added identification (red, two black stripes, hood blower) and that the car is unlocked in a mansion garage with registration at Pay 'n' Spray, per games.gg.",
+  "Noted the supercars outside are not the target."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages put the red classic in a mansion garage in Capri, not on the street.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
+    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both say walk up to the mansion garage and take it; games.gg lists no story requirement and says registration is needed to keep it.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/doms-chevelle-vamos",
+    "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/doms-chevelle-location-how-to-get-grand-theft-auto-6/",
+   "https://beebom.com/gta-6-declasse-74-vamos/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Beebom and allthings describe a different '74 Vamos in a code-locked Grayson garage and a rusted one in Bonanza; neither covers the Capri car.",
+   "The cream mansion, arch and brown-garage details come only from gta6choices; games.gg gives no house description.",
+   "gta6choices says Chapter 2 onward; games.gg lists no requirement."
+  ],
+  "note": "gta6choices was not re-fetched this session; its claims are taken from the existing guide."
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r80",
+  "title": "The outlaw’s Vamos",
+  "region": "Lummox",
+  "anchor": "Bonanza, Rockledge Road above MacAlister Gold Mine",
+  "prep": "Open the trunk before you register or sell the car. An off-road vehicle helps for the dirt road.",
+  "steps": [
+   "Take Rockledge Road to the south edge of Bonanza, north of the MacAlister Gold Mine.",
+   "Follow the dirt side road to its dead end at a house and a dark timber shed.",
+   "Enter the shed (gta6choices says force the side door; howtogta6 says it is unlocked).",
+   "Open the trunk of the rusty green '74 Vamos, take Lyle's H&L .38 and read the scrapbook.",
+   "Drive out through the shed doors."
+  ],
+  "retry": "If the main doors are shut, look for the side door. Collect trunk items before registering or selling the car.",
+  "hook": "Bonanza, Rockledge Road above MacAlister Gold Mine",
+  "minutes": 25,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "You have Martha's Vamos, Lyle's revolver and the scrapbook; register it with Moses via the Chapter 2 free registration.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts",
+   "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "category": "Easter eggs",
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts",
+    "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices says the main doors are shut and a side door must be forced; howtogta6 says the car is unlocked and you walk in.",
+    "Scrapbook location disagrees: trunk (howtogta6) vs trunk, back of shed or workbench (gta6choices)."
+   ],
+   "note": "Two independent sites agree on place and trunk."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr80-1",
+   "label": "Bonanza shed",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-001",
+   "near": "L2942",
+   "sourceName": "Declasse Martha's Vamos",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr80-1"
+}

@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r129",
+  "title": "Next door",
+  "theme": "Adventure",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "The shop marker is only a landmark.",
+  "anchor": "Set a destination for Black Eagle Ammu-Nation in Balsero.",
+  "prep": "",
+  "steps": [
+   "Try the open garage of the adjoining warehouse. Search inside for the unusual equipment."
+  ],
+  "retry": "Try the side entrance if the main bay is inaccessible.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr129-1",
+   "label": "Black Eagle",
+   "kind": "landmark",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Agun-stores-261ea353",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:gun-stores-261ea353",
+   "near": "L2739",
+   "sourceName": "Black Eagle",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr129-1"
+}

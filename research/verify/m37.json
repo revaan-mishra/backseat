@@ -1,0 +1,55 @@
+{
+ "id": "m37",
+ "set": {
+  "party": "Either",
+  "prep": "Coffee Break complete (Chapter 2) • enough cash for a bike rental and outfits",
+  "steps": [
+   "After Coffee Break, follow the new Thrillbilly Mud Club marker in Kelly County and go to the club entrance.",
+   "Enter the souvenir shop and buy a new outfit for each protagonist.",
+   "Leave the shop to trigger the introduction of Billy and his dirt-bike crew.",
+   "Rent a Manchez or the pricier, faster Sanchez at Roostere's Rentals.",
+   "Ride to the marked race start, check in with the organizer and race 13 other riders; avoid finishing last.",
+   "Wait for Billy to text about further jobs."
+  ],
+  "finish": "You have met Billy's crew and finished the first dirt-bike race, which leads into his later jobs.",
+  "retry": "If no marker is active, check that Coffee Break is finished. Avoid ramming other riders, since contact can knock you off the bike."
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/"
+ ],
+ "changes": [
+  "Party changed from Duo to Either: both pages say Lucia or Jason can start it.",
+  "Original steps skipped the bike rental and the race itself; both pages describe renting at Roostere's Rentals and racing 13 riders.",
+  "Removed the claim that Billy's messages give repeat trips and follow-up races; neither page covers repeat trips, they only say Billy will contact you with more jobs.",
+  "Removed 'optional club marker'/'both protagonists for first visit' wording: pages only say outfits are bought for each protagonist."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Thrillbilly Mud Club entrance in Kelly County, marked after Coffee Break.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/"
+   ]
+  },
+  "trigger": {
+   "summary": "Finish Coffee Break, buy outfits at the souvenir shop, meet Billy's crew, rent a bike and race.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only the PowerPyx page gives the $2,500 first-place prize and the rule to avoid last place.",
+   "A search snippet from other sites placed the club north or east of Port Gellhorn; the two pages read say Kelly County."
+  ],
+  "note": "games.gg and PowerPyx agree independently on location and trigger."
+ }
+}

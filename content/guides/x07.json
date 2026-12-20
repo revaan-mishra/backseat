@@ -1,0 +1,79 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x07",
+  "title": "Suburban case file",
+  "theme": "Odd jobs",
+  "region": "Waning Sands",
+  "minutes": 45,
+  "clock": "After midnight",
+  "party": "Either",
+  "hook": "Four unsettling notes lead to a final house in an ordinary estate.",
+  "anchor": "Lake Bonner residential estate south of Waning Sands",
+  "prep": "Chapter 3 (after Meet the Heders) • Cut-Off Tool from that chapter",
+  "steps": [
+   "Go to the Lake Bonner estate after midnight in-game; no map marker appears and a chime plays near each body.",
+   "At the south end, behind the house with the red-painted wall, read the note by the first victim.",
+   "Go to the house further north with blood by its garage; open the shutter or side door and read the note.",
+   "At the pool behind a house in the southwest of the estate, read the notebook or note by the victim.",
+   "At the building site southwest of the estate, cut the padlock of the SCOOP shipping container beside the construction vehicle with the Cut-Off Tool and read the fourth note (it appears only after the other three).",
+   "Go to the northwest house near the end of the street; the front door stays locked, so use the open side door, turn left and read the HOA rulebook or notebook.",
+   "Fight Karen, who uses pepper spray then a knife, and finish the encounter."
+  ],
+  "finish": "Karen is defeated and the house can be searched.",
+  "retry": "Bodies appear only at night, so return after midnight if scenes are empty. If the container victim is missing, read the other three notes first. Guides differ on the exact time window (after midnight vs 9 PM-5 AM).",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/killer-karen-lake-bonner",
+   "https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"
+  ],
+  "kind": "Investigation",
+  "certainty": "Community guides; reward disputed",
+  "spoiler": "A fictional HOA killer in the northwest house. Rewards are disputed: some guides report none, others about $400-420 and a dirt bike (Maibatsu Memorial Sanchez).",
+  "mode": "Free roam",
+  "crossover": true,
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/killer-karen-lake-bonner",
+    "https://holdtoreset.com/how-to-find-the-lake-bonner-serial-killer-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Rewards: none vs cash and a dirt bike; cash $420 in a drawer (choices) vs $400 in a box in the garage (holdtoreset).",
+    "Time window: most say after midnight, one source says 9 PM to 5 AM.",
+    "Pool victim: by or in the pool; notebook vs note wording; one guide says the garage victim is in the northern section, another gives a different position.",
+    "One guide says sitting on the dirt bike starts the fight and may skip needing all four notes; others say all four first.",
+    "Chapter 3 requirement: choices says after Meet the Heders; holdtoreset only says the Cut-Off Tool comes from Chapter 3 and no mission trigger is needed."
+   ],
+   "note": "Two sites read directly; holdtoreset does not credit gta6choices."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qx07-1",
+   "label": "House & garage",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-127",
+   "near": "L1235",
+   "sourceName": "Serial Killer's House (Waning Sands)",
+   "offset": 0
+  },
+  {
+   "id": "L1235",
+   "label": "Lake Bonner",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1235",
+   "near": "L1235"
+  }
+ ],
+ "anchor": "Qx07-1"
+}

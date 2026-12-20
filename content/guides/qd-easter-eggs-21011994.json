@@ -1,0 +1,73 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-easter-eggs-21011994",
+  "title": "A wishing well in the hills",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Follow a ribbon trail to a well and a heart-shaped arch.",
+  "anchor": "Wishing Well · Lummox County",
+  "prep": "The WAiNK scanning app • either character; the in-game legend describes a shared wish for a couple, which no guide confirms as a separate result",
+  "steps": [
+   "In the woods of south-west Mount Kalaga National Park near the Kelly County border, follow the ribbon-marked trail (ribbons, hearts, initials) up to Lovers Lookout. Kalaga Lookout is a separate place.",
+   "Interact with the low stone well on the path to toss a coin. The page’s clip shows Jason throwing with Lucia beside him; no guide confirms a different result with both present.",
+   "Continue to the cliff edge and scan the wooden heart-topped arch with WAiNK."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If the scan fails, centre the wooden arch instead of the well. A second interaction is unconfirmed.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994",
+   "https://gtalab.site/articles/gta-6-lovers-lookout-wishing-well-heart-arch/"
+  ],
+  "kind": "Easter egg",
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Easter eggs",
+  "tags": [
+   "Together",
+   "Jason",
+   "Lucia",
+   "Lovers Lookout"
+  ],
+  "spoiler": "The arch scan adds Lovers Lookout to your Curiosities. The clip shows no relationship boost.",
+  "type": "Easter egg",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtalab.site/articles/gta-6-lovers-lookout-wishing-well-heart-arch/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994"
+   ],
+   "conflicts": [
+    "Earlier text said that switching characters gives a second prompt and that bringing both characters gives a shared version: neither appears in the page, so both were removed.",
+    "No page states a time of day or chapter requirement."
+   ],
+   "note": "The article credits its location and arch details to another site that could not be checked. The map page is an interactive map with no readable text."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-21011994",
+   "label": "Wishing Well",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-21011994",
+   "sourceName": "Wishing Well",
+   "near": "L3754",
+   "offset": 0,
+   "cross": 2,
+   "other": "easter-egg-201",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qqd-easter-eggs-21011994"
+}

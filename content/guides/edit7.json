@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit7",
+  "title": "Deep blue",
+  "theme": "Photography",
+  "region": "Capri",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Swim low along the yacht and angle the hull diagonally into the sunlight. Try the same frame from the tree line.",
+  "anchor": "Belpoint island southwest of Capri in Capri Sound.",
+  "prep": "",
+  "steps": [
+   "Approach the southern tip by boat and search the yacht resting on its side."
+  ],
+  "retry": "Circle the wooded point if it’s hidden from shore.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-belpoint-yacht-safe-code-731997-and-how-to-reach-the-shipwreck"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L5733",
+   "label": "Belpoint (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L5733",
+   "near": "L5733"
+  }
+ ],
+ "anchor": "L5733"
+}

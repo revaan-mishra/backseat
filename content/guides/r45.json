@@ -1,0 +1,67 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r45",
+  "title": "Above the static",
+  "theme": "Hidden places",
+  "region": "Hamlet",
+  "minutes": 20,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A long ladder climb ends in a short hidden cutscene.",
+  "anchor": "Bluegrass mast, north of Hamlet",
+  "prep": "Allow time for a long ladder climb",
+  "steps": [
+   "Leave Hamlet heading north and find the tall Bluegrass radio mast inside its fenced base.",
+   "Climb the ladders all the way up; reports range from about 6-7 minutes to 10-15.",
+   "Find the large nest on a platform near the top.",
+   "Pick up one painted egg, walk to the open edge and throw it fully charged into open air."
+  ],
+  "finish": "A short cutscene plays with the egg landing on a passer-by's windscreen below.",
+  "retry": "Picking up or photographing the nest does not trigger it; the throw must clear the platform at full charge. howtogta6 mentions some players place the nest on another south Vice-Dale mast; the other page reports no dispute.",
+  "sources": [
+   "https://howtogta6.com/secrets/painted-easter-egg",
+   "https://www.theclick.gg/gta-6-tv-tower-easter-egg-location/"
+  ],
+  "map": [
+   56.2,
+   63.7,
+   "I6"
+  ],
+  "kind": "Hidden interaction",
+  "certainty": "Reported location; mast disputed",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/secrets/painted-easter-egg",
+    "https://www.theclick.gg/gta-6-tv-tower-easter-egg-location/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Climb time: about seven minutes on howtogta6 versus 6-7 or 10-15 minutes on theclick.",
+    "howtogta6 flags a possible different southern Vice-Dale mast; theclick reports no location dispute.",
+    "howtogta6 says simply throw an egg; theclick specifies full charge from the top platform."
+   ]
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr45-1",
+   "label": "Bluegrass radio mast",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-c51b07f5",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-c51b07f5",
+   "near": "L264",
+   "sourceName": "Bluegrass Radio Mast",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr45-1"
+}

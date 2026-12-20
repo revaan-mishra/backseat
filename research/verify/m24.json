@@ -1,0 +1,52 @@
+{
+ "set": {
+  "clock": "Any",
+  "prep": "Feng Shui complete • Jason • a fishing boat",
+  "steps": [
+   "After Feng Shui, switch to Jason and read Cal's text challenging him to a catch at a marked spot in Gambit Bay.",
+   "Take a fishing boat from the docks next to The Rusty Anchor, since Jason's own boat is gone after Chapter 1.",
+   "Sail to the marked area and anchor from the vehicle menu.",
+   "Equip the fishing rod, cast with the starting Small Saltwater Lure and wait for a bite.",
+   "Land a stoplight parrotfish over 2 lb and send it to Cal."
+  ],
+  "finish": "Cal's first challenge is complete: a Focus increase and the Baited My Tackle trophy.",
+  "retry": "If there is no marker, check Cal's messages after Feng Shui and make sure Jason is active. It stays available after the story if you miss it."
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-catch-a-bigger-fish-cals-fishing-challenge/"
+ ],
+ "changes": [
+  "The catch target was vague; both pages name a stoplight parrotfish over 2 lb.",
+  "Removed 'Day suggested'; no page gives a time of day.",
+  "Added the Small Saltwater Lure and the Focus and trophy rewards."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A marked spot in Gambit Bay, reached by boat from the docks near The Rusty Anchor.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-catch-a-bigger-fish-cals-fishing-challenge/"
+   ]
+  },
+  "trigger": {
+   "summary": "Cal texts Jason after Feng Shui with the parrotfish challenge; anchor in the area and send the catch.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-catch-a-bigger-fish-cals-fishing-challenge/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-catch-a-bigger-fish-cals-fishing-challenge/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "A search summary noted one guide giving a medium lure and another naming a different mission for Cal's text; those pages were not read and the readable ones agree on the small lure and Feng Shui."
+  ],
+  "note": "Independent sites."
+ },
+ "id": "m24"
+}

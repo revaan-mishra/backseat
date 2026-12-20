@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r47",
+  "title": "Old neighbours",
+  "theme": "Cinema",
+  "region": "Keys",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "An old address hides a couple of callbacks.",
+  "anchor": "Return to the early home on Key Lento. Grid K6.",
+  "prep": "",
+  "steps": [
+   "Inspect the boat out front and look at the book inside."
+  ],
+  "retry": "Start outside if the interior is unavailable.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/secrets/michaels-boat"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr47-1",
+   "label": "Reported boat location",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-030",
+   "near": "L266",
+   "sourceName": "Michael De Santa's Boat",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr47-1"
+}

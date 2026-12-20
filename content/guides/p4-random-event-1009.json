@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-1009",
+  "title": "The lobby ride",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Try the hotel lift during Chapter 4.",
+  "anchor": "Washington Beach, Vice Beach · By Y Hotel Indoor Bar",
+  "prep": "Chapter 4 and access to the Y Hotel apartment required.",
+  "steps": [
+   "By Y Hotel Indoor Bar. Use the pin for the final approach.",
+   "Start inside the Y Hotel apartment suite.",
+   "Take its lift down to the lobby and listen as the doors open."
+  ],
+  "retry": "If you no longer have suite access, skip this lead. Later availability is unknown.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Interior",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Interiors",
+  "finish": "Mark this stop when you find The lobby ride.",
+  "conditional": true,
+  "type": "Easter egg"
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-1009",
+   "label": "The lobby ride",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-1009",
+   "sourceName": "Creepy Tourist at the Y Hotel",
+   "near": "L6275",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

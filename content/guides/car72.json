@@ -1,0 +1,66 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car72",
+  "title": "Emancipator Stallion",
+  "region": "Ambrosia",
+  "anchor": "West Ambrosia loop toward Frogswater",
+  "prep": "Save first. No clue is needed for the code.",
+  "steps": [
+   "Find the wooden garage just west of Ambrosia, between the town and Frogswater.",
+   "Go to the keypad beside the grey side door, not the roll-up door.",
+   "Enter the code from the spoiler and check the Stallion inside."
+  ],
+  "retry": "Use the small door keypad, not the roll-up door.",
+  "hook": "West Ambrosia loop toward Frogswater",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/emancipator-stallion",
+   "https://rarethief.com/gta-vi-garage-codes-guide/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gta-companion.com/guides/hidden-cars",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "type": "Collectible",
+  "spoiler": "Code 120113 opens the keypad.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+    "https://www.gta-companion.com/guides/hidden-cars"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Gamebrief and gta-companion do not cover this car.",
+    "Code is confirmed by only one read page."
+   ],
+   "note": "Trigger single-source."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qcar72-1",
+   "label": "Ambrosia vehicle location",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Astandout-vehicles-e57326ae",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:standout-vehicles-e57326ae",
+   "near": "L4201",
+   "sourceName": "Emancipator Stallion",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qcar72-1"
+}

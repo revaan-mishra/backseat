@@ -1,0 +1,88 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x02",
+  "title": "A cabin with a code",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 60,
+  "clock": "Any • cabin night suggested",
+  "party": "Either",
+  "hook": "A three-location investigation with real-world-style puzzle solving.",
+  "anchor": "Poppers Convenience Store, Watson Bay; then BURG facility and Evergreen Cabin",
+  "prep": "Chapter 2 complete, or Chapter 3 (guides disagree) • phone camera • scuba gear • a boat helps • go at night: resort security calls police if it sees you",
+  "steps": [
+   "In Watson Bay, find Poppers Convenience Store. Go through the Employees Only door and photograph — do not just read — the email on the back-office PC with the in-game phone.",
+   "Take a boat west of Mile Zero Air Station to the yellow buoy (one guide calls it a yellow platform). Dive to the BURG facility and photograph the second email on the computer by its sign.",
+   "Travel to the gated Tallaloko Lakeside Resort on the western shore and find Evergreen Cabin near the amphitheatre.",
+   "Optional full puzzle: the four monument symbols (Blanco Memorial, Big Entrance on Dalton Island, the Tallaloko Amphitheater bell, the Manifest Canyon horse monument). You can skip them if you already have the code.",
+   "Enter the unlocked front door and climb the wooden stairs to the keypad. The first email’s table turns the monument symbols into numbers.",
+   "Search the hidden upstairs room, including its projector and wall markings."
+  ],
+  "finish": "The hidden room is open. The Tallaloko Knife and a jewellery lockbox are reported there. The projector slides and wall markings remain unexplained.",
+  "retry": "If the code fails, retake both phone photos; simply reading the emails is insufficient. Watch for resort security.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room",
+   "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+  ],
+  "kind": "Multi-stage puzzle",
+  "certainty": "Solved entrance; further mystery open",
+  "spoiler": "Reported solution 7304. Four additional clue sites: Blanco Memorial, Big Entrance on Dalton Island, amphitheatre bell and Manifest Canyon horse monument.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Mystery",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room"
+   ],
+   "unreadable": [
+    "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+   ],
+   "conflicts": [
+    "Story requirement: the page says finish Chapter 2 and also “available from Chapter 3”.",
+    "The second email’s location is described as a yellow buoy in the directions and a yellow platform in the page’s location list.",
+    "Lockbox value ranges from about $60,000 to $67,200 across the page’s cited sources.",
+    "A boat is a suggestion in the cited sources, not a requirement."
+   ],
+   "note": "Only one page could be read, and it labels its own confidence “disputed”; the second listed source blocks automated reading."
+  }
+ },
+ "maps": [
+  {
+   "id": "L4598",
+   "label": "Poppers Convenience Store",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4598",
+   "near": "L4598"
+  },
+  {
+   "id": "L354",
+   "label": "Mile Zero Air Station (dive area only)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L354",
+   "near": "L354"
+  },
+  {
+   "id": "Qx02-3",
+   "label": "Tallaloko Lakeside Resort (cabin area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-73930f97",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:drone-races-73930f97",
+   "near": "L5380",
+   "sourceName": "Tallaloko Lakeside Resort",
+   "offset": 0
+  }
+ ],
+ "anchor": "L4598"
+}

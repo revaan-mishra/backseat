@@ -1,0 +1,59 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n30",
+  "title": "Scarlet Sun: Return to Scarlet",
+  "theme": "Supernatural",
+  "region": "Grayson",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A roadside reading has a follow-up if you wait.",
+  "anchor": "Scarlet's roadside aura-reading tent in Grayson, Lummox County (purple sign, rainbow parasol); no map icon.",
+  "prep": "None. Any chapter, per powerpyx.",
+  "steps": [
+   "Find Scarlet at her roadside tent in Grayson.",
+   "Accept the first aura reading as Jason or Lucia.",
+   "Wait a few in-game days for her message inviting you back.",
+   "Return to her, on your own, and sit in the chair when she asks.",
+   "Let the second reading play out; Scarlet then leaves and the mission ends."
+  ],
+  "finish": "Mission complete when the reading ends. There is no reward.",
+  "retry": "If no message arrives, allow more in-game days to pass. One guide says she may not always be in Grayson.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+   "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-completar-a-missao-scarlet-sun/",
+   "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/scarlet-sun/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Two guides; one is Portuguese-language and has an internal contradiction on character rules",
+  "mode": "Side stories",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+    "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-completar-a-missao-scarlet-sun/"
+   ],
+   "unreadable": [
+    "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/scarlet-sun/"
+   ],
+   "conflicts": [
+    "Critical Hits gives two versions of character rules (Lucia or Jason vs any playable character alone).",
+    "A search snippet suggests Scarlet may also appear near Millport or by The Steel Drop bar, which neither read page says.",
+    "No existing map place for Grayson was found, so no pin."
+   ],
+   "note": "Placed as a lead because no pin could be matched."
+  },
+  "spoiler": "No reward, trophy or achievement; about $30 can be taken from her tip jar.",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

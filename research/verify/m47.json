@@ -1,0 +1,50 @@
+{
+ "id": "m47",
+ "set": {
+  "steps": [
+   "Play as Lucia in Chapter 3 until Andy calls, then texts her new Belville address.",
+   "Head to Andy's house in Belville. Take the welcome kit from the kitchen counter and deliver the package to the backyard table of a home in Waning Sands.",
+   "Return to Andy's, photograph her in the seating room, then take the next package to the Cellerica stall in the north Vice City market.",
+   "Go back again, take the package from her garage (a magazine sits beside it) and deliver it to a house in Ambrosia, putting it in the real homeowner's garage.",
+   "Keep playing as Lucia until Andy contacts you about Pay the Cellerica Fee."
+  ],
+  "finish": "You have made three deliveries; the welcome kit gives a Cellerica Cap and a Manifestick.",
+  "retry": "If Andy never calls, make sure Mami Knows Best and Car Service are done and keep playing as Lucia. At the Ambrosia door a man may claim the package; refusing him is quicker."
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-climbing-the-cellerichain-walkthrough-3-deliveries/"
+ ],
+ "changes": [
+  "Steps were generic ('accept the first assignment'); both pages describe the actual three deliveries (Waning Sands, north Vice City market stall, Ambrosia garage) plus the photo of Andy.",
+  "Added the finish rewards and the Ambrosia door hazard that both pages mention."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Andy's house in Belville; deliveries to Waning Sands, the north Vice City market, and Ambrosia.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-climbing-the-cellerichain-walkthrough-3-deliveries/"
+   ]
+  },
+  "trigger": {
+   "summary": "Lucia only, after Mami Knows Best and Car Service; Andy calls then texts her Belville address.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-climbing-the-cellerichain-walkthrough-3-deliveries/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-climbing-the-cellerichain-walkthrough-3-deliveries/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The two pages read are close in structure and neither credits the other; treated as independent but wording similarity is noted.",
+   "Only PowerPyx describes the Waning Sands backyard women and the junkie at the Ambrosia door in detail."
+  ],
+  "note": "Independence judged from differing details; no credit between pages."
+ }
+}

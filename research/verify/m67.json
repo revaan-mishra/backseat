@@ -1,0 +1,53 @@
+{
+ "id": "m67",
+ "set": {
+  "prep": "Chapter 3 • receive Dunk's text",
+  "anchor": "Map → Robberies (bag icon) → Dunk's Robbery Tips; Starlet Motel, Room 08, Port Gellhorn",
+  "steps": [
+   "Open the map and select the Robberies tab (bag icon), then Dunk's Robbery Tips once his text arrives.",
+   "Choose a tip. The Starlet Motel one is across the road from an Alpha gas station.",
+   "Go to Room 08, the only unsealed room, and break the door open; expect armed occupants, including one from the bathroom.",
+   "Grab four crystal bags: two on the kitchen counter, two in the bathroom.",
+   "Leave the area once the objective changes, then sell the haul."
+  ],
+  "finish": "The tip is complete and the other two (Scattered Pines, Lost Vista) remain in the list.",
+  "retry": "If the tip is not visible, check that Dunk's text has arrived; both pages place it in Chapter 3, late per PowerPyx."
+ },
+ "addSources": [
+  "https://www.gtaboom.com/gta-6-dunk-starlet-motel-robbery-tip-79b6"
+ ],
+ "changes": [
+  "Added the real danger: armed occupants inside Room 08 (both pages).",
+  "Selling: PowerPyx says take it to Dunk's trailer, GTABoom does not mention Dunk and names Tyrone or Yasmani; recorded as conflict, step now says only 'sell the haul'.",
+  "Removed 'repeatable job' implication; the three tips are one-off loots per the pages."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Starlet Motel Room 08 (Port Gellhorn per GTABoom) via Map > Robberies > Dunk's Robbery Tips.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/",
+    "https://www.gtaboom.com/gta-6-dunk-starlet-motel-robbery-tip-79b6"
+   ]
+  },
+  "trigger": {
+   "summary": "Dunk texts in Chapter 3; break open Room 08, take four crystal bags.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/",
+    "https://www.gtaboom.com/gta-6-dunk-starlet-motel-robbery-tip-79b6"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-dunks-robbery-tips-locations/",
+   "https://www.gtaboom.com/gta-6-dunk-starlet-motel-robbery-tip-79b6"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Who buys the crystal: PowerPyx says Dunk's trailer, GTABoom says Tyrone or Yasmani and does not say Dunk.",
+   "PowerPyx says the tip unlocks late in Chapter 3 for either protagonist; GTABoom describes it with Lucia and does not state restrictions."
+  ],
+  "note": "Two independent sites agree on room and loot."
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r52",
+  "title": "The warehouse ritual",
+  "theme": "Supernatural",
+  "region": "Capri",
+  "minutes": 30,
+  "clock": "Night suggested",
+  "party": "Either",
+  "hook": "An abandoned warehouse hides an interactive ritual.",
+  "anchor": "Capri — industrial warehouse northwest of Tortoise Lake",
+  "prep": "Night recommended • save first (the fight can go wrong) • a passer-by to knock out (not kill) • fire: a Molotov or gas can",
+  "steps": [
+   "Find the abandoned warehouse on the west or north-west side of Tortoise Lake, Capri, beside a construction site. One guide places it as the southern building of a cluster next to Top Fun Drones.",
+   "Knock out a passer-by (a construction worker is ideal), carry them in through the open loading door and drop them on the body outline on the floor. The lights die and candles light.",
+   "Grab a gas can or Molotovs (back-right of the main room, or the drawers upstairs per one guide). One guide says a notebook on the downstairs table hints that fire is the answer.",
+   "Go upstairs and break free of the hallucination (it is personalised to your character), then come back down as the possessed body rises.",
+   "Guns and explosives do nothing; only fire works. Lure it over the fuel line or the pentagram and set it alight."
+  ],
+  "finish": "The demon is destroyed. No reward is confirmed; one source reports a small stat bump.",
+  "retry": "If it never starts, check the placement in the centre outline. Save before attempting; the source guides disagree on rewards.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/capri-demon-ritual",
+   "https://howtogta6.com/secrets/capri-warehouse-ritual",
+   "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/"
+  ],
+  "kind": "Puzzle / encounter",
+  "certainty": "Multiple guides; reward disputed",
+  "spoiler": "A supernatural opponent is vulnerable to fire.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Mystery",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/capri-demon-ritual",
+    "https://howtogta6.com/secrets/capri-warehouse-ritual"
+   ],
+   "unreadable": [
+    "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/"
+   ],
+   "conflicts": [
+    "Earlier text put the notebook upstairs and called it “instructions”: the page that mentions it has it on a downstairs table and as a hint only, and the other guide does not mention it.",
+    "Earlier text called the building “industrial”; both pages say abandoned.",
+    "Availability: as soon as free roam opens (one guide) vs once Capri is reachable (the other).",
+    "Reward: sources differ and none is confirmed; a link to a trophy is disputed."
+   ],
+   "note": "The two readable guides agree, but one repeats wording from the other, so they count as one. The third source blocks automated reading."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr52-1",
+   "label": "Warehouse encounter",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-006",
+   "near": "L3636",
+   "sourceName": "Easter Egg: Lucia Possessed",
+   "offset": 0
+  },
+  {
+   "id": "L1551",
+   "label": "Tortoise Lake",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1551",
+   "near": "L1551"
+  }
+ ],
+ "anchor": "Qr52-1"
+}

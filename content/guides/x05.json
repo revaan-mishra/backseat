@@ -1,0 +1,77 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x05",
+  "title": "Send beer",
+  "theme": "Hidden places",
+  "region": "Grassrivers",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "An abandoned sandbar contains a tiny documentary mystery.",
+  "anchor": "Unmarked sandbar in Leonida Bay, west-southwest of the Watson Bay docks and south of Bobcat Key",
+  "prep": "Boat",
+  "steps": [
+   "Take a boat from the Watson Bay docks and head west-southwest across Leonida Bay toward the water south of Bobcat Key.",
+   "Look for a low pale-sand island with a few thin palms; slow down in the shallows and swim the last stretch if needed.",
+   "Walk past the #SENDBEER words on the sand to the large SOS letters made of debris, rope and seaweed.",
+   "Find the phone in the sand beside the first S, near a scrap of netting, and play its video.",
+   "Look around the island for the two meteorite fragments, one in the SOS debris and one on the far beach."
+  ],
+  "finish": "You have watched the phone clip. Nothing on the island explains it and no follow-up has been found.",
+  "retry": "Guides place the island slightly differently, so use Bobcat Key as the reference point and check the map. If the first spot is empty, widen the search around the waters south of Bobcat Key.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/sos-sendbeer-island",
+   "https://gta6info.com/wiki/SOS_Island",
+   "https://vicecitydb.org/secrets/sos-send-beer-island"
+  ],
+  "kind": "Open mystery",
+  "certainty": "Multiple sources; no known ending",
+  "spoiler": "The phone shows a stranded couple attacked by something off camera before the clip cuts out; the attacker is unidentified. Two meteorite fragments sit on the island (they glow, easier at night). Reports of cash here conflict.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/sos-sendbeer-island",
+    "https://gta6info.com/wiki/SOS_Island",
+    "https://vicecitydb.org/secrets/sos-send-beer-island"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Whether cash can be found on the island: one guide reports some, others found none.",
+    "Island position is described differently across guides; vicecitydb gives only west of Grassrivers and no route.",
+    "vicecitydb does not describe the video; choices and gta6info say a stranded couple is attacked off camera."
+   ],
+   "note": "choices lists vicecitydb among its sources, so the two are not fully independent, but gta6info is a separate wiki."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qx05-1",
+   "label": "Offshore sandbar",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-086",
+   "near": "L1007",
+   "sourceName": "#SendBeer Sign",
+   "offset": 0
+  },
+  {
+   "id": "L2890",
+   "label": "Bobcat Key cove (orientation)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2890",
+   "near": "L2890"
+  }
+ ],
+ "anchor": "Qx05-1"
+}

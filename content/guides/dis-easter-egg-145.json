@@ -1,0 +1,58 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-145",
+  "title": "The deserted freedom raft",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "An unusual object drifting offshore.",
+  "anchor": "The Freedom Raft",
+  "prep": "No readable page documents this raft; treat it as an unconfirmed map report.",
+  "steps": [
+   "Mark the offshore position on the map.",
+   "Approach by boat and look for a drifting raft."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "Searches found no article describing a Freedom Raft, so it may not exist or may not be where marked.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Easter egg",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null,
+  "type": "Easter egg",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "No readable article mentions a Freedom Raft."
+   ],
+   "note": "Evidence failed: only the unreadable interactive map lists it."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-145",
+   "label": "The deserted freedom raft",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-145",
+   "sourceName": "The Freedom Raft",
+   "near": "L2033",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

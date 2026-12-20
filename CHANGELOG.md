@@ -1,3 +1,39 @@
+## 20 December 2026 — Faster research pipeline, 16 more guides, 57 guides re-checked
+
+- Research now runs through a protocol and scripts (`research/PROTOCOL.md`, `scripts/research/`): researchers write structured records, and code decides the status. “Verified” requires pages from two different sites that each support both the location and the trigger; a new entry with a single supporting site becomes a lead; a pin must be a real map place.
+- 57 existing guides re-checked in one pass (76 guides are now verified). Unsupported details were removed and disagreements are listed on each guide. Seven guides are marked “unconfirmed” because no readable page supports them; they rank lower in recommendations.
+- New guides: Strangers & Freaks strands (Andy’s Cellerica, Randy’s Wish List, Bret Vogel, Kenton’s dives, Eddie Acosta’s party, Shirley’s rum, Yasmani, Shayna, Bermudez’s bunkers), rare outfit unlocks (Luchador mask, Scared Shit coveralls, Lucia’s Don’t Trip jacket, the Gator Howling Moon tee, and others) and a radio-mast Easter egg. Items without a findable map place or two supporting sites are leads (63 now).
+- A GitHub Actions workflow builds, checks and deploys the site.
+
+## 20 December 2026 — New guides from web research
+
+- Added 8 guides and 1 lead that were missing, each found by searching and then read against 2–5 independent pages before being written: the Peewees billboard outfit challenge, the Mario and Luigi caps, the three Washington Beach sniper rifles, the experimental drug (permanent max health), the dog on the jet ski, and three Strangers & Freaks strands (Yago’s Brother to Brother, Papa Audacity and the Dacity Coin, Pilot Pete’s The Last Mile). The werewolf-in-the-mine rumour is a lead because only one page supports it.
+- New guides are only published when 2 or more independent sources agree on where and how; pins are existing map places, and where a spot is not in the map data the map says so instead of guessing.
+- Differences between guides are listed on each guide page, for example which rooftop holds the third sniper rifle, how long to wait for the dog, and whether Yago’s stash bag pays.
+
+## 20 December 2026 — Guides re-checked against their sources
+
+- 24 guides (the 12 featured, then 12 more side missions, mysteries and encounters) were re-read against their cited pages. Each now records what was checked, how many independent guides agree, and where they differ. Results so far: 12 verified, 7 agreed (but possibly sharing a source), 5 single-source.
+- Corrections found by the checks include: a research-station “second pin” that does not exist, Hyde Island being a hidden encounter rather than a mission, the reservoir’s main reward (the Patriarch DRX pistol) being missing, the Skunk Ape mission only starting at night, the pet-cemetery cat’s sighting spots and times, the Capri notebook being downstairs, a rescue event’s location that appeared in neither source, the Sunlite Motel sequence (leave and return rather than wait), the mushroom sequence’s real location and its permanent stamina reward, and two switch locations in the 2002 portal chain that guides disagree on.
+- Guide pages show a “Checked” line with the disagreements under Sources & reliability, and verified guides are tagged and ranked higher in recommendations.
+
+## 20 December 2026 — Points of interest and a new foundation
+
+- The 241 "quick discoveries" are split by their actual content. 187 templated map pins (identical preparation, payoff and retry text, two steps) become **points of interest**; the 54 hand-written ones stay as guides. The catalogue is now 127 guides, 57 leads and 187 points of interest. Saved, discovered and hidden items keep working: ids did not change.
+- Points of interest have their own Atlas layer, a lean detail page, a Points tab in search and a browse collection. Play Sessions prefer guides and use points of interest only to fill gaps, so short sessions still work.
+- Collections now follow a guide's type (Side mission, Easter egg, Mystery, Collectible, Activity, Encounter) instead of free-text kinds.
+- Personal outfit photos moved to IndexedDB so they can no longer crowd out saved progress. Existing photos migrate automatically.
+- Search keeps your cursor and keyboard while results update. Back buttons now match the browser's back gesture. Confirmation and naming dialogs are in-app. Undo is offered only for destructive actions.
+- Atlas search lists usable places before closed or demolished ones.
+- Source moved to Vite with generated offline caching, one JSON file per guide, unit tests and browser tests. Curated shelves and featured picks are data in `content/collections.json`.
+
+## 19 December 2026 — Field collections
+
+- Added 45 quick discoveries and 46 waypoints, bringing the catalogue to 371 entries including 57 research leads.
+- Added local progress for the 24-card Vice City Flamingos set, nearest remaining cards and a dedicated session interest. General sessions and Surprise me omit individual cards.
+- Added wildlife, paired encounters, NPCs, interiors, cosmetic finds, vehicles and rooftop basketball. Revised weather and return-visit notes, and added six editorial photography prompts.
+- Added checks for card variants, map agreement and missing card instructions.
+
 ## 19 December 2026 — Exploration and wardrobe update
 
 - Added Around Me, cross-category search, named lists, recent items, individual links and undo.

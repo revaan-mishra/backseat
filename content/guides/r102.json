@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r102",
+  "title": "Stay on the line",
+  "theme": "Mystery",
+  "region": "Kelly County",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Jason",
+  "hook": "A voice would very much like you to leave.",
+  "anchor": "Head into Manifest Canyon and find the fenced cell tower.",
+  "prep": "",
+  "steps": [
+   "Step through as Jason and stay after the warning. Answer the incoming call."
+  ],
+  "retry": "Sleep twice before returning to the hut. Inspect the monitor.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L1341",
+   "label": "Manifest Canyon",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1341",
+   "near": "L1341"
+  }
+ ],
+ "anchor": "L1341"
+}

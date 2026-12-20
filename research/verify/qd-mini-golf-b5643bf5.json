@@ -1,0 +1,49 @@
+{
+ "id": "qd-mini-golf-b5643bf5",
+ "set": {
+  "prep": "Free to play, with no ticket and no story progression needed.",
+  "steps": [
+   "Go to Frogswater in Kelly County and head to the farmland just south of town, near the Thrillbilly Mud Club.",
+   "Enter the abandoned dinosaur-themed Dino Golf course.",
+   "Play the 18 holes in any order; a driving range and a WAiNK location are also here."
+  ],
+  "retry": "No readable page supports the claim that the club goes missing after the story.",
+  "hook": "Play an abandoned dinosaur-themed mini-golf course near Frogswater.",
+  "anchor": "Dino Golf · Frogswater, Kelly County"
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+ ],
+ "changes": [
+  "Replaced the generic waypoint steps with the Frogswater / Thrillbilly Mud Club location from keengamer.",
+  "Removed the missing-club warning, which no read page supports.",
+  "Added that it is free and counts toward mini-golf completion but not the Sports Challenges."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Dino Golf is in Frogswater, Kelly County, near Thrillbilly Mud Club.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Free 18-hole course playable in any order from the start of free roam.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+  ],
+  "unreadable": [
+   "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "keengamer gives no start steps for Dino Golf specifically."
+  ],
+  "note": "Single readable source; a second search snippet agreed but was not read."
+ }
+}

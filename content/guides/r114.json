@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r114",
+  "title": "Box art",
+  "theme": "Cinema",
+  "region": "Gellhorn",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "For anyone who reads game covers in a game.",
+  "anchor": "Find Game Horde in Port Gellhorn.",
+  "prep": "",
+  "steps": [
+   "Zoom in on individual boxes and look for a familiar post-apocalyptic cover composition."
+  ],
+  "retry": "Use the phone camera if the shelf is difficult to read.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L1107",
+   "label": "Game Horde",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1107",
+   "near": "L1107"
+  }
+ ],
+ "anchor": "L1107"
+}

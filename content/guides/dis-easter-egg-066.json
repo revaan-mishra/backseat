@@ -1,0 +1,69 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "dis-easter-egg-066",
+  "title": "A house that changes",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "clock": "Multiple visits",
+  "party": "Either",
+  "hook": "Check how a Grayson property changes between visits.",
+  "anchor": "Burning House · Grayson",
+  "prep": "Only the location is documented; the behavior is unconfirmed.",
+  "steps": [
+   "Go to Grayson and find the Burning House, close to the Williams Guest House.",
+   "Frame the front of the house so you can recognise it on later visits."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "No readable page describes how or when the house changes, so it may look unchanged.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://libertycity.net/map/gta6/5613-burning-house.html"
+  ],
+  "kind": "Easter egg",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "mapPhoto": null,
+  "conditional": true,
+  "tags": [
+   "environment",
+   "changes",
+   "construction",
+   "fire"
+  ],
+  "spoiler": "",
+  "type": "Easter egg",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://libertycity.net/map/gta6/5613-burning-house.html"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "The rebuilding behavior is not supported by any readable page."
+   ],
+   "note": "Single readable source, location only; no trigger evidence found."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qdis-easter-egg-066",
+   "label": "A house that changes",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community map report",
+   "sourceKey": "easter-egg-066",
+   "sourceName": "Burning House",
+   "near": "L3783",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

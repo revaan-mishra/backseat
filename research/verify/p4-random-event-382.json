@@ -1,0 +1,34 @@
+{
+ "id": "p4-random-event-382",
+ "set": {
+  "clock": "Any",
+  "hook": "A map record lists a woman who talks about nature.",
+  "prep": "Treat this as an unconfirmed map report; no readable guide describes it in Hamlet.",
+  "steps": [
+   "Go to the pin near Boone Speedway Grandstands in Hamlet.",
+   "Look and listen for a woman talking about nature.",
+   "If an invitation or follow-up is offered, return a few game days later."
+  ],
+  "retry": "No readable page confirms a Hamlet spawn or a respawn interval. If nothing appears, try again at another time.",
+  "anchor": "Hamlet; the pin is about 180 m northwest of Boone Speedway Grandstands (unconfirmed map report)"
+ },
+ "changes": [
+  "Rewrote steps to remove the unsupported 'speaker with an unusual invitation' framing; no readable page describes this event in Hamlet.",
+  "Marked the location as an unconfirmed map report: the only readable swamp-witch page (games.gg) places a nature-talking woman at Cottonmouth Lake in Mariana County and does not use the name 'Woman of Nature'."
+ ],
+ "evidence": {
+  "location": {"summary": "No readable page places this event in Hamlet.", "urls": []},
+  "trigger": {"summary": "games.gg describes a related swamp encounter with a return visit after a few game days, but not at this location.", "urls": ["https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/"]}
+ },
+ "addSources": ["https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/"],
+ "verification": {
+  "read": ["https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/"],
+  "unreadable": ["https://gta6help.com/map/?place=game%3Arandom-events-71f841c6", "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Search snippets of Dexerto (unreadable) list Woman of Nature as another name of the Swamp Witch near Cottonmouth Lake, while this map record places it in Hamlet by Boone Speedway.",
+   "Games.gg says no other name for the swamp witch has been reported and describes no Hamlet encounter."
+  ],
+  "note": "No readable article confirms this exact Hamlet event; it may be the swamp-witch encounter mislocated, or a separate one."
+ }
+}

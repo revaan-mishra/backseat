@@ -1,0 +1,57 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-004",
+  "title": "Julian Cruz · Bronze",
+  "theme": "Hidden places",
+  "region": "Port Gellhorn",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Port Gellhorn. Face La Cascara hotel, then look across the road for a red and white trailer.",
+  "anchor": "Port Gellhorn · About 60 m north of Fotheringham Inlet",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 60 m north of Fotheringham Inlet. Use the pin for the final approach.",
+   "Face La Cascara hotel, then look across the road for a red and white trailer.",
+   "Enter the trailer and inspect its bookcase."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-49d40fbc",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos",
+   "https://www.pushsquare.com/guides/gta-6-vice-city-flamingos-card-locations"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Julian Cruz · Bronze in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Port Gellhorn"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-004",
+   "label": "Julian Cruz · Bronze",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-004",
+   "sourceName": "Vice City Flamingos card: Julian Cruz (Bronze)",
+   "near": "L990",
+   "offset": 0,
+   "cross": 4,
+   "other": "game:cards-flamingos-49d40fbc",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

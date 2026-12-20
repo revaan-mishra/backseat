@@ -1,0 +1,36 @@
+{
+ "slug": "donnies-hat-pig-pen",
+ "group": "guide",
+ "title": "A Cap Left in the Mud at Big Pine",
+ "hook": "A lone piece of headwear sits where a bad day ended, and the neighbours are not friendly.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Outfit unlock",
+ "mode": "Free roam", "region": "Mariana County", "minutes": 15, "clock": "Any", "party": "Either",
+ "anchor": "In the pig pen at the Big Pine camp, northwest of Grassrivers (same site as the Swamped mission).",
+ "prep": "Finish Chapter 1 (Swamped) first. Bring health and a fast exit; the locals turn hostile.",
+ "steps": [
+  "Complete Chapter 1 including the Swamped mission.",
+  "Travel back to the Big Pine camp northwest of Grassrivers, approaching from the north.",
+  "Go through or over the fence into the pig pen at the northwest side of the site.",
+  "Walk to the hay bales by the far fence and find the cap on the ground.",
+  "Stand over it and press the HAT prompt to pick it up.",
+  "Leave quietly before the locals notice you."
+ ],
+ "finish": "Donnie's Cap added to your wardrobe.",
+ "retry": "Guides disagree on whether the locals shoot on sight or only turn hostile after you linger; keep the visit short. Make sure Chapter 1 is finished or the item may not be there.",
+ "spoiler": "The legendary knife that goes with this cap is in the shed beside the pen.",
+ "certainty": "Several guides; fixed spot, timing details differ",
+ "sessionExcluded": false,
+ "sources": ["https://rankedboost.com/gta/clothes/secret/", "https://www.gamingdeputy.com/france/gta-6-donnie-knife-hat-emplacements/", "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/", "https://www.magicgameworld.com/gta-6-donnies-hat-aviators-pig-pen-trailer/"],
+ "pins": [{"id": "L3441", "label": "Big Pine", "kind": "landmark"}],
+ "evidence": {
+  "location": {"summary": "Pig pen at Big Pine, northwest of Grassrivers, cap on the ground by hay bales.", "urls": ["https://rankedboost.com/gta/clothes/secret/", "https://www.gamingdeputy.com/france/gta-6-donnie-knife-hat-emplacements/", "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269"]},
+  "trigger": {"summary": "Available after Chapter 1 / Swamped; pick up with the HAT prompt; locals hostile.", "urls": ["https://www.gamingdeputy.com/france/gta-6-donnie-knife-hat-emplacements/", "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"]}
+ },
+ "verification": {
+  "read": ["https://rankedboost.com/gta/clothes/secret/", "https://www.gamingdeputy.com/france/gta-6-donnie-knife-hat-emplacements/", "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269", "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"],
+  "unreadable": ["https://www.magicgameworld.com/gta-6-donnies-hat-aviators-pig-pen-trailer/"],
+  "sharedOrigin": false,
+  "conflicts": ["Rankedboost says locals turn hostile if you linger, while GTABoom says the camp's occupants open fire on sight.", "Rankedboost does not confirm the chapter requirement that the other guides give."],
+  "note": "The Big Pine pin is an orientation landmark for the site, not the exact cap position."
+ }
+}

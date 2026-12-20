@@ -1,0 +1,46 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r107",
+  "title": "Paper trail",
+  "theme": "Oddities",
+  "region": "Lummox",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "An old industrial site rewards platforming instincts.",
+  "anchor": "South of Moreau, find Lawton Co. Paper Mill by the river.",
+  "prep": "",
+  "steps": [
+   "Interact with the bong in the ruins. Look up at the tallest wall and try reaching it from below."
+  ],
+  "retry": "Check the high ledges before leaving.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr107-1",
+   "label": "Lawton Paper Mill",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-0cd15306",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-0cd15306",
+   "near": "L2652",
+   "sourceName": "Mario Block - Lawton Paper Mill",
+   "offset": 0,
+   "cross": 1,
+   "other": "easter-egg-044",
+   "conflict": false
+  }
+ ],
+ "anchor": "Qr107-1"
+}

@@ -1,0 +1,166 @@
+{
+ "featured": [
+  "r1",
+  "r101",
+  "r50",
+  "r54",
+  "r87",
+  "r56",
+  "x02",
+  "r49",
+  "m83",
+  "r67",
+  "m25",
+  "x04"
+ ],
+ "shelves": [
+  {
+   "name": "A changing world",
+   "why": "Storms, chance events and places worth a return visit. Check the conditions before travelling.",
+   "ids": [
+    "dis-easter-egg-066",
+    "dis-easter-egg-099",
+    "p4-waink-curiosity-039",
+    "p4-random-event-022",
+    "p4-random-event-382"
+   ]
+  },
+  {
+   "name": "Two at a time",
+   "why": "Bring Jason and Lucia. Keep an ear out for dialogue.",
+   "ids": [
+    "qd-easter-eggs-21011994",
+    "p4-random-event-982",
+    "field-random-event-414",
+    "p4-easter-egg-159"
+   ]
+  },
+  {
+   "name": "After hours and odd colours",
+   "why": "Four reported wildlife sightings. Look from a distance and bring the camera.",
+   "ids": [
+    "p4-hunting-034",
+    "p4-hunting-049",
+    "p4-hunting-052",
+    "p4-hunting-023"
+   ]
+  },
+  {
+   "name": "One more game",
+   "why": "A table, a cabinet and two unusual courts. Check each site for access.",
+   "ids": [
+    "qd-pool-9b80437d",
+    "field-arcade-002",
+    "p4-basketball-031",
+    "p4-basketball-047"
+   ]
+  },
+  {
+   "name": "Messages from the coast",
+   "why": "Four waterfront warnings. Compare the messages without assuming a shared quest.",
+   "ids": [
+    "dis-easter-egg-079",
+    "dis-easter-egg-150",
+    "dis-easter-egg-153",
+    "dis-easter-egg-157"
+   ]
+  },
+  {
+   "name": "Play it by ear",
+   "why": "Listen for familiar themes in a studio, a garage and on the road.",
+   "ids": [
+    "dis-easter-egg-128",
+    "dis-easter-egg-235",
+    "qd-easter-eggs-b192b6cc",
+    "qd-easter-eggs-f71824bc"
+   ]
+  },
+  {
+   "name": "After the credits",
+   "why": "Look for set dressing and references to film and television.",
+   "ids": [
+    "dis-easter-egg-121",
+    "dis-easter-egg-237",
+    "dis-easter-egg-186",
+    "dis-easter-egg-025",
+    "r81"
+   ]
+  },
+  {
+   "name": "Back to earlier games",
+   "why": "Vehicles, miniature toys and familiar streets from earlier games.",
+   "ids": [
+    "dis-easter-egg-014",
+    "dis-easter-egg-055",
+    "dis-easter-egg-204",
+    "dis-easter-egg-212"
+   ]
+  },
+  {
+   "name": "When the weather changes",
+   "why": "A storm-time report, a changing house and a reservoir to revisit.",
+   "ids": [
+    "dis-easter-egg-099",
+    "dis-easter-egg-066",
+    "r67"
+   ]
+  },
+  {
+   "name": "Two for the road",
+   "why": "Try the bridge encounter or the wishing well with both characters.",
+   "ids": [
+    "field-random-event-414",
+    "qd-easter-eggs-21011994"
+   ]
+  },
+  {
+   "name": "A camera and an afternoon",
+   "why": "Frame a rooftop, a lookout, a pond and a fountain.",
+   "ids": [
+    "field-easter-egg-247",
+    "dis-waink-scans-3572cad9",
+    "dis-waink-scans-eb9cccf3",
+    "dis-waink-scans-b4840d4e"
+   ]
+  },
+  {
+   "name": "Something in the walls",
+   "why": "Compare the clues about birds. The sign is a thematic lead.",
+   "ids": [
+    "field-easter-egg-028",
+    "field-easter-egg-027",
+    "dis-easter-egg-266"
+   ]
+  },
+  {
+   "name": "Strange neighbours",
+   "why": "Look inside unusual homes and garages.",
+   "ids": [
+    "field-easter-egg-056",
+    "field-easter-egg-088",
+    "field-easter-egg-242",
+    "dis-easter-egg-243"
+   ]
+  },
+  {
+   "name": "No shopping required",
+   "why": "Roadside jokes you can look for on foot.",
+   "ids": [
+    "dis-easter-egg-170",
+    "dis-easter-egg-174",
+    "dis-easter-egg-111",
+    "dis-easter-egg-176"
+   ]
+  }
+ ],
+ "related": {
+  "field-easter-egg-028": [
+   "field-easter-egg-027",
+   "The source points across the street to another room."
+  ],
+  "field-easter-egg-133": [
+   "field-easter-egg-134",
+   "A second community report describes a cat leading toward the cemetery."
+  ]
+ }
+}

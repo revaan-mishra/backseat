@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r136",
+  "title": "Track day",
+  "theme": "Driving",
+  "region": "Gellhorn",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A proper circuit away from street traffic.",
+  "anchor": "Go south of Port Gellhorn.",
+  "prep": "",
+  "steps": [
+   "Start the introduction at Gellhorn International Raceway and look for the Keep it PG amateur series."
+  ],
+  "retry": "Finish the intro before searching for the five events.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/activities"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L281",
+   "label": "South of Port Gellhorn (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L281",
+   "near": "L281"
+  }
+ ],
+ "anchor": "L281"
+}

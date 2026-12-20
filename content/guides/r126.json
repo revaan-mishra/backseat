@@ -1,0 +1,30 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r126",
+  "title": "One minute forty-eight",
+  "theme": "Music",
+  "region": "Across Leonida",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "There’s a second layer to a radio track.",
+  "anchor": "Tune to CircoLoco Records Radio while driving.",
+  "prep": "",
+  "steps": [
+   "Wait for Rhythm of the Night. About 108 seconds in, listen underneath the beat."
+  ],
+  "retry": "Lower effects and dialogue volume. The voice is reported, its meaning remains unresolved.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-hidden-radio-message-how-to-hear-the-secret-voice-on-circoloco-records-rad"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [],
+ "anchor": null
+}

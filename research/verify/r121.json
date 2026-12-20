@@ -1,0 +1,46 @@
+{
+ "id": "r121",
+ "set": {
+  "prep": "",
+  "steps": [
+   "From the Grayson town marker, head northeast toward the railway along San Malo Bay.",
+   "Look among the wooden houses near the train station and the Pay 'n' Spray for Sid Thompson's house.",
+   "Go around the back and check the open wooden shed for a rusted light-blue '69 Gauntlet with a supercharger poking through the hood."
+  ],
+  "retry": "The car is behind the house, out of sight of the road. It is not locked.",
+  "finish": "You have a free rusted Bravado Gauntlet Custom; it can be registered with Moses from Chapter 2 and resprayed black at the Grayson Pay 'n' Spray for the movie look."
+ },
+ "changes": [
+  "Removed 'daylight helps' prep: no page says so.",
+  "Added light-blue colour, '69 Gauntlet Custom, unlocked, and that it is free in free roam.",
+  "gtaside only confirms the old wooden house in Grayson and supercharger."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Behind Sid Thompson's wooden house in Grayson, Lummox County, in an open shed.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam, unlocked; no mission.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside does not name Sid Thompson, the town marker or the railway; those details come from gta6choices only.",
+   "gtaside calls it Dom's Charger and does not mention a Gauntlet."
+  ],
+  "note": "Trigger details (unlocked, open shed) are from one site only."
+ }
+}

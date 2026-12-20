@@ -1,0 +1,94 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Night (after about 21:00–22:00)",
+  "party": "Either",
+  "prep": "Night • police arrive soon after the shot • you only carry two long guns, so stow one before taking the next (one guide)",
+  "mode": "Free roam",
+  "retry": "None of the guides explains how to retry if the car is not there; try another night.",
+  "finish": "You hold the three unique sniper rifles. No trophy is reported.",
+  "followups": [],
+  "id": "n03",
+  "title": "Three rifles on three rooftops",
+  "theme": "Supernatural",
+  "region": "Vice Beach",
+  "minutes": 30,
+  "kind": "Night encounter",
+  "type": "Encounter",
+  "certainty": "Several guides; one disputed rifle location",
+  "hook": "A shot rings out in a parking garage, a light hangs over a red tower, and three unique sniper rifles wait on the rooftops.",
+  "anchor": "Washington Beach, Vice Beach — the parking garage by the Aichi Condominiums, then the Aichi, Crimson Palms and Wash Haus rooftops",
+  "steps": [
+   "At night, go to the multi-storey parking garage beside the Aichi Condominiums on the north side of Washington Beach, and drive up to the top deck. A blue convertible waits with a man on the phone. (One guide places the garage on Atlantic Avenue by the police station instead.)",
+   "Let the call run its course. A single shot kills him and a light appears briefly over a red-lit tower. Police arrive quickly. The trunk holds cocaine and some cash (amounts differ by guide).",
+   "Aichi Condominiums roof: the IAA SMS-01 sniper rifle. Take the elevator, then the stairs and a final climb.",
+   "Crimson Palms Condominiums roof, the red tower: the Internal Affairs FF-SR sniper rifle. Elevator and stairs; one guide parachutes in from the Aichi roof.",
+   "The third rifle, the FIB SM-69: on the north-west corner of The Wash Haus roof (two guides) or on the north edge of the southern helipad tower (one guide)."
+  ],
+  "spoiler": "Each rooftop has a dead sniper and a body outline; a phone nearby shows footage of the abduction.",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/",
+   "https://www.gtaboom.com/gta-6-sniper-alien-abduction-easter-egg-cc23",
+   "https://holdtoreset.com/how-to-find-the-three-washington-beach-snipers-in-gta-6/",
+   "https://www.magicgameworld.com/gta-6-washington-beach-ufo-garage-three-rooftops/",
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/",
+    "https://www.gtaboom.com/gta-6-sniper-alien-abduction-easter-egg-cc23",
+    "https://holdtoreset.com/how-to-find-the-three-washington-beach-snipers-in-gta-6/"
+   ],
+   "unreadable": [
+    "https://www.magicgameworld.com/gta-6-washington-beach-ufo-garage-three-rooftops/",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/"
+   ],
+   "conflicts": [
+    "The FIB SM-69’s rooftop: the Wash Haus in two guides, the southern helipad tower (reached by helicopter) in the hands-on guide.",
+    "The garage: beside the Aichi Condominiums (two guides) or on Atlantic Avenue by the police station (one).",
+    "Start time: after 22:00, after 21:00, or just “at night”.",
+    "Partner: one guide says leave your partner behind; the other two show both characters present.",
+    "Access to the Aichi and Crimson Palms roofs differs in detail (elevator, stairs, a ladder, or a parachute drop).",
+    "Trunk loot: from about $105 to about $4,000 in cash, plus cocaine."
+   ],
+   "note": "No page credits another. The hands-on guide is the one that differs on the SM-69, so that rifle’s location is the least certain detail."
+  }
+ },
+ "maps": [
+  {
+   "id": "L2",
+   "label": "Aichi Condominiums · garage beside it, and the IAA SMS-01 rooftop",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2",
+   "near": "L2"
+  },
+  {
+   "id": "L4",
+   "label": "Crimson Palms Condominiums · Internal Affairs FF-SR rooftop",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4",
+   "near": "L4"
+  },
+  {
+   "id": "L6",
+   "label": "The Wash Haus · FIB SM-69 rooftop (two guides)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L6",
+   "near": "L6"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

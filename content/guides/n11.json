@@ -1,0 +1,73 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n11",
+  "title": "Jose Bermudez: President Russo's Bunkers",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 60,
+  "clock": "Day",
+  "party": "Either",
+  "hook": "A stranger by a memorial opens a trail of bunkers.",
+  "anchor": "Jose Bermudez sits at the Friends of Freedom memorial in eastern Downtown Vice City, by the ports.",
+  "prep": "A boat for Sharktooth Island. Chapter 3 per the task candidate list, not stated on read pages. Daytime start.",
+  "steps": [
+   "Find Jose Bermudez at the memorial wall in eastern Downtown and scan the wall when prompted.",
+   "Hold the dialogue key and ask what really happened; he gives his address.",
+   "Go to his salmon-coloured flat with Cuban flags on NW 4th Ave, Little Cuba, and explore it.",
+   "Play the recording by the radio gear and read the bunker blueprints on the projector.",
+   "Take a boat to Sharktooth Island and enter the bunker through its keypad door.",
+   "Restore power and search the President's room, then open the safe.",
+   "Find the hidden hatch in the forest near Big Pine, northwest of Grassrivers.",
+   "Restore power there and open the hangar from the control room."
+  ],
+  "finish": "You have visited both bunkers and collected the rewards.",
+  "retry": "The Ridgway tank can be retrieved from the hangar if lost but cannot be registered as a personal vehicle.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-tank-secret-bunker-quest/",
+   "https://www.gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac",
+   "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+  ],
+  "kind": "Side story",
+  "certainty": "Start agreed by two sites; bunker parts from one site",
+  "mode": "Side stories",
+  "followups": [],
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-tank-secret-bunker-quest/",
+    "https://www.gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"
+   ],
+   "unreadable": [
+    "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+   ],
+   "conflicts": [
+    "Only keengamer covers the bunker steps, codes and rewards; gtaboom covers just the first part.",
+    "Chapter 3 start and the mission names are not stated on either read page.",
+    "Project Rumba is unconfirmed, seen only in a German headline snippet.",
+    "Keengamer says Big Pine is northwest of Grassrivers; a snippet says west of Big Pine in North Mariana County.",
+    "Not a duplicate of existing guides: m12 is Freddie's compound, a different quest."
+   ],
+   "note": "Start independent across two sites; later bunker steps single-source."
+  },
+  "spoiler": "Keengamer: Sharktooth keypad 010317, safe 2975; rewards are Russo's 1922 Pistol and a photo clue reading OBSESS. Big Pine keypad 085355 on a tree trunk; crouch under the half-open shutter and press the red button to open the hangar for the Hauners Ridgway tank and a Cold War 556 Assault Rifle. Gtaboom notes the recording gives Russo's birthday as January 3, 1917, which fits the first code. The name Project Rumba appeared only in a German headline and is unconfirmed.",
+  "sessionExcluded": true
+ },
+ "maps": [
+  {
+   "id": "L445",
+   "label": "Presidential Bunker, Sharktooth Island",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L445",
+   "near": "L445"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,52 @@
+{
+ "id": "car67",
+ "set": {
+  "prep": "Cut-Off Tool required for the Gellhorn container (Chapter 3 ability).",
+  "steps": [
+   "Choose a spot: the sealed yellow SCOOP container at the north end of Gellhorn Raceway, or the open car outside the south entrance of Ambrosia Raceway.",
+   "At Gellhorn, find the container and use the Cut-Off Tool on its lock.",
+   "At Ambrosia no tool is needed; the car is parked outside.",
+   "Inspect the car and line up a clear exit."
+  ],
+  "retry": "Reports on the Gellhorn container differ (behind the mod shop vs. the north end); search the raceway grounds."
+ },
+ "addSources": [
+  "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+ ],
+ "changes": [
+  "Ambrosia copy is reported open outside the south entrance, not in a container; steps rewritten so the container and Cut-Off Tool apply to Gellhorn only.",
+  "Removed the claim that the container is separate from the drag-strip workshop; no read page supports it."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Blue Drake Penumbra at Gellhorn Raceway (container) and Ambrosia Raceway (outside).",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Gellhorn copy needs the Cut-Off Tool; Ambrosia copy is parked outside.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Gamebrief lists no Blue Drake Penumbra, only a Penumbra FF in a locked garage on Vespucci Island, and calls it a different car.",
+   "Allthings places it only at Ambrosia Raceway, not Gellhorn.",
+   "Cut-Off Tool source mission not stated on read pages."
+  ],
+  "note": "Allthings and powerpyx agree on Ambrosia; Gellhorn container single-source among read pages."
+ }
+}

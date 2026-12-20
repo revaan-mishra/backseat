@@ -1,0 +1,5502 @@
+[
+ {
+  "id": "qd-easter-eggs-3ff1e39e",
+  "title": "Moreau: abandoned mine",
+  "theme": "Hidden places",
+  "region": "Moreau",
+  "minutes": 10,
+  "hook": "Drive out to the mapped mine site.",
+  "anchor": "Moreau Mysteries: Abandoned Mine · Moreau",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-3ff1e39e"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Easter eggs",
+  "note": "Drive out to the mapped mine site; look for accessible mine structures rather than attempting to enter a blocked tunnel.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-3ff1e39e",
+    "label": "Moreau Mysteries: Abandoned Mine",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-3ff1e39e",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:easter-eggs-3ff1e39e",
+    "sourceName": "Moreau Mysteries: Abandoned Mine",
+    "near": "L4826",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-96258947",
+  "title": "Moreau watchtower",
+  "theme": "Hidden places",
+  "region": "Moreau",
+  "minutes": 10,
+  "hook": "Visit the watchtower site and look around from public paths.",
+  "anchor": "Moreau Mysteries: Moreau Watchtower · Moreau",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-96258947"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Easter eggs",
+  "note": "Visit the watchtower site and look around from public paths; the map does not establish an accessible stairway.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-96258947",
+    "label": "Moreau Mysteries: Moreau Watchtower",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-96258947",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:easter-eggs-96258947",
+    "sourceName": "Moreau Mysteries: Moreau Watchtower",
+    "near": "L4826",
+    "offset": 0,
+    "cross": 0,
+    "other": "easter-egg-011",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-6d0d808f",
+  "title": "The hidden party cave",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "Find the reported cave site and look for an approach from accessible terrain.",
+  "anchor": "Hidden Party Cave · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-6d0d808f"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Find the reported cave site and look for an approach from accessible terrain; access or a gathering is not guaranteed.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-6d0d808f",
+    "label": "Hidden Party Cave",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-6d0d808f",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-6d0d808f",
+    "sourceName": "Hidden Party Cave",
+    "near": "L1027",
+    "offset": 0,
+    "cross": 6,
+    "other": "easter-egg-092",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-0cd15306",
+  "title": "A familiar block at Lawton Paper Mill",
+  "theme": "Cinema & cars",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "Look for the reported visual reference around the mapped paper mill site.",
+  "anchor": "Mario Block - Lawton Paper Mill · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-0cd15306"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Look for the reported visual reference around the mapped paper mill site; the precise object position is not confirmed.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-0cd15306",
+    "label": "Mario Block - Lawton Paper Mill",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-0cd15306",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-0cd15306",
+    "sourceName": "Mario Block - Lawton Paper Mill",
+    "near": "L1027",
+    "offset": 0,
+    "cross": 1,
+    "other": "easter-egg-044",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-35321965",
+  "title": "Under the bridge",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "Explore the reported bridge site for the unusual detail listed on the community map.",
+  "anchor": "Fireworks Under the Bridge · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-35321965"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Explore the reported bridge site for the unusual detail listed on the community map. No fireworks trigger is confirmed.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-35321965",
+    "label": "Fireworks Under the Bridge",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-35321965",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-35321965",
+    "sourceName": "Fireworks Under the Bridge",
+    "near": "L309",
+    "offset": 0,
+    "cross": 5,
+    "other": "easter-egg-194",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-4c6f401b",
+  "title": "A tiny familiar face",
+  "theme": "Cinema & cars",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "Look for the small reported visual reference around the marked site.",
+  "anchor": "Vercetti Gnome · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-4c6f401b"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Look for the small reported visual reference around the marked site; there is no confirmed interaction.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-4c6f401b",
+    "label": "Vercetti Gnome",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-4c6f401b",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-4c6f401b",
+    "sourceName": "Vercetti Gnome",
+    "near": "L6227",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-a32f03ec",
+  "title": "Spaceship-shaped house",
+  "theme": "Supernatural",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "Drive to the mapped house and look at its exterior.",
+  "anchor": "UFO Sighting - Spaceship House · Ambrosia",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-a32f03ec"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Drive to the mapped house and look at its exterior. A UFO sighting or event is not guaranteed.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-a32f03ec",
+    "label": "UFO Sighting - Spaceship House",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-a32f03ec",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-a32f03ec",
+    "sourceName": "UFO Sighting - Spaceship House",
+    "near": "L1338",
+    "offset": 0,
+    "cross": 4,
+    "other": "easter-egg-033",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-d1c90069",
+  "title": "Orchard Avenue yard sale",
+  "theme": "Cinema & cars",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "Look around the mapped yard-sale location.",
+  "anchor": "Arthur Morgan's Hat: Orchard Avenue Yard Sale · Port Gellhorn",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-d1c90069"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Easter eggs",
+  "note": "Look around the mapped yard-sale location. The map lists a familiar collectible reference, but does not establish how to obtain it.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-d1c90069",
+    "label": "Arthur Morgan's Hat: Orchard Avenue Yard Sale",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-d1c90069",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:easter-eggs-d1c90069",
+    "sourceName": "Arthur Morgan's Hat: Orchard Avenue Yard Sale",
+    "near": "L959",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-0b5f559e",
+  "title": "A strange find near the raceway",
+  "theme": "Hidden places",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "Visit the reported site from accessible land.",
+  "anchor": "Exploding Beached Whale · Gellhorn International Raceway",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-0b5f559e"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Visit the reported site from accessible land. Encounter timing and exact interaction are not established.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-0b5f559e",
+    "label": "Exploding Beached Whale",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-0b5f559e",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-0b5f559e",
+    "sourceName": "Exploding Beached Whale",
+    "near": "L281",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-b192b6cc",
+  "title": "Garage music reference",
+  "theme": "Music",
+  "region": "Rialto Islands",
+  "minutes": 10,
+  "hook": "Visit the mapped garage site.",
+  "anchor": "GTA Themes in the Garage · Rialto Islands",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-b192b6cc"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Visit the mapped garage site; listen or look for the reported reference if the space is accessible.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-b192b6cc",
+    "label": "GTA Themes in the Garage",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-b192b6cc",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-b192b6cc",
+    "sourceName": "GTA Themes in the Garage",
+    "near": "L714",
+    "offset": 0,
+    "cross": 1,
+    "other": "easter-egg-065",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-f71824bc",
+  "title": "A familiar keyboard",
+  "theme": "Music",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "Look for the reported keyboard reference at the mapped location.",
+  "anchor": "Classic GTA Keyboard Demos · Tisha-Wocka, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-f71824bc"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Look for the reported keyboard reference at the mapped location. No specific tune or interaction is guaranteed.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-f71824bc",
+    "label": "Classic GTA Keyboard Demos",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-f71824bc",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-f71824bc",
+    "sourceName": "Classic GTA Keyboard Demos",
+    "near": "L2754",
+    "offset": 0,
+    "cross": 6,
+    "other": "easter-egg-084",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-386b93c2",
+  "title": "Friends of Freedom Memorial",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "Explore the mapped memorial exterior.",
+  "anchor": "Presidential Bunkers: Friends of Freedom Memorial · Downtown, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-386b93c2"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Easter eggs",
+  "note": "Explore the mapped memorial exterior; this is a site visit, not a complete bunker guide.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-386b93c2",
+    "label": "Presidential Bunkers: Friends of Freedom Memorial",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-386b93c2",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:easter-eggs-386b93c2",
+    "sourceName": "Presidential Bunkers: Friends of Freedom Memorial",
+    "near": "L687",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-9382bdcb",
+  "title": "Big Pine bunker site",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Find the marked bunker site and scout its accessible exterior.",
+  "anchor": "Presidential Bunkers: Big Pine Bunker · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-9382bdcb"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Easter eggs",
+  "note": "Find the marked bunker site and scout its accessible exterior. Unlocking or entering it is not confirmed.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-9382bdcb",
+    "label": "Presidential Bunkers: Big Pine Bunker",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-9382bdcb",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:easter-eggs-9382bdcb",
+    "sourceName": "Presidential Bunkers: Big Pine Bunker",
+    "near": "",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-08301c95",
+  "title": "Abandoned narco sub",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Approach the reported sub location by accessible land or water.",
+  "anchor": "Abandoned Narco Sub · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-08301c95"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Approach the reported sub location by accessible land or water. Bring suitable transport if the map indicates water; exact access is unverified.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-08301c95",
+    "label": "Abandoned Narco Sub",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-08301c95",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-08301c95",
+    "sourceName": "Abandoned Narco Sub",
+    "near": "",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-b4c6912e",
+  "title": "Bay viewing scope",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Visit the mapped viewing-scope location and look over the bay.",
+  "anchor": "Bay Viewing Scope · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-b4c6912e"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Visit the mapped viewing-scope location and look over the bay; use the scope only if the game offers the interaction.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-b4c6912e",
+    "label": "Bay Viewing Scope",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-b4c6912e",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-b4c6912e",
+    "sourceName": "Bay Viewing Scope",
+    "near": "L325",
+    "offset": 0,
+    "cross": 1,
+    "other": "easter-egg-122",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-7a96d737",
+  "title": "Flamingo garage",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Scout the garage exterior around the marked site.",
+  "anchor": "Flamingo Garage · Key Lento",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-7a96d737"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Scout the garage exterior around the marked site. Interior access has not been established.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-7a96d737",
+    "label": "Flamingo Garage",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-7a96d737",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-7a96d737",
+    "sourceName": "Flamingo Garage",
+    "near": "L325",
+    "offset": 0,
+    "cross": 3,
+    "other": "easter-egg-018",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-cf1af60d",
+  "title": "A familiar place on the GPS",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Look for the reported GPS reference at this site if an accessible object or vehicle is present.",
+  "anchor": "Los Santos on the GPS · Key Lento",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-cf1af60d"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Look for the reported GPS reference at this site if an accessible object or vehicle is present.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-cf1af60d",
+    "label": "Los Santos on the GPS",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-cf1af60d",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-cf1af60d",
+    "sourceName": "Los Santos on the GPS",
+    "near": "L325",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-f50ec136",
+  "title": "A TV-inspired garage",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Visit the mapped garage and look for its visual reference from accessible space.",
+  "anchor": "Dexter’s Garage · Key Lento",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-f50ec136"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Visit the mapped garage and look for its visual reference from accessible space; no interior access promised.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-f50ec136",
+    "label": "Dexter’s Garage",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-f50ec136",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-f50ec136",
+    "sourceName": "Dexter’s Garage",
+    "near": "L3511",
+    "offset": 0,
+    "cross": 6,
+    "other": "easter-egg-016",
+    "conflict": false
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-2e6e2cad",
+  "title": "Riquezas Keys bird shrine",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Follow the map to the reported shrine site.",
+  "anchor": "Bird Shrine - Riquezas Keys · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-2e6e2cad"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Follow the map to the reported shrine site; choose suitable land or water transport and look around the immediate area.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-2e6e2cad",
+    "label": "Bird Shrine - Riquezas Keys",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-2e6e2cad",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-2e6e2cad",
+    "sourceName": "Bird Shrine - Riquezas Keys",
+    "near": "",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-easter-eggs-86ea6575",
+  "title": "Frampton Islands bunker",
+  "theme": "Hidden places",
+  "region": "Frampton Islands",
+  "minutes": 10,
+  "hook": "Scout the mapped island bunker site, with water transport if required.",
+  "anchor": "Frampton Island Bunker · Frampton Islands",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-86ea6575"
+  ],
+  "certainty": "Reported map record (GTAVIMap); not checked in game",
+  "category": "Easter eggs",
+  "note": "Scout the mapped island bunker site, with water transport if required. Exact entrance and access conditions are unknown.",
+  "maps": [
+   {
+    "id": "Qqd-easter-eggs-86ea6575",
+    "label": "Frampton Island Bunker",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-86ea6575",
+    "verification": "Reported map record (GTAVIMap); not checked in game",
+    "sourceKey": "game:easter-eggs-86ea6575",
+    "sourceName": "Frampton Island Bunker",
+    "near": "",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-book-swaps-7768eb4e",
+  "title": "Book swap in Ambrosia",
+  "theme": "Slow living",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "Look around the mapped book-swap point and check for an available interaction.",
+  "anchor": "Book Swaps · Ambrosia",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abook-swaps-7768eb4e"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Look around the mapped book-swap point and check for an available interaction.",
+  "maps": [
+   {
+    "id": "Qqd-book-swaps-7768eb4e",
+    "label": "Book Swaps",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Abook-swaps-7768eb4e",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:book-swaps-7768eb4e",
+    "sourceName": "Book Swaps",
+    "near": "L1200",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-book-swaps-e3e6287c",
+  "title": "Book swap in Waning Sands",
+  "theme": "Slow living",
+  "region": "Waning Sands",
+  "minutes": 10,
+  "hook": "Look for the mapped book-swap point during a quiet walk through the area.",
+  "anchor": "Book Swaps · Waning Sands",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abook-swaps-e3e6287c"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Look for the mapped book-swap point during a quiet walk through the area.",
+  "maps": [
+   {
+    "id": "Qqd-book-swaps-e3e6287c",
+    "label": "Book Swaps",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Abook-swaps-e3e6287c",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:book-swaps-e3e6287c",
+    "sourceName": "Book Swaps",
+    "near": "L1991",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-book-swaps-f4c84ec8",
+  "title": "Book swap in Capri",
+  "theme": "Slow living",
+  "region": "Capri",
+  "minutes": 10,
+  "hook": "Visit the mapped book-swap point and check whether its interaction is available.",
+  "anchor": "Book Swaps · Capri",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abook-swaps-f4c84ec8"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Visit the mapped book-swap point and check whether its interaction is available.",
+  "maps": [
+   {
+    "id": "Qqd-book-swaps-f4c84ec8",
+    "label": "Book Swaps",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Abook-swaps-f4c84ec8",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:book-swaps-f4c84ec8",
+    "sourceName": "Book Swaps",
+    "near": "L1729",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-book-swaps-dae4d7d0",
+  "title": "Watson Bay book swap",
+  "theme": "Slow living",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "Look for the mapped book-swap point, then continue exploring the neighborhood.",
+  "anchor": "Book Swaps · Watson Bay",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abook-swaps-dae4d7d0"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Look for the mapped book-swap point, then continue exploring the neighborhood.",
+  "maps": [
+   {
+    "id": "Qqd-book-swaps-dae4d7d0",
+    "label": "Book Swaps",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Abook-swaps-dae4d7d0",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:book-swaps-dae4d7d0",
+    "sourceName": "Book Swaps",
+    "near": "L3587",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-pool-2c95b801",
+  "title": "Pool at Jacob’s Tavern",
+  "theme": "Slow living",
+  "region": "Millport",
+  "minutes": 10,
+  "hook": "Find the mapped pool-table site at Jacob’s Tavern and check whether a game is available.",
+  "anchor": "Pool - Jacob's Tavern · Millport",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Apool-2c95b801"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Find the mapped pool-table site at Jacob’s Tavern and check whether a game is available.",
+  "maps": [
+   {
+    "id": "Qqd-pool-2c95b801",
+    "label": "Pool - Jacob's Tavern",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Apool-2c95b801",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:pool-2c95b801",
+    "sourceName": "Pool - Jacob's Tavern",
+    "near": "L3398",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-pool-a0f4cfa0",
+  "title": "Pool at Sands of Time",
+  "theme": "Slow living",
+  "region": "Waning Sands",
+  "minutes": 10,
+  "hook": "Visit the mapped pool-table venue.",
+  "anchor": "Pool - Sands Of Time · Waning Sands",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Apool-a0f4cfa0"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Visit the mapped pool-table venue. Play if the game offers an active table.",
+  "maps": [
+   {
+    "id": "Qqd-pool-a0f4cfa0",
+    "label": "Pool - Sands Of Time",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Apool-a0f4cfa0",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:pool-a0f4cfa0",
+    "sourceName": "Pool - Sands Of Time",
+    "near": "L1991",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-pool-4fa3d15f",
+  "title": "Pool at Delights",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "Stop at the mapped venue off Interstate 404 and look for an available pool table.",
+  "anchor": "Pool - Delights · Interstate 404, Port Gellhorn",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Apool-4fa3d15f"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Stop at the mapped venue off Interstate 404 and look for an available pool table.",
+  "maps": [
+   {
+    "id": "Qqd-pool-4fa3d15f",
+    "label": "Pool - Delights",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Apool-4fa3d15f",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:pool-4fa3d15f",
+    "sourceName": "Pool - Delights",
+    "near": "L1429",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-golf-6b2cb072",
+  "title": "Mount Hailes golf course",
+  "theme": "Slow living",
+  "region": "Leonard",
+  "minutes": 15,
+  "hook": "Head to the mapped golf site and look for golf activity or a place to enjoy the course.",
+  "anchor": "Mount Hailes Golf Course · Leonard County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Agolf-6b2cb072"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped golf site and look for golf activity or a place to enjoy the course.",
+  "maps": [
+   {
+    "id": "Qqd-golf-6b2cb072",
+    "label": "Mount Hailes Golf Course",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Agolf-6b2cb072",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:golf-6b2cb072",
+    "sourceName": "Mount Hailes Golf Course",
+    "near": "L4479",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-golf-5bc633f2",
+  "title": "Leaf Links golf course",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "hook": "Visit the mapped Leaf Links course and check for an available golf activity.",
+  "anchor": "Leaf Links Golf Course · Leaf Links, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Agolf-5bc633f2"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Visit the mapped Leaf Links course and check for an available golf activity.",
+  "maps": [
+   {
+    "id": "Qqd-golf-5bc633f2",
+    "label": "Leaf Links Golf Course",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Agolf-5bc633f2",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:golf-5bc633f2",
+    "sourceName": "Leaf Links Golf Course",
+    "near": "L533",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-mini-golf-89bdd2ce",
+  "title": "King Gator Adventure Golf",
+  "theme": "Slow living",
+  "region": "Buckskin",
+  "minutes": 15,
+  "hook": "Find the marked Buckskin mini-golf site and see whether its activity is available.",
+  "anchor": "King Gator Adventure Golf · Buckskin",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Amini-golf-89bdd2ce"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Find the marked Buckskin mini-golf site and see whether its activity is available.",
+  "maps": [
+   {
+    "id": "Qqd-mini-golf-89bdd2ce",
+    "label": "King Gator Adventure Golf",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Amini-golf-89bdd2ce",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:mini-golf-89bdd2ce",
+    "sourceName": "King Gator Adventure Golf",
+    "near": "L1829",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-gyms-50d812df",
+  "title": "Aichi outdoor gym",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Locate the mapped outdoor gym and check which exercise interactions are available.",
+  "anchor": "Aichi Condominiums Outdoor Gym · Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Agyms-50d812df"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Locate the mapped outdoor gym and check which exercise interactions are available.",
+  "maps": [
+   {
+    "id": "Qqd-gyms-50d812df",
+    "label": "Aichi Condominiums Outdoor Gym",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Agyms-50d812df",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:gyms-50d812df",
+    "sourceName": "Aichi Condominiums Outdoor Gym",
+    "near": "L3",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-gyms-7143e755",
+  "title": "Muscle Sands",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Head to the mapped beach gym for an exercise stop if it is accessible.",
+  "anchor": "Muscle Sands · Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Agyms-7143e755"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped beach gym for an exercise stop if it is accessible.",
+  "maps": [
+   {
+    "id": "Qqd-gyms-7143e755",
+    "label": "Muscle Sands",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Agyms-7143e755",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:gyms-7143e755",
+    "sourceName": "Muscle Sands",
+    "near": "L1015",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-fishing-3384c45b",
+  "title": "Tiger grouper spot",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 15,
+  "hook": "Follow the mapped fishing point.",
+  "anchor": "Tiger Grouper · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-3384c45b"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Follow the mapped fishing point; if on water, use suitable transport, then check whether fishing is available. The species is a source label, not a guaranteed catch.",
+  "maps": [
+   {
+    "id": "Qqd-fishing-3384c45b",
+    "label": "Tiger Grouper",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Afishing-3384c45b",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:fishing-3384c45b",
+    "sourceName": "Tiger Grouper",
+    "near": "",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-fishing-13da1b7c",
+  "title": "Black drum fishing spot",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 15,
+  "hook": "Head to the mapped fishing location and check for an accessible bank or boat approach.",
+  "anchor": "Black Drum · Port Gellhorn",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-13da1b7c"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped fishing location and check for an accessible bank or boat approach. Fish availability is not guaranteed.",
+  "maps": [
+   {
+    "id": "Qqd-fishing-13da1b7c",
+    "label": "Black Drum",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Afishing-13da1b7c",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:fishing-13da1b7c",
+    "sourceName": "Black Drum",
+    "near": "L309",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-fishing-ec959485",
+  "title": "Emerald Springs fishing",
+  "theme": "Slow living",
+  "region": "Emerald Springs",
+  "minutes": 15,
+  "hook": "Visit the marked redfin pickerel location and look for access to water.",
+  "anchor": "Redfin Pickerel · Emerald Springs",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-ec959485"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Visit the marked redfin pickerel location and look for access to water. The catch is not guaranteed.",
+  "maps": [
+   {
+    "id": "Qqd-fishing-ec959485",
+    "label": "Redfin Pickerel",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Afishing-ec959485",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:fishing-ec959485",
+    "sourceName": "Redfin Pickerel",
+    "near": "L5291",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-fishing-d6e70cb9",
+  "title": "Grassrivers fishing",
+  "theme": "Slow living",
+  "region": "Grassrivers",
+  "minutes": 15,
+  "hook": "Explore the mapped littlehead porgy fishing spot.",
+  "anchor": "Littlehead Porgy · Grassrivers, Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-d6e70cb9"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Explore the mapped littlehead porgy fishing spot; use suitable transport and check availability.",
+  "maps": [
+   {
+    "id": "Qqd-fishing-d6e70cb9",
+    "label": "Littlehead Porgy",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Afishing-d6e70cb9",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:fishing-d6e70cb9",
+    "sourceName": "Littlehead Porgy",
+    "near": "L772",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-fishing-259a1078",
+  "title": "Abismo Key fishing",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 15,
+  "hook": "Head to the mapped bluegill fishing point.",
+  "anchor": "Bluegill · Abismo Key",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Afishing-259a1078"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped bluegill fishing point; choose an accessible water approach. Catch is not guaranteed.",
+  "maps": [
+   {
+    "id": "Qqd-fishing-259a1078",
+    "label": "Bluegill",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Afishing-259a1078",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:fishing-259a1078",
+    "sourceName": "Bluegill",
+    "near": "L3757",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-base-jumps-dd15bcad",
+  "title": "Downtown base-jump site",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 15,
+  "hook": "Scout the mapped base-jump point, check for an available activity and appropriate in-game equipment.",
+  "anchor": "Base jump · Downtown, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abase-jumps-dd15bcad"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Scout the mapped base-jump point, check for an available activity and appropriate in-game equipment. No entrance or jump route is verified.",
+  "maps": [
+   {
+    "id": "Qqd-base-jumps-dd15bcad",
+    "label": "Base jump",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Abase-jumps-dd15bcad",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:base-jumps-dd15bcad",
+    "sourceName": "Base jump",
+    "near": "L437",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "qd-base-jumps-3bb7f46a",
+  "title": "Washington Beach jump site",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "hook": "Visit the mapped jump location and look for an available activity or view.",
+  "anchor": "Base jump · Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Abase-jumps-3bb7f46a"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Visit the mapped jump location and look for an available activity or view; access and equipment are not confirmed.",
+  "maps": [
+   {
+    "id": "Qqd-base-jumps-3bb7f46a",
+    "label": "Base jump",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Abase-jumps-3bb7f46a",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:base-jumps-3bb7f46a",
+    "sourceName": "Base jump",
+    "near": "L2200",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-013",
+  "title": "A real-world QR code",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "Inspect the poster for a scannable QR code.",
+  "anchor": "Easter Egg: QR Code (real website) · Vice City",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look at the QR graphic at the marked location; use the game's scan interaction if available.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-013",
+    "label": "A real-world QR code",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-013",
+    "sourceName": "Easter Egg: QR Code (real website)",
+    "near": "L432",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-014",
+  "title": "The familiar pest-control van",
+  "theme": "Cinema & cars",
+  "region": "Capri",
+  "minutes": 10,
+  "hook": "An old Los Santos business has a subtle cameo.",
+  "anchor": "Easter Egg: Bugstar Van · Capri",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the branded van parked by a fumigation tent.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-014",
+    "label": "The familiar pest-control van",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-014",
+    "sourceName": "Easter Egg: Bugstar Van",
+    "near": "L1617",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-025",
+  "title": "A familiar cartoon house",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A small Key Lento house may look familiar to animation fans.",
+  "anchor": "Brian and Lori's House · Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Compare the exterior of the marked residence with the cartoon reference.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-025",
+    "label": "A familiar cartoon house",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-025",
+    "sourceName": "Brian and Lori's House",
+    "near": "L503",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-029",
+  "title": "The morning after",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Find an abandoned party setup.",
+  "anchor": "Teens' Party Aftermath · Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Check the site for the remains of a house party without disturbing the surrounding scene.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-029",
+    "label": "The morning after",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-029",
+    "sourceName": "Teens' Party Aftermath",
+    "near": "L503",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-034",
+  "title": "The pink leopard dog",
+  "theme": "Slow living",
+  "region": "Capri",
+  "minutes": 10,
+  "hook": "An unusually styled dog and its miniature home.",
+  "anchor": "Pink Leopard Dog · Capri",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the doghouse and pink-patterned animal at the location.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-034",
+    "label": "The pink leopard dog",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-034",
+    "sourceName": "Pink Leopard Dog",
+    "near": "L3600",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-055",
+  "title": "A familiar neighbourhood",
+  "theme": "Cinema & cars",
+  "region": "Hamlet",
+  "minutes": 10,
+  "hook": "Look for a nod to San Andreas.",
+  "anchor": "Grove Street (San Andreas reference) · Hamlet",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Explore the marked street and look at its design rather than expecting a mission.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-055",
+    "label": "A familiar neighbourhood",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-055",
+    "sourceName": "Grove Street (San Andreas reference)",
+    "near": "L2096",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-079",
+  "title": "A message about the ocean",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "hook": "A cryptic piece of coastal graffiti.",
+  "anchor": "Leviathan Graffiti · Southwind",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Inspect the writing at the marked spot.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-079",
+    "label": "A message about the ocean",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-079",
+    "sourceName": "Leviathan Graffiti",
+    "near": "L4804",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-095",
+  "title": "A familiar turtle reference",
+  "theme": "Cinema & cars",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A small nod to the Teenage Mutant Ninja Turtles.",
+  "anchor": "Teenage Mutant Ninja Turtles Reference · Lummox County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Search the immediate marked spot for the visual reference.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-095",
+    "label": "A familiar turtle reference",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-095",
+    "sourceName": "Teenage Mutant Ninja Turtles Reference",
+    "near": "L2660",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-100",
+  "title": "A tiny disco",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "An absurd little party setup.",
+  "anchor": "Disco-Potty · Bobcat Key",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Inspect the portable toilet at the pin for party decorations.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-100",
+    "label": "A tiny disco",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-100",
+    "sourceName": "Disco-Potty",
+    "near": "L2890",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-102",
+  "title": "A barrel of bananas",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "A strange cargo inside a car.",
+  "anchor": "Banana Robber's Car · Watson Bay",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the vehicle at the marker and inspect the open trunk if it is accessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-102",
+    "label": "A barrel of bananas",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-102",
+    "sourceName": "Banana Robber's Car",
+    "near": "L775",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-106",
+  "title": "Football with a dog",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "A tiny interaction away from the usual city chaos.",
+  "anchor": "Mini Football With Dog · Orchard Ave, Port Gellhorn",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Find the dog and ball; try the ball interaction if prompted.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-106",
+    "label": "Football with a dog",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-106",
+    "sourceName": "Mini Football With Dog",
+    "near": "L3308",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-111",
+  "title": "The action-figure billboard",
+  "theme": "Hidden places",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "A billboard hiding a collection of miniature figures.",
+  "anchor": "Gnomes and Action Figures (billboard) · I-404, Port Gellhorn",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look along and above the billboard for figurines; viewing from the ground may suffice.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-111",
+    "label": "The action-figure billboard",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-111",
+    "sourceName": "Gnomes and Action Figures (billboard)",
+    "near": "L1437",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-112",
+  "title": "Megamundo studios",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "Visit an in-game television studio location.",
+  "anchor": "Megamundo Studios · Catalan Blvd, Downtown, Vice City",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the studio's branding and entrance from the public approach.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-112",
+    "label": "Megamundo studios",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-112",
+    "sourceName": "Megamundo Studios",
+    "near": "L208",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-115",
+  "title": "The alien-costume dog",
+  "theme": "Slow living",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "A peculiar animal sighting.",
+  "anchor": "Dog in an Alien Costume · Ambrosia",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the costumed dog; try a WAiNK scan if the game offers it.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-115",
+    "label": "The alien-costume dog",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-115",
+    "sourceName": "Dog in an Alien Costume",
+    "near": "L4202",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-116",
+  "title": "A very unusual cupboard",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "An unexpected discovery in a building by the dam.",
+  "anchor": "Crocodile in a Cupboard · Kelly County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "At the mapped building near the dam, look inside the cupboard if access is available.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-116",
+    "label": "A very unusual cupboard",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-116",
+    "sourceName": "Crocodile in a Cupboard",
+    "near": "L4797",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-118",
+  "title": "The crocodile-mouth aircraft",
+  "theme": "Cinema & cars",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "An aircraft with distinctive nose art.",
+  "anchor": "Plane With a Crocodile Mouth · Watson Bay",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for a white plane with reptile-themed paint on its nose.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-118",
+    "label": "The crocodile-mouth aircraft",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-118",
+    "sourceName": "Plane With a Crocodile Mouth",
+    "near": "L1561",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-121",
+  "title": "Pizza on the roof",
+  "theme": "Cinema & cars",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "A small TV reference best spotted from above.",
+  "anchor": "Pizza on the Roof (Breaking Bad reference) · Ambrosia",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look up at the roof for an out-of-place pizza.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-121",
+    "label": "Pizza on the roof",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-121",
+    "sourceName": "Pizza on the Roof (Breaking Bad reference)",
+    "near": "L1338",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-128",
+  "title": "The music-studio demo",
+  "theme": "Music",
+  "region": "Capri",
+  "minutes": 10,
+  "hook": "A synthesizer reportedly plays familiar themes.",
+  "anchor": "Synthesizer Demo (music studio) · Capri",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look on the second floor for the studio and its demo control, only if the interior is accessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-128",
+    "label": "The music-studio demo",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-128",
+    "sourceName": "Synthesizer Demo (music studio)",
+    "near": "L3628",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-136",
+  "title": "The angler's workbench",
+  "theme": "Slow living",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "A possible way to uncover more fishing destinations.",
+  "anchor": "Fishing Spots List (garage workbench) · Watson Bay",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Inspect the workbench in the garage for a written list; read it if prompted.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-136",
+    "label": "The angler's workbench",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-136",
+    "sourceName": "Fishing Spots List (garage workbench)",
+    "near": "L5226",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-141",
+  "title": "Marshland workout",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A rustic gym tucked away in the wetlands.",
+  "anchor": "Marshland Gym · Grassrivers, Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the makeshift equipment and punching bag suspended from a tree.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-141",
+    "label": "Marshland workout",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-141",
+    "sourceName": "Marshland Gym",
+    "near": "L1457",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-142",
+  "title": "A fight-culture reference",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A small nod to an online fighting community.",
+  "anchor": "Streetbeefs easter egg · Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Inspect the cage panels for a fighter-of-the-year sign.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-142",
+    "label": "A fight-culture reference",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-142",
+    "sourceName": "Streetbeefs easter egg",
+    "near": "L1337",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-144",
+  "title": "A cat in uniform",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "An animal with a surprisingly official look.",
+  "anchor": "Police Cat · Kelly County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Find the cat and try a WAiNK scan if available.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-144",
+    "label": "A cat in uniform",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-144",
+    "sourceName": "Police Cat",
+    "near": "L3815",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-150",
+  "title": "The Coast Guard message",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A mysterious warning on an otherwise ordinary building.",
+  "anchor": "The Monsters Are Real (graffiti) · Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look near the Coast Guard station entrance for the message painted on the wall.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-150",
+    "label": "The Coast Guard message",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-150",
+    "sourceName": "The Monsters Are Real (graffiti)",
+    "near": "L276",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-153",
+  "title": "The coastal warning",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "Another small piece of Leonida's environmental storytelling.",
+  "anchor": "Sea Monster Graffiti · Watson Bay",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for sea-monster graffiti on the marked wall.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-153",
+    "label": "The coastal warning",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-153",
+    "sourceName": "Sea Monster Graffiti",
+    "near": "L3377",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-157",
+  "title": "A message on the pier",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "A curious clue on the waterfront.",
+  "anchor": "Simulation Message · Longship Dr, Watson Bay",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Walk the pier and examine its banner.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-157",
+    "label": "A message on the pier",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-157",
+    "sourceName": "Simulation Message",
+    "near": "L724",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-160",
+  "title": "The mannequin train",
+  "theme": "Supernatural",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A deserted rail scene with unsettling details.",
+  "anchor": "Mannequin Town · Lummox County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Inspect the derailed cars and the figures around them; no encounter is guaranteed.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-160",
+    "label": "The mannequin train",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-160",
+    "sourceName": "Mannequin Town",
+    "near": "L2498",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-167",
+  "title": "Mini golf above ground",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "A homemade putting setup in an unexpected place.",
+  "anchor": "Trailer Roof Mini Golf · Port Gellhorn",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look on the trailer roof for the small golf layout; only climb using accessible game routes.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-167",
+    "label": "Mini golf above ground",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-167",
+    "sourceName": "Trailer Roof Mini Golf",
+    "near": "L990",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-170",
+  "title": "The microwave mailbox",
+  "theme": "Hidden places",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "A very unconventional roadside mailbox.",
+  "anchor": "Microwave Mailbox · Port Gellhorn",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the appliance at the dirt-road entrance.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-170",
+    "label": "The microwave mailbox",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-170",
+    "sourceName": "Microwave Mailbox",
+    "near": "L3648",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-174",
+  "title": "Inflatable wildlife",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A playful bit of scenery among the branches.",
+  "anchor": "Inflatable Dangers · Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for inflatable reptiles and a cluster of ducks at the site.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-174",
+    "label": "Inflatable wildlife",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-174",
+    "sourceName": "Inflatable Dangers",
+    "near": "L3447",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-176",
+  "title": "The ball in a tree",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A small, easy-to-miss visual gag.",
+  "anchor": "Big Ball in a Tree · Lummox County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look up into the tree canopy at the marker.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-176",
+    "label": "The ball in a tree",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-176",
+    "sourceName": "Big Ball in a Tree",
+    "near": "L2497",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-182",
+  "title": "A pet tortoise",
+  "theme": "Slow living",
+  "region": "Rialto Islands",
+  "minutes": 10,
+  "hook": "An unusually colourful animal in a residential setting.",
+  "anchor": "Pet Gopher Tortoise · Rialto Islands",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the tortoise on the property if it is accessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-182",
+    "label": "A pet tortoise",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-182",
+    "sourceName": "Pet Gopher Tortoise",
+    "near": "L1875",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-186",
+  "title": "A familiar paper company",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "Office-comedy fans may recognise the business name.",
+  "anchor": "Gunther Griffin Paper Company · NW 8th St, Crosstown, Vice City",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the paper company's sign at the marked site.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-186",
+    "label": "A familiar paper company",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-186",
+    "sourceName": "Gunther Griffin Paper Company",
+    "near": "L6560",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-197",
+  "title": "A redemption-themed poster",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A tiny Rockstar-related visual joke.",
+  "anchor": "Rad Dads Redemption Tour Poster · Sunbelt Hwy, Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the tour poster and its wording.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-197",
+    "label": "A redemption-themed poster",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-197",
+    "sourceName": "Rad Dads Redemption Tour Poster",
+    "near": "L3176",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-204",
+  "title": "Classic GTA model cars",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Find miniature versions of older GTA vehicles.",
+  "anchor": "Toy Versions of 3D Universe Vehicles · Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Enter the surf and souvenir shop if open; search the rear display for toy vehicles.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-204",
+    "label": "Classic GTA model cars",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-204",
+    "sourceName": "Toy Versions of 3D Universe Vehicles",
+    "near": "L1197",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-206",
+  "title": "A dog at the motel",
+  "theme": "Slow living",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "A small animal encounter at a motel.",
+  "anchor": "Trapped Yorkshire Terrier (Midway Motel) · Ambrosia",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look toward the back of the laundry area; the report mentions roof access, but use normal entrances or skip if inaccessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-206",
+    "label": "A dog at the motel",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-206",
+    "sourceName": "Trapped Yorkshire Terrier (Midway Motel)",
+    "near": "L5843",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-212",
+  "title": "A familiar ship's relative",
+  "theme": "Cinema & cars",
+  "region": "Millport",
+  "minutes": 10,
+  "hook": "A maritime nod to GTA IV.",
+  "anchor": "Platypus Sister Ship · Millport",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Check the vessel's name and appearance from the mapped waterfront.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-212",
+    "label": "A familiar ship's relative",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-212",
+    "sourceName": "Platypus Sister Ship",
+    "near": "L4792",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-214",
+  "title": "The backyard water slide",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "A tiny recreational detail at a house.",
+  "anchor": "Pool Slide · Kelly County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for a ladder and slide beside the house, and try it only if accessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-214",
+    "label": "The backyard water slide",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-214",
+    "sourceName": "Pool Slide",
+    "near": "L4049",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-219",
+  "title": "A familiar fantasy-game poster",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "A fictional game poster tucked away indoors.",
+  "anchor": "Glory Souls II Poster · La Perle, Vice City",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the poster in an accessible fourth-floor apartment.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-219",
+    "label": "A familiar fantasy-game poster",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-219",
+    "sourceName": "Glory Souls II Poster",
+    "near": "L4356",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-221",
+  "title": "The colourful arcade",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "A reported temporary visual change in a shop.",
+  "anchor": "Arcade Machine Colours · Stockyard, Vice City",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Try the arcade machine if available and observe the room.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-221",
+    "label": "The colourful arcade",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-221",
+    "sourceName": "Arcade Machine Colours",
+    "near": "L1709",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-234",
+  "title": "A garage treadmill",
+  "theme": "Slow living",
+  "region": "Waning Sands",
+  "minutes": 10,
+  "hook": "A little everyday activity away from the street.",
+  "anchor": "Usable Treadmill (garage) · Waning Sands",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Check the garage for a treadmill and see whether an interaction is offered.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-234",
+    "label": "A garage treadmill",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-234",
+    "sourceName": "Usable Treadmill (garage)",
+    "near": "L1235",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-235",
+  "title": "A musical stretch of road",
+  "theme": "Music",
+  "region": "Leonard",
+  "minutes": 10,
+  "hook": "The road itself reportedly plays a familiar sound.",
+  "anchor": "Musical Road · Leonard County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Drive along the marked stretch and listen near the rumble strips; use a sensible in-game route.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-235",
+    "label": "A musical stretch of road",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-235",
+    "sourceName": "Musical Road",
+    "near": "L989",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-237",
+  "title": "A familiar TV boat",
+  "theme": "Cinema & cars",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "A waterfront reference to Dexter.",
+  "anchor": "Dexter's Boat (Slice of Life) · Oleander Blvd & Bonita Ct, Washington Island, Vice Beach",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the vessel named Lure Predator near the marked waterfront.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-237",
+    "label": "A familiar TV boat",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-237",
+    "sourceName": "Dexter's Boat (Slice of Life)",
+    "near": "L1807",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-239",
+  "title": "A surprise behind a door",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "A tiny unexpected wildlife moment.",
+  "anchor": "Toad Infestation · Vice-Dale County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the accessible room in the marked building; open the door if allowed.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-239",
+    "label": "A surprise behind a door",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-239",
+    "sourceName": "Toad Infestation",
+    "near": "L1357",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-241",
+  "title": "A house full of dogs",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "Visit a curious residential animal sighting.",
+  "anchor": "Dog's House · Sunbelt Hwy, Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the dogs in the accessible house.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-241",
+    "label": "A house full of dogs",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-241",
+    "sourceName": "Dog's House",
+    "near": "L1173",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-243",
+  "title": "The flamingo house",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "A bright pink visual oddity.",
+  "anchor": "Flamingo House · Vice-Dale County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for pink decorations and flamingo figures around the house.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-243",
+    "label": "The flamingo house",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-243",
+    "sourceName": "Flamingo House",
+    "near": "L1871",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-253",
+  "title": "Beach volleyball",
+  "theme": "Slow living",
+  "region": "Leonida",
+  "minutes": 10,
+  "hook": "A small seaside activity with a ball.",
+  "anchor": "Beach Volleyball · Belpoint",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Find the net by the beach tents and look for the blue-and-yellow ball.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-253",
+    "label": "Beach volleyball",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-253",
+    "sourceName": "Beach Volleyball",
+    "near": "L5733",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-254",
+  "title": "The wall of death",
+  "theme": "Cinema & cars",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A reported improvised stunt setup.",
+  "anchor": "Wall of Death · Gloriana Key",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look inside the tank for ramps and a motorcycle; use the setup if accessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-254",
+    "label": "The wall of death",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-254",
+    "sourceName": "Wall of Death",
+    "near": "L1285",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-263",
+  "title": "The scratched boat",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "hook": "A coastal wreck with an unusual detail.",
+  "anchor": "Flipped Boat with Scratch Marks · Leonida",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the buried or overturned boat on the Corsair Key shoreline.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-263",
+    "label": "The scratched boat",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-263",
+    "sourceName": "Flipped Boat with Scratch Marks",
+    "near": "L3750",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-266",
+  "title": "An odd bird sign",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A small sign that hints at a local mystery.",
+  "anchor": "\"No Bird Noises\" Sign · Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Inspect the weathered concrete pillar near the black SCOOP container.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-266",
+    "label": "An odd bird sign",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-266",
+    "sourceName": "\"No Bird Noises\" Sign",
+    "near": "L4000",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-267",
+  "title": "A strange small camp",
+  "theme": "Hidden places",
+  "region": "Watson Bay",
+  "minutes": 10,
+  "hook": "A reported counterculture campsite in Watson Bay.",
+  "anchor": "Dodos Rising Camp · Watson Bay",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the campsite and its distinctive signs or objects.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-267",
+    "label": "A strange small camp",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-267",
+    "sourceName": "Dodos Rising Camp",
+    "near": "L3599",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-269",
+  "title": "A crocodile fan's house",
+  "theme": "Hidden places",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "A very specific interior decorating preference.",
+  "anchor": "Crocodile Fan House · US-35, Ambrosia",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the reptile-themed pictures if the house is accessible.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-269",
+    "label": "A crocodile fan's house",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-269",
+    "sourceName": "Crocodile Fan House",
+    "near": "L403",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-easter-egg-272",
+  "title": "A party-sized portable toilet",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A remarkably over-decorated bathroom.",
+  "anchor": "Party Porta Potty · Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community map report",
+  "category": "Easter eggs",
+  "note": "Look for the portable toilet with a disco ball and party posters.",
+  "maps": [
+   {
+    "id": "Qdis-easter-egg-272",
+    "label": "A party-sized portable toilet",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community map report",
+    "sourceKey": "easter-egg-272",
+    "sourceName": "Party Porta Potty",
+    "near": "L4472",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-64604864",
+  "title": "Bonanza Giant",
+  "theme": "Slow living",
+  "region": "Moreau",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Bonanza Giant · Moreau",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-64604864"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Bonanza Giant at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-64604864",
+    "label": "Bonanza Giant",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-64604864",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-64604864",
+    "sourceName": "Landmarks: Bonanza Giant",
+    "near": "L2000",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-cd67110d",
+  "title": "Wreck of the Meerwunder",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Wreck of the Meerwunder · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-cd67110d"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Wreck of the Meerwunder at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-cd67110d",
+    "label": "Wreck of the Meerwunder",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-cd67110d",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-cd67110d",
+    "sourceName": "Curiosities: Wreck of the Meerwunder",
+    "near": "L4452",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-802b7bec",
+  "title": "C0-B8 Fairing",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: C0-B8 Fairing · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-802b7bec"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for C0-B8 Fairing at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-802b7bec",
+    "label": "C0-B8 Fairing",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-802b7bec",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-802b7bec",
+    "sourceName": "Curiosities: C0-B8 Fairing",
+    "near": "L4452",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-62a2c004",
+  "title": "Junkyard T-Rex",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Junkyard T-Rex · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-62a2c004"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Junkyard T-Rex at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-62a2c004",
+    "label": "Junkyard T-Rex",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-62a2c004",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-62a2c004",
+    "sourceName": "Sculptures: Junkyard T-Rex",
+    "near": "L2654",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-b0430ca4",
+  "title": "Tallaloko Amphitheater",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Tallaloko Amphitheater · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-b0430ca4"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Tallaloko Amphitheater at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-b0430ca4",
+    "label": "Tallaloko Amphitheater",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-b0430ca4",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-b0430ca4",
+    "sourceName": "Landmarks: Tallaloko Amphitheater",
+    "near": "L5863",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-454705ce",
+  "title": "Mother Rushwood",
+  "theme": "Slow living",
+  "region": "Millport",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Mother Rushwood · Millport",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-454705ce"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Mother Rushwood at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-454705ce",
+    "label": "Mother Rushwood",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-454705ce",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-454705ce",
+    "sourceName": "Sculptures: Mother Rushwood",
+    "near": "L2660",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-76112427",
+  "title": "Fairy Lane",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Fairy Lane · Grayson, Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-76112427"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Fairy Lane at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-76112427",
+    "label": "Fairy Lane",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-76112427",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-76112427",
+    "sourceName": "Curiosities: Fairy Lane",
+    "near": "L2104",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-3572cad9",
+  "title": "Kalaga Lookout",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Kalaga Lookout · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-3572cad9"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "photoTip": "Use a near tree or railing to frame the valley. Try a second shot with the horizon high in the frame.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ],
+  "note": "Look for Kalaga Lookout at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-3572cad9",
+    "label": "Kalaga Lookout",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-3572cad9",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-3572cad9",
+    "sourceName": "Landmarks: Kalaga Lookout",
+    "near": "L3820",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-37fdc8f9",
+  "title": "Grayson Cairns",
+  "theme": "Slow living",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Grayson Cairns · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-37fdc8f9"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Grayson Cairns at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-37fdc8f9",
+    "label": "Grayson Cairns",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-37fdc8f9",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-37fdc8f9",
+    "sourceName": "Landmarks: Grayson Cairns",
+    "near": "L3820",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-07acc4a3",
+  "title": "Imperial Spanish Ruins",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Imperial Spanish Ruins · Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-07acc4a3"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Imperial Spanish Ruins at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-07acc4a3",
+    "label": "Imperial Spanish Ruins",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-07acc4a3",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-07acc4a3",
+    "sourceName": "Curiosities: Imperial Spanish Ruins",
+    "near": "L3814",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-8fc5267c",
+  "title": "Hoffman Observatory",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Hoffman Observatory · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-8fc5267c"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Hoffman Observatory at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-8fc5267c",
+    "label": "Hoffman Observatory",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-8fc5267c",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-8fc5267c",
+    "sourceName": "Landmarks: Hoffman Observatory",
+    "near": "L529",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-66595514",
+  "title": "Thrillbilly Mascot",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Thrillbilly Mascot · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-66595514"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "photoTip": "Photograph the mascot from across the road, then move in low for a second frame that hides the buildings.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ],
+  "note": "Look for Thrillbilly Mascot at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-66595514",
+    "label": "Thrillbilly Mascot",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-66595514",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-66595514",
+    "sourceName": "Sculptures: Thrillbilly Mascot",
+    "near": "L2661",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-6917d7cc",
+  "title": "Howe Dairy Farm's Big Udder",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Howe Dairy Farm's Big Udder · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-6917d7cc"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Howe Dairy Farm's Big Udder at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-6917d7cc",
+    "label": "Howe Dairy Farm's Big Udder",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-6917d7cc",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-6917d7cc",
+    "sourceName": "Landmarks: Howe Dairy Farm's Big Udder",
+    "near": "L305",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-fea8d8b1",
+  "title": "Gellhorn Fun Fair",
+  "theme": "Slow living",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Gellhorn Fun Fair · Port Gellhorn",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-fea8d8b1"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Gellhorn Fun Fair at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-fea8d8b1",
+    "label": "Gellhorn Fun Fair",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-fea8d8b1",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-fea8d8b1",
+    "sourceName": "Landmarks: Gellhorn Fun Fair",
+    "near": "L295",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-05cfa3c6",
+  "title": "Neptune Rises",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Neptune Rises · Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-05cfa3c6"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Neptune Rises at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-05cfa3c6",
+    "label": "Neptune Rises",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-05cfa3c6",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-05cfa3c6",
+    "sourceName": "Sculptures: Neptune Rises",
+    "near": "L4862",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-b2200677",
+  "title": "Belville Topiary",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Belville Topiary · Belville",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-b2200677"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Belville Topiary at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-b2200677",
+    "label": "Belville Topiary",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-b2200677",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-b2200677",
+    "sourceName": "Curiosities: Belville Topiary",
+    "near": "L5576",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-dfeecac6",
+  "title": "Sky Ride",
+  "theme": "Slow living",
+  "region": "Emerald Springs",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Sky Ride · Emerald Springs",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-dfeecac6"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "photoTip": "Stand off to one side so the ride cuts across the sky on a diagonal. Leave space in front of the moving cabin.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ],
+  "note": "Look for Sky Ride at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-dfeecac6",
+    "label": "Sky Ride",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-dfeecac6",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-dfeecac6",
+    "sourceName": "Landmarks: Sky Ride",
+    "near": "L5291",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-796727d5",
+  "title": "Gimme All Your Oil",
+  "theme": "Slow living",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Gimme All Your Oil · Vice Decor District, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-796727d5"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Gimme All Your Oil at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-796727d5",
+    "label": "Gimme All Your Oil",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-796727d5",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-796727d5",
+    "sourceName": "Sculptures: Gimme All Your Oil",
+    "near": "L3115",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-bf43e4f0",
+  "title": "Camp Moonflower",
+  "theme": "Hidden places",
+  "region": "Emerald Springs",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Camp Moonflower · Emerald Springs",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-bf43e4f0"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Camp Moonflower at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-bf43e4f0",
+    "label": "Camp Moonflower",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-bf43e4f0",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-bf43e4f0",
+    "sourceName": "Curiosities: Camp Moonflower",
+    "near": "L6601",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-7c90e6ae",
+  "title": "Princess Robot Bubblegum Statue",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Princess Robot Bubblegum Statue · Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-7c90e6ae"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Princess Robot Bubblegum Statue at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-7c90e6ae",
+    "label": "Princess Robot Bubblegum Statue",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-7c90e6ae",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-7c90e6ae",
+    "sourceName": "Sculptures: Princess Robot Bubblegum Statue",
+    "near": "L6275",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-b432fc0e",
+  "title": "Vice Museum of Art Sculpture",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Vice Museum of Art Sculpture · Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-b432fc0e"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Vice Museum of Art Sculpture at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-b432fc0e",
+    "label": "Vice Museum of Art Sculpture",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-b432fc0e",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-b432fc0e",
+    "sourceName": "Sculptures: Vice Museum of Art Sculpture",
+    "near": "L1865",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-71fe6503",
+  "title": "Promotional Sand Vehicles",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Promotional Sand Vehicles · Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-71fe6503"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Promotional Sand Vehicles at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-71fe6503",
+    "label": "Promotional Sand Vehicles",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-71fe6503",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-71fe6503",
+    "sourceName": "Curiosities: Promotional Sand Vehicles",
+    "near": "L3352",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-ab48c0a5",
+  "title": "Large Lure",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Large Lure · Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-ab48c0a5"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Large Lure at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-ab48c0a5",
+    "label": "Large Lure",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-ab48c0a5",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-ab48c0a5",
+    "sourceName": "Sculptures: Large Lure",
+    "near": "L5135",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-b4840d4e",
+  "title": "Pixel Fountain",
+  "theme": "Slow living",
+  "region": "Leonida",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Pixel Fountain · Tequesta",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-b4840d4e"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Pixel Fountain at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-b4840d4e",
+    "label": "Pixel Fountain",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-b4840d4e",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-b4840d4e",
+    "sourceName": "Sculptures: Pixel Fountain",
+    "near": "L5134",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-753e01e3",
+  "title": "Mermaid Display",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Mermaid Display · Catalan Key",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-753e01e3"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Mermaid Display at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-753e01e3",
+    "label": "Mermaid Display",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-753e01e3",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-753e01e3",
+    "sourceName": "Curiosities: Mermaid Display",
+    "near": "L2220",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-4eefe39b",
+  "title": "Aqua Stadium",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Aqua Stadium · Gloriana Key",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-4eefe39b"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Aqua Stadium at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-4eefe39b",
+    "label": "Aqua Stadium",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-4eefe39b",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-4eefe39b",
+    "sourceName": "Landmarks: Aqua Stadium",
+    "near": "L735",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-ad2ba072",
+  "title": "Colossus",
+  "theme": "Slow living",
+  "region": "Vice City",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Colossus · Peacock Bay, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-ad2ba072"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Colossus at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-ad2ba072",
+    "label": "Colossus",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-ad2ba072",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-ad2ba072",
+    "sourceName": "Sculptures: Colossus",
+    "near": "L1723",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-f8d41c2c",
+  "title": "Pelican Valley Observation Tower",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Pelican Valley Observation Tower · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-f8d41c2c"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "photoTip": "Begin at the foot of the tower. Aim up through the supports, then step back to frame the full silhouette.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ],
+  "note": "Look for Pelican Valley Observation Tower at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-f8d41c2c",
+    "label": "Pelican Valley Observation Tower",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-f8d41c2c",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-f8d41c2c",
+    "sourceName": "Landmarks: Pelican Valley Observation Tower",
+    "near": "L609",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-2102ff86",
+  "title": "TriAngler Sculpture",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: TriAngler Sculpture · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-2102ff86"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for TriAngler Sculpture at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-2102ff86",
+    "label": "TriAngler Sculpture",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-2102ff86",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-2102ff86",
+    "sourceName": "Sculptures: TriAngler Sculpture",
+    "near": "L1825",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-420f132d",
+  "title": "Grassrivers Visitor Center Statue",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: Grassrivers Visitor Center Statue · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-420f132d"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Grassrivers Visitor Center Statue at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-420f132d",
+    "label": "Grassrivers Visitor Center Statue",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-420f132d",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-420f132d",
+    "sourceName": "Sculptures: Grassrivers Visitor Center Statue",
+    "near": "L625",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-eb9cccf3",
+  "title": "Vibrant Pond",
+  "theme": "Hidden places",
+  "region": "Grassrivers",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Vibrant Pond · Grassrivers",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-eb9cccf3"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Vibrant Pond at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-eb9cccf3",
+    "label": "Vibrant Pond",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-eb9cccf3",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-eb9cccf3",
+    "sourceName": "Curiosities: Vibrant Pond",
+    "near": "L3389",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-dce11bad",
+  "title": "Desert Island Piano",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Desert Island Piano",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-dce11bad"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "photoTip": "Frame the keyboard from one end with the water behind it. Step back until the shoreline separates from the lid.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ],
+  "note": "Look for Desert Island Piano at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-dce11bad",
+    "label": "Desert Island Piano",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-dce11bad",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-dce11bad",
+    "sourceName": "Curiosities: Desert Island Piano",
+    "near": "L3748",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-f5feb2ab",
+  "title": "Christmas House",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A mapped curiosity for a slower exploration session.",
+  "anchor": "Curiosities: Christmas House · Key Lento",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-f5feb2ab"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Christmas House at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-f5feb2ab",
+    "label": "Christmas House",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-f5feb2ab",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-f5feb2ab",
+    "sourceName": "Curiosities: Christmas House",
+    "near": "L871",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-40e2e0c7",
+  "title": "The Wonder Whale",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A piece of public art worth stopping for.",
+  "anchor": "Sculptures: The Wonder Whale · Key Lento",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-40e2e0c7"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for The Wonder Whale at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-40e2e0c7",
+    "label": "The Wonder Whale",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-40e2e0c7",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-40e2e0c7",
+    "sourceName": "Sculptures: The Wonder Whale",
+    "near": "L1039",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-waink-scans-08eef812",
+  "title": "Thicc Herbie",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 10,
+  "hook": "A source-mapped landmark to visit, photograph or scan.",
+  "anchor": "Landmarks: Thicc Herbie · Abismo Key",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Awaink-scans-08eef812"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Sightseeing",
+  "note": "Look for Thicc Herbie at the marked location. Try the WAiNK scan if it is offered; scan availability has not been tested.",
+  "maps": [
+   {
+    "id": "Qdis-waink-scans-08eef812",
+    "label": "Thicc Herbie",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Awaink-scans-08eef812",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:waink-scans-08eef812",
+    "sourceName": "Landmarks: Thicc Herbie",
+    "near": "L1427",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-d13eff59",
+  "title": "Drone race · Top Fun Drones (Moreau)",
+  "theme": "Odd jobs",
+  "region": "Leonida",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Top Fun Drones (Moreau) · Mount Kalaga National Park",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-d13eff59"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Top Fun Drones (Moreau). Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-d13eff59",
+    "label": "Drone race · Top Fun Drones (Moreau)",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-d13eff59",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-d13eff59",
+    "sourceName": "Top Fun Drones (Moreau)",
+    "near": "L3331",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-80bca74a",
+  "title": "Drone race · Rushwood Logging",
+  "theme": "Odd jobs",
+  "region": "Millport",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Rushwood Logging · Millport, Lummox County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-80bca74a"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Rushwood Logging. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-80bca74a",
+    "label": "Drone race · Rushwood Logging",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-80bca74a",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-80bca74a",
+    "sourceName": "Rushwood Logging",
+    "near": "L2485",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-dc03e0fb",
+  "title": "Drone race · Draper Island Terminal",
+  "theme": "Odd jobs",
+  "region": "Gellhorn",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Draper Island Terminal · Port Gellhorn",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-dc03e0fb"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Draper Island Terminal. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-dc03e0fb",
+    "label": "Drone race · Draper Island Terminal",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-dc03e0fb",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-dc03e0fb",
+    "sourceName": "Draper Island Terminal",
+    "near": "L536",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-46cc57a3",
+  "title": "Drone race · Red Apple Orchard",
+  "theme": "Odd jobs",
+  "region": "Kelly County",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Red Apple Orchard · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-46cc57a3"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Red Apple Orchard. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-46cc57a3",
+    "label": "Drone race · Red Apple Orchard",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-46cc57a3",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-46cc57a3",
+    "sourceName": "Red Apple Orchard",
+    "near": "L3816",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-85f3d863",
+  "title": "Drone race · Manifest Canyon",
+  "theme": "Odd jobs",
+  "region": "Kelly County",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Manifest Canyon · Kelly County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-85f3d863"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Manifest Canyon. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-85f3d863",
+    "label": "Drone race · Manifest Canyon",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-85f3d863",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-85f3d863",
+    "sourceName": "Manifest Canyon",
+    "near": "L4461",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-c2c962e1",
+  "title": "Drone race · Captain O'Malley Marina",
+  "theme": "Odd jobs",
+  "region": "Ambrosia",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Captain O'Malley Marina · Ambrosia",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-c2c962e1"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Captain O'Malley Marina. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-c2c962e1",
+    "label": "Drone race · Captain O'Malley Marina",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-c2c962e1",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-c2c962e1",
+    "sourceName": "Captain O'Malley Marina",
+    "near": "L930",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-8ec09c09",
+  "title": "Drone race · Evergreen Mall",
+  "theme": "Odd jobs",
+  "region": "Waning Sands",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Evergreen Mall · Waning Sands",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-8ec09c09"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Evergreen Mall. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-8ec09c09",
+    "label": "Drone race · Evergreen Mall",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-8ec09c09",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-8ec09c09",
+    "sourceName": "Evergreen Mall",
+    "near": "L6809",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-15ec6253",
+  "title": "Drone race · Vice Regal Hotel",
+  "theme": "Odd jobs",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Vice Regal Hotel · Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-15ec6253"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Vice Regal Hotel. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-15ec6253",
+    "label": "Drone race · Vice Regal Hotel",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-15ec6253",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-15ec6253",
+    "sourceName": "Vice Regal Hotel",
+    "near": "L1",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-c076b0a7",
+  "title": "Drone race · Leaf Links",
+  "theme": "Odd jobs",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Leaf Links · Leaf Links, Vice Beach",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-c076b0a7"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Leaf Links. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-c076b0a7",
+    "label": "Drone race · Leaf Links",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-c076b0a7",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-c076b0a7",
+    "sourceName": "Leaf Links",
+    "near": "L1322",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-8f50966f",
+  "title": "Drone race · Swampy Sal's Safari Park",
+  "theme": "Odd jobs",
+  "region": "Emerald Springs",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Swampy Sal's Safari Park · Emerald Springs",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-8f50966f"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Swampy Sal's Safari Park. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-8f50966f",
+    "label": "Drone race · Swampy Sal's Safari Park",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-8f50966f",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-8f50966f",
+    "sourceName": "Swampy Sal's Safari Park",
+    "near": "L5911",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-28f22476",
+  "title": "Drone race · Tisha-Wocka Flea Market",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Tisha-Wocka Flea Market · Tisha-Wocka, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-28f22476"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Tisha-Wocka Flea Market. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-28f22476",
+    "label": "Drone race · Tisha-Wocka Flea Market",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-28f22476",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-28f22476",
+    "sourceName": "Tisha-Wocka Flea Market",
+    "near": "L6355",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-a371bf5f",
+  "title": "Drone race · Capri Train Station",
+  "theme": "Odd jobs",
+  "region": "Capri",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Capri Train Station · Capri",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-a371bf5f"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Capri Train Station. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-a371bf5f",
+    "label": "Drone race · Capri Train Station",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-a371bf5f",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-a371bf5f",
+    "sourceName": "Capri Train Station",
+    "near": "L3636",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-80384e7a",
+  "title": "Drone race · Wildland Zoo",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Wildland Zoo · Vice-Dale County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-80384e7a"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Wildland Zoo. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-80384e7a",
+    "label": "Drone race · Wildland Zoo",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-80384e7a",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-80384e7a",
+    "sourceName": "Wildland Zoo",
+    "near": "L432",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-b75ce974",
+  "title": "Drone race · Shoreline Market",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Shoreline Market · Shoreline, Vice City",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-b75ce974"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Shoreline Market. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-b75ce974",
+    "label": "Drone race · Shoreline Market",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-b75ce974",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-b75ce974",
+    "sourceName": "Shoreline Market",
+    "near": "L1696",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-8a9f5ee7",
+  "title": "Drone race · Leonida RC Raceway",
+  "theme": "Odd jobs",
+  "region": "Mariana County",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Leonida RC Raceway · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-8a9f5ee7"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Leonida RC Raceway. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-8a9f5ee7",
+    "label": "Drone race · Leonida RC Raceway",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-8a9f5ee7",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-8a9f5ee7",
+    "sourceName": "Leonida RC Raceway",
+    "near": "L4596",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-drone-races-014f3a0e",
+  "title": "Drone race · Power Station North",
+  "theme": "Odd jobs",
+  "region": "Leonida",
+  "minutes": 15,
+  "hook": "Try a different view of the area at a reported Top Fun drone-race start.",
+  "anchor": "Power Station North · Peregrine Bay",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Adrone-races-014f3a0e"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Activities",
+  "note": "Head to the mapped drone-race start at Power Station North. Look for the activity prompt or marker; start a run if available.",
+  "maps": [
+   {
+    "id": "Qdis-drone-races-014f3a0e",
+    "label": "Drone race · Power Station North",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Adrone-races-014f3a0e",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:drone-races-014f3a0e",
+    "sourceName": "Power Station North",
+    "near": "L880",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-8ac631ea",
+  "title": "Sunken Fighter Plane",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Sunken Fighter Plane",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-8ac631ea"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for sunken fighter plane on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-8ac631ea",
+    "label": "Sunken Fighter Plane",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-8ac631ea",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-8ac631ea",
+    "sourceName": "Sunken Fighter Plane",
+    "near": "L826",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-f22ce262",
+  "title": "Sailboat Wreck",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Sailboat Wreck",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-f22ce262"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for sailboat wreck on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-f22ce262",
+    "label": "Sailboat Wreck",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-f22ce262",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-f22ce262",
+    "sourceName": "Sailboat Wreck",
+    "near": "L1825",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-29af9ab4",
+  "title": "Trolley Car Reefs",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Trolley Car Reefs",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-29af9ab4"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for trolley car reefs on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-29af9ab4",
+    "label": "Trolley Car Reefs",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-29af9ab4",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-29af9ab4",
+    "sourceName": "Trolley Car Reefs",
+    "near": "L274",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-5ce2b447",
+  "title": "Sunken Helicopter",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Sunken Helicopter · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-5ce2b447"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for sunken helicopter on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-5ce2b447",
+    "label": "Sunken Helicopter",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-5ce2b447",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-5ce2b447",
+    "sourceName": "Sunken Helicopter",
+    "near": "L4394",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-4585daa1",
+  "title": "Freighter Wreck",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Freighter Wreck",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-4585daa1"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for freighter wreck on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-4585daa1",
+    "label": "Freighter Wreck",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-4585daa1",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-4585daa1",
+    "sourceName": "Freighter Wreck",
+    "near": "L447",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-e577e983",
+  "title": "Underwater Hotel",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Underwater Hotel · Key Lento",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-e577e983"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for underwater hotel on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-e577e983",
+    "label": "Underwater Hotel",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-e577e983",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-e577e983",
+    "sourceName": "Underwater Hotel",
+    "near": "L3170",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-d95c1ed5",
+  "title": "Sunken Passenger Jet",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Sunken Passenger Jet",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-d95c1ed5"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for sunken passenger jet on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-d95c1ed5",
+    "label": "Sunken Passenger Jet",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-d95c1ed5",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-d95c1ed5",
+    "sourceName": "Sunken Passenger Jet",
+    "near": "L447",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-d9077006",
+  "title": "Wrecked Submarine",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Wrecked Submarine",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-d9077006"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for wrecked submarine on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-d9077006",
+    "label": "Wrecked Submarine",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-d9077006",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-d9077006",
+    "sourceName": "Wrecked Submarine",
+    "near": "L447",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-5ecbafcb",
+  "title": "Coral Farm",
+  "theme": "Hidden places",
+  "region": "Keys",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Coral Farm · Abismo Key",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-5ecbafcb"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for coral farm on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-5ecbafcb",
+    "label": "Coral Farm",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-5ecbafcb",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-5ecbafcb",
+    "sourceName": "Coral Farm",
+    "near": "L1461",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-fe354869",
+  "title": "Downed Private Jet",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Downed Private Jet · Mariana County",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-fe354869"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for downed private jet on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-fe354869",
+    "label": "Downed Private Jet",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-fe354869",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-fe354869",
+    "sourceName": "Downed Private Jet",
+    "near": "L1461",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "dis-underwater-88ad17cf",
+  "title": "Wrecked Galleon",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 20,
+  "hook": "A mapped underwater discovery for a dive away from the city.",
+  "anchor": "Wrecked Galleon",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Aunderwater-88ad17cf"
+  ],
+  "certainty": "Game-file map record (GTAVIMap)",
+  "category": "Underwater",
+  "note": "Navigate to the offshore marker by boat. Dive at the marked position and look for wrecked galleon on the seabed; the map does not specify depth.",
+  "maps": [
+   {
+    "id": "Qdis-underwater-88ad17cf",
+    "label": "Wrecked Galleon",
+    "kind": "point",
+    "provider": "GTA6Help / GTAVIMap",
+    "url": "https://gta6help.com/map/?place=game%3Aunderwater-88ad17cf",
+    "verification": "Game-file map record (GTAVIMap)",
+    "sourceKey": "game:underwater-88ad17cf",
+    "sourceName": "Wrecked Galleon",
+    "near": "L1461",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hunting-001",
+  "title": "Pelican Valley watch",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Scan the water’s edge for alligators before moving closer.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Wildlife",
+  "variable": true,
+  "note": "Scan the water’s edge for alligators before moving closer.",
+  "maps": [
+   {
+    "id": "Qfield-hunting-001",
+    "label": "Pelican Valley watch",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hunting-001",
+    "sourceName": "Pelican Valley Hunting Spot",
+    "near": "L3389",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hunting-002",
+  "title": "Grassrivers cats",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Pause near cover and look for movement from a Leonida panther.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Wildlife",
+  "variable": true,
+  "note": "Pause near cover and look for movement from a Leonida panther.",
+  "maps": [
+   {
+    "id": "Qfield-hunting-002",
+    "label": "Grassrivers cats",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hunting-002",
+    "sourceName": "Grassrivers Hunting Spot",
+    "near": "L4485",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hunting-003",
+  "title": "Big Pine bear watch",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Look across the clearing for a black bear before entering the trees.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Wildlife",
+  "variable": true,
+  "note": "Look across the clearing for a black bear before entering the trees.",
+  "maps": [
+   {
+    "id": "Qfield-hunting-003",
+    "label": "Big Pine bear watch",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hunting-003",
+    "sourceName": "Big Pine Hunting Spot",
+    "near": "L3441",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hunting-004",
+  "title": "Bobcat Key wildlife",
+  "theme": "Slow living",
+  "region": "Bobcat Key",
+  "minutes": 10,
+  "hook": "Watch for bobcats at the edge of the island vegetation.",
+  "anchor": "Bobcat Key",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Wildlife",
+  "variable": true,
+  "note": "Watch for bobcats at the edge of the island vegetation.",
+  "maps": [
+   {
+    "id": "Qfield-hunting-004",
+    "label": "Bobcat Key wildlife",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hunting-004",
+    "sourceName": "Bobcat Key Hunting Spot",
+    "near": "L2890",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hunting-005",
+  "title": "Gellhorn wildlife",
+  "theme": "Slow living",
+  "region": "Kelly County",
+  "minutes": 10,
+  "hook": "Search the ground cover for wild boar or white turkeys.",
+  "anchor": "Kelly County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Wildlife",
+  "variable": true,
+  "note": "Search the ground cover for wild boar or white turkeys.",
+  "maps": [
+   {
+    "id": "Qfield-hunting-005",
+    "label": "Gellhorn wildlife",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hunting-005",
+    "sourceName": "Gellhorn Hunting Spot",
+    "near": "L6224",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-random-event-005",
+  "title": "The flowering tree",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Look for a trunk with a human silhouette.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Chance encounters",
+  "variable": true,
+  "note": "Look for a trunk with a human silhouette. Inspect the flowers around its base.",
+  "maps": [
+   {
+    "id": "Qfield-random-event-005",
+    "label": "The flowering tree",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "random-event-005",
+    "sourceName": "Tree man",
+    "near": "L4468",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-random-event-059",
+  "title": "Motel visitor",
+  "theme": "Hidden places",
+  "region": "Gellhorn",
+  "minutes": 10,
+  "hook": "Check the bins outside the couple’s motel during Chapter 2.",
+  "anchor": "Historic Route 628, Gellhorn",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Chance encounters",
+  "conditional": true,
+  "variable": true,
+  "note": "Check the bins outside the couple’s motel during Chapter 2.",
+  "maps": [
+   {
+    "id": "Qfield-random-event-059",
+    "label": "Motel visitor",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "random-event-059",
+    "sourceName": "Dumpster Diver",
+    "near": "L306",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-random-event-244",
+  "title": "Between two trees",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Look for a drain between the trees and check the opening.",
+  "anchor": "Shorefront Ave, Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Chance encounters",
+  "variable": true,
+  "note": "Look for a drain between the trees and check the opening.",
+  "maps": [
+   {
+    "id": "Qfield-random-event-244",
+    "label": "Between two trees",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "random-event-244",
+    "sourceName": "Man in the Sewer",
+    "near": "L5703",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-random-event-443",
+  "title": "Outside the ice cream shop",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Pause at the drain grate outside the shop and listen.",
+  "anchor": "Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Chance encounters",
+  "variable": true,
+  "note": "Pause at the drain grate outside the shop and listen.",
+  "maps": [
+   {
+    "id": "Qfield-random-event-443",
+    "label": "Outside the ice cream shop",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "random-event-443",
+    "sourceName": "Voice in the Sewer",
+    "near": "L4834",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-random-event-749",
+  "title": "A bad review",
+  "theme": "Hidden places",
+  "region": "Ambrosia",
+  "minutes": 10,
+  "hook": "Listen for a customer complaining into her phone.",
+  "anchor": "Pine St, Ambrosia",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Chance encounters",
+  "variable": true,
+  "note": "Listen for a customer complaining into her phone. Stay nearby until the call ends.",
+  "maps": [
+   {
+    "id": "Qfield-random-event-749",
+    "label": "A bad review",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "random-event-749",
+    "sourceName": "Pissed Off Influencer",
+    "near": "L4234",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-056",
+  "title": "The simulation theorist",
+  "theme": "Hidden places",
+  "region": "Belville",
+  "minutes": 10,
+  "hook": "Check the garage for handwritten theories.",
+  "anchor": "Belville",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Check the garage for handwritten theories. Look for a repeating numeral.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-056",
+    "label": "The simulation theorist",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-056",
+    "sourceName": "Self-Aware NPC House",
+    "near": "L3871",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-088",
+  "title": "An unusual pair of horses",
+  "theme": "Hidden places",
+  "region": "Belville",
+  "minutes": 10,
+  "hook": "Look for two model horses outside.",
+  "anchor": "Belville",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Look for two model horses outside. Compare them with the figures indoors.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-088",
+    "label": "An unusual pair of horses",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-088",
+    "sourceName": "Mannequin House",
+    "near": "L3859",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-117",
+  "title": "Below the hotel",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "Check the drainage pipes beneath the hotel.",
+  "anchor": "Lummox County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Check the drainage pipes beneath the hotel. Look for crosses on the tunnel walls.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-117",
+    "label": "Below the hotel",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-117",
+    "sourceName": "Mysterious Hotel Sewer",
+    "near": "L2652",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-173",
+  "title": "A photograph of a tower",
+  "theme": "Hidden places",
+  "region": "Leonida",
+  "minutes": 10,
+  "hook": "Search the rooms of the deserted house for a picture of a watchtower.",
+  "anchor": "Leonida",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Search the rooms of the deserted house for a picture of a watchtower.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-173",
+    "label": "A photograph of a tower",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-173",
+    "sourceName": "Photo of Ulfsstaðr",
+    "near": "L2976",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-177",
+  "title": "Behind the fitness shoot",
+  "theme": "Hidden places",
+  "region": "Capri",
+  "minutes": 10,
+  "hook": "Inspect the garage workout equipment.",
+  "anchor": "Capri",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Inspect the garage workout equipment. Look for the lighting and camera setup.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-177",
+    "label": "Behind the fitness shoot",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-177",
+    "sourceName": "Influencer's Garage Gym",
+    "near": "L3628",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-183",
+  "title": "A busy garage",
+  "theme": "Hidden places",
+  "region": "Vice-Dale County",
+  "minutes": 10,
+  "hook": "Look inside the garage for rows of computers.",
+  "anchor": "Vice-Dale County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Look inside the garage for rows of computers. Count the phones on each desk.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-183",
+    "label": "A busy garage",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-183",
+    "sourceName": "Scam Call Center",
+    "near": "L1871",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-242",
+  "title": "Cooling problem",
+  "theme": "Hidden places",
+  "region": "Waning Sands",
+  "minutes": 10,
+  "hook": "Look for the garage fans and follow their direction to the racks.",
+  "anchor": "Waning Sands",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Interiors",
+  "note": "Look for the garage fans and follow their direction to the racks.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-242",
+    "label": "Cooling problem",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-242",
+    "sourceName": "Garage Server Farm",
+    "near": "L2733",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-247",
+  "title": "Rooftop fish market",
+  "theme": "Slow living",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Look above the apartments for a worktable and cooler.",
+  "anchor": "Thompson Ave, Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Photo stops",
+  "photoTip": "Focus on the worktable first. Lower the camera until the skyline sits just above the cooler.",
+  "tags": [
+   "photo stops",
+   "photography",
+   "camera"
+  ],
+  "note": "Look above the apartments for a worktable and cooler. Frame the rooftop against the skyline.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-247",
+    "label": "Rooftop fish market",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-247",
+    "sourceName": "Fish Roof",
+    "near": "L4982",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-028",
+  "title": "The warning on the wall",
+  "theme": "Supernatural",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Read the wall inside the marked room.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Mystery trail",
+  "note": "Read the wall inside the marked room. Look for a second building across from it.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-028",
+    "label": "The warning on the wall",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-028",
+    "sourceName": "Bird Cult Clue",
+    "near": "L4000",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-027",
+  "title": "The room across the way",
+  "theme": "Supernatural",
+  "region": "Mariana County",
+  "minutes": 10,
+  "hook": "Check the wall left of the door before inspecting the arrangement at the centre of the room.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Mystery trail",
+  "note": "Check the wall left of the door before inspecting the arrangement at the centre of the room.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-027",
+    "label": "The room across the way",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-027",
+    "sourceName": "Bird Cult Ritual",
+    "near": "L4000",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-133",
+  "title": "An echo in the street",
+  "theme": "Supernatural",
+  "region": "Grayson",
+  "minutes": 10,
+  "hook": "Wait on foot near the pin.",
+  "anchor": "Grayson",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Mystery trail",
+  "note": "Wait on foot near the pin. Listen for a feline call with an unusual echo.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-133",
+    "label": "An echo in the street",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-133",
+    "sourceName": "Ghost Cat Meow",
+    "near": "L3901",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-easter-egg-134",
+  "title": "Follow the black cat",
+  "theme": "Supernatural",
+  "region": "Grayson",
+  "minutes": 10,
+  "hook": "If a black cat appears in the street, keep it in sight and follow on foot.",
+  "anchor": "Grayson",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Mystery trail",
+  "note": "If a black cat appears in the street, keep it in sight and follow on foot.",
+  "maps": [
+   {
+    "id": "Qfield-easter-egg-134",
+    "label": "Follow the black cat",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "easter-egg-134",
+    "sourceName": "Ghost Bombay Cat",
+    "near": "L3809",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hidden-package-043",
+  "title": "Aviators in a hut",
+  "theme": "Hidden places",
+  "region": "Permit Keys",
+  "minutes": 10,
+  "hook": "Check the tabletop inside the small hut for a pair of aviators.",
+  "anchor": "Permit Keys",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Gear",
+  "note": "Check the tabletop inside the small hut for a pair of aviators.",
+  "maps": [
+   {
+    "id": "Qfield-hidden-package-043",
+    "label": "Aviators in a hut",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hidden-package-043",
+    "sourceName": "Aviator Sunglasses",
+    "near": "L5223",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-hidden-package-017",
+  "title": "Dive gear by the shack",
+  "theme": "Hidden places",
+  "region": "Permit Keys",
+  "minutes": 10,
+  "hook": "Look aboard the white boat next to the shack.",
+  "anchor": "Permit Keys",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Gear",
+  "note": "Look aboard the white boat next to the shack. Skip the black inflatable.",
+  "maps": [
+   {
+    "id": "Qfield-hidden-package-017",
+    "label": "Dive gear by the shack",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "hidden-package-017",
+    "sourceName": "Scuba Gear",
+    "near": "L5223",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-clothing-pickups-9071",
+  "title": "A spare dive tank",
+  "theme": "Hidden places",
+  "region": "Capri",
+  "minutes": 10,
+  "hook": "Face the pair of garages.",
+  "anchor": "Capri",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Gear",
+  "note": "Face the pair of garages. Check the rear of the one on the right.",
+  "maps": [
+   {
+    "id": "Qfield-clothing-pickups-9071",
+    "label": "A spare dive tank",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "clothing-pickups-9071",
+    "sourceName": "Scuba Gear",
+    "near": "L3615",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-parachuting-002",
+  "title": "Radio tower pack",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 10,
+  "hook": "Look for a parachute at the top of the radio tower.",
+  "anchor": "Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Gear",
+  "note": "Look for a parachute at the top of the radio tower.",
+  "maps": [
+   {
+    "id": "Qfield-parachuting-002",
+    "label": "Radio tower pack",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "parachuting-002",
+    "sourceName": "Parachute (radio tower)",
+    "near": "L3493",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-parachuting-003",
+  "title": "Effluvia rooftop",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Look for a parachute box on the roof of the Effluvia building.",
+  "anchor": "Ocean Beach, Vice Beach",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Gear",
+  "note": "Look for a parachute box on the roof of the Effluvia building.",
+  "maps": [
+   {
+    "id": "Qfield-parachuting-003",
+    "label": "Effluvia rooftop",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "parachuting-003",
+    "sourceName": "Parachute (Effluvia roof)",
+    "near": "L4892",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-parachuting-005",
+  "title": "Rooftop walkway",
+  "theme": "Hidden places",
+  "region": "Vice Beach",
+  "minutes": 10,
+  "hook": "Follow the raised walkway to its southeast end and check for a parachute box.",
+  "anchor": "Washington Beach, Vice Beach",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Gear",
+  "note": "Follow the raised walkway to its southeast end and check for a parachute box.",
+  "maps": [
+   {
+    "id": "Qfield-parachuting-005",
+    "label": "Rooftop walkway",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "parachuting-005",
+    "sourceName": "Parachute",
+    "near": "L5",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-standout-vehicle-002",
+  "title": "The bicycle in the woods",
+  "theme": "Cinema & cars",
+  "region": "Moreau",
+  "minutes": 10,
+  "hook": "Look for a large wooden figure in the forest near Bonanza and inspect what hangs from it.",
+  "anchor": "Moreau",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Rare rides",
+  "note": "Look for a large wooden figure in the forest near Bonanza and inspect what hangs from it.",
+  "maps": [
+   {
+    "id": "Qfield-standout-vehicle-002",
+    "label": "The bicycle in the woods",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "standout-vehicle-002",
+    "sourceName": "Del Perro Midsummer Erode",
+    "near": "L2000",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-standout-vehicle-006",
+  "title": "Moreau off-roader",
+  "theme": "Cinema & cars",
+  "region": "Lummox",
+  "minutes": 10,
+  "hook": "Check the garage at Nancy Buchanan’s Moreau residence.",
+  "anchor": "Lummox County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Rare rides",
+  "note": "Check the garage at Nancy Buchanan’s Moreau residence. Access may require a story clue.",
+  "maps": [
+   {
+    "id": "Qfield-standout-vehicle-006",
+    "label": "Moreau off-roader",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "standout-vehicle-006",
+    "sourceName": "Canis Nancy's Crawler",
+    "near": "L6242",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-treasure-003",
+  "title": "Santa Sierra salvage",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 25,
+  "hook": "After Kenton’s first three requests, check the wreck for a reported set of six artefacts.",
+  "anchor": "Mariana County",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Underwater",
+  "note": "After Kenton’s first three requests, check the wreck for a reported set of six artefacts.",
+  "maps": [
+   {
+    "id": "Qfield-treasure-003",
+    "label": "Santa Sierra salvage",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "treasure-003",
+    "sourceName": "Urca de Santa Sierra Treasure",
+    "near": "L447",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-treasure-004",
+  "title": "Cinco Torres salvage",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 25,
+  "hook": "After Kenton’s first three requests, explore the marked wreck for six reported artefacts.",
+  "anchor": "Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Underwater",
+  "note": "After Kenton’s first three requests, explore the marked wreck for six reported artefacts.",
+  "maps": [
+   {
+    "id": "Qfield-treasure-004",
+    "label": "Cinco Torres salvage",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "treasure-004",
+    "sourceName": "Urca de Cinco Torres Treasure",
+    "near": "L848",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-treasure-005",
+  "title": "Lujuriosa salvage",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 25,
+  "hook": "After Kenton’s first three requests, survey the shipwreck for a reported six-piece set.",
+  "anchor": "Key Lento",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Underwater",
+  "note": "After Kenton’s first three requests, survey the shipwreck for a reported six-piece set.",
+  "maps": [
+   {
+    "id": "Qfield-treasure-005",
+    "label": "Lujuriosa salvage",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "treasure-005",
+    "sourceName": "Nuestra Señora Lujuriosa Treasure",
+    "near": "L848",
+    "offset": 0
+   }
+  ]
+ },
+ {
+  "id": "field-treasure-006",
+  "title": "Below the huts",
+  "theme": "Hidden places",
+  "region": "Bobcat Key",
+  "minutes": 25,
+  "hook": "Find three huts grouped together.",
+  "anchor": "Bobcat Key",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "certainty": "Community report",
+  "category": "Underwater",
+  "note": "Find three huts grouped together. Dive beneath them and search for a doubloon.",
+  "maps": [
+   {
+    "id": "Qfield-treasure-006",
+    "label": "Below the huts",
+    "kind": "landmark",
+    "provider": "Open GTA 6 Map",
+    "url": "https://gta6.fbritoferreira.com/",
+    "verification": "Community report",
+    "sourceKey": "treasure-006",
+    "sourceName": "Gold Doubloon",
+    "near": "L2890",
+    "offset": 0
+   }
+  ]
+ }
+]

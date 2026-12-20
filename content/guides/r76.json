@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r76",
+  "title": "Outside the wire",
+  "theme": "Adventure",
+  "region": "Hamlet",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "The interesting part is outside the perimeter.",
+  "anchor": "Head north from Hamlet prison to the isolated barn.",
+  "prep": "",
+  "steps": [
+   "Inspect the plans on the wall and the floor by the generator."
+  ],
+  "retry": "Stay outside the prison grounds.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L4719",
+   "label": "Hamlet",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4719",
+   "near": "L4719"
+  }
+ ],
+ "anchor": "L4719"
+}

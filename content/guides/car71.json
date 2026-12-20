@@ -1,0 +1,62 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car71",
+  "title": "Showroom exit",
+  "region": "Vice City",
+  "anchor": "Sunrise Premium Autos, Southside",
+  "prep": "Key Cloner from Randy, unlocked in the Chapter 3 mission Clonin' Keys, Makin' Gs.",
+  "steps": [
+   "Find Sunrise Premium Autos on El Joven Boulevard at the north tip of Southside, next to an Illegal Goods Store.",
+   "Enter through the main door and go to the back of the showroom to the blue Banshee.",
+   "Approach the driver's door, select the clone option and finish the prompt.",
+   "Line the car up with the front glass and drive straight through the windows."
+  ],
+  "retry": "If the clone option is missing, finish Randy's Chapter 3 mission Clonin' Keys, Makin' Gs first. If you stall on the frame, reverse and realign.",
+  "hook": "Sunrise Premium Autos, Southside",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/banshee-showroom-smash",
+   "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "type": "Collectible",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Gamebrief does not list the showroom Banshee and cites one unverified Banshee at Sweet Bay Inn in Capri.",
+    "Allthings does not describe how to take the car."
+   ],
+   "note": "Trigger details single-source."
+  }
+ },
+ "maps": [
+  {
+   "id": "L1593",
+   "label": "Sunrise Premium Autos",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1593",
+   "near": "L1593"
+  }
+ ],
+ "anchor": "L1593"
+}

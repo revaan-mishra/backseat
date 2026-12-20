@@ -1,0 +1,41 @@
+{
+ "id": "car65",
+ "set": {
+  "prep": "Save first. Expect hostile guards, possibly a dog, at the back gate."
+ },
+ "addSources": [
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+ ],
+ "changes": [
+  "Sources confirm Sound4Sound in Stockyard and that the car is unlocked with no tracker; prep now notes guards at the back gate (not a pure walk-in)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Car is at Sound4Sound Studio, Stockyard, Vice City.",
+   "urls": [
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "No lock or tracker; just reach the studio and take it.",
+   "urls": [
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Trigger details (unlocked, no tracker) come from only one read page; the second read page gives location only.",
+   "Exact room and backdrop details come from one source only."
+  ],
+  "note": "Second site confirms location; trigger single-source."
+ }
+}

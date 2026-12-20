@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-017",
+  "title": "Julian Hall · Standard",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Tisha-Wocka, Vice City. Look for the office at the marked property.",
+  "anchor": "Tisha-Wocka, Vice City · About 160 m north of Bellissima Hair Salon",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 160 m north of Bellissima Hair Salon. Use the pin for the final approach.",
+   "Look for the office at the marked property.",
+   "Search inside the office instead of the exterior."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-f21f55dc",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Julian Hall · Standard in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Tisha-Wocka, Vice City"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-017",
+   "label": "Julian Hall · Standard",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-017",
+   "sourceName": "Vice City Flamingos card: Julian Hall",
+   "near": "L6355",
+   "offset": 0,
+   "cross": 5,
+   "other": "game:cards-flamingos-f21f55dc",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

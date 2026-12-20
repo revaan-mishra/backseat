@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-002",
+  "title": "Angel Cienfuegos · Pink",
+  "theme": "Hidden places",
+  "region": "Abismo Key",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Abismo Key. Stay at building level above the beach.",
+  "anchor": "Abismo Key · About 280 m southwest of Boat Ramp",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 280 m southwest of Boat Ramp. Use the pin for the final approach.",
+   "Stay at building level above the beach.",
+   "Follow the railing and inspect its base."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-af6a3935",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Angel Cienfuegos · Pink in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Abismo Key"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-002",
+   "label": "Angel Cienfuegos · Pink",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-002",
+   "sourceName": "Vice City Flamingos card: Angel Cienfuegos",
+   "near": "L1427",
+   "offset": 0,
+   "cross": 21,
+   "other": "game:cards-flamingos-af6a3935",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

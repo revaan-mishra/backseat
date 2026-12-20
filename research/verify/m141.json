@@ -1,0 +1,48 @@
+{
+ "set": {
+  "steps": [
+   "Wait for Tyler's message after both Bring Out the Chimp and Sisters of the Sea are finished.",
+   "Go to Watson Bay as Lucia, then drive to the fracking site southeast of Watson Bay and talk to the gate guard.",
+   "Hit the emergency button on the red building to set off the fire alarm, follow Tyler, and turn the two marked valves.",
+   "Climb to the upper platform and press the button that retracts the drill, then rush back to help Steve and run for the exit when prompted."
+  ],
+  "finish": "Twin Flames ends (no cash reward); Dodo, Rise! follows in the questline."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+ ],
+ "changes": [
+  "Removed 'accept the ride', which the page does not support; replaced with the gate guard, alarm, valves, drill and escape steps.",
+  "Corrected the final beat: the next chapter is Dodo, Rise!, not just an invitation."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Tyler's fracking site is near Watson Bay (southeast of it, per powerpyx).",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Tyler contacts you only after both Bring Out the Chimp and Sisters of the Sea are complete.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only powerpyx says Lucia must start it; keengamer does not mention a character.",
+   "Only powerpyx places the site southeast of Watson Bay."
+  ],
+  "note": "Independent sites; keengamer is a questline overview."
+ },
+ "id": "m141"
+}

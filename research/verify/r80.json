@@ -1,0 +1,49 @@
+{
+ "id": "r80",
+ "set": {
+  "prep": "Open the trunk before you register or sell the car. An off-road vehicle helps for the dirt road.",
+  "steps": [
+   "Take Rockledge Road to the south edge of Bonanza, north of the MacAlister Gold Mine.",
+   "Follow the dirt side road to its dead end at a house and a dark timber shed.",
+   "Enter the shed (gta6choices says force the side door; howtogta6 says it is unlocked).",
+   "Open the trunk of the rusty green '74 Vamos, take Lyle's H&L .38 and read the scrapbook.",
+   "Drive out through the shed doors."
+  ],
+  "retry": "If the main doors are shut, look for the side door. Collect trunk items before registering or selling the car.",
+  "finish": "You have Martha's Vamos, Lyle's revolver and the scrapbook; register it with Moses via the Chapter 2 free registration."
+ },
+ "changes": [
+  "Removed the assumption of a tool for the side entrance: pages disagree.",
+  "Added the revolver in the trunk and that the car can be lost if registered first.",
+  "gta6choices extends the story to Outlaw's Cabin; not added."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Bonanza, Lummox County: Rockledge Road, dead-end house and timber shed north of MacAlister Gold Mine.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts",
+    "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam, no mission; open trunk for revolver and scrapbook.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts",
+    "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/martha-and-lyle-hideouts",
+   "https://howtogta6.com/news/gta-6-marthas-vamos-where-to-find-the-free-outlaw-car-and-lyles-revolver"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gta6choices says the main doors are shut and a side door must be forced; howtogta6 says the car is unlocked and you walk in.",
+   "Scrapbook location disagrees: trunk (howtogta6) vs trunk, back of shed or workbench (gta6choices)."
+  ],
+  "note": "Two independent sites agree on place and trunk."
+ }
+}

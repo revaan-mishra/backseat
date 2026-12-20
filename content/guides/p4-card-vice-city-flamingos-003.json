@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-003",
+  "title": "Jude Flores · Standard",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Key Lento. Walk to the far end of the car park.",
+  "anchor": "Key Lento · About 40 m southwest of Key Lento Marina Club Office",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 40 m southwest of Key Lento Marina Club Office. Use the pin for the final approach.",
+   "Walk to the far end of the car park.",
+   "Search the right side as you face away from the entrance."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-f2c86d19",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Jude Flores · Standard in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Key Lento"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-003",
+   "label": "Jude Flores · Standard",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-003",
+   "sourceName": "Vice City Flamingos card: Jude Flores",
+   "near": "L1421",
+   "offset": 0,
+   "cross": 5,
+   "other": "game:cards-flamingos-f2c86d19",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

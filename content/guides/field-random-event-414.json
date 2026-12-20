@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "field-random-event-414",
+  "title": "A dare at the bridge",
+  "theme": "Hidden places",
+  "region": "Kelly County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Bring both characters and look for a pair at the bridge.",
+  "anchor": "Kelly County",
+  "prep": "Bring Jason and Lucia and use a car you can afford to lose.",
+  "steps": [
+   "Approach the marked bridge in Kelly County. Stop near the pair on the deck.",
+   "Listen to their challenge. Decide whether to leave the car and jump with your partner."
+  ],
+  "finish": "Mark discovered when you see the reported feature.",
+  "retry": "If nobody is there, confirm you are together on the road deck. No fixed spawn time is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Paired encounter",
+  "certainty": "Community report",
+  "mode": "Free roam",
+  "category": "Together",
+  "variable": true,
+  "spoiler": "The pair may drive away in your car, starting a chase.",
+  "type": "Encounter"
+ },
+ "maps": [
+  {
+   "id": "Qfield-random-event-414",
+   "label": "A dare at the bridge",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-414",
+   "sourceName": "Bridge Jump & Car Chase",
+   "near": "L2245",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r65",
+  "title": "Port of call",
+  "theme": "Cinema",
+  "region": "Lummox",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "A small detail on a very large hull.",
+  "anchor": "Walk the Millport waterfront in the far north.",
+  "prep": "",
+  "steps": [
+   "Read the name and numbers on the docked cargo ship. Think Liberty City."
+  ],
+  "retry": "Back away from the quay for a better angle.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr65-1",
+   "label": "Millport",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-649bf62a",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:drone-races-649bf62a",
+   "near": "L3792",
+   "sourceName": "Millport",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr65-1"
+}

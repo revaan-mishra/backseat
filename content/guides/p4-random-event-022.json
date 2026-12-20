@@ -1,0 +1,73 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-random-event-022",
+  "title": "A second visit to the marsh",
+  "theme": "Odd jobs",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Night",
+  "party": "Either",
+  "hook": "A howling voice carries across a swamp lake after dark.",
+  "anchor": "Mariana County, Grassrivers swamp; the pin is about 350 m west of Cannon Sound",
+  "prep": "Radio off, and drive slowly. She is not marked on the map and a sighting is never guaranteed.",
+  "steps": [
+   "Go to the pin in Mariana County after dark; the map pin is the starting point, not a confirmed meeting spot.",
+   "Drive slowly with the radio off and listen for a woman praying, then howling, across the water.",
+   "Park on the road and walk to the swamp's edge to meet her.",
+   "Let her finish talking.",
+   "For the second visit, wait a few in-game days (sleeping at a safehouse skips time), then return to the same stretch of road after dark."
+  ],
+  "retry": "If she is not there, try again on another night. Games.gg gives no exact hour and no reliable respawn interval.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464",
+   "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/",
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+  ],
+  "kind": "Chance encounter",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Chance encounters",
+  "finish": "Mark this stop when you find A second visit to the marsh.",
+  "variable": true,
+  "conditional": true,
+  "type": "Encounter",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+   ],
+   "conflicts": [
+    "Games.gg places her on Longneck Trail by Cottonmouth Lake; the map record puts the pin about 350 m west of Cannon Sound, and no readable page confirms that offset.",
+    "Search snippets of the unreadable Dexerto page mention three meetings; games.gg only describes a first and a second visit.",
+    "Only one readable site (games.gg) supports this, so it stays single-source."
+   ],
+   "note": "Only one readable article found; Dexerto is navigation-only and the map pages are unreadable."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qp4-random-event-022",
+   "label": "A second visit to the marsh",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "random-event-022",
+   "sourceName": "Witch of the Swamp",
+   "near": "L4466",
+   "offset": 0,
+   "cross": 47,
+   "other": "game:random-events-5fafe464",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

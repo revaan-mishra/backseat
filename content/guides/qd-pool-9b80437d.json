@@ -1,0 +1,70 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "qd-pool-9b80437d",
+  "title": "Pool at the Rusty Anchor",
+  "theme": "Slow living",
+  "region": "Keys",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Play a round of pool at a Key Lento dive bar.",
+  "anchor": "Pool - Rusty Anchor · Key Lento",
+  "prep": "Pool here is played against an NPC, and a small entry fee is reported when you take a cue. It can be played before or after the related story mission.",
+  "steps": [
+   "Enter the Rusty Anchor, the seafront dive bar in Key Lento.",
+   "Head toward the back of the bar near the band stage and find the pool table and cue rack.",
+   "At the cue rack, press L1 when the POOL CUE prompt appears to start a game."
+  ],
+  "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
+  "retry": "If no prompt appears, move closer to the cue rack by the table. One guide mentions a small fee for taking a cue, so check your cash.",
+  "sources": [
+   "https://gta6help.com/map/?place=game%3Apool-9b80437d",
+   "https://playermanual.com/guides/gta-6-activities-minigames-nightlife/",
+   "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+   "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/"
+  ],
+  "kind": "Activity",
+  "certainty": "Game-file map record (GTAVIMap)",
+  "mode": "Free roam",
+  "mapPhoto": null,
+  "category": "Activities",
+  "tags": [
+   "pool",
+   "repeatable",
+   "recreation"
+  ],
+  "type": "Activity",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+    "https://allthings.how/gta-6-rusty-anchor-bar-key-lento/"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Apool-9b80437d"
+   ],
+   "conflicts": [
+    "allthings.how mentions no fee or opponent while xboxplay.games reports an NPC opponent and small entry fee."
+   ],
+   "note": "Two independent readable sites; the xboxplay page gave no exact spot inside the bar."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qqd-pool-9b80437d",
+   "label": "Pool - Rusty Anchor",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Apool-9b80437d",
+   "verification": "Game-file map record (GTAVIMap)",
+   "sourceKey": "game:pool-9b80437d",
+   "sourceName": "Pool - Rusty Anchor",
+   "near": "L325",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qqd-pool-9b80437d"
+}

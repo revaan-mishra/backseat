@@ -1,0 +1,66 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m143",
+  "title": "An unusual roadside rescue",
+  "theme": "Odd jobs",
+  "region": "Vice City",
+  "minutes": 25,
+  "clock": "21:00 onwards (one guide says until 04:00)",
+  "party": "Either",
+  "hook": "A neon-night roadside interruption that becomes a full optional mission.",
+  "anchor": "Vice City — one reported roadside encounter in Balsero",
+  "prep": "A chance encounter you can miss • evening to night • Chapter 3 (one guide) or any chapter (the other) • a gun is recommended",
+  "steps": [
+   "From about 21:00, look on Vice City roads for a man in a fox or furry costume under a police helicopter. One guide places it in Crosstown on Miramar Drive opposite the Chapter 3 apartment; the other lists the road south-west of Bayside Apartments and the road north-east of Vice Vinyl. It is random.",
+   "Pull up and offer him a ride; the police kill him if you wait too long, which fails it for good (an ignored one can reappear after several in-game days).",
+   "Lose the wanted level, then drive to the hideout. One guide says a mansion on north Starfish Island; the other says the destination can vary.",
+   "Meet his friends in the garage and take the reward: the Furry DW-9 SMG or cash (about $12,500 to $15,000 depending on the guide)."
+  ],
+  "finish": "The rescue is over. The Furry DW-9 is reported as available only from this encounter.",
+  "retry": "If absent, return a different night. This is reportedly missable if the person is killed during the first encounter.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/furry-no-paws-clause",
+   "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/"
+  ],
+  "kind": "Chance side mission",
+  "certainty": "Multiple guides; missable",
+  "spoiler": "No Paws Clause: a choice between the Furry DW-9 SMG and cash.",
+  "mode": "Free roam",
+  "crossover": true,
+  "type": "Side mission",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/furry-no-paws-clause",
+    "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Where it appears: Crosstown (one guide) vs several roads in Vice City (the other). Earlier text gave the Balsero water tower, which neither page supports.",
+    "Chapter 3 or later (one guide) vs any chapter (the other).",
+    "Hideout: fixed at the Starfish Island mansion (one guide) vs may vary (the other).",
+    "Cash reward: $12,500 vs up to $15,000 depending on timing.",
+    "The 04:00 end time and “lose the wanted level” are stated by one guide only; “save first” appears in neither."
+   ],
+   "note": "The guides agree on what the encounter is and how it plays out but not on where it spawns."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qm143-1",
+   "label": "Reported roadside encounter",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "random-event-065",
+   "near": "L885",
+   "sourceName": "Fox Furry Cornered by Police",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qm143-1"
+}

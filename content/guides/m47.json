@@ -1,0 +1,78 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m47",
+  "title": "The pitch in Belville",
+  "theme": "Odd jobs",
+  "region": "Leonard",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Lucia",
+  "hook": "A small-time business venture comes with three increasingly peculiar errands.",
+  "anchor": "Andy’s home marker, Belville",
+  "prep": "Chapter 3 • Lucia • Mami Knows Best / Car Service complete",
+  "steps": [
+   "Play as Lucia in Chapter 3 until Andy calls, then texts her new Belville address.",
+   "Head to Andy's house in Belville. Take the welcome kit from the kitchen counter and deliver the package to the backyard table of a home in Waning Sands.",
+   "Return to Andy's, photograph her in the seating room, then take the next package to the Cellerica stall in the north Vice City market.",
+   "Go back again, take the package from her garage (a magazine sits beside it) and deliver it to a house in Ambrosia, putting it in the real homeowner's garage.",
+   "Keep playing as Lucia until Andy contacts you about Pay the Cellerica Fee."
+  ],
+  "finish": "You have made three deliveries; the welcome kit gives a Cellerica Cap and a Manifestick.",
+  "retry": "If Andy never calls, make sure Mami Knows Best and Car Service are done and keep playing as Lucia. At the Ambrosia door a man may claim the package; refusing him is quicker.",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-climbing-the-cellerichain-walkthrough-3-deliveries/"
+  ],
+  "kind": "Side story",
+  "certainty": "Walkthrough",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Keep playing as Lucia until Andy calls. This step works by phone.",
+    "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
+   ],
+   [
+    "Wait for Andy’s text as Lucia before heading to Belville.",
+    "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
+   ],
+   [
+    "After the initiation, play as Lucia until Cecilia contacts you in Vice City.",
+    "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/"
+   ],
+   [
+    "Wait for Cecilia again as Lucia. Look for the Leonard County marker.",
+    "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
+   ]
+  ],
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-climbing-the-cellerichain-walkthrough-3-deliveries/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The two pages read are close in structure and neither credits the other; treated as independent but wording similarity is noted.",
+    "Only PowerPyx describes the Waning Sands backyard women and the junkie at the Ambrosia door in detail."
+   ],
+   "note": "Independence judged from differing details; no credit between pages."
+  }
+ },
+ "maps": [
+  {
+   "id": "L164",
+   "label": "Belville Water Tower (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L164",
+   "near": "L164"
+  }
+ ],
+ "anchor": "L164"
+}

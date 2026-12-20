@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r103",
+  "title": "A monument to what?",
+  "theme": "Mystery",
+  "region": "Kelly County",
+  "minutes": 15,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Look for a number hiding in plain sight.",
+  "anchor": "Find the monument in Manifest Canyon.",
+  "prep": "",
+  "steps": [
+   "Walk around the structure and photograph its markings. Keep the result for the cabin near Lake Tallaloko."
+  ],
+  "retry": "The number alone cannot open the cabin. See the offshore research lead.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L1341",
+   "label": "Manifest Canyon",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1341",
+   "near": "L1341"
+  }
+ ],
+ "anchor": "L1341"
+}

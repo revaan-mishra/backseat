@@ -1,0 +1,71 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "x01",
+  "title": "A dream worth remembering",
+  "theme": "Supernatural",
+  "region": "Hamlet",
+  "minutes": 50,
+  "clock": "Any",
+  "party": "Solo",
+  "hook": "An encounter from the backroad follows you home.",
+  "anchor": "Safehouse, then South Point Airfield south of Hamlet",
+  "prep": "Chapter 2+ • finish the roadside UFO abduction near the Starlet Motel first • stay as the same character",
+  "steps": [
+   "Sleep at a safehouse as the abducted character, repeating as needed, until the alien-ship dream begins.",
+   "In the dream, crouch slowly past the egg room (moving fast breaks eggs). Note the four-digit code shown as bars above the keypad.",
+   "Still in the dream, press the console buttons until every light is white, then pull the lever.",
+   "Take milk from the left room, skip the middle door, and put the milk in the machine in the right room.",
+   "After waking, go to the fenced compound at the north end of the long airstrip south of Hamlet, beside a lattice radio mast. Climb the fence's left section or ram the gate, then climb to the roof hatch or go around the right side to the stairs.",
+   "Enter your own dream code at the keypad and take the lift down.",
+   "Repeat the console, lever and milk steps, then carry the small alien out via the lift promptly."
+  ],
+  "finish": "The alien is set down outside the compound and the UFO takes it.",
+  "retry": "Codes vary by dream; common results include 2314, 3142 and 2341, so use your own. Wall codes do not work until you have had the dream. Do not switch protagonists. Keep the airfield location in mind: the pin is approximate, so use the radio mast and airstrip as landmarks.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/alien-rescue-south-point-airfield",
+   "https://howtogta6.com/secrets/alien-rescue"
+  ],
+  "map": [
+   56.2,
+   74.5,
+   "J6"
+  ],
+  "kind": "Multi-stage encounter",
+  "certainty": "Community guides; some details disputed",
+  "spoiler": "A permanent increase to max Health, Stamina and Focus; one guide also lists the trophy The Truth Is Out There.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/alien-rescue-south-point-airfield",
+    "https://howtogta6.com/secrets/alien-rescue"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Keypad code differs between sources (2314, 3142, 2341) and may be randomized per save.",
+    "choices says the airfield is east of the Manatee Motel and notes one source only says south of the state; howtogta6 says between Hamlet and Cottonmouth Lake.",
+    "Only howtogta6 gives the trophy name and a specific button order (4, 3, 4, 3, 1); the Morse-code UFO detail is unconfirmed.",
+    "The abduction road and bunker pins are approximate per howtogta6."
+   ],
+   "note": "Neither page credits the other."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qx01-1",
+   "label": "Southpoint Airfield",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1562",
+   "near": "L4466"
+  }
+ ],
+ "anchor": "Qx01-1"
+}

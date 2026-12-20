@@ -1,0 +1,69 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-easter-egg-026",
+  "title": "Under the highway",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A dormant robot in a fenced compound hides a stash.",
+  "anchor": "Domestobot compound; map pin is about 30 m southeast of Levelheaded Machining Co., Balsero (xboxplay.games says Salton, south of Ammu-Nation)",
+  "prep": "Be ready to climb a fence and break a locked door. No special requirements are listed.",
+  "steps": [
+   "Find the fenced compound with the derelict building near the pin (one guide places it south of the Ammu-Nation in Salton).",
+   "Hop the metal fence at the compound boundary.",
+   "Climb the red bin leaning on the building to reach the roof, then drop into the courtyard.",
+   "Break open the locked door on the right and pass the inner doors to the room.",
+   "Stand in front of Domestobot, hold L2 and press R1 to make him open his chest."
+  ],
+  "retry": "Shooting him does nothing. If the compound is not at the pin, check Salton south of the Ammu-Nation, since the sources disagree on the area.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Aeaster-eggs-7dbfc0fd",
+   "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687"
+  ],
+  "kind": "Interior",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Interiors",
+  "finish": "Domestobot opens his chest; see the spoiler for the loot.",
+  "type": "Easter egg",
+  "spoiler": "Per xboxplay.games the chest holds roughly $3,000 in items: narcotics and Marked Bills (both sellable to a fence) and a Crowex Submerge watch collectible.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687"
+   ],
+   "unreadable": [
+    "https://gta6help.com/map/?place=game%3Aeaster-eggs-7dbfc0fd"
+   ],
+   "conflicts": [
+    "The map pin is by Levelheaded Machining Co. in Balsero, while xboxplay.games says Salton, south of the Ammu-Nation; no page connects Balsero to Domestobot.",
+    "Only xboxplay.games was readable, so location and trigger are single-source."
+   ],
+   "note": "One readable article; the other cited source is a map page that could not be read."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qp4-easter-egg-026",
+   "label": "Under the highway",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "easter-egg-026",
+   "sourceName": "Domestobot",
+   "near": "L5966",
+   "offset": 0,
+   "cross": 2,
+   "other": "game:easter-eggs-7dbfc0fd",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

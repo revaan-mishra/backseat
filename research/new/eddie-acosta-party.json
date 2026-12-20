@@ -1,0 +1,70 @@
+{
+ "slug": "eddie-acosta-party",
+ "group": "guide",
+ "title": "Attend Eddie Acosta's Party",
+ "hook": "A bar-side pitch turns into an invitation that may not be what it seems.",
+ "theme": "Odd jobs",
+ "type": "Side mission",
+ "kind": "Side story",
+ "mode": "Side stories",
+ "region": "Vice City",
+ "minutes": 15,
+ "clock": "Any",
+ "party": "Solo",
+ "anchor": "Eddie is met at the Y Hotel pool bar during Pool Day; the party is at Heathcliff Heights, central Vice City.",
+ "prep": "Chapter 4. Go alone, since your partner cannot join. Bring a vehicle.",
+ "steps": [
+  "Meet Eddie Acosta at the bar during the main mission Pool Day.",
+  "Wait a few in-game days for his text inviting you to a party at Heathcliff Heights.",
+  "Travel to the marked location in central Vice City on your own.",
+  "Enter the lobby; Eddie calls you automatically and meets you at the elevator.",
+  "Ride up to the rooftop, where he locks the door and makes his demand.",
+  "Choose whether to go along with his demand or refuse and leave by another route."
+ ],
+ "finish": "The mission ends once the rooftop encounter is resolved. Eddie has only this one quest.",
+ "retry": "The mission unlocks through Pool Day, so finish that first. You must attend as Jason or Lucia alone.",
+ "spoiler": "The party is not real; Eddie is pitching a crypto/NFT scheme. Paying gets you a worthless NFT image (powerpyx says $50,000, games.gg says $20,000). Refusing keeps the door shut: use the bicycle on the roof, ride up the solar panels to jump to the neighbouring roof, then take that building's elevator down (a parachute also works). Intimidating him in the lobby afterward makes him flee. No reward either way.",
+ "certainty": "Two guides agree on the trigger; the price differs",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+  "https://games.gg/grand-theft-auto-vi/guides/should-you-pay-or-refuse-eddie-acosta/"
+ ],
+ "pins": [
+  {
+   "id": "L150",
+   "label": "Heathcliff Heights, party venue",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Eddie is met at the Y Hotel pool bar; the party is at Heathcliff Heights in central Vice City.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/should-you-pay-or-refuse-eddie-acosta/"
+   ]
+  },
+  "trigger": {
+   "summary": "Unlocked in Chapter 4 by meeting Eddie during Pool Day, then a text invitation a few days later; attend alone.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/should-you-pay-or-refuse-eddie-acosta/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/should-you-pay-or-refuse-eddie-acosta/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The pay-up price is $50,000 on powerpyx but $20,000 on games.gg.",
+   "Only games.gg mentions the parachute alternative and the Family Savings effect.",
+   "Only powerpyx names the Y Hotel in Ocean Beach as the start; games.gg says the Y Hotel pool bar."
+  ],
+  "note": "Two independent sites; no mention of a time limit on either."
+ }
+}

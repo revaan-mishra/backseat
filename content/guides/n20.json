@@ -1,0 +1,70 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n20",
+  "title": "Rebuild Lucia's Leaked Look at the Thrift Store",
+  "theme": "Cinema & cars",
+  "region": "Hamlet",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Lucia",
+  "hook": "A two-piece shop-bought outfit recreates a famous early look of Lucia.",
+  "anchor": "Hamlet Thrift on Cicada Ave in Hamlet.",
+  "prep": "Play as Lucia and have about $40 in cash.",
+  "steps": [
+   "Switch to Lucia.",
+   "Travel to Hamlet Thrift in Hamlet.",
+   "Open the crop tops and buy the Long Sleeve Crop Top in Hot Pink.",
+   "Open the jeans and buy the Slim Fit Jeans in Dusty Blue Camo.",
+   "Optionally add white sneakers (Classic Sneakers, White Mono) and wear the pieces together."
+  ],
+  "finish": "Long Sleeve Crop Top (Hot Pink) and Slim Fit Jeans (Dusty Blue Camo) in Lucia's wardrobe.",
+  "retry": "Pick the right styles: similar cinched crop tops and bootcut jeans in other washes are different items. Do not confuse it with the pre-set Hamlet Thrift Ensemble outfit.",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/how-to-get-lucias-leak-outfit-in-grand-theft-auto-6/",
+   "https://criticalhits.com.br/dicas/gta-6-como-recriar-os-visuais-vazados-de-2022-de-lucia-e-jason/",
+   "https://meowdb.com/gta6/outfits/lucia",
+   "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
+   "https://www.gamepro.de/artikel/gta-6-lucias-outfit-nachbauen,3464574.html"
+  ],
+  "kind": "Outfit unlock",
+  "certainty": "Two guides; shop-bought, fixed items",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/how-to-get-lucias-leak-outfit-in-grand-theft-auto-6/",
+    "https://criticalhits.com.br/dicas/gta-6-como-recriar-os-visuais-vazados-de-2022-de-lucia-e-jason/",
+    "https://meowdb.com/gta6/outfits/lucia"
+   ],
+   "unreadable": [
+    "https://www.gamepro.de/artikel/gta-6-lucias-outfit-nachbauen,3464574.html",
+    "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/"
+   ],
+   "conflicts": [
+    "Critical Hits says the store is south of Vice City, while Games.gg and the map data place it in Hamlet.",
+    "Prices ($18 top, $19 jeans) come only from Games.gg; Critical Hits gives no prices.",
+    "Only Critical Hits mentions the white sneakers."
+   ],
+   "note": "Games.gg and Critical Hits appear independent; Meowdb only confirms the store exists and sells a separate pre-set ensemble."
+  }
+ },
+ "maps": [
+  {
+   "id": "L371",
+   "label": "Hamlet Thrift, Cicada Ave",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L371",
+   "near": "L371"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

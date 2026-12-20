@@ -1,0 +1,55 @@
+{
+ "id": "r45",
+ "set": {
+  "hook": "A long ladder climb ends in a short hidden cutscene.",
+  "clock": "Any",
+  "prep": "Allow time for a long ladder climb",
+  "steps": [
+   "Leave Hamlet heading north and find the tall Bluegrass radio mast inside its fenced base.",
+   "Climb the ladders all the way up; reports range from about 6-7 minutes to 10-15.",
+   "Find the large nest on a platform near the top.",
+   "Pick up one painted egg, walk to the open edge and throw it fully charged into open air."
+  ],
+  "finish": "A short cutscene plays with the egg landing on a passer-by's windscreen below.",
+  "retry": "Picking up or photographing the nest does not trigger it; the throw must clear the platform at full charge. howtogta6 mentions some players place the nest on another south Vice-Dale mast; the other page reports no dispute."
+ },
+ "addSources": [
+  "https://www.theclick.gg/gta-6-tv-tower-easter-egg-location/"
+ ],
+ "changes": [
+  "Removed the wide-photo step; theclick says photographing the nest does not trigger anything.",
+  "Painted objects are eggs and the trigger is a full-power throw from the top.",
+  "Removed the daylight requirement; neither page supports it.",
+  "Hook no longer promises a reward; pages report only the cutscene.",
+  "Climb time given as a range."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Tall Bluegrass antenna mast in south Vice-Dale County, just north of Hamlet.",
+   "urls": [
+    "https://howtogta6.com/secrets/painted-easter-egg",
+    "https://www.theclick.gg/gta-6-tv-tower-easter-egg-location/"
+   ]
+  },
+  "trigger": {
+   "summary": "Climb to the nest, take a painted egg and throw it off the platform to trigger a cutscene.",
+   "urls": [
+    "https://howtogta6.com/secrets/painted-easter-egg",
+    "https://www.theclick.gg/gta-6-tv-tower-easter-egg-location/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/secrets/painted-easter-egg",
+   "https://www.theclick.gg/gta-6-tv-tower-easter-egg-location/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Climb time: about seven minutes on howtogta6 versus 6-7 or 10-15 minutes on theclick.",
+   "howtogta6 flags a possible different southern Vice-Dale mast; theclick reports no location dispute.",
+   "howtogta6 says simply throw an egg; theclick specifies full charge from the top platform."
+  ]
+ }
+}

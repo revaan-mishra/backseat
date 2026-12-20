@@ -1,0 +1,28 @@
+{
+  "name": "backseat",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "dev": "npm run content && vite",
+    "build": "npm run content && vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate.mjs",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "lint": "eslint src scripts tests",
+    "check": "npm run lint && npm run validate && npm test",
+    "research:new": "node scripts/research/apply-new.mjs",
+    "research:verify": "node scripts/research/apply-verify.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "lit-html": "^3.3.3",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

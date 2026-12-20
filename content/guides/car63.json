@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car63",
+  "title": "Anime Akane",
+  "region": "Keys",
+  "anchor": "Key Lento — reported garage location; separate alternative in Capri",
+  "prep": "WAiNK for identification.",
+  "steps": [
+   "Use the Key Lento car pin near Heder’s Residence to find the mapped garage; the second pin is a different reported anime-wrap car in Capri.",
+   "Find a single-storey home with a partly raised attached garage. Crouch under the door.",
+   "Scan the car to confirm its edition before leaving."
+  ],
+  "retry": "If fully closed, look for an open prompt or the interior door from the house.",
+  "hook": "Dolphin Drive, northeast Key Lento",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/anime-akane-key-lento"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qcar63-1",
+   "label": "Key Lento vehicle location",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-091",
+   "near": "L503",
+   "sourceName": "Declasse Akane (Anime wrap)",
+   "offset": 0
+  },
+  {
+   "id": "Qcar63-2",
+   "label": "Alternative Capri garage",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-301",
+   "near": "L3844",
+   "sourceName": "Declasse Akane (Anime wrap)",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qcar63-1"
+}

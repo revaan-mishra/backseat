@@ -32,17 +32,21 @@ Choose **Around Me**, search for a landmark you recognise in the game and select
 
 ## Leonida, by the numbers
 
-| **2,738** map locations | **326** discoveries | **135** outfit recipes | **14** cinematic outings |
+| **2,784** map locations | **151** guides | **135** outfit recipes | **14** cinematic outings |
 | :---: | :---: | :---: | :---: |
-| Searchable, interactive Atlas | 73 guided · 196 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
+| Searchable, interactive Atlas | plus 187 map stops · 63 leads | Jason, Lucia & duo looks | A look, a ride and a route |
 
-Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **73 guided outings, 196 quick discoveries, and 57 research leads**. Browse by Easter eggs & mysteries (108 entries), side stories, activities (38), sightseeing (35), underwater discoveries (16), quick detours and guided outings. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped outing, and Atlas pins and route guides surface nearby discoveries by straight-line distance. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
+**Explore → Field collections** brings together discoveries by what you want to do. Track 24 Vice City Flamingos cards by player and colour, look for rare wildlife, or pick one of six photo compositions. Choose Flamingos in Play Session for a dedicated card run. Marking a card discovered updates your local count. Backseat cannot read your save.
+
+The 45 new discoveries use 46 additional map positions. All 24 card locations match a second map listing within 32 metres. Floor, entrance and access still matter. Conditional visits such as the storm at the monument are available to browse without entering the automatic session queue.
+
+Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **151 guides and 63 research leads**, plus **187 points of interest**: community-mapped stops such as viewpoints, activities, underwater sites and odd details. Points of interest are map pins with a short note, not walkthroughs: they have their own layer on the Atlas and in search, can be saved or marked discovered, and fill gaps in Play Sessions when no guide fits. Browse guides by Easter eggs & mysteries, side stories, activities, collectibles and Vice City Flamingos. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped guide, and Atlas pins and guide pages surface nearby places by straight-line distance. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
 
 ## Play Session — your next hour, planned
 
 Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting pin, an interest, and optional game-time and character constraints. Backseat creates up to three compatible, mapped stops within the estimated budget, prioritising nearby and source-supported outings.
 
-- Preview the itinerary before committing. Open the named stops to inspect directions.
+- Guides are preferred; quick map stops fill the gaps, which is what most 15-minute sessions are made of. Preview the itinerary before committing. Open the named stops to inspect directions.
 - Start or resume the next stop from Explore. Ride Mode guides you one instruction at a time.
 - Swap an unavailable stop, skip it, or explicitly mark it discovered. Your session persists on your device.
 - Estimates use straight-line distance and a travel allowance, not road routing or real-time game data. Story unlocks, encounter timings and availability remain unverified. A broad starting region assumes five minutes of initial travel.
@@ -51,7 +55,7 @@ Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting
 
 | Explore | What you can do |
 | :--- | :--- |
-| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 326 entries with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
+| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 214 guides and leads with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
 | **Ride Mode** | Use interactive maps that fit mapped stops, distinct source-precision markers, a named waypoint directory, and named orientation landmarks with straight-line bearings; then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
 | **Atlas** | Pan, pinch and zoom a shared map with named localities, distinct category symbols and a collapsible symbol guide. Search/filter before the map; expand clusters into a named list, inspect nearby reference landmarks and use a mapped Play Session start. |
 | **Wardrobe** | Browse film-inspired, streetwear, coastal, tailored and after-dark looks. See tagged clothing pieces, creator references, store names and known in-game prices. Save a look or attach your own screenshot locally. |
@@ -113,15 +117,15 @@ Backseat is an independent, community-researched fan companion, built around fre
 
 ### Under the hood
 
-Vanilla HTML, CSS and JavaScript · local browser storage · web app manifest · versioned service worker · GitHub Pages. Source is split into `index.html`, `styles.css`, `app.js`, `catalogue.js` and `atlas.webp`; run a local static server (e.g. `python3 -m http.server 8000`) inside the release folder for development. No build step or dependencies.
+Vanilla JavaScript (ES modules) built with Vite · local browser storage · web app manifest · generated service worker (vite-plugin-pwa) · GitHub Pages. Content lives in `content/` (one JSON file per guide, plus `pois.json`, places, outfits, scenes and `collections.json`); `npm run content` merges it into the runtime catalogue. Logic that does not touch the DOM (planner, store matching, progress migration) is in `src/lib/` with unit tests.
 
-For local use, clone the repository and serve its root with a static HTTP server:
+For local development, clone the repository (Node 20 or later):
 
 ```sh
-python3 -m http.server 8000
+npm install
+npm run dev      # http://127.0.0.1:5173
+npm run build    # production build in dist/
 ```
-
-Open `http://localhost:8000`. The live site and the repository use the same maintained build.
 
 ### Sources & credits
 
@@ -135,4 +139,4 @@ GTA VI Landmarks Data and Map Tiles © [GTADB.org and contributors](https://map.
 
 ### Release checks
 
-Run `node validate.cjs` from this directory with Node 20 or later. It checks IDs, map bounds, known source disagreements, relationships, HTTPS link format, syntax and offline shell integrity. It does not confirm network availability or in-game access.
+`npm run check` runs lint, content validation and unit tests. Validation checks IDs, map bounds, known source disagreements, relationships, guide types, regions, HTTPS link format and that curated collections point at real entries. `npm run research:new` and `npm run research:verify` apply researcher records from `research/` (see `research/PROTOCOL.md`); the rules for what counts as verified live in `scripts/research/lib.mjs`. `npm run e2e` runs the browser journeys against a production build in your installed Google Chrome. Neither confirms network availability or in-game access.

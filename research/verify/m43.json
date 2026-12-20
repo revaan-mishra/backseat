@@ -1,0 +1,54 @@
+{
+ "id": "m43",
+ "set": {
+  "party": "Jason",
+  "prep": "Dealer's Choice complete (Chapter 3) • $600–900 for a rental",
+  "steps": [
+   "Switch to Jason after Dealer's Choice and wait for Manuel's text adding you to the street-racing group chat.",
+   "Follow the new street-race meetup marker in Salton, Vice City.",
+   "Rent one of the three available cars for $600 to $900; the priciest performs best.",
+   "Finish the race by following the checkpoints; winning is not required to continue.",
+   "Watch the cutscene and talk with Yago afterwards.",
+   "Wait for Yago to contact Jason again."
+  ],
+  "finish": "You have run the introductory street race and met Yago; his next missions arrive by message.",
+  "retry": "If the marker is missing, confirm Dealer's Choice is done and you are playing Jason; the questline only starts as Jason."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/"
+ ],
+ "changes": [
+  "Party changed from Either to Jason: both pages say only Jason can start this mission.",
+  "Replaced the vague 'meet Yago via scripted introduction' with the race steps both pages describe.",
+  "Added that placing first is not needed to advance (KeenGamer) and removed the unsupported 'check the group chat for next marked race' line; Yago contacts Jason after a few days."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Street racing meetup in Salton, Vice City.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "After Dealer's Choice, Manuel texts Jason into a group chat; rent a car ($600-900) and race.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only KeenGamer lists talking to Santiago and choosing the Shoreline race.",
+   "Pages differ slightly on the top prize wording: PowerPyx says first place pays $3,000, KeenGamer says up to $3,000."
+  ],
+  "note": "Two independent sites agree on location and trigger."
+ }
+}

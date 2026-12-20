@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "edit5",
+  "title": "Double exposure",
+  "theme": "Photography",
+  "region": "Leonard",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Frame both palms square-on from across the street. Repeat at dusk with the garage in shadow.",
+  "anchor": "Walk the northern residential row in Belville.",
+  "prep": "",
+  "steps": [
+   "Match a pale yellow single-storey home with a broad garage and twin palms. Inspect the garage for notes."
+  ],
+  "retry": "Try daylight and compare the landscaping with the guide.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L164",
+   "label": "Belville (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L164",
+   "near": "L164"
+  }
+ ],
+ "anchor": "L164"
+}

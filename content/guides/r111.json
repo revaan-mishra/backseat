@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r111",
+  "title": "No signal",
+  "theme": "Mystery",
+  "region": "Bobcat Key",
+  "minutes": 30,
+  "clock": "Day",
+  "party": "Open",
+  "hook": "Something left behind on a remote beach.",
+  "anchor": "Search south of the offshore skeleton west of Bobcat Key.",
+  "prep": "",
+  "steps": [
+   "Land on SOS Island. Walk the waterline slowly looking for a device in the sand."
+  ],
+  "retry": "Try an overhead camera angle if small items blend in.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr111-1",
+   "label": "Bobcat Key offshore area",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aunderwater-0121bdb4",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:underwater-0121bdb4",
+   "near": "L4473",
+   "sourceName": "Bobcat Key Carcass",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr111-1"
+}

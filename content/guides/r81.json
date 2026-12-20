@@ -1,0 +1,65 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r81",
+  "title": "Motel matinee",
+  "theme": "Cinema & cars",
+  "region": "Vice Beach",
+  "minutes": 15,
+  "clock": "12:00 – 13:00 (end time disputed)",
+  "party": "Either",
+  "hook": "One door opens for a short film-inspired window.",
+  "anchor": "Sunlite Motel, Shore Drive, southern Ocean Beach",
+  "prep": "Arrive a little before noon • may need Vice Beach unlocked (about Chapter 3, per one guide)",
+  "steps": [
+   "Find Sunlite Motel on Shore Drive in southern Ocean Beach (red awning over the outside stairs). Arrive a little before noon.",
+   "Go up the outside stairs and try the first door (Apt 3C). It is locked. Make sure your character actually reaches for the handle.",
+   "Walk along the balcony, go down the far-end stairs (using the same stairs again can stop the event), then go to the street in front and let the scene play.",
+   "Go back up to the same door: it is now open. Step inside for the reward."
+  ],
+  "finish": "The scene has played and the room is open. A Little Friend W-10 silenced SMG and some cash are reported.",
+  "retry": "If the door opens with no scene, try again after an in-game day. Watch for a wanted level after the scene.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/scarface-sunlite-motel",
+   "https://howtogta6.com/news/gta-6-scarface-easter-egg-how-to-get-the-little-friend-w-10-smg-at-the-sunlite-m"
+  ],
+  "kind": "Hidden interaction",
+  "certainty": "Community guides",
+  "spoiler": "A Scarface chainsaw-room tribute with a unique silenced SMG (the Little Friend W-10) and cash.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Encounter",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/scarface-sunlite-motel",
+    "https://howtogta6.com/news/gta-6-scarface-easter-egg-how-to-get-the-little-friend-w-10-smg-at-the-sunlite-m"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "End of the window: 13:00 in both pages; other sources they cite say 14:00, 16:00 or later.",
+    "Chapter: no gate (one guide) vs about Chapter 3 / Vice Beach unlocked (the other).",
+    "Loot: cash and drugs (one guide) vs cash only (the other).",
+    "Earlier text said to stay in the scene until the window closes and mentioned a parking area; neither is in the pages read, and the sequence there is to leave and return to the door, so it was rewritten."
+   ],
+   "note": "The two guides follow nearly identical steps, which suggests a shared source, so they count as one."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr81-1",
+   "label": "Sunlite Motel",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-939c104f",
+   "verification": "community mapped point",
+   "sourceKey": "game:easter-eggs-939c104f",
+   "near": "L46",
+   "sourceName": "Scarface - Sunlite Motel",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr81-1"
+}

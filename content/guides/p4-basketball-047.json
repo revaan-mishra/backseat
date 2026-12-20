@@ -1,0 +1,45 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-basketball-047",
+  "title": "Above the docks",
+  "theme": "Slow living",
+  "region": "Vice-Dale County",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A basketball hoop sits above street level.",
+  "anchor": "Vice-Dale County · About 100 m northwest of Docks",
+  "prep": "Community pin. Access can depend on your save.",
+  "steps": [
+   "About 100 m northwest of Docks. Use the pin for the final approach.",
+   "Look for access to the second storey of the marked building.",
+   "Locate the open rooftop court and try a shot."
+  ],
+  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Activity",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Activities",
+  "finish": "Mark this stop when you find Above the docks.",
+  "type": "Activity"
+ },
+ "maps": [
+  {
+   "id": "Qp4-basketball-047",
+   "label": "Above the docks",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "basketball-047",
+   "sourceName": "Hoop 46 - Vice-Dale County",
+   "near": "L3245",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

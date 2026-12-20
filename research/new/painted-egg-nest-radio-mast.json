@@ -1,0 +1,37 @@
+{
+ "slug": "painted-egg-nest-radio-mast",
+ "group": "guide",
+ "title": "A nest at the top of the mast",
+ "hook": "The tallest red-and-white tower north of Hamlet has something unusual up top, and a throw to make.",
+ "theme": "Hidden places", "type": "Easter egg", "kind": "Easter egg",
+ "mode": "Free roam", "region": "Hamlet", "minutes": 15, "clock": "Any", "party": "Either",
+ "anchor": "The tall red-and-white radio mast in Bluegrass, just north of Hamlet in southern Vice-Dale County.",
+ "prep": "Save before climbing, since a fall is fatal. Avoid having a wanted level.",
+ "steps": [
+  "Drive to the base of the red-and-white radio mast north of Hamlet.",
+  "Climb the fence at the base.",
+  "Climb the ladders all the way to the top platform, which takes roughly five to eight minutes.",
+  "Look to the right on the top platform and find the nest.",
+  "Pick up one egg and aim it toward the road below.",
+  "Hold the throw button for full power and throw it clear of the platform.",
+  "Watch the short cutscene that follows."
+ ],
+ "finish": "A short cutscene plays; guides report no cash, weapon or trophy reward.",
+ "retry": "A weak throw may not trigger it, so throw with full power, and try another side of the platform if nothing happens. Eggs cannot be carried down the ladders; climbing down while holding one drops it.",
+ "spoiler": "The egg lands on the windscreen of a passing convertible whose driver, a real estate agent, is on the phone. A parachute near the nest lets you skip the climb down.",
+ "certainty": "Several guides; fixed location",
+ "sessionExcluded": false,
+ "sources": ["https://holdtoreset.com/where-to-find-the-easter-egg-in-gta-6/", "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets", "https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776", "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/"],
+ "pins": [{"id": "L264", "label": "Radio Mast, Bluegrass", "kind": "landmark"}],
+ "evidence": {
+  "location": {"summary": "All pages put the red-and-white tower in Bluegrass, just north of Hamlet.", "urls": ["https://holdtoreset.com/where-to-find-the-easter-egg-in-gta-6/", "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets", "https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776"]},
+  "trigger": {"summary": "Climb to the top, take a painted egg from the nest, and throw it off the platform to start a cutscene.", "urls": ["https://holdtoreset.com/where-to-find-the-easter-egg-in-gta-6/", "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets", "https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776"]}
+ },
+ "verification": {
+  "read": ["https://holdtoreset.com/where-to-find-the-easter-egg-in-gta-6/", "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets", "https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776"],
+  "unreadable": ["https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/"],
+  "sharedOrigin": false,
+  "conflicts": ["Climb time is given as about five to eight minutes depending on the page.", "One page says an influencer filming at the top blocks the parachute; the pages read directly do not mention it.", "Hold To Reset calls it a cell phone tower while the others call it a radio mast."],
+  "note": "Three different sites; the Dexerto page was navigation-only for the part fetched."
+ }
+}

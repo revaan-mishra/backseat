@@ -1,0 +1,76 @@
+{
+ "group": "routes",
+ "guide": {
+  "clock": "Any",
+  "party": "Either",
+  "prep": "Either character • free: both caps come from one visit • night or cloud makes the cube easier to see",
+  "mode": "Free roam",
+  "retry": "If the sky above the wall is empty, the vision has not started: use the bong first. If jumping does not break the cube, shoot it (or the other way round).",
+  "finish": "You have both caps; equip them from a safehouse wardrobe. One guide also mentions a small lockbox beside the bong.",
+  "followups": [],
+  "id": "n02",
+  "title": "Mario and Luigi’s caps",
+  "theme": "Hidden places",
+  "region": "Moreau",
+  "minutes": 10,
+  "kind": "Easter egg",
+  "type": "Easter egg",
+  "certainty": "Several guides; one first-hand report",
+  "hook": "Something is floating above the paper-mill ruins, and it drops two very familiar caps.",
+  "anchor": "Lawton Co. Paper Mill ruins, south Moreau (Lummox County), by the river north of Mount Kalaga National Park",
+  "steps": [
+   "Go to the ruined Lawton Co. Paper Mill on the river in south Moreau. A highway and a gas station lie just south of it, and the Water Wheel meditation spot is a nearby landmark.",
+   "In the lower ruins, find the blue-purple tarp at the foot of the graffiti brick wall and use the bong. Two guides say the hazy vision it causes reveals a pale, translucent cube above the ruins; the first-hand report only mentions climbing up.",
+   "Climb the broken brick wall, the planks and the ledge near the waterfall until you are beneath the cube.",
+   "Break it from below: jump up into it or shoot it (guides disagree on which works). Two caps drop: a pink-red J for Jason and a green L for Lucia."
+  ],
+  "spoiler": "A Super Mario-style floating block that releases a J cap and an L cap.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-mario-and-luigi-hats/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/",
+   "https://kotaku.com/gta-6-includes-a-mario-and-luigi-easter-egg-2000759536",
+   "https://insider-gaming.com/gta-6-mario-luigi-easter-egg-free-caps/",
+   "https://www.dexerto.com/wikis/gta-6/easter-eggs/super-mario-bros/"
+  ],
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-mario-and-luigi-hats/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/",
+    "https://kotaku.com/gta-6-includes-a-mario-and-luigi-easter-egg-2000759536"
+   ],
+   "unreadable": [
+    "https://insider-gaming.com/gta-6-mario-luigi-easter-egg-free-caps/",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/super-mario-bros/"
+   ],
+   "conflicts": [
+    "Revealing the cube: the bong is required in two guides; the first-hand report describes only climbing up.",
+    "Breaking it: jumping works in two guides but failed for the first-hand reporter; shooting works in two.",
+    "Where the caps land: on the brick ledge (one guide) or on the ground (another).",
+    "The lockbox and the night/cloud tip are single-source."
+   ],
+   "note": "Kotaku’s report is first-hand; the other two share many details and are counted as one."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qqd-easter-eggs-0cd15306",
+   "label": "Mario Block - Lawton Paper Mill",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-0cd15306",
+   "verification": "Reported map record (GTAVIMap); not checked in game",
+   "sourceKey": "game:easter-eggs-0cd15306",
+   "sourceName": "Mario Block - Lawton Paper Mill",
+   "near": "L1027",
+   "offset": 0,
+   "cross": 1,
+   "other": "easter-egg-044",
+   "conflict": false
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

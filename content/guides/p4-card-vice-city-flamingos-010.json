@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-010",
+  "title": "Harold Toye · Silver",
+  "theme": "Hidden places",
+  "region": "Grayson",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Grayson. Find the radio outside the house.",
+  "anchor": "Grayson · About 40 m south of U.S. National Mail Service",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 40 m south of U.S. National Mail Service. Use the pin for the final approach.",
+   "Find the radio outside the house.",
+   "Look down beside it before going indoors."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-fb8a56f5",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Harold Toye · Silver in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Grayson"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-010",
+   "label": "Harold Toye · Silver",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-010",
+   "sourceName": "Vice City Flamingos card: Harold Toye (Silver)",
+   "near": "L3901",
+   "offset": 0,
+   "cross": 4,
+   "other": "game:cards-flamingos-fb8a56f5",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

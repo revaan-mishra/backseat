@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r55",
+  "title": "Overboard",
+  "theme": "Oddities",
+  "region": "Keys",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "A reason to turn off the boat engine and listen.",
+  "anchor": "Take a boat west from Key Lento into Gambit Bay, grid K6.",
+  "prep": "",
+  "steps": [
+   "Swim away from the boat and the coast. Tread water for a few minutes."
+  ],
+  "retry": "Chance encounter. Try the open Gulf on a second attempt.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/secrets/jet-ski-dog"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L3450",
+   "label": "Gambit Bay",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3450",
+   "near": "L3450"
+  }
+ ],
+ "anchor": "L3450"
+}

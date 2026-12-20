@@ -1,0 +1,43 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r117",
+  "title": "Western paperback",
+  "theme": "Cinema",
+  "region": "Lummox",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "A little New Austin in the far north.",
+  "anchor": "Find Jacob’s Tavern in Millport by the Pay ’n’ Spray.",
+  "prep": "",
+  "steps": [
+   "Search the readable material in the bar for the Western novel. Open it and check the setting."
+  ],
+  "retry": "Use the interaction prompt before sitting down for pool.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr117-1",
+   "label": "Millport (area)",
+   "kind": "area",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Adrone-races-649bf62a",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:drone-races-649bf62a",
+   "near": "L3792",
+   "sourceName": "Millport",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr117-1"
+}

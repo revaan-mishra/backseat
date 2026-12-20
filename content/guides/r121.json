@@ -1,0 +1,60 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r121",
+  "title": "Dom’s Gauntlet",
+  "region": "Lummox",
+  "anchor": "Grayson, Sid Thompson’s house",
+  "prep": "",
+  "steps": [
+   "From the Grayson town marker, head northeast toward the railway along San Malo Bay.",
+   "Look among the wooden houses near the train station and the Pay 'n' Spray for Sid Thompson's house.",
+   "Go around the back and check the open wooden shed for a rusted light-blue '69 Gauntlet with a supercharger poking through the hood."
+  ],
+  "retry": "The car is behind the house, out of sight of the road. It is not locked.",
+  "hook": "Grayson, Sid Thompson’s house",
+  "minutes": 15,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "You have a free rusted Bravado Gauntlet Custom; it can be registered with Moses from Chapter 2 and resprayed black at the Grayson Pay 'n' Spray for the movie look.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "type": "Collectible",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside does not name Sid Thompson, the town marker or the railway; those details come from gta6choices only.",
+    "gtaside calls it Dom's Charger and does not mention a Gauntlet."
+   ],
+   "note": "Trigger details (unlocked, open shed) are from one site only."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr121-1",
+   "label": "Sid Thompson’s house",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-156",
+   "near": "L1602",
+   "sourceName": "Bravado DriveShaft Gauntlet",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr121-1"
+}

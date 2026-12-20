@@ -1,0 +1,92 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r108",
+  "title": "The missing pet",
+  "theme": "Supernatural",
+  "region": "Lummox",
+  "minutes": 30,
+  "clock": "Sightings at random; the final candle at night",
+  "party": "Either",
+  "hook": "Follow a strange sound at the edge of a small town.",
+  "anchor": "Grayson: Pay ’n’ Spray, slope near town, roadside store; then Benson Rentals",
+  "prep": "The WAiNK scanning app • the final candle only works at night • a daytime chase is fine if you return at night",
+  "steps": [
+   "Look for a black cat (named Bombay in one guide) in Grayson. It appears at random by the Pay ’n’ Spray or on the slope near town, at any time of day. Approach it and follow it until it vanishes.",
+   "You need to see it twice: sleep a day or two if it is gone. The next time it appears outside Benson Rentals.",
+   "Go into the open Benson Rentals office. Read the agent’s notepad on the reception table, scan the magazine near the candles under the Burn to Dust writing, and collect the cash at the back.",
+   "Leave by the front door and follow the cat past the Customer Parking Only sign, down the road and across the grass into the woods.",
+   "When WAiNK detects the cemetery, scan it. At night, light the last unlit candle by the stone slab; in daylight all the candles are unlit and it will not finish."
+  ],
+  "finish": "The cemetery scan adds a Curiosity. Guides also report a Zombie Deer tattoo style, cash, and a Focus buff from petting the cat.",
+  "retry": "Do not wait at the office before the two sightings. Cycle the three locations and sleep to reset. The final candle is night-only.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/grayson-pet-cemetery",
+   "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Community mystery",
+  "certainty": "Two guides; expanded route documented",
+  "spoiler": "A purported pet cemetery curiosity.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/grayson-pet-cemetery",
+    "https://www.gtaboom.com/gta-6-gomez-pet-cemetery-easter-egg-dbeb",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Earlier text gave three cat spots with clock times and a roadside store; the hands-on guide gives two spots (the Pay ’n’ Spray or the slope), random and any time of day.",
+    "Where the tattoo comes from: the Benson magazine (hands-on guide) or a longer route shown in a single video (the aggregator).",
+    "The second guide’s starting point is the Stone Hill shop, which the minimap labels Benson Rentals.",
+    "The index page confirms the cemetery exists but does not cover the cat; no “separate save” advice appears in any page, so it was removed."
+   ],
+   "note": "One guide is a first-hand playthrough; the aggregator cites others but not it."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr108-1",
+   "label": "First reported sighting",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-6b48bbb5",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-6b48bbb5",
+   "near": "L1602",
+   "sourceName": "Grayson Ghost Cat: Ghost Cat - Ledford Motorcycles",
+   "offset": 0
+  },
+  {
+   "id": "Qr108-2",
+   "label": "Alternative reported sighting",
+   "kind": "point",
+   "provider": "GTA6Help / GTAVIMap",
+   "url": "https://gta6help.com/map/?place=game%3Aeaster-eggs-f0ba7263",
+   "verification": "game-file location (GTAVIMap)",
+   "sourceKey": "game:easter-eggs-f0ba7263",
+   "near": "L4456",
+   "sourceName": "Grayson Ghost Cat: Ghost Cat - Marlin's Bait Shop",
+   "offset": 0
+  },
+  {
+   "id": "Qr108-3",
+   "label": "Later indoor location",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-070",
+   "near": "L3809",
+   "sourceName": "Satanic Room (Benson Real Estate office)",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr108-1"
+}

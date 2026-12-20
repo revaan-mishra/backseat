@@ -1,0 +1,64 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r75",
+  "title": "A mark on the tree",
+  "theme": "Slow living",
+  "region": "Ambrosia",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Duo",
+  "hook": "Leave a small mark together under a giant banyan.",
+  "anchor": "Old Goliath, grassy park behind Ambrosia Ammu-Nation",
+  "prep": "Jason with Lucia, both on foot in free roam • a knife may be needed (reports disagree) • no time of day limit",
+  "steps": [
+   "Go to the grassy plot behind the Ambrosia Ammu-Nation near the north-west edge of the area. One guide gives the corner of Magnolia Road and Sycamore Avenue.",
+   "Find the huge banyan with hanging roots inside a low rope fence. Both characters must be together on foot, with Lucia at the tree.",
+   "Step over the rope and walk round to the side of the trunk with old carvings until the Carve prompt appears. Reports disagree on whether a knife is needed; the gun store next door sells them."
+  ],
+  "finish": "A short scene with extra dialogue plays. A relationship boost is reported but not verified.",
+  "retry": "Try with Jason leading and Lucia beside him. Sources differ on whether a knife is necessary.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/old-goliath-tree-carving",
+   "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
+  ],
+  "kind": "Date / dialogue",
+  "certainty": "Multiple guides; equipment disputed",
+  "spoiler": "A J+L carving and reported relationship boost.",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "type": "Encounter",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/old-goliath-tree-carving",
+    "https://howtogta6.com/news/gta-6-old-goliath-tree-easter-egg-where-to-carve-j-l-in-ambrosia-and-what-you-ge"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Knife: needed per two cited sources, not mentioned by a third; the guides cannot settle it and one page runs a poll on it.",
+    "Availability: as soon as free roam opens (one guide) vs a story point where Jason and Lucia are together in free roam (the other).",
+    "Relationship boost: “large” in one, “noticeable” in the other, both flagged unverified.",
+    "Earlier text said to carve at the “trunk base” and to look at the trunk afterwards; neither is in the pages read."
+   ],
+   "note": "Both guides aggregate player reports and cite no tested run, so they count as one."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qr75-1",
+   "label": "Old Goliath tree",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-049",
+   "near": "L2412",
+   "sourceName": "Old Goliath Tree Carving",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qr75-1"
+}

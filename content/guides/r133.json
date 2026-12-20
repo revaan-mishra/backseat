@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r133",
+  "title": "Last pocket",
+  "theme": "Sports",
+  "region": "Gellhorn",
+  "minutes": 30,
+  "clock": "Night",
+  "party": "Open",
+  "hook": "Two ways to find a late pool opponent.",
+  "anchor": "Look at the map card for Delights Cabaret in Port Gellhorn.",
+  "prep": "",
+  "steps": [
+   "Check the pool table for a challenger. If closed, try Kowaachobee Cafe & Bar off the highway in Buckskin Swamp."
+  ],
+  "retry": "An empty table can still be playable. Named opponents count separately.",
+  "finish": "",
+  "sources": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "Qr133-1",
+   "label": "Delights",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L629",
+   "near": "L964"
+  }
+ ],
+ "anchor": "Qr133-1"
+}

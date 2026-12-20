@@ -1,0 +1,53 @@
+{
+ "id": "field-arcade-002",
+ "set": {
+  "hook": "Find a Bang For Your Buck arcade cabinet near Grayson.",
+  "anchor": "Grayson",
+  "prep": "Free to play. Cabinets sit outdoors in several towns.",
+  "steps": [
+   "Travel to the marked spot in Grayson and look along the outside of nearby buildings.",
+   "Walk up to the Bang For Your Buck cabinet and press the interact prompt (Triangle on PlayStation).",
+   "Shoot the bucks (deer with antlers) and avoid the does."
+  ],
+  "retry": "No readable page confirms a diner in Grayson; if you find no cabinet, the pin may be inexact. Known cabinets are outside Bargain World in Port Gellhorn and at Gator Plaza in Southside."
+ },
+ "addSources": [
+  "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
+  "https://libertycity.net/map/gta6/arcade-machines/"
+ ],
+ "changes": [
+  "Removed the 'side of the diner' placement; no readable page puts a cabinet at a Grayson diner.",
+  "Replaced the vague prompt step with how the cabinet is played, per allthings.how.",
+  "Noted libertycity.net lists 15 Bang For Your Buck cabinets without districts, so Grayson is unconfirmed."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Bang For Your Buck cabinets exist at several outdoor spots; none of the pages read place one in Grayson.",
+   "urls": []
+  },
+  "trigger": {
+   "summary": "Interact at the free cabinet to start the shooting game.",
+   "urls": [
+    "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
+   "https://libertycity.net/map/gta6/arcade-machines/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/",
+   "https://www.gtabase.com/gta-6/map/?feature=arcade"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "No readable page confirms a Grayson or diner location; a search snippet mentioned Dexerto listing one near Grayson but it was not read."
+  ],
+  "note": "Location unsupported by readable pages; trigger supported by two sites."
+ }
+}

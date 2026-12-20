@@ -1,0 +1,41 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "r118",
+  "title": "Back room service",
+  "theme": "Oddities",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Open",
+  "hook": "A forgotten appliance with an unusual input.",
+  "anchor": "Look for Logan’s Machine Shop signage on NW 17th Street in Salton.",
+  "prep": "",
+  "steps": [
+   "Search the warehouse rear storeroom for an old robot. Target it and try the rude hand gesture."
+  ],
+  "retry": "Make sure the gesture targets the robot itself.",
+  "finish": "",
+  "sources": [
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Earlier catalogue; not a full guided route",
+  "reference": true,
+  "mode": "Free roam",
+  "type": "Lead"
+ },
+ "maps": [
+  {
+   "id": "L218",
+   "label": "Salton (area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L218",
+   "near": "L218"
+  }
+ ],
+ "anchor": "L218"
+}

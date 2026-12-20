@@ -1,0 +1,48 @@
+{
+ "id": "car40",
+ "set": {
+  "prep": "Chapter 3 onward. Needs the Key Cloner; the car has an advanced tracker.",
+  "finish": "Confirm the Gold Rope Infernus. Registering it to keep costs 34,750."
+ },
+ "addSources": [
+  "https://meowdb.com/gta6/rare-cars",
+  "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+ ],
+ "changes": [
+  "Key Cloner is required, not optional, per meowdb and keengamer.",
+  "Added registration fee (both agree) and the carport-beside-the-porch detail."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "meowdb: house carport at the bend of Reservoir Street by the canal; keengamer: small house near the west side of Lake Leonida; gamebrief: outside a house in Ambrosia.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/gold-rope-infernus",
+    "https://meowdb.com/gta6/rare-cars",
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ]
+  },
+  "trigger": {
+   "summary": "meowdb and keengamer both say locked and alarmed, opened with a Key Cloner.",
+   "urls": [
+    "https://meowdb.com/gta6/rare-cars",
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://meowdb.com/gta6/rare-cars",
+   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "keengamer places the house in Kelly County north of Ambrosia and southeast of Ambrosia Speedway, while others say Ambrosia.",
+   "gamebrief mentions a Crosstown police garage for an Infernus but does not tie it to this car."
+  ],
+  "note": ""
+ }
+}

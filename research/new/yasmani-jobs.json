@@ -1,0 +1,100 @@
+{
+ "slug": "yasmani-jobs",
+ "group": "guide",
+ "title": "Yasmani's robbery tips, start to finish",
+ "hook": "A Little Cuba fence feeds you tips on bigger and bigger robberies, if you keep paying attention.",
+ "theme": "Odd jobs",
+ "type": "Side mission",
+ "kind": "Side story",
+ "mode": "Side stories",
+ "region": "Vice City",
+ "minutes": 90,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Yasmani's shop (Tropik Haze smoke shop) in Little Cuba; calls start after Boobie Time in Chapter 3.",
+ "prep": "Chapter 3 reached and Boobie Time done. Later tips cost money ($1,000 and up, $10,000 for the last). A winch vehicle helps for the ATM job. The existing 'The jewellery requests' guide covers the first entry in detail.",
+ "steps": [
+  "Yasmani's Jewelry Jobs (Chapter 3, after Boobie Time): rob Casa de Empeño first, deliver it to get the Snap Gun, then rob Richardson Jewelry and Donovan Banks & Co.",
+  "Yasmani's ATM Jobs (Chapter 3, after the jewelry jobs and Credit Check; first tip free): winch out the Megamart, Casino and Xero Gas ATMs within one in-game day, then sell the marked bills.",
+  "Yasmani's Payday Loan Jobs (Chapter 3, $1,000 tip): rob the two marked Payday Loan stores, preferably through the back door with the Snap Gun, and sell the marked bills.",
+  "Steal the Gold Blammer (Chapter 3, after one payday loan job): search the four Rockridge businesses for the random necklace location, steal it and sell it to Yasmani.",
+  "Yasmani's Bank Jobs (Chapter 4, paid tip with a safe code): rob the small bank, use the Snap Gun on the teller door, and sell the marked bills.",
+  "That's Where the Money Is... (Chapter 4, after VCIA Takedown): at Cafe Orquidea in Ocean Beach, wait at the window seats for the security van, tail it to the bank and rob the vault.",
+  "Tail the Security Van (Chapter 4, $10,000 tip after the cafe mission): tail the van to a bank, break into the vault, escape a 4-star wanted level and sell the marked bills."
+ ],
+ "finish": "The robbery chain is finished. Rewards: $20,000 (jewelry), about $30,000-$40,000 (ATMs), about $12,000 per safe (payday loans), $15,000 (Gold Blammer), about $20,000 per safe (banks), about $80,000 (cafe mission) and about $100,000 (security van), plus the Snap Gun and Classic Blitz Play trophy.",
+ "retry": "ATMs refill only for one in-game day, so act on the tip quickly. Finishing That's Where the Money Is before starting Gold Blammer or Bank Jobs can skip you straight to Tail the Security Van. If no call comes, keep progressing Chapter 3 and switch characters. Clear wanted levels before delivering; dying or reloading with loot can leave the sale stuck.",
+ "spoiler": "Jewelry safe codes: Casa de Empeño 1680 (buffalo skull chain), Richardson Jewelry 6815 (diamond ring), Donovan Banks & Co. 0104 (amethyst necklace, leading zero). Payoffs: Snap Gun, Yasmani's pickup service and the Classic Blitz Play trophy.",
+ "certainty": "Walkthroughs; mostly one site",
+ "sessionExcluded": true,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/",
+  "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+  "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+  "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/",
+  "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+  "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/",
+  "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+  "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/"
+ ],
+ "pins": [
+  {
+   "id": "L5073",
+   "label": "Casa de Empeño (first jewelry job)",
+   "kind": "landmark"
+  },
+  {
+   "id": "L1909",
+   "label": "Donovan Banks & Co., Peacock Bay",
+   "kind": "landmark"
+  },
+  {
+   "id": "L1141",
+   "label": "Cafe Orquídea, Ocean Beach",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Yasmani operates from Little Cuba; each job's targets are named on the walkthrough pages. Only the jewelry job is covered by a second site.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Chain order: jewelry, ATM, payday loan, Gold Blammer, bank, cafe, security van; later tips cost money. Second site (keengamer) confirms only the jewelry start and later ordering.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/",
+    "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/",
+   "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+   "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+   "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/",
+   "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+   "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/",
+   "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+   "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only the jewelry job is confirmed by a second site; the other six entries rest on powerpyx alone.",
+   "The cafe mission page calls it a main mission starting at Cafe Orquidea, while the van page treats it as a Chapter 4 prerequisite side mission.",
+   "The bank tip price is not stated; the payday page does not say whether the ATM job must be done first.",
+   "Powerpyx's ATM page says the tip can lapse, but the Gold Blammer and bank pages say the cafe mission can skip steps."
+  ],
+  "note": "Overlaps existing m52 'The jewellery requests', which covers the first entry only; this record adds the rest of the chain."
+ }
+}

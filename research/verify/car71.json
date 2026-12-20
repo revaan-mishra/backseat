@@ -1,0 +1,50 @@
+{
+ "id": "car71",
+ "set": {
+  "prep": "Key Cloner from Randy, unlocked in the Chapter 3 mission Clonin' Keys, Makin' Gs.",
+  "steps": [
+   "Find Sunrise Premium Autos on El Joven Boulevard at the north tip of Southside, next to an Illegal Goods Store.",
+   "Enter through the main door and go to the back of the showroom to the blue Banshee.",
+   "Approach the driver's door, select the clone option and finish the prompt.",
+   "Line the car up with the front glass and drive straight through the windows."
+  ],
+  "retry": "If the clone option is missing, finish Randy's Chapter 3 mission Clonin' Keys, Makin' Gs first. If you stall on the frame, reverse and realign."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+ ],
+ "changes": [
+  "Removed the VCIA reference and the pink-zone detail; the read page names neither.",
+  "Named the Chapter 3 Key Cloner mission and street instead of 'introductory job'."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Blue Banshee in Sunrise Premium Autos, Southside, next to an Illegal Goods Store.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Clone its key with the Chapter 3 Key Cloner and drive through the window.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Gamebrief does not list the showroom Banshee and cites one unverified Banshee at Sweet Bay Inn in Capri.",
+   "Allthings does not describe how to take the car."
+  ],
+  "note": "Trigger details single-source."
+ }
+}

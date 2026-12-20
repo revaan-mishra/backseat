@@ -1,0 +1,54 @@
+{
+ "id": "r57",
+ "set": {
+  "prep": "Jason • stock up on health and ammo; the yard has armed guards",
+  "steps": [
+   "Find Three Sheets Liquor on Key Lento (the pirate-flag shack; also visited for Shirley's rum errand).",
+   "Walk down the side alley to the fenced back yard and climb over the broken fence or wall.",
+   "Clear the armed guards in the yard.",
+   "Talk to the red parrot at the back until it says the word generator.",
+   "Open the small vent panel in the wall beside the generator.",
+   "Go into the back office behind the cages and break open the small safe by the desk."
+  ],
+  "finish": "The vent stash and the back-office safe have been collected.",
+  "retry": "Reported as one-time only by howtogta6; the other page does not say. Expect armed guards, so heal and restock first."
+ },
+ "addSources": [
+  "https://techwiser.com/gta-6-talking-parrot-location/"
+ ],
+ "changes": [
+  "Steps rewritten: guards must be cleared, parrot hints at the generator, and the safe is in the back office behind the cages.",
+  "Prep now mentions guards instead of only saving.",
+  "Finish no longer calls it a vague discovery; the pages describe cash in a vent and a safe.",
+  "One-time claim and Chapter 1 timing rest on howtogta6 only."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Back yard of Three Sheets Liquor on Key Lento, entered over the side fence.",
+   "urls": [
+    "https://howtogta6.com/secrets/talking-parrot-stash",
+    "https://techwiser.com/gta-6-talking-parrot-location/"
+   ]
+  },
+  "trigger": {
+   "summary": "Beat the guards, talk to the parrot until it says generator, check the vent beside the generator, then crack the office safe.",
+   "urls": [
+    "https://howtogta6.com/secrets/talking-parrot-stash",
+    "https://techwiser.com/gta-6-talking-parrot-location/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/secrets/talking-parrot-stash",
+   "https://techwiser.com/gta-6-talking-parrot-location/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only howtogta6 says Jason in Chapter 1 and one-time only; techwiser does not state either.",
+   "Cash totals differ: about $2,000-2,400 on one page versus about $2,500 on the other.",
+   "Techwiser says to finish Shirley's rum errand first; howtogta6 does not require it."
+  ]
+ }
+}

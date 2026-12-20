@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-028",
+  "title": "Harold Toye · Light Blue",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Peacock Bay, Vice City. Walk behind Open Door Immigration Services.",
+  "anchor": "Peacock Bay, Vice City · About 50 m south of Los Bollos",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 50 m south of Los Bollos. Use the pin for the final approach.",
+   "Walk behind Open Door Immigration Services.",
+   "Look underneath the folding chair."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-f0bca6bd",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Harold Toye · Light Blue in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Peacock Bay, Vice City"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-028",
+   "label": "Harold Toye · Light Blue",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-028",
+   "sourceName": "Vice City Flamingos card: Harold Toye (Blue)",
+   "near": "L1723",
+   "offset": 0,
+   "cross": 19,
+   "other": "game:cards-flamingos-f0bca6bd",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

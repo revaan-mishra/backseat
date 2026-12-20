@@ -1,0 +1,78 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "r67",
+  "title": "Drain the lake",
+  "theme": "Hidden places",
+  "region": "Lummox",
+  "minutes": 25,
+  "clock": "Any • return days later",
+  "party": "Solo",
+  "hook": "Change the landscape and come back when the water retreats.",
+  "anchor": "Dawson Dam, north end of Kalaga Reservoir",
+  "prep": "Split up • save • allow 5–7 in-game days",
+  "steps": [
+   "Find the long reservoir west of Lake Tallaloko and south of Moreau. Mark Dawson Dam at the north end.",
+   "Go alone, split from your partner (one guide says the hatch only opens when you are alone). The control-room front door is locked: climb the fence and the yellow generator to reach the roof.",
+   "Open the roof hatch and descend the ladder. At the Dam Control Valve panel, set the level to Low (it normally starts on High), press the console prompt and pull the adjacent lever.",
+   "Leave and let several in-game days pass; sleeping at a safehouse works. Reports: noticeably lower after about three mornings, lowest after five to seven days.",
+   "Walk onto the exposed south-west lake bed and inspect the old station wagon. A unique pistol lies on the ground beside it and a suitcase holds a hat."
+  ],
+  "finish": "The lake is drained and you have inspected the wagon. The pistol beside it is the main reward.",
+  "retry": "The lake falls gradually; five to seven in-game days are reported. Do not expect an immediate change. If the hatch is closed, ensure your partner is away.",
+  "sources": [
+   "https://vicecitysupport.com/gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/",
+   "https://howtogta6.com/news/gta-6-kalaga-reservoir-secret-how-to-drain-the-lake-and-get-the-patriarch-drx-pi"
+  ],
+  "kind": "Return visit",
+  "certainty": "Community walkthroughs",
+  "spoiler": "The Patriarch DRX pistol is on the ground beside the wagon; a suitcase nearby holds a hat (which hat is disputed).",
+  "mode": "Free roam",
+  "category": "Easter eggs",
+  "sessionExcluded": true,
+  "type": "Encounter",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://vicecitysupport.com/gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/",
+    "https://howtogta6.com/news/gta-6-kalaga-reservoir-secret-how-to-drain-the-lake-and-get-the-patriarch-drx-pi"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The wait is a player-reported range, and one guide lists its length as unconfirmed.",
+    "The hat in the suitcase: one guide names a bucket hat, the other says players disagree.",
+    "Refilling the lake: players disagree, and one report says the panel locks after use.",
+    "Whether the wagon can be recovered is unclear in both.",
+    "The pistol, not the suitcase, is the main reward; the earlier text omitted it."
+   ],
+   "note": "Neither guide cites the other, but their wording overlaps enough that a shared upstream source is likely, so they count as one."
+  }
+ },
+ "maps": [
+  {
+   "id": "L1563",
+   "label": "Dawson Dam",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L1563",
+   "near": "L1563"
+  },
+  {
+   "id": "Qr67-2",
+   "label": "Control building",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "easter-egg-164",
+   "near": "L1563",
+   "sourceName": "Dam Controls",
+   "offset": 0
+  }
+ ],
+ "anchor": "L1563"
+}

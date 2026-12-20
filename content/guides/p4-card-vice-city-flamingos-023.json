@@ -1,0 +1,56 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-card-vice-city-flamingos-023",
+  "title": "Charlie Spears · Standard",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Vice City Flamingos · Little Cuba, Vice City. Enter the blue house and find the kitchen.",
+  "anchor": "Little Cuba, Vice City · About 40 m west of Little Cuba Souvenir Shop",
+  "prep": "Check the player and variant in your in-game collection before travelling. Backseat tracks these stops separately.",
+  "steps": [
+   "About 40 m west of Little Cuba Souvenir Shop. Use the pin for the final approach.",
+   "Enter the blue house and find the kitchen.",
+   "Face the fridge and inspect its door."
+  ],
+  "retry": "Compare the card colour and floor. If you already own this variant, mark it found here.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/",
+   "https://gta6help.com/map/?place=game%3Acards-flamingos-9783f246",
+   "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
+  ],
+  "kind": "Collectible card",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Flamingos",
+  "finish": "Confirm Charlie Spears · Standard in your card collection.",
+  "spoiler": "The full 24-card set is reported to unlock the Bubblegum filter cheat after the story.",
+  "tags": [
+   "Vice City Flamingos",
+   "collectible cards",
+   "Little Cuba, Vice City"
+  ],
+  "type": "Collectible"
+ },
+ "maps": [
+  {
+   "id": "Qp4-card-vice-city-flamingos-023",
+   "label": "Charlie Spears · Standard",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "card-vice-city-flamingos-023",
+   "sourceName": "Vice City Flamingos card: Charlie Spears",
+   "near": "L3079",
+   "offset": 0,
+   "cross": 7,
+   "other": "game:cards-flamingos-9783f246",
+   "conflict": false
+  }
+ ],
+ "anchor": null
+}

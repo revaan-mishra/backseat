@@ -1,0 +1,94 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "m28",
+  "title": "The strawberry farmer",
+  "theme": "Odd jobs",
+  "region": "Gellhorn",
+  "minutes": 45,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A seemingly simple crop-dusting job grows into a bizarre recurring story.",
+  "anchor": "Starlet Motel reception, Kelly County; McKittrick Farm northeast",
+  "prep": "Chapter 2 to start; the finale usually comes in Chapter 3 • save before the crop-dusting (a crash can stall the chain)",
+  "steps": [
+   "Read the Pilot Wanted flyer outside the Starlet Motel reception (Kelly County) and follow the marker to the farm airstrip just east of the motel. Kyle lands; crop-dust his fields with his plane, land and talk to him (reward $400). He is added to your contacts.",
+   "About an in-game day later Kyle texts about chemicals: the marker is in Leonard County. Talk to the gate guard. The gang wants $5,000 or you can steal the van (2-star wanted level). Deliver it to the farm barn ($1,000 and an optional strawberry).",
+   "Later a garbled message arrives (guides say anywhere from a few days to weeks; it is listed as Chapter 2 but came in Chapter 3 in one playthrough). Return to the farm, now ringed by police.",
+   "Choose an ending: let Kyle deal with the police (no reward), or say you are his friend, follow the agent, put on a hazmat suit and enter the barn."
+  ],
+  "finish": "The chain is complete: $400, then $1,000 and an optional strawberry, then a finale with two endings.",
+  "retry": "A crash can stall the chain, and Kyle’s death does too; one guide says stealing the plane back restarts it. If no text arrives, wait several in-game days and keep playing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/easter-eggs/red-hulk-mckittrick-farm",
+   "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+   "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+   "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+  ],
+  "map": [
+   33.2,
+   37.5,
+   "E3"
+  ],
+  "kind": "Side story",
+  "certainty": "Multiple guides; missable",
+  "spoiler": "Finale: let Kyle kill the police for no reward, or claim to be his friend and later end him for $5,000. The strawberry is optional; guides disagree on its effect.",
+  "mode": "Side stories",
+  "followups": [
+   [
+    "Finish the farm visit and wait for Kyle’s message about Leonard County.",
+    "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/"
+   ],
+   [
+    "After the collection job, wait for the next message before returning to the farm.",
+    "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+   ]
+  ],
+  "type": "Side mission",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/red-hulk-mckittrick-farm",
+    "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+    "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+    "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Wait for the finale’s text: “a few in-game days” in one guide, “weeks” in the other.",
+    "The chemical-van gang is described as bikers in one guide and by a different gang name in the other.",
+    "Earlier text had a “contact at the entrance”: both pages describe approaching the police instead, so it was removed.",
+    "Final step Chapter 3+: overstated; the other guide lists it as Chapter 2.",
+    "Rewards and the strawberry’s effect differ in detail across the pages."
+   ],
+   "note": "The aggregator cites other sites, not PowerPyx, so the two are counted as independent."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qm28-1",
+   "label": "Job posting at Starlet Motel",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "side-mission-041",
+   "near": "L304",
+   "sourceName": "Check Out McKittrick Farm (Kyle's flyer)",
+   "offset": 0
+  },
+  {
+   "id": "L4397",
+   "label": "McKittrick Farm",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L4397",
+   "near": "L4397"
+  }
+ ],
+ "anchor": "Qm28-1"
+}

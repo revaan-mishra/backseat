@@ -1,0 +1,66 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "car75",
+  "title": "Applesauce Bobcat",
+  "region": "Kelly County",
+  "anchor": "Father Scrumpy’s Red Apple Orchard, SR-73",
+  "prep": "Bring a little time for a barn climb.",
+  "steps": [
+   "West of Manifest Canyon, turn off SR-73 into Father Scrumpy's Red Apple Orchard and find the red barn beside the farmhouse.",
+   "Climb the tractor, then the awning, to the open loft window.",
+   "Take the magazine from the barrel and check its cover for the issue, month and year.",
+   "Tell the farmer at the farmhouse door you found it if you want the confirmation, then combine the digits as in the spoiler.",
+   "Enter the code at the keypad right of the garage roll-up door."
+  ],
+  "retry": "The magazine is in the barn loft on the whiskey barrel.",
+  "hook": "Father Scrumpy’s Red Apple Orchard, SR-73",
+  "minutes": 25,
+  "party": "Either",
+  "clock": "Any",
+  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/applesauce-bobcat-red-apple-orchard",
+   "https://rarethief.com/gta-vi-garage-codes-guide/",
+   "https://www.gta-companion.com/guides/hidden-cars",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+  ],
+  "kind": "Car hunt",
+  "theme": "Cinema & cars",
+  "mode": "Free roam",
+  "certainty": "Community vehicle guide. Availability may vary",
+  "type": "Collectible",
+  "spoiler": "ManlyGaze issue 36, July 1982 gives 360782.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://rarethief.com/gta-vi-garage-codes-guide/",
+    "https://www.gta-companion.com/guides/hidden-cars",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Gta-companion says climb the blue tractor to the roof and drop in; rarethief says tractor then awning to the window.",
+    "Farmer conversation appears on one read page only."
+   ],
+   "note": "Two sites agree."
+  }
+ },
+ "maps": [
+  {
+   "id": "Qcar75-1",
+   "label": "Orchard garage",
+   "kind": "point",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "community mapped point",
+   "sourceKey": "standout-vehicle-294",
+   "near": "L3815",
+   "sourceName": "Declasse Applesauce Bobcat",
+   "offset": 0
+  }
+ ],
+ "anchor": "Qcar75-1"
+}

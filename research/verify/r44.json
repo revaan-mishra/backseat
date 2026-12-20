@@ -1,0 +1,50 @@
+{
+ "id": "r44",
+ "set": {
+  "steps": [
+   "Head to Washington Island in Vice Beach and find Trinity Apartments, a pale blue waterfront block with an external spiral staircase.",
+   "The apartment door is locked; go round the back and climb the ladder on the rear wall to the roof.",
+   "On the roof inspect the Dexter-style kit (toolbox / syringe, knife, rope, tape, gloves).",
+   "Return to water level and look at the boat moored behind the building."
+  ],
+  "retry": "The apartment cannot be entered, so do not search doors. Identify the building by its pale blue frontage and spiral staircase, next to the Top Fun Drones shop per one guide.",
+  "finish": "The rooftop kit and the boat have both been inspected."
+ },
+ "addSources": [
+  "https://www.gtaboom.com/how-to-find-dexters-apartment-in-gta-6-23b7"
+ ],
+ "changes": [
+  "Removed Oleander Boulevard and Bonita Court from step 1; neither page mentions those streets.",
+  "Roof access is a ladder on the rear wall (gtaboom), not vague available access.",
+  "Retry reworded using the building's described facade.",
+  "Boat noted as moored behind the building, not at a jetty; it is a Lure Predator L35P stand-in per gtaboom."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Trinity Apartments on the Washington Island waterfront, Vice Beach.",
+   "urls": [
+    "https://howtogta6.com/secrets/dexter-apartment",
+    "https://www.gtaboom.com/how-to-find-dexters-apartment-in-gta-6-23b7"
+   ]
+  },
+  "trigger": {
+   "summary": "Apartment is locked; climb to the roof for the kit, then look at the boat at the water.",
+   "urls": [
+    "https://howtogta6.com/secrets/dexter-apartment",
+    "https://www.gtaboom.com/how-to-find-dexters-apartment-in-gta-6-23b7"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/secrets/dexter-apartment",
+   "https://www.gtaboom.com/how-to-find-dexters-apartment-in-gta-6-23b7"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 says the roof holds a toolbox with a kill kit; gtaboom lists loose props and no toolbox.",
+   "howtogta6 says the boat is at a jetty; gtaboom says it is docked around the back."
+  ]
+ }
+}

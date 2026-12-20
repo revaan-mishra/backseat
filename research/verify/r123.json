@@ -1,0 +1,46 @@
+{
+ "id": "r123",
+ "set": {
+  "prep": "",
+  "steps": [
+   "Drive to Fortuna Street in Capri at low speed and look for a house decorated for Halloween.",
+   "Spot the giant skeleton on the roof and approach the driveway below.",
+   "Check the driveway for the Parkland wagon with the Ghosts Exposed paint job."
+  ],
+  "retry": "The wagon is parked in the driveway and unlocked; you do not need to go inside."
+ },
+ "changes": [
+  "Removed 'look up at the roofline' prep: not stated; skeleton is on the house roof per gtaside.",
+  "The street name and the skeleton come from gtaside only; gta6choices only says a Halloween-decorated house in Capri.",
+  "Added that the wagon is unlocked and the Spooked Out livery (gtaside) / Leonida Man standout (gta6choices)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A Halloween-decorated house in Capri; gtaside names Fortuna Street and a giant skeleton.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/ghosts-exposed-parkland",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam, no mission; wagon in driveway, unlocked.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/ghosts-exposed-parkland",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/ghosts-exposed-parkland",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Fortuna Street and the giant skeleton appear on gtaside only.",
+   "gta6choices pin is at the Woodhatch gunsmith, an approximation."
+  ],
+  "note": "Agreement is on Capri and the Halloween house."
+ }
+}

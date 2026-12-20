@@ -1,0 +1,46 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "p4-hunting-052",
+  "title": "Silver in the woods",
+  "theme": "Slow living",
+  "region": "Mariana County",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Search the woods west of Dome Depot for a silver coyote.",
+  "anchor": "Mariana County · About 290 m east of Big Pine",
+  "prep": "A sighting is possible, never guaranteed.",
+  "steps": [
+   "About 290 m east of Big Pine. Use the pin for the final approach.",
+   "Move to the tree line at the pin.",
+   "Look between the trees for a silver coat before crossing into the woods."
+  ],
+  "retry": "Leave the area and revisit another time. No reliable respawn interval is known.",
+  "sources": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "kind": "Wildlife sighting",
+  "certainty": "Community map report",
+  "mode": "Free roam",
+  "category": "Wildlife",
+  "finish": "Mark this stop when you find Silver in the woods.",
+  "variable": true,
+  "type": "Encounter"
+ },
+ "maps": [
+  {
+   "id": "Qp4-hunting-052",
+   "label": "Silver in the woods",
+   "kind": "landmark",
+   "provider": "Open GTA 6 Map",
+   "url": "https://gta6.fbritoferreira.com/",
+   "verification": "Community report",
+   "sourceKey": "hunting-052",
+   "sourceName": "Northern Silver Coyote",
+   "near": "L3441",
+   "offset": 0
+  }
+ ],
+ "anchor": null
+}

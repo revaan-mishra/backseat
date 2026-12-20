@@ -1,0 +1,52 @@
+{
+ "id": "r58",
+ "set": {
+  "steps": [
+   "Set a waypoint on The Vault nightclub in Vice City, near Nine1Nine, and head for its main entrance; do not substitute a neighbouring club.",
+   "Go in through the front entrance and find the red poster with a mask on it (it reads The Vault); one source says it is up the first flight of stairs.",
+   "Open WAiNK on your in-game phone, point it at the poster and scan.",
+   "Get into any vehicle; hold D-pad Left to open the radio and check for The Vault."
+  ],
+  "finish": "The Vault station is added to your radio dial and counts toward Unique Playlists.",
+  "retry": "If you cannot get in, try again later: one guide says the club must be open. Poster placement differs between guides, so look around the entrance area and stairs. Progress is tracked under Progress > Collections > Exploration > Unique Playlists."
+ },
+ "addSources": [
+  "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361288-gta-6-how-to-unlock-the-2-secret-radio-stations-and-find-the-5-posters"
+ ],
+ "changes": [
+  "Step 2 now says the poster shows a mask and may be up the first flight of stairs, since the second page describes the stairs and a gas-mask poster.",
+  "Retry no longer asserts a closed door is the cause; only howtogta6 mentions club hours.",
+  "Added that a single poster scan unlocks it and any vehicle works."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The Vault nightclub, near Nine1Nine in Vice City; enter via the main entrance.",
+   "urls": [
+    "https://howtogta6.com/secrets/the-vault-radio",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361288-gta-6-how-to-unlock-the-2-secret-radio-stations-and-find-the-5-posters"
+   ]
+  },
+  "trigger": {
+   "summary": "Scan the red mask poster inside with the WAiNK phone app; The Vault then appears in the radio menu.",
+   "urls": [
+    "https://howtogta6.com/secrets/the-vault-radio",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361288-gta-6-how-to-unlock-the-2-secret-radio-stations-and-find-the-5-posters"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/secrets/the-vault-radio",
+   "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361288-gta-6-how-to-unlock-the-2-secret-radio-stations-and-find-the-5-posters"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 places the club in south Crosstown while the other page says Downtown on NW 7th Street.",
+   "Poster position: howtogta6 gives no spot, the other page says up the first flight of stairs.",
+   "Only howtogta6 says the club must be open; the other page gives no hours.",
+   "Only the first page says the poster reads The Vault; the other quotes OUR SECRET IS SAFE with a gas mask."
+  ],
+  "note": "Second page read only in its first 100k characters."
+ }
+}
