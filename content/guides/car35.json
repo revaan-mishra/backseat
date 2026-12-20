@@ -5,26 +5,49 @@
   "title": "Drifter Elegy",
   "region": "Gellhorn",
   "anchor": "Port Gellhorn — Gellhorn International Raceway area",
-  "prep": "Bring a camera for the livery.",
+  "prep": "Bring a camera for the livery and a Slim Jim in case the car is locked. Scan it with WAiNK first; it reportedly has an alarm and a standard tracker.",
   "steps": [
-   "Set the waypoint at the mapped drift garage near the raceway. Look for the garage shutters and inspect the entrance.",
-   "Follow the long workshop wall past the yellow shutters until a prompt appears, or take the side door.",
-   "Inspect the drift car. Lift the shutter from the inside for an exit."
+   "Set the waypoint at the drag strip of Gellhorn International Raceway, south of Port Gellhorn. The map pin marks the strip.",
+   "Behind the strip, look for tyre-marked asphalt and race trailers beside a long workshop with yellow roll-up doors.",
+   "If the shutter is down, use the smaller side door to get in.",
+   "Inspect the drift car, then raise the yellow shutter with the control inside to drive out."
   ],
-  "retry": "The circuit grandstand is on the wrong side. Return to the strip and trailers.",
+  "retry": "The alarm can draw police even inside the paddock, so scan first and keep moving. If the shutter will not respond, try the side door.",
   "hook": "Gellhorn International Raceway drag strip",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "Confirm the vehicle and its distinguishing details. A photo is enough for this outing.",
+  "finish": "Confirm the drift-built Annis Elegy by its large wing and blue wheels. To keep it, remove the tracker and register it; guides quote roughly 14,000.",
   "sources": [
-   "https://www.gta6choices.com/locations/hidden-cars/drifter-elegy"
+   "https://www.gta6choices.com/locations/hidden-cars/drifter-elegy",
+   "https://www.theclick.gg/gta-6-skyline-location/",
+   "https://meowdb.com/gta6/rare-cars",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "type": "Collectible"
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 4,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/drifter-elegy",
+    "https://www.theclick.gg/gta-6-skyline-location/",
+    "https://meowdb.com/gta6/rare-cars",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "meowdb says Gellhorn Dragway in Kelly County, gamebrief says the Port Gellhorn raceway, and gta6choices and theclick say south of Port Gellhorn; all agree on a garage there.",
+    "Registration is about 14,000 on theclick and gamebrief, 14,250 on meowdb and in a scan quoted by gta6choices.",
+    "gta6choices says register at Pay 'n' Spray (Chapter 3, not Moses); theclick says registration opens after Moses in Chapter 2 and Pay 'n' Spray in Chapter 3.",
+    "gamebrief says only one channel reports the standard tracker and another confirms it."
+   ],
+   "note": "gta6choices does not name its sources in what I read; theclick, meowdb and gamebrief credit no overlapping site."
+  }
  },
  "maps": [
   {

@@ -1,57 +1,61 @@
 {
  "id": "car37",
  "set": {
-  "prep": "Needs the Key Cloner from Randy's Chapter 3 mission. The car has an alarm and an advanced tracker.",
+  "prep": "Chapter 3, after the mission 'Clonin' Keys, Makin' Gs', which gives the Key Cloner. The car has an alarm and an Advanced tracker. A taxi to the island saves a long walk back.",
   "steps": [
-   "Cross to Casanova Island, the easternmost Rialto island, and follow the southern road to its midpoint.",
-   "Find a mansion with a black gate and SUVs lined along the driveway.",
-   "Get over the gate or hedge and open the white garage door on the mansion's left side.",
-   "Confirm the gold SUV by its CASHTLKS plate."
+   "Cross to Casanova Island, the easternmost of the Rialto Islands, and take the southern road to the island's middle.",
+   "Find the mansion with the black metal gate and SUVs lined along the driveway.",
+   "Climb the gate or hedge, pass the SUVs, and lift the white garage door on the left side of the house.",
+   "Confirm the gold finish and the CASHTLKS plate, then clone the key and drive off."
   ],
-  "retry": "Other gold SUVs can look similar. Check the plate before taking it. Do not hand it to Randy, since a regular Toros fills his request.",
-  "finish": "Confirm the gold Toros. Registering it to keep costs 29,900."
+  "finish": "Confirm the gold Pegassi Lustrous Toros. Registering it to keep it costs 29,900 and needs Advanced-tracker registration; guides disagree on whether that is at a Pay 'n' Spray or Randy's garage.",
+  "retry": "Other gold SUVs can look similar. Check the plate before taking it. Do not hand it to Randy for his wish list; a plain Toros fills that request."
  },
  "addSources": [
   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-  "https://meowdb.com/gta6/rare-cars",
-  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-gold-pegassi-lustrous-toros-in-gta-6/",
+  "https://meowdb.com/gta6/rare-cars"
  ],
  "changes": [
-  "Rewrote steps: the gold car is inside the garage and needs the Key Cloner, per keengamer.",
-  "Added the registration fee (keengamer, meowdb agree) and the tip not to deliver it to Randy (keengamer)."
+  "Steps now include getting over the gate or hedge, lifting the left-hand white garage door, and cloning the key; gta6choices, keengamer and games.gg agree.",
+  "Prep now states the Key Cloner, the mission that gives it and the alarm and Advanced tracker (gta6choices, keengamer, meowdb).",
+  "Added the 29,900 registration fee (gta6choices, keengamer, meowdb) and the tip not to deliver it to Randy (gta6choices, keengamer)."
  ],
  "evidence": {
   "location": {
-   "summary": "keengamer and gamebrief place it in a Casanova Island mansion garage; meowdb says a house garage off Rialto Causeway in the Rialto Islands.",
+   "summary": "gta6choices, keengamer and games.gg put it in the garage of a gated mansion on Casanova Island, with the white garage door on the left; meowdb says a house garage off Rialto Causeway.",
    "urls": [
     "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus",
     "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-gold-pegassi-lustrous-toros-in-gta-6/",
     "https://meowdb.com/gta6/rare-cars"
    ]
   },
   "trigger": {
-   "summary": "keengamer and meowdb say a Key Cloner opens it; gamebrief says sources disagree on the cloner.",
+   "summary": "All four pages say the car needs the Key Cloner, which is a Chapter 3 unlock, and that it carries an alarm; gta6choices, keengamer and meowdb also give 29,900 to register.",
    "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus",
     "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-    "https://meowdb.com/gta6/rare-cars",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-gold-pegassi-lustrous-toros-in-gta-6/",
+    "https://meowdb.com/gta6/rare-cars"
    ]
   }
  },
  "verification": {
   "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/lustrous-toros-gold-urus",
    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-   "https://meowdb.com/gta6/rare-cars",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-gold-pegassi-lustrous-toros-in-gta-6/",
+   "https://meowdb.com/gta6/rare-cars"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "meowdb names Rialto Causeway rather than Casanova Island.",
-   "gamebrief notes channels disagree on whether a Key Cloner and advanced tracker apply; keengamer and meowdb say yes.",
-   "The CASHTLKS plate and mansion description are confirmed only by keengamer and gta6choices."
+   "meowdb says a house garage off Rialto Causeway in the Rialto Islands rather than Casanova Island.",
+   "The mansion is described as pale yellow (keengamer), large yellow (games.gg) and light-coloured (gta6choices); the colour is disputed.",
+   "Registration place differs: keengamer says a Pay 'n' Spray after Randy's Advanced-tracker unlock, games.gg says Randy's garage, and the unlock is tied to the Mamba GT job by keengamer.",
+   "games.gg and gta6choices say the gate must be hopped; keengamer says gate or hedge."
   ],
-  "note": ""
+  "note": "gta6choices lists KeenGamer, Insider Gaming and Fextralife as sources, so keengamer is not counted as independent of it; meowdb and games.gg credit no outside sites. The games.gg all-gold page closely tracks keengamer and is not used as separate evidence."
  }
 }

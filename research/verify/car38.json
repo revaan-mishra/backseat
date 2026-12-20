@@ -1,52 +1,64 @@
 {
  "id": "car38",
  "set": {
-  "prep": "Needs the Key Cloner from Randy's Chapter 3 mission. Two reported spawns. Alarm and advanced tracker.",
+  "prep": "Chapter 3, after 'Clonin' Keys, Makin' Gs'. Needs the Key Cloner; the car is alarmed with an Advanced tracker. Two reported spawns.",
   "steps": [
-   "Try Crimson Palms Condominiums first, in northern Washington Beach; check the covered upper-level parking behind the building. The second map pin marks the Ocean Beach alternative.",
+   "Try Crimson Palms Condominiums in northern Washington Beach first: enter at the main entrance, take the curved ramp on the right, and check the covered upper parking between the white columns. The second map pin marks the Ocean Beach alternative.",
    "If empty, head to Shore Drive in eastern Ocean Beach and inspect the parking outside Cirque de Cuisine.",
-   "Scan the car with WAiNK to confirm it is the Gold Rush edition."
+   "Scan the car with WAiNK to confirm it is the Gold Rush edition, then choose the Clone Key option rather than smashing the window and drive off."
   ],
-  "finish": "Confirm the Gold Rush Tempesta. Registering it to keep costs 38,750."
+  "finish": "Confirm the Gold Rush Tempesta. Registering to keep it costs 38,750 (keengamer and games.gg). The Advanced tracker can alert police when you slow down, so keep moving.",
+  "retry": "Try both parking areas before returning another day. The spawn is disputed; one guide describes the Washington Beach spot as the frontage of a hotel."
  },
  "addSources": [
   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
-  "https://meowdb.com/gta6/rare-cars"
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-gold-rush-tempesta-in-gta-6/",
+  "https://timesaver.gg/tools/gta-6/cars/free/crimson-palms-gold-supercar",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
  ],
  "changes": [
-  "Added the covered upper-level parking detail and Key Cloner requirement, per keengamer.",
-  "Added registration cost, single-source (keengamer)."
+  "Prep now states the Key Cloner, Chapter 3, alarm and Advanced tracker; gta6choices, keengamer, games.gg and timesaver agree.",
+  "Step 1 now describes the Crimson Palms covered upper parking and ramp (gta6choices, keengamer, timesaver); step 3 adds the Clone Key choice (gta6choices).",
+  "Added the 38,750 registration fee, which keengamer and games.gg both give, and the keep-moving advice from gta6choices."
  ],
  "evidence": {
   "location": {
-   "summary": "keengamer lists Crimson Palms (primary) and Cirque de Cuisine, Ocean Beach (backup); gamebrief says outside an Ocean Beach restaurant.",
+   "summary": "gta6choices, keengamer, games.gg and timesaver all give Crimson Palms Condominiums in Washington Beach; gta6choices, keengamer and games.gg also give the Cirque de Cuisine parking on Shore Drive in Ocean Beach; allthings.how says outside an Ocean Beach restaurant.",
    "urls": [
     "https://www.gta6choices.com/locations/hidden-cars/gold-rush-tempesta",
     "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-gold-rush-tempesta-in-gta-6/",
+    "https://timesaver.gg/tools/gta-6/cars/free/crimson-palms-gold-supercar",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
    ]
   },
   "trigger": {
-   "summary": "keengamer says Key Cloner plus WAiNK scan; gamebrief says use Key Cloner for keyless cars and scan with WAiNK.",
+   "summary": "gta6choices, keengamer, games.gg and timesaver all say a Key Cloner is needed and the car has an alarm and an Advanced tracker; keengamer and games.gg agree on 38,750 to register.",
    "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/gold-rush-tempesta",
     "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-gold-rush-tempesta-in-gta-6/",
+    "https://timesaver.gg/tools/gta-6/cars/free/crimson-palms-gold-supercar"
    ]
   }
  },
  "verification": {
   "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/gold-rush-tempesta",
    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-gold-rush-tempesta-in-gta-6/",
+   "https://timesaver.gg/tools/gta-6/cars/free/crimson-palms-gold-supercar",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
    "https://meowdb.com/gta6/rare-cars"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "gamebrief and meowdb mention only the Ocean Beach restaurant spawn; Crimson Palms appears in keengamer and gta6choices.",
-   "Registration cost 38,750 is from keengamer only."
+   "The Washington Beach spot is a covered upper car park at Crimson Palms (gta6choices, keengamer, timesaver) but a hotel frontage (games.gg) and a rooftop-helipad building (a source quoted on gta6choices).",
+   "Registration place differs: keengamer and gta6choices say Pay 'n' Spray after Randy's Advanced-tracker unlock; gta6choices also quotes a source saying Randy's garage; timesaver says remove the tracker then register with Moses.",
+   "meowdb gives no location for this car, only a payout in its FAQ.",
+   "allthings.how mentions only the Ocean Beach restaurant spawn."
   ],
-  "note": ""
+  "note": "gta6choices lists KeenGamer as a source, so keengamer is not independent of it; games.gg and timesaver credit different or no outside sites."
  }
 }

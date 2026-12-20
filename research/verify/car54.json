@@ -1,5 +1,60 @@
-{"id":"car54","set":{"anchor":"Shipping container in the southwest yard of Draper Island (cargo bays 25 and 26 per gta6choices)"},
-"addSources":["https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/","https://meowdb.com/gta6/rare-cars"],
-"changes":["Anchor now notes the container is in Draper Island's southwest yard per meowdb; the bay numbers 25/26 are from gta6choices only.","Cut-Off Tool, telehandler and blocking-container details are not confirmed by the other pages and are kept as single-source."],
-"evidence":{"location":{"summary":"Three pages put the Cuban Hermes in a shipping container on Draper Island.","urls":["https://www.gta6choices.com/locations/hidden-cars/cuban-hermes","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/","https://meowdb.com/gta6/rare-cars"]},"trigger":{"summary":"Other pages only say you need a way to open the container; the telehandler and exact tool steps are single-source.","urls":["https://www.gta6choices.com/locations/hidden-cars/cuban-hermes","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"]}},
-"verification":{"read":["https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/","https://meowdb.com/gta6/rare-cars"],"unreadable":[],"sharedOrigin":false,"conflicts":["Bay numbers 25 and 26, the stacked blue box over a SCOOP unit and the telehandler step appear only on gta6choices (page not re-read this pass).","meowdb describes it as unlocked with a standard tracker, which does not clearly match a lock that needs cutting."],"note":"allthings.how says to bring a way to open the container."}}
+{
+ "id": "car54",
+ "set": {
+  "prep": "Chapter 3: the Cut-Off Tool comes from the mission 'Meet the Heders'. Save before entering the yard; dock workers may call security if they spot you.",
+  "steps": [
+   "Set a waypoint to Draper Island and stop before the security gates; one guide suggests climbing the fences rather than using the tollgate.",
+   "Follow the loading position numbers to 25 and 26. Find a blue box stacked over a yellow SCOOP unit, with a rust-coloured container across its doors.",
+   "Use the yard's heavy vehicle (a telehandler) to move the rust-coloured container out of the way.",
+   "Use the Cut-Off Tool on the padlock, open the unit and drive the classic out."
+  ],
+  "finish": "Confirm the flame-decal Albany Hermes inside the container. One guide says it has a standard tracker and must be registered at a Pay 'n' Spray to keep it.",
+  "retry": "If the doors will not open, check the blocking container is fully clear before using the tool. Some guides call the docks by a different name; they are probably the same docks."
+ },
+ "addSources": [
+  "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+  "https://meowdb.com/gta6/rare-cars"
+ ],
+ "changes": [
+  "Prep now names Chapter 3 and the mission that gives the Cut-Off Tool (gta6choices); powerpyx also requires the tool.",
+  "Step 3 now says to use the yard's heavy vehicle to push the blocking container aside; gta6choices and powerpyx agree.",
+  "Replaced the retry line with a check on the blocking container, and noted that other names for the docks exist.",
+  "Added the fence and security warning and registration note, which come only from gta6choices."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "gta6choices, powerpyx, allthings.how and meowdb all put it in a shipping container at Draper Island; powerpyx says the port in the southwest and meowdb says the southwest yard.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/cuban-hermes",
+    "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://meowdb.com/gta6/rare-cars"
+   ]
+  },
+  "trigger": {
+   "summary": "gta6choices and powerpyx both say move the blocking container with the nearby heavy vehicle and open the yellow container with the Cut-Off Tool.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/cuban-hermes",
+    "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/cuban-hermes",
+   "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+   "https://meowdb.com/gta6/rare-cars"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "meowdb lists the car as unlocked with a standard tracker and 21,650 to register, which does not fit a container that needs cutting.",
+   "The loading positions 25 and 26 and the fence-climbing advice appear only on gta6choices.",
+   "The yard vehicle is an orange telehandler on gta6choices and a yellow heavy-duty vehicle on powerpyx.",
+   "powerpyx places Draper Island in Kelly County while gta6choices says Port Gellhorn; gta6choices also notes another guide calling it the Port Galahad Docks."
+  ],
+  "note": "gta6choices cites KeenGamer, AllThingsHow and Sportskeeda; powerpyx credits no outside sites and is the independent check."
+ }
+}

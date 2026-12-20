@@ -1,5 +1,62 @@
-{"id":"car55","set":{"anchor":"Construction yard in Capri, a container behind a portable toilet and a crate","steps":["Go to the Capri Construction Yard and find the yellow shipping container at the back.","Use a heavy vehicle to push the portable toilet and wooden crate away from the doors.","Use the Cut-Off Tool (unlocked in Chapter 3) on the lock.","Open the container and take the Pixel Elegy."],"prep":"Chapter 3 Cut-Off Tool required; a heavy vehicle or equipment to clear the doors."},
-"addSources":["https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"],
-"changes":["Location tightened to the Capri Construction Yard, back of the yard, rather than 'near Capri pier'; gamebrief names the yard and not a pier.","Heavy equipment now specified as a heavy vehicle and Cut-Off Tool tied to Chapter 3 per gamebrief."],
-"evidence":{"location":{"summary":"gamebrief and allthings.how put it in a container in Capri; gamebrief names the construction yard.","urls":["https://www.gta6choices.com/locations/hidden-cars/pixel-elegy","https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"]},"trigger":{"summary":"gamebrief matches the toilet and crate blockage plus Cut-Off Tool.","urls":["https://www.gta6choices.com/locations/hidden-cars/pixel-elegy","https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"]}},
-"verification":{"read":["https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"],"unreadable":[],"sharedOrigin":false,"conflicts":["The pier landmark appears only in the original gta6choices guide; gamebrief names the Capri Construction Yard instead.","gamebrief cites videos and Reddit as its sources, so independence from gta6choices is likely but not proven."],"note":"meowdb does not list this car."}}
+{
+ "id": "car55",
+ "set": {
+  "prep": "Chapter 3: the Cut-Off Tool comes from the mission 'Meet the Heders'. Save before entering the yard.",
+  "steps": [
+   "Go to the construction yard on the Capri waterfront, a short walk inland from where the pier starts.",
+   "At the back of the yard find the yellow SCOOP container blocked by a portable toilet and a crate or pallet.",
+   "Climb into the site's bulldozer or other heavy equipment and push the obstacles clear of the doors.",
+   "Use the Cut-Off Tool on the padlock, open the doors and drive out the Pixel Elegy."
+  ],
+  "finish": "Confirm the custom Annis Elegy with its pixel livery. Opening the container does not make it yours; one guide says register it at a Pay 'n' Spray.",
+  "retry": "Leave room for the doors to swing before cutting the lock. The yard is fenced, so look for a gap or go around the gate if you cannot get in."
+ },
+ "addSources": [
+  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+  "https://xboxplay.games/gta-6/gta-6-annis-pixel-elegy-south-capri-location-guide-77750",
+  "https://www.gtaboom.com/how-to-get-the-free-skyline-in-gta-6-the-annis-pixel-elegy-57b2"
+ ],
+ "changes": [
+  "Prep now names Chapter 3 and the mission that gives the Cut-Off Tool; all four pages agree.",
+  "Location wording now says the Capri construction yard, with the pier as a nearby landmark (gta6choices, gtaboom); gamebrief names the yard and xboxplay says a building site in south Capri.",
+  "Step 3 now names bulldozer or other heavy equipment (gta6choices, gtaboom, gamebrief); xboxplay names an excavator.",
+  "Added the fenced-yard retry and the registration note, which come from gtaboom only."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "gta6choices, gamebrief, xboxplay and gtaboom all put it in a container at a construction site or yard in Capri; gta6choices and gtaboom tie it to the waterfront near the pier.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/pixel-elegy",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+    "https://xboxplay.games/gta-6/gta-6-annis-pixel-elegy-south-capri-location-guide-77750",
+    "https://www.gtaboom.com/how-to-get-the-free-skyline-in-gta-6-the-annis-pixel-elegy-57b2"
+   ]
+  },
+  "trigger": {
+   "summary": "All four pages say clear the portable toilet and the crate or pallet with site equipment, then open the container with the Cut-Off Tool from Chapter 3.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/pixel-elegy",
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+    "https://xboxplay.games/gta-6/gta-6-annis-pixel-elegy-south-capri-location-guide-77750",
+    "https://www.gtaboom.com/how-to-get-the-free-skyline-in-gta-6-the-annis-pixel-elegy-57b2"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/pixel-elegy",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://xboxplay.games/gta-6/gta-6-annis-pixel-elegy-south-capri-location-guide-77750",
+   "https://www.gtaboom.com/how-to-get-the-free-skyline-in-gta-6-the-annis-pixel-elegy-57b2"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The obstacles are a toilet and a crate (gta6choices, gamebrief), a toilet and a pallet (xboxplay) and two toilets and a cement pallet (gtaboom).",
+   "The equipment is a bulldozer (gta6choices, gtaboom), an excavator (xboxplay) or a generic heavy vehicle (gamebrief).",
+   "The pier landmark appears on gta6choices and gtaboom but not on gamebrief or xboxplay; xboxplay says the southern edge of Capri.",
+   "The 4,250 registration fee and fence details come only from gtaboom."
+  ],
+  "note": "gta6choices cites Sportskeeda, AllThingsHow and a wiki; gamebrief cites YouTube and Reddit; xboxplay and gtaboom credit no outside sites."
+ }
+}
