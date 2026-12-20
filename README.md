@@ -119,6 +119,8 @@ Backseat is an independent, community-researched fan companion, built around fre
 
 Vanilla JavaScript (ES modules) built with Vite · local browser storage · web app manifest · generated service worker (vite-plugin-pwa) · GitHub Pages. Content lives in `content/` (one JSON file per guide, plus `pois.json`, places, outfits, scenes and `collections.json`); `npm run content` merges it into the runtime catalogue. Logic that does not touch the DOM (planner, store matching, progress migration) is in `src/lib/` with unit tests.
 
+**Run it on your own computer:** double-click `Backseat.command` (macOS). It installs what it needs once, starts the app and opens it in your browser at http://127.0.0.1:5173.
+
 For local development, clone the repository (Node 20 or later):
 
 ```sh
