@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Backseat. Your second screen for GTA VI.">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101c20"/><stop offset=".62" stop-color="#16303a"/><stop offset="1" stop-color="#23474a"/></linearGradient>
+ <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff835d" stop-opacity=".55"/><stop offset="1" stop-color="#ff835d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4a4d"/><stop offset="1" stop-color="#101c20"/></linearGradient>
+</defs>
+<style>
+ .t{font-family:Georgia, 'Times New Roman', serif;fill:#fcf4e5}
+ .s{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#aebdc0}
+ .flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}
+ .contour{fill:none;stroke:#31464a;stroke-width:1.2;opacity:.7;stroke-dasharray:3 9;animation:flow 14s linear infinite}
+ .sun{animation:pulse 5s ease-in-out infinite;transform-origin:1010px 118px}
+ .rise{animation:rise 1.6s ease-out both}
+ .ring{animation:ring 2.6s ease-out infinite;transform-origin:1048px 262px}
+ .l0{animation:cycle 16s 0s infinite;opacity:0}.l1{animation:cycle 16s 4s infinite;opacity:0}.l2{animation:cycle 16s 8s infinite;opacity:0}.l3{animation:cycle 16s 12s infinite;opacity:0}
+ @keyframes flow{to{stroke-dashoffset:-160}}
+ @keyframes pulse{50%{transform:scale(1.06)}}
+ @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+ @keyframes ring{from{opacity:.9;transform:scale(.4)}to{opacity:0;transform:scale(2.4)}}
+ @keyframes cycle{0%{opacity:0;transform:translateY(8px)}6%,22%{opacity:1;transform:none}28%,100%{opacity:0}}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important}.l0{opacity:1!important}}
+</style>
+<rect width="1200" height="360" fill="url(#sky)"/>
+<circle class="sun" cx="1010" cy="118" r="150" fill="url(#glow)"/>
+<circle class="sun" cx="1010" cy="118" r="44" fill="#ff835d"/>
+<path class="contour" d="M0 120 C180 70 300 170 520 110 S860 60 1200 130"/>
+<path class="contour" d="M0 160 C200 110 330 210 540 150 S880 100 1200 170" style="animation-duration:18s"/>
+<path class="contour" d="M0 200 C220 150 360 250 560 190 S900 140 1200 210" style="animation-duration:22s"/>
+<path d="M0 262 C160 246 260 276 420 262 S720 240 900 262 S1100 276 1200 258 L1200 360 L0 360Z" fill="url(#sea)"/>
+<path d="M740 262 L800 206 L846 240 L900 190 L968 262Z" fill="#1d3a40" opacity=".9"/>
+<path id="route" class="flow" d="M70 330 C230 300 330 342 520 312 S800 300 1048 262" fill="none" stroke="#f7bd87" stroke-width="2.4" stroke-linecap="round"/>
+<circle class="ring" cx="1048" cy="262" r="16" fill="none" stroke="#f7bd87" stroke-width="2"/>
+<circle cx="1048" cy="262" r="6" fill="#ff835d"/>
+<circle r="5" fill="#fcf4e5"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion></circle>
+<g class="rise">
+ <text class="t" x="70" y="170" font-size="104" font-style="italic" font-weight="700" letter-spacing="-3">backseat<tspan fill="#ff835d">.</tspan></text>
+ <text class="s" x="76" y="212" font-size="22" letter-spacing="4">YOUR SECOND SCREEN FOR GTA VI</text>
+</g>
+<text class="t l0" x="76" y="262" font-size="30" font-style="italic">Find what's worth doing next.</text>
+<text class="t l1" x="76" y="262" font-size="30" font-style="italic">Plan a session. Follow a guide.</text>
+<text class="t l2" x="76" y="262" font-size="30" font-style="italic">Know how sure each one is.</text>
+<text class="t l3" x="76" y="262" font-size="30" font-style="italic">Built for the phone beside you.</text>
+</svg>
