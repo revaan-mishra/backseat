@@ -14,7 +14,8 @@
     "lint": "eslint src scripts tests",
     "check": "npm run lint && npm run validate && npm test",
     "research:new": "node scripts/research/apply-new.mjs",
-    "research:verify": "node scripts/research/apply-verify.mjs"
+    "research:verify": "node scripts/research/apply-verify.mjs",
+    "screenshots": "npm run build && node scripts/screenshots.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
