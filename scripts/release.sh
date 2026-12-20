@@ -1,6 +1,6 @@
 #!/bin/bash
 # One command per small update: check, commit, merge through a PR (deploys), tag the next minor release.
-# Usage (from a work branch): scripts/release.sh "What changed"
+# Usage (from a work branch): scripts/release.sh "What changed"   (optionally RELEASE_PATHS="paths ...")
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
@@ -9,7 +9,8 @@ branch=$(git branch --show-current)
 [ "$branch" != "main" ] || { echo "Run this from a work branch, not main."; exit 1; }
 
 npm run check
-git add -A
+# Set RELEASE_PATHS="README.md docs" to release only those paths (useful while other files are still changing).
+if [ -n "${RELEASE_PATHS:-}" ]; then git add $RELEASE_PATHS; else git add -A; fi
 if ! git diff --cached --quiet; then
   git commit -q -m "$msg
 
@@ -30,5 +31,5 @@ next="v1.$((minor + 1)).0"
 gh release create "$next" --target "$sha" --title "$next" --notes "$msg"
 
 git switch -q main && git pull -q --ff-only origin main
-git switch -q -c "next-$(date +%m%d-%H%M)"
+git switch -q -c "next-$(date +%m%d-%H%M%S)"
 echo "Released $next (deploying to Pages)."
