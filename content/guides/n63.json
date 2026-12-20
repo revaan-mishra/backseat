@@ -1,0 +1,52 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n63",
+  "title": "Grotti Dolce Vita RSX",
+  "theme": "Cinema & cars",
+  "region": "Vice-Dale County",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A supercar waits in a northern island villa, but you need a tool you only get late in the story.",
+  "anchor": "A mansion garage on the northern part of Vespucci Island in the Rialto Islands.",
+  "prep": "You need the Key Cloner, which comes from the Chapter 3 mission Clonin' Keys, Makin' Gs.",
+  "steps": [
+   "Finish Clonin' Keys, Makin' Gs in Chapter 3 to get the Key Cloner.",
+   "Go to the northern part of Vespucci Island.",
+   "Enter the mansion's garden and get into the garage.",
+   "Use the Key Cloner on the car's door to start it, then drive away."
+  ],
+  "finish": "You own the Dolce Vita RSX, a supercar that is faster than the base RSX.",
+  "retry": "Driving the streets outside will not put you next to the car. Enter the mansion's garden first.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/dolce-vita-rsx",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-grotti-dolce-vita-rsx-in-gta-6/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Several guides agree on the island and the Key Cloner",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/dolce-vita-rsx",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-grotti-dolce-vita-rsx-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "One page says to break into the garage, while the other says to enter the garden and get into the garage.",
+    "Prices differ in the pages: one gives a sale value of $7,800 and the other gives a registration of $40,650.",
+    "A regular Itali RSX is reported in a north-tip garage on the same island, which needs a scan before taking the car."
+   ],
+   "note": "Two sites agree on location and trigger. Pricing details are single-sourced and kept out of the steps."
+  },
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

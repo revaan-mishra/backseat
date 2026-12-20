@@ -1,0 +1,65 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n60",
+  "title": "Andrew Node's Thrax",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 25,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A fast hypercar sits behind a mansion gate, and the key to the gate is a tag hunt across Vice Beach.",
+  "anchor": "A mansion garage on Starfish Island, between Vice City and Vice Beach.",
+  "prep": "Get the WAiNK app first, then scan No Flusher tags around Vice Beach. A boat helps reach the back of the mansion.",
+  "steps": [
+   "Scan 10 of the 15 No Flusher tags around Vice Beach using the WAiNK app.",
+   "Follow the messages and the purple NF HQ marker to the locked garage on Mariposa Avenue.",
+   "Use the keypad there, reading the code from the note beside it, then check the computer and wall map.",
+   "Reach the Starfish Island mansion from the south side, by boat or on foot, and get past the guards.",
+   "Open the garage and drive the Thrax out."
+  ],
+  "finish": "You own Andrew Node's Thrax, which the in-game card lists as the fastest car in the game.",
+  "retry": "If the garage stays shut, finish more of the No Flusher tag hunt before trying again. Some guides mention a glitch that skips the hunt, but it may be patched.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/andrew-nodes-thrax",
+   "https://www.keengamer.com/articles/guides/gta-6-truffade-thrax-location-and-andrew-node-quest/"
+  ],
+  "kind": "Car hunt",
+  "certainty": "Several guides agree on the tags and the garage",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/andrew-nodes-thrax",
+    "https://www.keengamer.com/articles/guides/gta-6-truffade-thrax-location-and-andrew-node-quest/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "One page calls the street Sabal Circle with the second house on the right, while another source it names calls it Savile Circle.",
+    "The pages differ on whether the mansion is approached from the south side or the east side of the island.",
+    "The keypad code is not printed on either page read, so the code is unconfirmed here.",
+    "One page reports a garage-clipping glitch that skips the tag hunt, which the other page calls a glitch that may be patched."
+   ],
+   "note": "Two different sites agree on the location and the tag-hunt trigger. The garage-gating point is also confirmed by KeenGamer's own page."
+  },
+  "spoiler": "The keypad code is on the note at the Mariposa Avenue keypad. The guide pages read do not print the number."
+ },
+ "maps": [
+  {
+   "id": "L2731",
+   "label": "Vercetti Estate, Starfish Island (orientation only, not the garage)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L2731",
+   "near": "L2731"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

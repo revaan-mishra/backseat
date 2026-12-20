@@ -1,0 +1,63 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n64",
+  "title": "Vapid Firebug Dominator",
+  "theme": "Cinema & cars",
+  "region": "Port Gellhorn",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A muscle car is parked outside a half-demolished motel that Kolt & Associates is using as a hideout.",
+  "anchor": "Parked out front of La Cascara Motel on the west coast of Port Gellhorn.",
+  "prep": "Expect armed guards around the motel front. Arrive ready to leave fast, since police close in quickly.",
+  "steps": [
+   "Reach the Kolt & Associates operation at La Cascara Motel, available from Chapter 2.",
+   "Go to the car parked outside the front of the motel, on the ground floor.",
+   "Break the car's window and start it.",
+   "Leave the motel before police surround it, and lose any wanted level before stopping."
+  ],
+  "finish": "You have the Firebug Dominator, a muscle car with no tracker.",
+  "retry": "If the guards turn hostile on approach, approach from the side. The car is the getaway vehicle, so take it last.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/firebug-dominator",
+   "https://games.gg/grand-theft-auto-vi/guides/la-cascara-motel-illegal-operation-gta-6/"
+  ],
+  "kind": "Car hunt",
+  "certainty": "Several guides agree on location and availability",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/firebug-dominator",
+    "https://games.gg/grand-theft-auto-vi/guides/la-cascara-motel-illegal-operation-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "One page says to hotwire the car after the window break, while the other says a Key Cloner may be needed for a modern car.",
+    "The gta6choices page says the Key Cloner question is disputed and games.gg does not mention a Key Cloner at all.",
+    "The safe code 6969 appears only on the gta6choices page and was not confirmed on the games.gg page read."
+   ],
+   "note": "Two sites agree on location, chapter and break-in method. The starting method and the safe code are the open points."
+  },
+  "spoiler": "The motel safe code is 6969, taken from the gta6choices page only."
+ },
+ "maps": [
+  {
+   "id": "L806",
+   "label": "La Cascara Motel, Port Gellhorn",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L806",
+   "near": "L806"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
