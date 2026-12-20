@@ -1,0 +1,67 @@
+{
+ "slug": "pineapple-bus-stop",
+ "group": "guide",
+ "title": "A pineapple at the bus stop",
+ "hook": "A bus shelter in the shape of a giant yellow fruit sits by the road, and you can walk right in.",
+ "theme": "Cinema & cars",
+ "type": "Easter egg",
+ "kind": "Easter egg",
+ "mode": "Free roam",
+ "region": "Leonida",
+ "minutes": 5,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Cicada Avenue near Bluegrass, beside a standard bus stop sign.",
+ "prep": "",
+ "steps": [
+  "Travel to Cicada Avenue near Bluegrass.",
+  "Look for the yellow pineapple-shaped shelter beside a bus stop sign.",
+  "Walk inside and sit on the bench, or take a photo."
+ ],
+ "finish": "You have visited it. No reward or collectible is reported.",
+ "retry": "Guides do not agree exactly on the nearest landmark; follow Cicada Avenue and look for the bus stop sign.",
+ "spoiler": "It is a nod to the cartoon house at the bottom of the sea, as an in-game bus shelter.",
+ "certainty": "Two readable guides; trivial detail",
+ "sessionExcluded": false,
+ "sources": [
+  "https://beebom.com/gta-6-easter-eggs/",
+  "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+ ],
+ "pins": [
+  {
+   "id": "L264",
+   "label": "Radio Mast, Bluegrass (orientation landmark; shelter is on Cicada Avenue near Bluegrass)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Pineapple-shaped bus stop on Cicada Avenue near Bluegrass.",
+   "urls": [
+    "https://beebom.com/gta-6-easter-eggs/",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+   ]
+  },
+  "trigger": {
+   "summary": "No trigger; walk inside the shelter.",
+   "urls": [
+    "https://beebom.com/gta-6-easter-eggs/",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://beebom.com/gta-6-easter-eggs/",
+   "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Beebom says you can shelter from rain or pose for a photo with Jason or Lucia; Gamertag Mythras only mentions a bench to sit on.",
+   "Gamertag Mythras is a roundup built from Dexerto and Sportskeeda, which were not read here, so it is not an independent first-hand report.",
+   "A web search snippet from Dexerto agrees on the location but was not read in full."
+  ],
+  "note": "Beebom and Gamertag Mythras do not credit each other; Gamertag Mythras cites other outlets, not Beebom."
+ }
+}

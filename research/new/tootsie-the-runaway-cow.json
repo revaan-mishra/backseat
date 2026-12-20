@@ -1,0 +1,80 @@
+{
+ "slug": "tootsie-the-runaway-cow",
+ "group": "guide",
+ "title": "Tootsie the runaway cow",
+ "hook": "A farmer has lost a show cow, and what you do when you find her is up to you.",
+ "theme": "Slow living",
+ "type": "Encounter",
+ "kind": "Random encounter",
+ "mode": "Free roam",
+ "region": "Kelly County",
+ "minutes": 15,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Farmland west of Ambrosia and near Emerald Springs, by the road past Howe Dairy.",
+ "prep": "Make a manual save before the final choice if you want to see both outcomes.",
+ "steps": [
+  "Drive the farm roads west of Ambrosia and look for a pickup with a livestock trailer and a worried farmer.",
+  "Talk to him and agree to help find his cow.",
+  "Use Focus to follow the mooing and find the cow, then approach slowly.",
+  "Lock on, calm her, and pet her once she stands still.",
+  "Lead her back to the trailer and wait for the farmer to finish talking.",
+  "Pick one of the two prompts shown at the trailer."
+ ],
+ "finish": "The farmer's request is settled one way or the other.",
+ "retry": "The farmer is not always there; come back on a later pass. Killing the cow ends any later chance to see her.",
+ "spoiler": "The prompts are Load and Free. Load pays about $1,000 and she is taken away (hinted to be slaughtered after the pageant). Free sends her running, the farmer turns hostile and pays nothing. Knocking out the farmer yields an extra $500 loot. If freed, a later reunion is reported near Emerald River if you spared Kyle and found him at the Farm Fix meth lab.",
+ "certainty": "Several guides; rare random spawn",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/should-you-free-or-load-tootsie-in-gta-6-what-each-choice-gives/",
+  "https://finalboss.io/gta-6-free-or-load-tootsie",
+  "https://xboxplay.games/gta-6/gta-6-where-to-find-tootsie-the-talking-cow-save-her-77857",
+  "https://beebom.com/gta-6-easter-eggs/"
+ ],
+ "pins": [
+  {
+   "id": "Qdis-waink-scans-6917d7cc",
+   "label": "Howe Dairy Farm's Big Udder (orientation landmark; finalboss places the spot by this dairy)",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A dairy farmer and his trailer on farmland west of Ambrosia / around Emerald Springs in Kelly County.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/should-you-free-or-load-tootsie-in-gta-6-what-each-choice-gives/",
+    "https://finalboss.io/gta-6-free-or-load-tootsie",
+    "https://xboxplay.games/gta-6/gta-6-where-to-find-tootsie-the-talking-cow-save-her-77857",
+    "https://beebom.com/gta-6-easter-eggs/"
+   ]
+  },
+  "trigger": {
+   "summary": "Agree to help the farmer, find and calm the cow with Focus, pet her, bring her to the trailer and choose Load or Free.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/should-you-free-or-load-tootsie-in-gta-6-what-each-choice-gives/",
+    "https://finalboss.io/gta-6-free-or-load-tootsie",
+    "https://xboxplay.games/gta-6/gta-6-where-to-find-tootsie-the-talking-cow-save-her-77857",
+    "https://beebom.com/gta-6-easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/should-you-free-or-load-tootsie-in-gta-6-what-each-choice-gives/",
+   "https://finalboss.io/gta-6-free-or-load-tootsie",
+   "https://xboxplay.games/gta-6/gta-6-where-to-find-tootsie-the-talking-cow-save-her-77857",
+   "https://beebom.com/gta-6-easter-eggs/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Exact spot differs: Emerald Springs farmland (games.gg, xboxplay), road beside Howe Dairy west of Ambrosia (finalboss), west of Ambrosia and south of Frogswater (beebom).",
+   "Xboxplay says you pay $1,000 to load her; games.gg and finalboss say the farmer pays you.",
+   "Beebom says the cow is first seen running on the road; the others have you search fields or the grove after talking to the farmer.",
+   "Only finalboss reports that some players freed her after choosing Load, and that this is not guaranteed.",
+   "The Kyle reunion conditions come from games.gg and xboxplay only."
+  ],
+  "note": "gfinityesports.com (fourth candidate URL) was not read. The pin is an orientation landmark."
+ }
+}

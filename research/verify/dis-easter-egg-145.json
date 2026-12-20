@@ -1,25 +1,15 @@
 {
  "id": "dis-easter-egg-145",
- "set": {
-  "prep": "No readable page documents this raft; treat it as an unconfirmed map report.",
-  "steps": [
-   "Mark the offshore position on the map.",
-   "Approach by boat and look for a drifting raft."
-  ],
-  "retry": "Searches found no article describing a Freedom Raft, so it may not exist or may not be where marked."
- },
+ "set": {},
  "addSources": [],
- "changes": [
-  "Removed the diving-gear prep and 'may move' claims; no page I found mentions this raft at all.",
-  "Searches for Freedom Raft returned no readable article, so nothing here is independently supported."
- ],
+ "changes": [],
  "evidence": {
   "location": {
-   "summary": "No readable page confirms a Freedom Raft.",
+   "summary": "No readable page mentions a Freedom Raft.",
    "urls": []
   },
   "trigger": {
-   "summary": "No readable page confirms a trigger.",
+   "summary": "No readable page mentions a Freedom Raft.",
    "urls": []
   }
  },
@@ -30,8 +20,8 @@
   ],
   "sharedOrigin": false,
   "conflicts": [
-   "No readable article mentions a Freedom Raft."
+   "A web search for a Freedom Raft easter egg returned no article that mentions it; the only offshore secret found was an unrelated kraken."
   ],
-  "note": "Evidence failed: only the unreadable interactive map lists it."
+  "note": "The interactive map returns only its page title, so nothing could be verified."
  }
 }

@@ -1,0 +1,72 @@
+{
+ "slug": "michaels-boat-gps",
+ "group": "guide",
+ "title": "The boat with the wrong map",
+ "hook": "A sailboat by Jason's house carries a callback to an older city.",
+ "theme": "Cinema & cars",
+ "type": "Easter egg",
+ "kind": "Easter egg",
+ "mode": "Free roam",
+ "region": "Key Lento",
+ "minutes": 5,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A white-and-blue Marquis sailboat moored beside Jason's stilt house on Key Lento.",
+ "prep": "Early access to the starting house (Chapter 1). Do not confuse it with the fishing boat at the dock behind the house.",
+ "steps": [
+  "Go to Jason's house on Key Lento in Chapter 1.",
+  "Find the white sailboat with blue stripes beside the house.",
+  "Walk up to the steering console.",
+  "Zoom in on the dashboard GPS with your phone camera or binoculars."
+ ],
+ "finish": "You have seen the map it displays. No reward is reported.",
+ "retry": "Check the right boat; the dock fishing boat is a different vessel. One guide says the GPS detail is only visible when zoomed in.",
+ "spoiler": "The GPS shows southern Los Santos and its port, a nod to the GTA 5 mission Father/Son where Michael's Marquis was stolen.",
+ "certainty": "Several guides; no reward",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/",
+  "https://www.theclick.gg/gta-6-michaels-boat-location/",
+  "https://beebom.com/gta-6-easter-eggs/"
+ ],
+ "pins": [
+  {
+   "id": "L266",
+   "label": "Jason's House, Key Lento",
+   "kind": "landmark"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Marquis sailboat outside Jason's starting home on Key Lento.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/",
+    "https://www.theclick.gg/gta-6-michaels-boat-location/",
+    "https://beebom.com/gta-6-easter-eggs/"
+   ]
+  },
+  "trigger": {
+   "summary": "Walk up to the boat in Chapter 1 and look at the dashboard GPS, which shows Los Santos.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/",
+    "https://www.theclick.gg/gta-6-michaels-boat-location/",
+    "https://beebom.com/gta-6-easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/",
+   "https://www.theclick.gg/gta-6-michaels-boat-location/",
+   "https://beebom.com/gta-6-easter-eggs/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "TheClick and Beebom say you must zoom in with the phone camera or binoculars; KeenGamer only says to check the dashboard GPS.",
+   "TheClick notes the GPS screen is not shown in official imagery and that Rockstar has not said who owns the boat; Beebom describes it as a yacht that washed up in the backyard.",
+   "TheClick warns some early safehouse items may become missable later in Chapter 1; the other pages do not."
+  ],
+  "note": "Three independent sites agree on boat, location and GPS."
+ }
+}

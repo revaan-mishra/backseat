@@ -1,49 +1,70 @@
 {
  "id": "dis-easter-egg-099",
  "set": {
-  "clock": "Any",
-  "prep": "No read page confirms any storm requirement; the monument itself can be visited at any time.",
+  "hook": "A monument of four horses around a globe-topped pillar, tied to a larger Leonida puzzle.",
+  "anchor": "Monument of Leonidan Supremacy, western Manifest Canyon, beside SR-73 north of Port Gellhorn (Kelly County)",
+  "prep": "Nothing is required to visit. The lightning event is reported only at night and is not guaranteed.",
   "steps": [
-   "Go to the north side of Manifest Canyon in Kelly County, near the SR-73 highway.",
-   "Find the Monument of Leonidan Supremacy and confirm the four horses around a pillar and globe.",
-   "Read the plaque and note the details for the puzzle discussion."
+   "Drive north from Port Gellhorn along SR-73 into Manifest Canyon.",
+   "Look along the western side of the road for the tall monument: four horse statues around a pillar topped by a globe, one horse wearing a traffic cone.",
+   "Scan the monument with the WAiNK app to register it in your Sculptures collection.",
+   "Look at the symbols on the horse statues and their plinths; the spoiler says which one matters for the puzzle.",
+   "Optional: wait near it at night and watch the globe for a thunderstorm and lightning."
   ],
-  "retry": "No readable page supports a lightning trigger; treat the storm idea as unconfirmed.",
-  "spoiler": "Players link the monument to a four-part numeric code puzzle where this monument supplies the digit 4, but no solution is confirmed.",
-  "hook": "Inspect a monument of four horses and a globe in Manifest Canyon."
+  "finish": "Mark discovered once you have scanned the monument; the lightning event is optional.",
+  "retry": "Guides disagree on the lightning event: one says wait after midnight until thunder starts, another says a thunderstorm only sometimes appears. If nothing happens, try again on another night.",
+  "spoiler": "The monument supplies the final digit, 4, of the four-digit cabin code 7304 used by the wider multi-location puzzle. One guide says to shoot the traffic cone off the green horse to reveal its head symbol and read the pedestal glyph; another says to scan a horse symbol with WAiNK. Lightning reportedly strikes the globe and leaves a fire inside (one guide says the shell cracks open; another says a flame stays lit)."
  },
  "addSources": [
-  "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+  "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/",
+  "https://gamesfuze.com/guides/gta-6-four-horsemen-mystery-guide-tallaloko-room/",
+  "https://www.noobfeed.com/articles/gta-6-four-horsemen-mystery-easter-egg"
  ],
  "changes": [
-  "Removed the lightning/globe-opening and aircraft-access claims; no page I read mentions them.",
-  "Reset clock from Thunderstorm to Any because no storm requirement is supported.",
-  "Location in Manifest Canyon is supported by gtaboss.gg; the horses, plaque and number-code details came only from a search summary and were not read."
+  "Location was refined: the monument is on the western side of SR-73 in Manifest Canyon, north of Port Gellhorn, not the 'north side' of the canyon.",
+  "The previous retry and prep said no page supports a lightning trigger; games.gg, gamesfuze and gtaafterdark all describe lightning striking the globe, so the storm idea is now documented with the caveat that guides disagree on timing.",
+  "The spoiler said no solution is confirmed; gamesfuze and noobfeed report the cabin code 7304 and gamesfuze says this monument gives the last digit, 4.",
+  "The plaque step was removed from the main steps because only one of three pages mentions a plaque.",
+  "A scan with the WAiNK app (registers it as a WAiNK Sculpture) was added because gtaboss.gg, games.gg and gamesfuze all treat it as one."
  ],
  "evidence": {
   "location": {
-   "summary": "Monument of Leonidan Supremacy stands in Manifest Canyon.",
+   "summary": "Four horse statues around a globe-topped pillar in Manifest Canyon beside SR-73, north of Port Gellhorn, western side of the road.",
    "urls": [
-    "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+    "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy",
+    "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/",
+    "https://gamesfuze.com/guides/gta-6-four-horsemen-mystery-guide-tallaloko-room/",
+    "https://gtaafterdark.com/guides/easter-egg-099/"
    ]
   },
   "trigger": {
-   "summary": "No trigger is documented on a readable page; the monument is simply visited.",
-   "urls": []
+   "summary": "At night, a thunderstorm brings lightning that strikes the globe on top; scanning the statue symbols with WAiNK supplies the puzzle digit.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/",
+    "https://gamesfuze.com/guides/gta-6-four-horsemen-mystery-guide-tallaloko-room/",
+    "https://gtaafterdark.com/guides/easter-egg-099/"
+   ]
   }
  },
  "verification": {
   "read": [
-   "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy"
+   "https://www.gtaboss.gg/gta-6/map/waink-sculptures-monument-of-leonidan-supremacy",
+   "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/",
+   "https://gamesfuze.com/guides/gta-6-four-horsemen-mystery-guide-tallaloko-room/",
+   "https://gtaafterdark.com/guides/easter-egg-099/",
+   "https://www.noobfeed.com/articles/gta-6-four-horsemen-mystery-easter-egg"
   ],
   "unreadable": [
-   "https://gta6.fbritoferreira.com/",
-   "https://gtaafterdark.com/guides/easter-egg-099/"
+   "https://gta6.fbritoferreira.com/"
   ],
   "sharedOrigin": false,
   "conflicts": [
-   "The lightning and globe-opening claims have no readable support."
+   "games.gg says lightning needs a visit after midnight and waiting for thunder, while gamesfuze says only that investigating can bring a sudden thunderstorm and gtaafterdark says after dark.",
+   "games.gg says lightning cracks the orb open, gamesfuze says a flame stays lit on the globe, and gtaafterdark says the shell can split to reveal a fire.",
+   "Only gamesfuze mentions a plaque; games.gg and gtaafterdark do not.",
+   "games.gg says to shoot the cone off the green horse and read its pedestal glyph for the digit, while gamesfuze says to scan a horse symbol with WAiNK.",
+   "gtaboss.gg gives only the monument name, which places it in Manifest Canyon, with no description."
   ],
-  "note": "Single readable source (gtaboss.gg, location only); rockstarintel result was not fetched."
+  "note": "Four separate sites agree on the place and the lightning idea; the code detail rests on gamesfuze and noobfeed (noobfeed does not name this monument)."
  }
 }

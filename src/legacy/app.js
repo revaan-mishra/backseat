@@ -155,7 +155,12 @@ function scoreScreen(){
   const look=freshLook(D.fits,state.hot,scoreWho,scoreSeed);
   out+='<div class="panel"><h3>A fresh look</h3><p class="sub">Police remember the face, clothes, vehicle and partner they saw. Wear something you have not used on a job.</p><div class="chipbar">'+['Either','Jason','Lucia'].map(w=>b('scoreWho:'+w,h(w),'chip'+(w===scoreWho?' active':''),'aria-pressed="'+(w===scoreWho)+'"')).join('')+'</div>'+(look?'<div class="score-look"><strong>'+h(look.name)+'</strong><small>'+h(look.who)+' · '+h(look.style)+'</small></div><div class="row">'+b('open:'+look.id,'See the outfit','secondary')+b('scoreLook','Another look','secondary')+b('hotLook:'+look.id,'Mark as used','textbtn')+'</div>':'<p class="sub">Every outfit is marked as used. Clear some below.</p>')+'<p class="sub">Use a vehicle that is not on your marked list, and split from your partner before the change.</p></div>';
  }
- return out+lootPanel()+markedPanel()+goesWrongPanel()+'<p class="small-note">Based on community reports about the pre-release game; details may change. Nothing here reads your console.</p>'
+ return out+robberyReading()+lootPanel()+markedPanel()+goesWrongPanel()+'<p class="small-note">Based on community reports about the pre-release game; details may change. Nothing here reads your console.</p>'
+}
+const ROBBERY_IDS=['n49','n45','n35','n36','n42'];
+function robberyReading(){
+ const list=ROBBERY_IDS.map(id=>byId[id]).filter(Boolean);
+ return list.length?section('Read before you go','<span>'+list.length+' guides and leads</span>')+list.map(x=>summaryLink(x.id,x.reference?'Lead · '+(x.verification?.status||'unchecked'):'Guide · '+(x.verification?.status||'unchecked'))).join(''):''
 }
 function lootPanel(){
  const l=state.loot,row=(k,label)=>'<div class="loot-row"><span>'+label+'</span><strong>'+currency(l[k])+'</strong><span class="loot-btns">'+b('lootAdd:'+k,'Add','smallbtn')+b('lootSpend:'+k,'Spend','smallbtn')+'</span></div>';
@@ -166,7 +171,7 @@ function markedPanel(){
  return '<section class="panel"><h3>Marked as used</h3><p class="sub">Looks and vehicles the police may recognise. Mark one after a job and avoid it for the next.</p>'+(looks.length||rides.length?'<ul class="marked-list">'+looks.map(f=>'<li><span>'+h(f.name)+'<small>Look</small></span>'+b('hotLookOff:'+f.id,'Clear','textbtn')+'</li>').join('')+rides.map((r,i)=>'<li><span>'+h(r)+'<small>Vehicle</small></span>'+b('hotRideOff:'+i,'Clear','textbtn')+'</li>').join('')+'</ul>':'<p class="sub">Nothing marked.</p>')+'<div class="row">'+b('hotRide','Mark a vehicle','secondary')+'</div></section>'
 }
 function goesWrongPanel(){
- return '<details class="panel wrong-panel"><summary>If it goes wrong</summary><ol><li>Get out of sight first. Break line of sight before anything else.</li><li>Change one thing the police saw: your outfit or your vehicle, ideally both.</li><li>Split from your partner if you have one.</li><li>Stay away from the scene for a while; crime scenes stay hot.</li><li>Money in your pocket and stolen goods can be lost if you are caught, so bank or sell them when it is safe.</li></ol></details>'
+ return '<details class="panel wrong-panel"><summary>If it goes wrong</summary><ol><li>Break line of sight before anything else.</li><li>Leave the hot area. It lingers, and going back can restart the chase.</li><li>Once out of sight, change what they saw: your outfit, your vehicle, or both. Reports say police can remember outfit, vehicle, weapon and your partner.</li><li>Split from your partner if you have one.</li><li>Cash you carry and unsold goods can be lost if you are caught or killed. Banked money is safer.</li></ol></details>'
 }
 function openSession(){sessionDetailReturn=false;tab='Explore';view='session';detail=null;modeRide=false;historyStack=[];sessionNotice='';render();}
 function updateSessionPref(k,v){sessionConfig=sanitizeSessionConfig({...sessionConfig,[k]:v});sessionDraft=null;render(true);}

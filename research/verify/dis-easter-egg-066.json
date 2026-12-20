@@ -1,30 +1,30 @@
 {
  "id": "dis-easter-egg-066",
  "set": {
-  "prep": "Only the location is documented; the behavior is unconfirmed.",
+  "hook": "A mapped easter egg near Grayson; what makes it notable is not documented.",
+  "clock": "Any",
+  "prep": "Only the location is documented. No readable page says what the house does.",
   "steps": [
    "Go to Grayson and find the Burning House, close to the Williams Guest House.",
-   "Frame the front of the house so you can recognise it on later visits."
+   "Look the property over and note anything unusual; no page says what to look for."
   ],
-  "retry": "No readable page describes how or when the house changes, so it may look unchanged.",
-  "spoiler": ""
+  "finish": "Mark discovered once you have found the listed spot; no reward or special behavior is documented.",
+  "retry": "No readable page describes any change, rebuilding or fire, so the house may simply look static."
  },
- "addSources": [
-  "https://libertycity.net/map/gta6/5613-burning-house.html"
- ],
+ "addSources": [],
  "changes": [
-  "Removed the 30 m distance and the fire-then-rebuild description; the page I read only places a Burning House near Grayson and says nothing of its behavior.",
-  "Cleared the spoiler about gradual rebuilding as unsupported."
+  "The claim that the property changes or is rebuilt between visits has no readable support; the map entry only lists it as an easter egg near Grayson, so the hook, prep and steps now say the behavior is undocumented.",
+  "The clock value 'Multiple visits' had no support and was reset to Any."
  ],
  "evidence": {
   "location": {
-   "summary": "A Burning House easter egg is mapped near Grayson, close to Williams Guest House.",
+   "summary": "A community map entry lists the Burning House as an easter egg near Grayson, with the Williams Guest House among the nearby places.",
    "urls": [
     "https://libertycity.net/map/gta6/5613-burning-house.html"
    ]
   },
   "trigger": {
-   "summary": "No readable page describes the trigger or behavior.",
+   "summary": "No readable page describes any trigger or behavior.",
    "urls": []
   }
  },
@@ -37,8 +37,9 @@
   ],
   "sharedOrigin": false,
   "conflicts": [
-   "The rebuilding behavior is not supported by any readable page."
+   "No readable page supports the idea that the house changes between visits; the map entry has no description at all.",
+   "A web search for the Burning House returned no article beyond the single map entry."
   ],
-  "note": "Single readable source, location only; no trigger evidence found."
+  "note": "One readable source, location only. The interactive map returns only its page title."
  }
 }

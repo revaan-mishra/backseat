@@ -1,0 +1,80 @@
+{
+ "slug": "police-search-after-a-score",
+ "group": "lead",
+ "title": "What the police remember",
+ "hook": "Escaping the chase and clearing the search are reported to be two separate jobs.",
+ "theme": "Odd jobs",
+ "type": "Activity",
+ "kind": "Robbery guide",
+ "mode": "Free roam",
+ "region": "Across Leonida",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Wherever the robbery happened; the map shows a Hot Area around the crime scene.",
+ "prep": "A spare outfit stashed in a car trunk, a getaway vehicle you can abandon, and a plan to split Jason and Lucia if needed.",
+ "steps": [
+  "Break line of sight using alleys, corners and buildings rather than open roads.",
+  "Leave the marked search area and stay away from your last seen position.",
+  "Only after you are out of sight, change outfit, appearance or vehicle, and holster any weapon police saw.",
+  "If you are a duo, split up so you no longer match the couple clue.",
+  "Wait outside the red Hot Area; avoid new crimes until the heat fades.",
+  "Avoid killing officers, since that raises the level instead of ending it."
+ ],
+ "finish": "No stars, no search, and fewer clues for police to match when you return.",
+ "retry": "Re-entering the Hot Area with the same look or vehicle can bring the stars back. Changing one detail may not be enough if police also hold your face or the CCTV footage.",
+ "spoiler": "",
+ "certainty": "Four guides agree on the core method; details differ and some are single-source",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/",
+  "https://gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9",
+  "https://beebom.com/gta-6-wanted-system-explained/",
+  "https://finalboss.io/gta-6s-smarter-cops-make-losing-a-wanted-level-a-real-escape-plan",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-store-robbery-guide/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {
+   "summary": "The search area is a map Hot Area around the crime scene, not a fixed place.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/",
+    "https://beebom.com/gta-6-wanted-system-explained/",
+    "https://finalboss.io/gta-6s-smarter-cops-make-losing-a-wanted-level-a-real-escape-plan"
+   ]
+  },
+  "trigger": {
+   "summary": "Crimes need to be witnessed or set off an alarm; escape means breaking line of sight, leaving the Hot Area and removing matching clues.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/",
+    "https://gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9",
+    "https://beebom.com/gta-6-wanted-system-explained/",
+    "https://finalboss.io/gta-6s-smarter-cops-make-losing-a-wanted-level-a-real-escape-plan"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/",
+   "https://gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9",
+   "https://beebom.com/gta-6-wanted-system-explained/",
+   "https://finalboss.io/gta-6s-smarter-cops-make-losing-a-wanted-level-a-real-escape-plan",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-store-robbery-guide/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-bank-heists-guide-vault-access-clean-getaways/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Beebom and KeenGamer describe six-star lockdown covering the whole map, but KeenGamer hedges it and Beebom is based on pre-release previews with unconfirmed star triggers.",
+   "GTA BOOM suggests destroying CCTV before footage uploads, while Games.gg says only locally stored footage can be destroyed and cloud footage cannot.",
+   "Single source (GTA BOOM): a full outfit change is needed because swapping just a hat or jacket reportedly does not count.",
+   "Single source (GTA BOOM): a Rockstar update on 23 November fixed a bug that stopped the wanted level clearing; the cited Rockstar page was not read.",
+   "Single source (Beebom): after three stars, escaping in a normal car is nearly impossible, so flee on foot.",
+   "GTA BOOM and Beebom both say police no longer show on the minimap, yet GTA BOOM's own method relies on spotting them with Focus.",
+   "AltChar's vault guide says changing outfits clears the stars and leaves you Incognito, which is stronger than what these pages describe.",
+   "No page gives star thresholds, heat timers or search-area sizes."
+  ],
+  "note": "Stored as a lead: the search mechanic has no place to pin, and the pages mix pre-release preview material with post-launch guides."
+ }
+}

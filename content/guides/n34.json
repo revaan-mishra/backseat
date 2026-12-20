@@ -1,0 +1,98 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n34",
+  "title": "Who is the Gliding Man",
+  "theme": "Supernatural",
+  "region": "Lummox",
+  "minutes": 60,
+  "clock": "Night suggested",
+  "party": "Either",
+  "hook": "Watchtower logbooks across the park repeat the same odd question, and one shed is locked.",
+  "anchor": "Four fire watchtowers around Mount Kalaga in Lummox County (Kalaga, Moreau, Switchback and Stone Hills).",
+  "prep": "A bike or off-road vehicle for the climb, and care with wildlife. Visit at night if a keypad or radio does not respond by day.",
+  "steps": [
+   "Ride up to Kalaga Tower and read the ranger's logbook.",
+   "Visit Switchback Tower and read its log for the days before the fire.",
+   "Go to Stone Hills Tower and read the board at the top.",
+   "Return to the locked shed at the base and enter the code shown at the top.",
+   "Look around the shed, then visit Moreau Tower, ideally at night."
+  ],
+  "finish": "You have read the story the lookouts left, though no solution or reward is known yet.",
+  "retry": "One guide could not get the keypad to respond by day, so try at night. Another says that after you leave the shed, the door reads a keep-out message and cannot be reopened.",
+  "sources": [
+   "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg",
+   "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
+  ],
+  "kind": "Multi-site mystery",
+  "certainty": "Two guides; details differ; unsolved",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg",
+    "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Shed code differs: 69185 on the tower's big board (noobfeed) versus 6985 on a Post-it (gfinity).",
+    "Dates differ: the fire is on June 16 at 3 a.m. (gfinity) while noobfeed gives a June 14 call and does not date the fire.",
+    "Moreau Tower is described as burned out with only a radio (noobfeed) versus a radio that plays noises at night (gfinity).",
+    "The re-lock after leaving the shed is reported by noobfeed only.",
+    "Related clues (a shadow figure, a bike and phone, a reservoir shed) are unconfirmed by both pages.",
+    "Prodigygamers.com and meowdb.com were not read."
+   ],
+   "note": "Multi-tower hunt, so excluded from short sessions; no reward is known."
+  },
+  "spoiler": "The logs describe odd radio calls from Moreau, lights and smoke, then an evacuation, with a note about the gliding man. The Stone Hills shed code is 69185 (noobfeed) or 6985 (gfinity). Inside: a Zone 69 sign, an alien picture, a UFO sticker and a logbook. At Moreau, the radio plays eerie noises at night (gfinity). The mystery is reported unsolved.",
+  "sessionExcluded": true
+ },
+ "maps": [
+  {
+   "id": "L3820",
+   "label": "Stone Hills Watch Tower (locked shed at the base)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3820",
+   "near": "L3820"
+  },
+  {
+   "id": "L3819",
+   "label": "Kalaga Watch Tower",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3819",
+   "near": "L3819"
+  },
+  {
+   "id": "L3821",
+   "label": "Switchback Watch Tower",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3821",
+   "near": "L3821"
+  },
+  {
+   "id": "L3579",
+   "label": "Moreau Watch Tower",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L3579",
+   "near": "L3579"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
