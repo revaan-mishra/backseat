@@ -30,5 +30,5 @@ next="v1.$((minor + 1)).0"
 gh release create "$next" --target "$sha" --title "$next" --notes "$msg"
 
 git switch -q main && git pull -q --ff-only origin main
-git switch -q -c "next-$(date +%m%d-%H%M)"
+git switch -q -c "next-$(date +%m%d-%H%M%S)"
 echo "Released $next (deploying to Pages)."
