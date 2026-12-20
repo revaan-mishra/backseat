@@ -1,0 +1,38 @@
+{
+ "id": "edit5",
+ "set": {
+  "hook": "A pale house in Belville hides a garage with a wall of strange notes.",
+  "anchor": "Northern residential row of Belville, Leonard County (roughly grid F7; not marked on the map).",
+  "party": "Either",
+  "steps": [
+   "Drive slowly along the north side of Belville, the northern residential row in Leonard County.",
+   "Look for a pale yellow or beige single-storey house with a wide garage door, a picket fence and two palms out front.",
+   "Walk up to the garage and press the on-screen button to lift the door; watch for a dog near the front entrance.",
+   "Inspect the corkboard and notes in the garage."
+  ],
+  "retry": "Players report visiting during the day; the front door and other entrances are locked, so use the garage.",
+  "spoiler": "The corkboard is centred on 'IT'S A SIMULATION', with notes about two people called J and L that many players link to Jason and Lucia (not confirmed by Rockstar)."
+ },
+ "addSources": ["https://gtaside.com/tips/gta6/easter-eggs/"],
+ "changes": [
+  "Removed the 'repeat at dusk' advice; the page reports daytime visits and no time requirement.",
+  "Removed the palm-framing photo advice; no page read supports it.",
+  "Steps now follow the house description and garage access on howtogta6.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "howtogta6 places the house on the northern residential row of Belville; gtaside gives the same town and county.", "urls": ["https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill", "https://gtaside.com/tips/gta6/easter-eggs/"]},
+  "trigger": {"summary": "Only howtogta6 describes how to get in (garage button) and what is inside; gtaside gives no trigger.", "urls": ["https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill", "https://gtaside.com/tips/gta6/easter-eggs/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Players disagree on the exact street in Belville, per howtogta6.",
+   "A collectible card and a meteorite are reported by some players only, on one site.",
+   "gtaside gives only the town and county, not the house, so the exact house rests on howtogta6."
+  ],
+  "note": "The two sites are independent; the in-garage details come from one site only."
+ }
+}

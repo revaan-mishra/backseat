@@ -1,0 +1,50 @@
+{
+ "id": "r128",
+ "set": {
+  "steps": [
+   "In Belville, on the northern row of residential streets, find a pale yellow single-storey house with a wide garage door.",
+   "Park in the driveway, not at the front door, and use the garage door's prompt to lift it.",
+   "Step inside and read the corkboard of notes and photos."
+  ],
+  "retry": "A dog near the front path may attack, so stay on the driveway and garage. Daytime visits are what players report.",
+  "anchor": "Walk the northern residential row in Belville and look for the pale yellow house with the wide garage."
+ },
+ "addSources": [
+  "https://www.gtaboom.com/gta-6-self-aware-npc-garage-location-5885"
+ ],
+ "changes": [
+  "Step about inspecting the garage was reworded: the notes are on a corkboard inside the room, reached through the garage door.",
+  "Removed the 'compare landscaping' retry advice, which neither page supports; replaced it with the dog warning from howtogta6.",
+  "Garage opening is by the driveway prompt, not by entering through the front door."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the house on the northern residential row of Belville, pale yellow, with a wide garage door.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill",
+    "https://www.gtaboom.com/gta-6-self-aware-npc-garage-location-5885"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say to approach from the driveway and use the garage door's prompt to open it, with no story requirement.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill",
+    "https://www.gtaboom.com/gta-6-self-aware-npc-garage-location-5885"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-its-a-simulation-garage-how-to-find-the-self-aware-npcs-hideout-in-belvill",
+   "https://www.gtaboom.com/gta-6-self-aware-npc-garage-location-5885"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 describes two palm trees and a for-sale sign, while gtaboom describes a Dream House sign behind a picket fence and a silver coupe in the driveway.",
+   "The house is placed west of Andy's house by howtogta6 and near Lucia's vape delivery area by another guide; the sources disagree on the exact spot.",
+   "The meteorite under the bed and the card near the entrance come from player reports only."
+  ],
+  "note": "Two independent fan sites agree on the street row, house colour, garage access and the notes room; landmarks differ."
+ }
+}

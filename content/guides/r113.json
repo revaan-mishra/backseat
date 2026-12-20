@@ -9,21 +9,39 @@
   "clock": "Night",
   "party": "Open",
   "hook": "A comic-book reference hides below street level.",
-  "anchor": "Follow the road from Millport toward Lake Tallaloko.",
+  "anchor": "Concrete storm drain north of Millport, in the countryside between the town and Lake Tallaloko, near the lake's dam.",
   "prep": "",
   "steps": [
-   "Find the concrete drain north of town. Follow the coloured seepage and look closely at the water."
+   "Drive north of Millport toward Lake Tallaloko and find the concrete storm drain near the lake's dam and pumping station.",
+   "Go after dark, and walk toward the green steam coming from the drain.",
+   "Open WAiNK and scan the green ooze leaking from the wall beneath the stairs when the scan prompt appears."
   ],
-  "retry": "Use a flashlight to check the small details.",
-  "finish": "",
+  "retry": "Go at night, around 7 PM in-game or later. Reports do not confirm that it appears during the day.",
+  "finish": "A WAiNK Curiosities entry called Intriguing Substance, which counts toward the 100 WAiNK locations.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com says the drain is just north of Millport; howtogta6.com places it in grid C7, north of Millport near the lake's dam and pumping station.",
+    "howtogta6.com says players report it works as Jason or Lucia; gtaside.com does not say which characters can do it."
+   ],
+   "note": "gtaside.com and howtogta6.com are independent and agree on location and the WAiNK scan trigger. The turtle reference is player-confirmed, not official."
+  }
  },
  "maps": [
   {

@@ -6,24 +6,43 @@
   "theme": "Drives",
   "region": "Gellhorn",
   "minutes": 60,
-  "clock": "Night",
-  "party": "Open",
-  "hook": "Start near Draper Bay at midnight. Head toward the Starlet Motel after 2 am. Both stops have narrow windows.",
-  "anchor": "North Port Gellhorn near Draper Bay, grid E3.",
+  "clock": "00:00 – 04:00",
+  "party": "Either",
+  "hook": "A corner house by Draper Bay in north Port Gellhorn only opens its garage late at night.",
+  "anchor": "Corner house on Gellhorn Avenue, north Port Gellhorn near Draper Bay.",
   "prep": "",
   "steps": [
-   "Between midnight and 4 am find the open corner garage on Gellhorn Avenue. Speak to the pair inside."
+   "Go to the corner house on Gellhorn Avenue in north Port Gellhorn, near Draper Bay, between midnight and 4 AM.",
+   "Talk to the two metalheads inside the open garage.",
+   "Climb into their van when it pulls up.",
+   "At the campsite, hold L2 (LT on Xbox) to stare into the fire."
   ],
-  "retry": "Try the friendly conversation option and give it a few minutes.",
+  "retry": "It only starts at night; it will not start in daylight.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/secrets/satan-boss-fight"
+   "https://howtogta6.com/secrets/satan-boss-fight",
+   "https://gtaside.com/tips/gta6/easter-eggs/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/secrets/satan-boss-fight",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The in-game trigger details (talk to the metalheads, van, campsite fire) come from one site only.",
+    "The Starlet Motel 2 am encounter in the old lead is not supported by any page read."
+   ],
+   "note": "The two sites are independent; the search for the Starlet Motel secret returned no matching page."
+  }
  },
  "maps": [
   {

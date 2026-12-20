@@ -7,23 +7,41 @@
   "region": "Lummox",
   "minutes": 15,
   "clock": "Any",
-  "party": "Open",
-  "hook": "Park a pickup outside the tavern at night. Keep only its mirror and the bar entrance in the frame.",
-  "anchor": "Find Jacob’s Tavern in Millport by the Pay ’n’ Spray.",
+  "party": "Either",
+  "hook": "A small-town tavern has a readable Western novel with a Red Dead nod.",
+  "anchor": "Jacob's Tavern in Millport, Lummox County, on Forest Route 88.",
   "prep": "",
   "steps": [
-   "Search the readable material in the bar for the Western novel. Open it and check the setting."
+   "Enter Jacob's Tavern in Millport and find the readable Western novel in the bar.",
+   "Open the book and check its setting."
   ],
-  "retry": "Use the interaction prompt before sitting down for pool.",
+  "retry": "",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gta.wiki/w/Jacob's_Tavern"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The novel follows a cowboy from New Austin, a nod to Red Dead Redemption.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gta.wiki/w/Jacob's_Tavern",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The gta.wiki Jacob's Tavern page does not mention a readable Western novel, so the novel rests on gtaside alone.",
+    "A search summary (pages not read) says the best-documented Western novel is in Brian Heder's office at Brian's Marina in Key Lento, and that the Jacob's Tavern book is a single secondary report; this needs a check in game."
+   ],
+   "note": "Location of the tavern is supported; the novel is single-source and disputed."
+  }
  },
  "maps": [
   {

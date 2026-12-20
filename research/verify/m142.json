@@ -1,0 +1,54 @@
+{
+ "id": "m142",
+ "set": {
+  "hook": "A follow-up invitation after a Dodos job, in a city park.",
+  "anchor": "Wait for the invitation message that arrives after Twin Flames.",
+  "steps": [
+   "Finish the Twin Flames mission first.",
+   "Wait for the follow-up invitation message after Twin Flames; the sources disagree on who sends it.",
+   "Travel to Emerald Springs park, east of Port Gellhorn, and start from its entrance."
+  ],
+  "retry": "",
+  "finish": "",
+  "party": "Either"
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+ ],
+ "changes": [
+  "Removed the Watson Bay prerequisite; neither read page mentions it.",
+  "Removed 'check the previous Watson Bay job before travelling', which no read page supports.",
+  "Changed the trigger wording: powerpyx says the Dodos leader messages you, keengamer says an unknown number texts you.",
+  "Party value 'Phone' is not in the allowed list, so it is set to Either."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the Emerald Springs park meeting in the park east of Port Gellhorn, Kelly County.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say the invitation follows the Twin Flames mission, but the sender differs.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says the Dodos leader messages you, while keengamer says an unknown number texts you and does not confirm it is Yvonne.",
+   "powerpyx says the meeting is on an island in the park centre, while keengamer says the mission starts at the park entrance with a security guard.",
+   "The Watson Bay requirement from the lead is not stated on either read page."
+  ],
+  "note": "Two independent sites agree on Twin Flames as the prerequisite and on Emerald Springs as the location; the sender and the meeting spot differ."
+ }
+}

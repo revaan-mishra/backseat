@@ -7,23 +7,42 @@
   "region": "Across Leonida",
   "minutes": 15,
   "clock": "Any",
-  "party": "Open",
+  "party": "Either",
   "hook": "There’s a second layer to a radio track.",
-  "anchor": "Tune to CircoLoco Records Radio while driving.",
+  "anchor": "Anywhere you can tune the radio: the CircoLoco Records Radio station.",
   "prep": "",
   "steps": [
-   "Wait for Rhythm of the Night. About 108 seconds in, listen underneath the beat."
+   "Tune the radio to CircoLoco Records Radio while driving.",
+   "Wait for Rhythm of the Night by Michael Bibi; the station shuffles, so it may take a while.",
+   "About 1 minute 48 seconds in, listen under the beat for the distorted voice."
   ],
-  "retry": "Lower effects and dialogue volume. The voice is reported, its meaning remains unresolved.",
-  "finish": "",
+  "retry": "The message is low in the mix, so listen closely. Its meaning is unsolved.",
+  "finish": "Nothing recorded: the message has no known mission, marker or reward.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-hidden-radio-message-how-to-hear-the-secret-voice-on-circoloco-records-rad"
+   "https://howtogta6.com/news/gta-6-hidden-radio-message-how-to-hear-the-secret-voice-on-circoloco-records-rad",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/",
+   "https://gtaside.com/games/gta6/radio-stations/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/",
+    "https://gtaside.com/games/gta6/radio-stations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The 1:48 timing is only on games.gg; gtaside.com confirms the hidden voice in Rhythm of the Night but gives no timing."
+   ],
+   "note": "Two independent sites agree the voice is hidden in the track on CircoLoco Records Radio. The timing is single-source."
+  }
  },
  "maps": [],
  "anchor": null

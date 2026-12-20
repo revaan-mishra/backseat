@@ -9,21 +9,41 @@
   "clock": "Day",
   "party": "Open",
   "hook": "A small detail on a very large hull.",
-  "anchor": "Walk the Millport waterfront in the far north.",
+  "anchor": "Millport waterfront in far northern Lummox County, at the large cargo ships on the docks.",
   "prep": "",
   "steps": [
-   "Read the name and numbers on the docked cargo ship. Think Liberty City."
+   "Go to the Millport waterfront in the far north of the map.",
+   "Check the large cargo ships tied up along the docks, since players do not agree on one exact berth.",
+   "Read the stern lettering from a boat or jet ski, or from the end of the pier looking back at it."
   ],
-  "retry": "Back away from the quay for a better angle.",
-  "finish": "",
+  "retry": "The lettering faces the water, so approach from the sea. It is hard to read at night, so visit in daylight or aim a light at the stern.",
+  "finish": "A look at the ship's lettering. No reward is confirmed.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m"
+   "https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m",
+   "https://powerupgaming.co.uk/2026/12/09/gta-6-easter-egg-liberty-city-dlc-gta-iv-remaster-speculation/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The stern reads a ship name and a six-digit number. Fans read the number as the date 29 April 2028; this is unconfirmed fan speculation.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-platypus-iv-ship-in-millport-the-liberty-city-easter-egg-and-what-290428-m",
+    "https://powerupgaming.co.uk/2026/12/09/gta-6-easter-egg-liberty-city-dlc-gta-iv-remaster-speculation/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 says the ship name is on the stern, while powerupgaming says the Liberty City wording is on the hull.",
+    "The exact berth is not agreed; howtogta6 says to check every large cargo ship at the docks.",
+    "The 290428 date reading (29 April 2028) is fan speculation, not confirmed by any source."
+   ],
+   "note": "Both read pages are independent; powerupgaming's piece is a news article that discusses the same find."
+  }
  },
  "maps": [
   {

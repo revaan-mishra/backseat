@@ -1,0 +1,38 @@
+{
+ "id": "r104",
+ "set": {
+  "anchor": "The sunken BURG research station offshore, beyond the southwest base or west of Mile Zero Air Station; a yellow buoy marks the spot.",
+  "steps": [
+   "Get scuba gear and a boat, then head offshore to the sunken BURG station marked by a yellow buoy.",
+   "Dive under the buoy and swim into the station; the laptop is in the central room.",
+   "On the laptop, open Zanda Burg's email and take a photo when the game asks.",
+   "Open the safe on the shelf using the code in the spoiler to take the meteorite.",
+   "Confirm the photo before travelling to the Evergreen Cabin on the west bank of Lake Tallaloko."
+  ],
+  "retry": "Reading the email alone may not count; confirm the photo before travelling. The station is offshore, not inland.",
+  "finish": "A meteorite shard to sell, and the photo needed for the cabin door clue.",
+  "spoiler": "The safe code is 80085; it holds a meteorite you can sell. The photo of Zanda's email is one of two clues for the Lake Tallaloko cabin door."
+ },
+ "addSources": ["https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"],
+ "changes": [
+  "The station is offshore and marked by a yellow buoy west of Mile Zero Air Station per xboxplay; gtaside places it past the southwest military base, so the reference point is disputed.",
+  "The Goose Key pin is not supported by either page: gtaside says the page does not place it on Goose Key and xboxplay places it in Mariana County.",
+  "The laptop email and photo step is from gtaside only; xboxplay does not mention it.",
+  "The safe code 80085 and the meteorite reward are from both pages."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages describe a sunken BURG station offshore, reached by boat with scuba gear, on the south-west side of the map.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"]},
+  "trigger": {"summary": "Only gtaside describes the laptop email and photo trigger; xboxplay describes the safe and the meteorite, but not the photo.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside places the station past the southwest military base; xboxplay places it west of Mile Zero Air Station, under a yellow buoy.",
+   "The laptop photo trigger is on gtaside only; xboxplay mentions a computer reading Facility 5 and no photo.",
+   "The Goose Key pin does not match either page; xboxplay says Mariana County and gtaside does not place it on Goose Key."
+  ],
+  "note": "The two read pages are independent; the photo trigger is not yet confirmed by a second site."
+ }
+}

@@ -9,21 +9,41 @@
   "clock": "Any",
   "party": "Open",
   "hook": "An old industrial site rewards platforming instincts.",
-  "anchor": "South of Moreau, find Lawton Co. Paper Mill by the river.",
+  "anchor": "South of Moreau, Lummox County: the ruins of the Lawton Co. Paper Mill on the river.",
   "prep": "",
   "steps": [
-   "Interact with the bong in the ruins. Look up at the tallest wall and try reaching it from below."
+   "Go to the ruins of the Lawton Co. Paper Mill on the river in south Moreau.",
+   "Find the graffiti-covered brick wall near the river and use the bong resting on the purple tarp at its base.",
+   "Look up above the ruins for the pale, see-through cube that appears.",
+   "Climb the crumbling brick walls and planks to the high point by the waterfall, then hit the cube from below."
   ],
-  "retry": "Check the high ledges before leaving.",
-  "finish": "",
+  "retry": "If the cube does not appear, the bong has probably not been used yet. Check the high ledges before leaving.",
+  "finish": "Two caps for the characters: a pink cap with a white J (Jason) and a green cap with a white L (Lucia).",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mario-easter-egg-location-j-and-l-hats/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "A search snippet placed the mill in northern Leonida; both read pages place it in south Moreau, Lummox County.",
+    "gtaside.com says jump into the floating block from below for two caps; games.gg says break the cube from the high point by the waterfall. Both describe the same reward."
+   ],
+   "note": "gtaside.com and games.gg are independent sites that agree on location and trigger. The reward is Mario-themed hats; no official tie-in is stated on either page."
+  }
  },
  "maps": [
   {

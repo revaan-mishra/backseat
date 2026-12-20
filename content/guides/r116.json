@@ -9,21 +9,39 @@
   "clock": "Day",
   "party": "Open",
   "hook": "The second half of a crime-drama double bill.",
-  "anchor": "Cruise residential streets on the east side of Capri.",
+  "anchor": "Residential streets on the east side of Capri, Mariana County: a house wrapped in a fumigation tent.",
   "prep": "",
   "steps": [
-   "Look for a home wrapped in a fumigation tent. Compare its colours to the Breaking Bad reference."
+   "Cruise the residential streets on the east side of Capri.",
+   "Find the house wrapped in a fumigation tent.",
+   "Check the tent or house from the street; the guides disagree on whether you can go under or through the tent."
   ],
-  "retry": "Exterior sighting only. No entrance needed.",
+  "retry": "The guides disagree on entry: one says to slip under the tent and walk through it, another says to view it from the street. Do not expect the tent to be explained on screen.",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gta6choices.com/locations"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://gta6choices.com/locations"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com's FAQ says to slip under the tent and walk through it, while its table says to look from the street.",
+    "gta6choices.com files the house as disputed and does not say how to enter it."
+   ],
+   "note": "Location is on two independent sites. Trigger is single-source and conflicting, so it is not verified."
+  }
  },
  "maps": [
   {

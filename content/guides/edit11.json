@@ -6,24 +6,42 @@
   "theme": "Photography",
   "region": "Lummox",
   "minutes": 15,
-  "clock": "Day",
-  "party": "Open",
-  "hook": "Set the camera near the front wheel. Keep the entire roofline and a strip of sky above the house.",
-  "anchor": "Cruise Millport’s single-storey homes.",
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A yellow and green off-roader with a dinosaur-sounding plate sits on a Millport lawn.",
+  "anchor": "Front lawn of a single-storey house in Millport, near the highway and a dirt road.",
   "prep": "",
   "steps": [
-   "Check the lawns for a yellow and green off-roader with a red roof. Confirm the RAWWRR plate."
+   "Check the front lawns of single-storey houses in Millport, near the highway, for a yellow and green off-roader with a red roof.",
+   "Confirm the RAWWRR plate."
   ],
-  "retry": "Expect a locked vehicle. A photo from the street is enough for the reference.",
+  "retry": "The car is locked; the pages say you would need a Slim Jim or to smash a window to get in.",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.noobfeed.com/articles/gta-6-jurassic-park-car"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "It is a customised Vapid Montagne XL, styled after the Jurassic Park tour cars; the house has a screened porch, a paddling pool and a greenhouse.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.noobfeed.com/articles/gta-6-jurassic-park-car"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Noobfeed places the house in Millport, North Leonard County; the lead had Lummox, and gtaside gives no county for it.",
+    "Gtaside says the car is in Millport; noobfeed says it is near the highway and a dirt road, not given by gtaside."
+   ],
+   "note": "The two sites are independent and agree on the car and plate."
+  }
  },
  "maps": [
   {

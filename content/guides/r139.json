@@ -12,18 +12,39 @@
   "anchor": "Start at Island Dreams Boat Charters in Key Lento.",
   "prep": "",
   "steps": [
-   "Pick up scuba gear at the dock, choose a chest site and use the detector. Return to Kenton and select Treasures."
+   "After the Chapter 1 mission Island Dreams, get scuba gear from Kenton's yellow charter boat, or from the set on the dock beside his shop in Key Lento.",
+   "Stop the boat in a purple circle on the map and dive.",
+   "Select the metal detector from the weapon wheel, sweep until the signal turns green, and follow it to the chest.",
+   "Dig up the buried chest using the on-screen prompts, then open it.",
+   "Return the treasure to Kenton and choose Treasures to sell it."
   ],
-  "retry": "Look for the gear on boats and docks. The detector helps with buried finds.",
+  "retry": "Gear can also be found on other boats and docks, and the detector helps with buried finds.",
   "finish": "",
   "sources": [
-   "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33"
+   "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33",
+   "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33",
+    "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "keengamer places the scuba tanks on Kenton's boat by the swim platform and does not mention the dock; howtogta6 also mentions a second set on the dock.",
+    "keengamer says treasure is handed to Kenton on his charter boat, while howtogta6 says it is sold at his counter in Key Lento.",
+    "The page does not say whether the gear is free; howtogta6 says it cannot be bought and is found on boats and docks."
+   ],
+   "note": "Two independent sites agree on the detector steps and on Island Dreams as the unlock; turn-in and gear spots differ."
+  }
  },
  "maps": [
   {

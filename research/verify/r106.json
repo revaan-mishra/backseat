@@ -1,0 +1,53 @@
+{
+ "id": "r106",
+ "set": {
+  "anchor": "Western part of Emerald Springs nature reserve, Kelly County: a shack by a bright blue pool, signposted Selkie Hole.",
+  "prep": "Free scuba gear and a flashlight are at the shack; no purchase needed.",
+  "steps": [
+   "Drive to the western part of Emerald Springs, Kelly County, and find the Selkie Hole shack on the shore of the blue pool.",
+   "Take the free diving gear and flashlight from the shack and dive into the pool.",
+   "Follow the rope-line arrows through the left-hand tunnel route, keeping the guide rope in view."
+  ],
+  "finish": "Free roam find: the Explorer's Knife and meteorite fragments in the submerged tunnels.",
+  "retry": "Watch your air supply and return to the shack to refill. Deeper right-hand tunnels hold extra meteorites, so turn back if you run low.",
+  "party": "Either"
+ },
+ "addSources": ["https://xboxplay.games/gta-6/gta-6-selkie-hole-location-map-secret-loot-guide-77681"],
+ "changes": [
+  "Area corrected from Emerald River to Emerald Springs nature reserve, western section, Kelly County (both pages).",
+  "Removed 'north beneath the surface' direction and 'unmarked branches' claim: neither page gives a compass direction or says branches are unmarked; the guide rope has arrows.",
+  "Equipment is provided free at the shack (scuba gear, flashlight), so 'take the kit' is restated as taking the free gear.",
+  "Added finish: Explorer's Knife and meteorites, per xboxplay.games.",
+  "Party changed from 'Open' (not an allowed value) to 'Either'. Clock 'Day' is not stated by either page and is left unchanged for review."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place Selkie Hole in the western part of Emerald Springs nature reserve, Kelly County, at a dive shack by a blue pool.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://xboxplay.games/gta-6/gta-6-selkie-hole-location-map-secret-loot-guide-77681"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam, no mission: take the free scuba gear and flashlight at the shack, dive, and follow the yellow guide rope.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://xboxplay.games/gta-6/gta-6-selkie-hole-location-map-secret-loot-guide-77681"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://xboxplay.games/gta-6/gta-6-selkie-hole-location-map-secret-loot-guide-77681"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The lead names Emerald River; both pages place the cave in Emerald Springs nature reserve.",
+   "The lead says to head north along a yellow line; the pages give no compass direction and describe a rope with arrows.",
+   "A search snippet called the Selkie Hole cave a source of a poster clue; neither read page mentions it, so it is not used."
+  ],
+  "note": "Two independent sites (gtaside.com and xboxplay.games) agree on location and trigger. The Explorer's Knife detail is from xboxplay.games only."
+ }
+}

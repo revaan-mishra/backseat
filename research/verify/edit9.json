@@ -1,0 +1,37 @@
+{
+ "id": "edit9",
+ "set": {
+  "hook": "Frame a painted mural from a downtown rooftop for the 1010 photo set.",
+  "anchor": "New Quay Plaza, entered from SE 1st Avenue in downtown Vice City; roof northwest corner.",
+  "party": "Either",
+  "steps": [
+   "Enter New Quay Plaza from SE 1st Avenue and take the lobby elevator up to the roof.",
+   "Walk out the stairs to the roof and stand on the artist's mark at the northwest corner.",
+   "Press Up on the D-pad to open the Camera app and photograph the mural on the lower building across the way."
+  ],
+  "retry": "Holding Up opens the WAiNK scanner instead of the camera.",
+  "finish": "The photo is logged under Progress, Collections, 1010 Murals.",
+  "spoiler": "Photographing all five murals sends a clue to a keypad garage at the south tip of Salton; code 1010 opens it to a custom '95 Grotti Cheetah."
+ },
+ "addSources": ["https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/", "https://holdtoreset.com/where-to-find-all-1010-murals-in-gta-6/"],
+ "changes": [
+  "The silhouette and roof-edge skyline shots in the old hook have no support on the pages read; replaced.",
+  "The Snapmatic 1010 post step is not supported: both pages read say the Camera app takes the photo; replaced.",
+  "The Chapter 3 prerequisite and helicopter advice have no support on the pages read; removed.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the mural on the New Quay Plaza roof, reached from SE 1st Avenue by the lobby lift, northwest corner.", "urls": ["https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/", "https://holdtoreset.com/where-to-find-all-1010-murals-in-gta-6/"]},
+  "trigger": {"summary": "Both pages say to stand on the artist's mark and press Up on the D-pad to open the Camera app, not the WAiNK scanner.", "urls": ["https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/", "https://holdtoreset.com/where-to-find-all-1010-murals-in-gta-6/"]}
+ },
+ "verification": {
+  "read": ["https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/", "https://holdtoreset.com/where-to-find-all-1010-murals-in-gta-6/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only holdtoreset gives the garage code 1010 and the '95 Grotti Cheetah; keengamer mentions only the keypad garage and a picture clue.",
+   "Keengamer says a picture clue unlocks after all five; holdtoreset says a text message gives the location after all five."
+  ],
+  "note": "Same mural as edit3; the two sites are independent."
+ }
+}

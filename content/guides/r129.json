@@ -12,18 +12,37 @@
   "anchor": "Set a destination for Black Eagle Ammu-Nation in Balsero.",
   "prep": "",
   "steps": [
-   "Try the open garage of the adjoining warehouse. Search inside for the unusual equipment."
+   "Go to the warehouse beside the Black Eagle Ammu-Nation in Balsero and enter through the open garage or a side door.",
+   "Deal with the workers, dealing with armed ones first, since they turn hostile once you trespass.",
+   "Clear the boxes blocking the caged back room, using the forklift or, as Lucia, the gap by the fence.",
+   "Take the weapon case inside the cage."
   ],
-  "retry": "Try the side entrance if the main bay is inaccessible.",
-  "finish": "",
+  "retry": "Try a side door if the main bay is not usable. Once you have the rifle, lose any Wanted Level before leaving.",
+  "finish": "The free suppressed M306 TMR rifle.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero"
+   "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero",
+   "https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero",
+    "https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 says to lose a Wanted Level after taking the rifle, but beebom says its article does not state that taking the rifle triggers one.",
+    "howtogta6 says Lucia only can use the fence gap; the pages describe it as a Lucia route and the forklift as open to any character."
+   ],
+   "note": "Two independent sites agree on the location and the steps; the wanted-level detail is inferred by one of them."
+  }
  },
  "maps": [
   {

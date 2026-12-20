@@ -1,0 +1,49 @@
+{
+ "id": "r130",
+ "set": {
+  "steps": [
+   "Go to the basketball hoop at the bottom of the stairs at Jason's house.",
+   "Shoot at the hoop to score.",
+   "Check Map > Exploration > Basketball Hoops to find other hoops; 90 of the 100 hoops count for the completion checklist."
+  ],
+  "retry": "Map > Exploration > Basketball Hoops shows the other hoops. The hoops are not named on the map, so use the filter to find them.",
+  "anchor": "Start at the hoop by Jason's house."
+ },
+ "addSources": [
+  "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+ ],
+ "changes": [
+  "Removed 'land shots from both corners and straight on', which neither page supports.",
+  "Removed the Key Lento town name from the anchor, because the county for Jason's house hoop is disputed (see conflicts).",
+  "Added the 90-of-100 completion count, which powerpyx states."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place a basketball hoop at Jason's house; howtogta6 places the house in Key Lento, powerpyx says the hoop is at the bottom of the stairs under Mariana County.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages count basketball hoops toward the completion checklist, and both point to the Map > Exploration > Basketball Hoops filter for finding them.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+    "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-mini-golf-pool-and-basketball-every-course-bar-and-hoop-you-need-for-100",
+   "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 places Jason's home hoop in Key Lento, while powerpyx lists the Jason's house hoop under Mariana County; the region for this lead is not settled.",
+   "powerpyx does not mention Key Lento hoops on Dolphin Drive or Peach Palm Drive, which only appear in a search snippet that was not read."
+  ],
+  "note": "Both read pages place a hoop at Jason's house, but they disagree on the county, so the location is partly unresolved."
+ }
+}

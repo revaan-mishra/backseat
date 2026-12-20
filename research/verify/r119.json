@@ -1,0 +1,38 @@
+{
+ "id": "r119",
+ "set": {
+  "anchor": "A small island in the Shoeless Keys, west of Key Lento, where a decaying grand piano lies on the beach.",
+  "steps": [
+   "Take a boat west of Key Lento into the Shoeless Keys.",
+   "Land at the beach with the decaying piano.",
+   "Walk past the piano and into the trees to find the wooden signpost."
+  ],
+  "retry": "",
+  "finish": ""
+ },
+ "addSources": [],
+ "changes": [
+  "Signpost detail added: gtaside.com says the signpost points to Carcer City.",
+  "Removed 'check the small islands individually from the boat': not on any page read.",
+  "Anchor adjusted to 'a small island in the Shoeless Keys' (gtaside.com)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A small island of the Shoeless Keys west of Key Lento, with a rotting grand piano on the beach.",
+   "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]
+  },
+  "trigger": {
+   "summary": "Walk from the piano into the trees to find the signpost; no mission is described.",
+   "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]
+  }
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "A search snippet lists a Desert Island Piano as a WAiNK scan in the Shoeless Keys (powerpyx.com, unread); this is not yet confirmed on a read page."
+  ],
+  "note": "Single-source: only gtaside.com was read for this item. Search results for the signpost and Carcer City returned no readable page, so it stays single-source."
+ }
+}

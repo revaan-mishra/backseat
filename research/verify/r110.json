@@ -1,0 +1,51 @@
+{
+ "id": "r110",
+ "set": {
+  "anchor": "Offshore, about 1 km west-southwest of the southern sand spit of Bobcat Key, on the seabed around 20 m down.",
+  "prep": "Boat and scuba gear are needed to reach it.",
+  "steps": [
+   "Take a boat and scuba gear out west of Bobcat Key, toward the southern sand spit.",
+   "Dive about 1 km west-southwest of the spit to the sandy seabed, roughly 20 m down.",
+   "Find the large skeleton lying on the sand and look along its length before moving closer."
+  ],
+  "finish": "Logged as an Underwater Discovery (Leviathan skeleton); it counts toward 100% completion and gives no item or cash.",
+  "retry": "Do not confuse it with the Bobcat Key Carcass, a smaller, shallower find (about 5 m) directly south of the island's airstrip. Each has its own collection entry.",
+  "party": "Either"
+ },
+ "addSources": ["https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-leviathan-giant-sea-monster-location/"],
+ "changes": [
+  "Location made specific: about 1 km west-southwest of Bobcat Key's southern sand spit, around 20 m deep, reached by boat and scuba (keengamer.com and gtaside.com).",
+  "Removed 'start off Bobcat Key and travel west' as vague; replaced with the boat and dive route.",
+  "Removed 'drifting yacht above' claim: neither read page mentions a yacht.",
+  "Finish added: counts toward Underwater Discoveries, no reward (keengamer.com).",
+  "Party changed from 'Open' (not an allowed value) to 'Either'."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "The Leviathan skeleton lies on the seabed west-southwest of Bobcat Key's southern sand spit, around 20 m down, off Leonida's west coast.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-leviathan-giant-sea-monster-location/"
+   ]
+  },
+  "trigger": {
+   "summary": "Free roam: reach it by boat and dive with scuba gear; it counts as an underwater discovery.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-leviathan-giant-sea-monster-location/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-leviathan-giant-sea-monster-location/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com gives no distance or depth; keengamer.com gives about 1 km west-southwest and about 20 m. The more specific figures are used."
+  ],
+  "note": "gtaside.com and keengamer.com are independent and agree on location and the need for scuba. The exact offset comes from keengamer.com only."
+ }
+}

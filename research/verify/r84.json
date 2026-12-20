@@ -1,0 +1,39 @@
+{
+ "id": "r84",
+ "set": {
+  "anchor": "New Quay Plaza roof, SE 1st Avenue, Downtown Vice City.",
+  "steps": [
+   "In early Chapter 3, find and view the 1010 collaboration post in Snapmatic before photographing anything.",
+   "Take the lobby elevator to the New Quay Plaza roof in Downtown and walk to the northwest corner.",
+   "Photograph the rooftop mural to the west.",
+   "Photograph the other four murals: the Parlor Apartments roof in Rockridge, the Piker Financial Center roof in Downtown, Ocean Beach, and the Crosstown subway stop.",
+   "After all five photos, follow the clue to the garage keypad in Salton and enter the code from the spoiler."
+  ],
+  "retry": "Do the murals during Chapter 3; some players could not start the quest after Chapter 4. A helicopter is needed only for the Piker Financial roof, since an elevator also works.",
+  "finish": "Photos of all five murals and a free 1010 Grotti Cheetah in a garage (you must pay to register it).",
+  "spoiler": "Garage code 1010 opens a keypad garage at the south tip of Salton, holding the 1010 Cheetah."
+ },
+ "addSources": ["https://www.powerpyx.com/gta-6-all-1010-mural-locations/"],
+ "changes": [
+  "The mural set is five photos across Rockridge, Downtown, Ocean Beach and Crosstown; the New Quay Plaza roof is one of them.",
+  "The 1010 Snapmatic post must be viewed before the murals register; the lead's steps did not say so.",
+  "The Cheetah reward and its garage code 1010 come from powerpyx; the lead did not have them.",
+  "The 'bring a helicopter for other rooftops' tip is corrected: a helicopter is needed only for the Piker roof, and an elevator also works."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the five murals in Vice City, with New Quay Plaza as one roof in Downtown.", "urls": ["https://howtogta6.com/news/gta-6-1010-murals-all-5-locations-and-how-to-get-the-secret-1010-cheetah", "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"]},
+  "trigger": {"summary": "Both pages say a 1010 Snapmatic post appears in early Chapter 3 and must be viewed before the murals count.", "urls": ["https://howtogta6.com/news/gta-6-1010-murals-all-5-locations-and-how-to-get-the-secret-1010-cheetah", "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/news/gta-6-1010-murals-all-5-locations-and-how-to-get-the-secret-1010-cheetah", "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 says the Piker Financial roof can be reached by helicopter or elevator; powerpyx says to land a helicopter or take the elevator with security watching.",
+   "powerpyx says the Snapmatic post is removed later in the story, so it can be missed; howtogta6 says some players could not start after Chapter 4.",
+   "The Cheetah garage code 1010 and the Salton location are stated only by powerpyx.",
+   "howtogta6 does not mention the New Quay Plaza location details beyond the roof; powerpyx's note on the roof spot was not on the page."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

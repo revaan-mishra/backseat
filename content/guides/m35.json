@@ -9,15 +9,20 @@
   "clock": "Any",
   "party": "Jason",
   "hook": "A veteran has a field assignment.",
-  "anchor": "Switch to Jason and check messages from Bret Vogel.",
+  "anchor": "Lummox County woods, where Jason meets Bret Vogel after his text.",
   "prep": "",
   "steps": [
-   "Use Bret’s text marker in Lummox County to start Veteran Hunted."
+   "Finish the Chapter 2 mission Coffee Break, then wait for Bret Vogel's text as Jason.",
+   "Go to Lummox County alone and meet Bret; Lucia cannot be with you.",
+   "Ride in Bret's truck to the wooded hunting area and use Focus to track the deer.",
+   "Study the deer through the scope, then shoot it with the hunting rifle.",
+   "Load the carcass into the truck and unload it at the processing area in the cabin."
   ],
-  "retry": "The contact follows Coffee Break in Chapter 2.",
-  "finish": "",
+  "retry": "The text can arrive later than Coffee Break; check messages from Bret Vogel as Jason, and do not bring Lucia.",
+  "finish": "A hunting job completed and Bret's next hunting offers unlocked.",
   "sources": [
-   "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+   "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-veteran-hunted-mission-walkthrough-deer-hunt/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
@@ -29,7 +34,24 @@
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
    ]
   ],
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "Pays $500 through BuckMe and a unique Killtelligence hunting rifle. Bret then offers more hunts for specific animals.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-veteran-hunted-mission-walkthrough-deer-hunt/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "powerpyx says the text arrives while Jason saves toward a $15,000 goal; games.gg says only that it arrives some time after Coffee Break.",
+    "The $500 payout and the unique rifle are on games.gg only; powerpyx does not state a payout.",
+    "Follow-up hunts (target decks) are described differently by sources; only the powerpyx follow-up is read here."
+   ],
+   "note": "The two read pages are independent; the lead's Killtelligence pin is not described on either page."
+  }
  },
  "maps": [
   {

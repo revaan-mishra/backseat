@@ -7,23 +7,40 @@
   "region": "Bobcat Key",
   "minutes": 30,
   "clock": "Day",
-  "party": "Open",
+  "party": "Either",
   "hook": "A huge silhouette lies below the sea.",
-  "anchor": "Start off Bobcat Key and travel west.",
-  "prep": "",
+  "anchor": "Offshore, about 1 km west-southwest of the southern sand spit of Bobcat Key, on the seabed around 20 m down.",
+  "prep": "Boat and scuba gear are needed to reach it.",
   "steps": [
-   "Search the seabed for a long pale structure. Look lengthwise before moving closer."
+   "Take a boat and scuba gear out west of Bobcat Key, toward the southern sand spit.",
+   "Dive about 1 km west-southwest of the spit to the sandy seabed, roughly 20 m down.",
+   "Find the large skeleton lying on the sand and look along its length before moving closer."
   ],
-  "retry": "This is separate from the drifting yacht above. Take scuba gear.",
-  "finish": "",
+  "retry": "Do not confuse it with the Bobcat Key Carcass, a smaller, shallower find (about 5 m) directly south of the island's airstrip. Each has its own collection entry.",
+  "finish": "Logged as an Underwater Discovery (Leviathan skeleton); it counts toward 100% completion and gives no item or cash.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-leviathan-giant-sea-monster-location/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-leviathan-giant-sea-monster-location/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com gives no distance or depth; keengamer.com gives about 1 km west-southwest and about 20 m. The more specific figures are used."
+   ],
+   "note": "gtaside.com and keengamer.com are independent and agree on location and the need for scuba. The exact offset comes from keengamer.com only."
+  }
  },
  "maps": [
   {

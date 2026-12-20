@@ -1,0 +1,48 @@
+{
+ "id": "r117",
+ "set": {
+  "anchor": "Jacob's Tavern in Millport, Lummox County, by the Pay 'n' Spray.",
+  "steps": [
+   "Go into Jacob's Tavern in Millport.",
+   "Find 'The Cowboy's Prayer is to Die Young' lying on a table inside the tavern.",
+   "Read the book once; it counts toward the Magazines, Books and Comics collection."
+  ],
+  "retry": "",
+  "finish": "The book is marked read and counts toward the Magazines, Books and Comics collection."
+ },
+ "addSources": ["https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"],
+ "changes": [
+  "Item named: 'The Cowboy's Prayer is to Die Young', on a table inside the tavern (powerpyx.com).",
+  "Removed 'interact before sitting down for pool': it is not on any page read.",
+  "Read-once rule added (powerpyx.com).",
+  "Genre: only gtaside.com calls it a Western novel about a cowboy; powerpyx.com gives only the title."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Inside Jacob's Tavern in Millport, on a table.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Find the book and read it once; it then counts toward the collection.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com calls the book a Western novel about a cowboy from New Austin; powerpyx.com lists only the title and does not state the genre."
+  ],
+  "note": "gtaside.com and powerpyx.com are independent and agree on the tavern and the readable book. The Western description is from gtaside.com only."
+ }
+}

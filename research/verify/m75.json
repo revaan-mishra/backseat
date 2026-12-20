@@ -1,0 +1,37 @@
+{
+ "id": "m75",
+ "set": {
+  "anchor": "Sundown Private Airfield in Leonard County, Pete's hangar.",
+  "steps": [
+   "As Jason, wait for Pilot Pete's call after the Pool Day mission in Chapter 4.",
+   "Go to Sundown Private Airfield and find Pete's hangar and the red plane inside hangar 3.",
+   "Collect Pete's cargo from the back room and open the safe there.",
+   "Fly the plane to the three marked drop points, staying clear of Coast Guard search areas.",
+   "Land at the airstrip south of Port Gellhorn and walk to the hangar apron to finish."
+  ],
+  "retry": "Requires Pool Day. If you pick up wanted stars, fly low over open water until police lose you.",
+  "finish": "Pete pays $12,000 through BuckMe; later delivery jobs pay about $20,000 each."
+ },
+ "addSources": ["https://www.gtaboom.com/gta-6-passing-the-torch-walkthrough-c6b2"],
+ "changes": [
+  "The job starts at Sundown Private Airfield, where you take the plane from Pete's hangar and fly three drops.",
+  "The plane is the red one inside hangar 3, not the one outside, per gtaboom.",
+  "The job ends with a landing and a walk to the hangar apron; the mission is not complete at touchdown.",
+  "The 'Air mail' title is unrelated to these pages; the job is 'Recover Pete's Plane' per the sources."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the job at Sundown Private Airfield and the hangar there.", "urls": ["https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/", "https://www.gtaboom.com/gta-6-passing-the-torch-walkthrough-c6b2"]},
+  "trigger": {"summary": "Both pages say Pete calls Jason, and only Jason can take the job, with $12,000 paid after the drops.", "urls": ["https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/", "https://www.gtaboom.com/gta-6-passing-the-torch-walkthrough-c6b2"]}
+ },
+ "verification": {
+  "read": ["https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/", "https://www.gtaboom.com/gta-6-passing-the-torch-walkthrough-c6b2"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says Pete calls early in Chapter 4 after Pool Day; gtaboom says Pete is first met during Cartel Heist prep at Company Property and names no chapter.",
+   "powerpyx says the safe holds a stash in the back room; gtaboom says the cargo comes from a safe in the hangar office.",
+   "Search snippets give a different landing and aircraft; only the read pages are used here."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

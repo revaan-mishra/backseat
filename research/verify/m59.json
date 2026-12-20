@@ -1,0 +1,38 @@
+{
+ "id": "m59",
+ "set": {
+  "anchor": "Vice City: Randy's showroom and car requests, started after Clonin' Keys, Makin' Gs.",
+  "steps": [
+   "Finish the Chapter 3 mission Clonin' Keys, Makin' Gs; this unlocks Randy's Wish List.",
+   "Ask Randy for the next car; the request is tracked under Robberies on the map.",
+   "Steal the requested car from the spot in the spoiler; some are locked or in a garage with a code from Randy.",
+   "Deliver the car to Randy's showroom quickly, since requested cars carry advanced trackers.",
+   "Repair at a nearby gas station or lose the police before you deliver, if needed."
+  ],
+  "retry": "Requests come one at a time when you ask Randy. Check messages and Robberies for the current request.",
+  "finish": "Payment for each delivered car, reduced by damage, plus a bonus for good condition.",
+  "spoiler": "Examples from powerpyx: Pegassi Infernus in the Crosstown police car park (7th floor, door code from Randy); Pegassi Vitello in a Waning Sands mansion garage; Benefactor Dubsta outside the Bayside dealership; Piccia Furia on Vespucci Island. Base payouts vary from about $3,150 to $20,200."
+ },
+ "addSources": ["https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list"],
+ "changes": [
+  "The Wish List is unlocked in Chapter 3 by the Clonin' Keys, Makin' Gs mission, which both pages confirm.",
+  "Drop-off is at Randy's showroom at Leonida Auto World in Vice City per gtaboss; powerpyx says the quest starts at Balsero, so the exact place is disputed.",
+  "The Coquette D10 is a separate tip outside the main list, per gtaboss; the lead did not mention it.",
+  "The list size is 15 cars with 4 already crossed off per gtaboss; other sources give different counts, which is recorded in conflicts."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place Randy's showroom in Vice City; the drop-off name differs (Balsero per powerpyx, Leonida Auto World per gtaboss).", "urls": ["https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", "https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list"]},
+  "trigger": {"summary": "Both pages say the list unlocks in Chapter 3 after the mission Clonin' Keys, Makin' Gs, and that requests come from Randy.", "urls": ["https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", "https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list"]}
+ },
+ "verification": {
+  "read": ["https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", "https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says the quest begins at Balsero; gtaboss says Randy is at Leonida Auto World in Vice City, and Balsero only comes later.",
+   "The Infernus location is a police car park in Crosstown per powerpyx and a Crosstown police station garage per gtaboss; both agree on the 7th floor.",
+   "Search snippets give different list counts (15 to 22); only the read pages are used here."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "r102",
+ "set": {
+  "anchor": "The fenced cell tower compound in Manifest Canyon, Kelly County.",
+  "steps": [
+   "Go into the fenced cell tower compound in Manifest Canyon and stay there after the warning voice.",
+   "Answer the call that follows; the woman's voice greets Jason by name.",
+   "Sleep at a safehouse for at least two in-game days, then return to the locked hut.",
+   "Read the code shown on the monitor inside the hut.",
+   "Go to the lock-up on the shore northeast of Grayson and enter the code from the spoiler on its keypad."
+  ],
+  "retry": "The hut stays locked on the first visit, so sleep and come back later. Sources differ on days versus nights, so sleep at least two in-game days to be safe.",
+  "finish": "Nancy's white Crawler, a custom off-roader you can keep.",
+  "spoiler": "Monitor code 6156 opens Nancy's lock-up, which holds a white Crawler (a custom Jeep Scrambler-style vehicle)."
+ },
+ "addSources": ["https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"],
+ "changes": [
+  "The hut is in Manifest Canyon, south of Grayson in Kelly County; the lead's anchor was kept but made specific.",
+  "The warning is a voice telling you to leave; if you stay, a call follows. The lead's 'as Jason' wording is supported since the call greets Jason.",
+  "The hut opens after sleeping for at least two in-game days; the lead's 'sleep twice' wording is kept but the unit is disputed.",
+  "The payoff is a white Crawler from Nancy's lock-up; the code 6156 is in the spoiler."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the fenced cell tower hut in Manifest Canyon, with Nancy's lock-up on the shore northeast of Grayson.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"]},
+  "trigger": {"summary": "Both pages say a voice tells you to leave on the first visit, the hut opens after sleeping, and the monitor gives code 6156.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside says the hut opens after two or more nights of sleep; holdtoreset says at least two in-game days.",
+   "gtaside says the warning is a woman's voice; holdtoreset says a voice on a speaker.",
+   "The Crawler is named Nancy's Crawler on gtaside and a '82 Canis Crawler on holdtoreset; the vehicle name is single-source in each."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

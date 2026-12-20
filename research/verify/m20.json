@@ -1,0 +1,37 @@
+{
+ "id": "m20",
+ "set": {
+  "anchor": "Island Dreams Boat Charters in Key Lento, where Kenton's first dive sites start.",
+  "steps": [
+   "After the Island Dreams mission, get a boat with scuba gear from Key Lento.",
+   "Dive to a purple chest marker on the map; the first sites are southeast of Key Lento's tip, off Abismo Key, and east of Key Lento.",
+   "Equip the metal detector from the item wheel and follow its signal to the buried treasure.",
+   "Collect each treasure and check the site's map card for the count.",
+   "Sell the treasure at Kenton's counter, then check Progress, Contacts, Kenton Rees for cleared sites."
+  ],
+  "retry": "Check Progress, Contacts, Kenton Rees for cleared sites. The map card on each purple chest shows how many treasures are left.",
+  "finish": "Cash from the treasure sales and progress toward Kenton's later dive sites."
+ },
+ "addSources": ["https://www.gtaboom.com/gta-6-treasure-hunting-2b73"],
+ "changes": [
+  "Kenton's dive sites start after the Island Dreams mission in Key Lento, from Island Dreams Boat Charters; the lead's anchor was too vague.",
+  "The claim that the marker determines the actual region is not supported by either page and was removed.",
+  "The first three sites are off Key Lento and Abismo Key, per gtaboom; the later sites are further west, per powerpyx.",
+  "Treasure is sold at Kenton's counter, with the payout shown before you confirm."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages put the first dive sites off Key Lento, from Kenton's marker and boat charters there.", "urls": ["https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/", "https://www.gtaboom.com/gta-6-treasure-hunting-2b73"]},
+  "trigger": {"summary": "Both pages say the dive sites open after the Island Dreams mission, then use purple chest markers, a boat with scuba gear and a metal detector.", "urls": ["https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/", "https://www.gtaboom.com/gta-6-treasure-hunting-2b73"]}
+ },
+ "verification": {
+  "read": ["https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/", "https://www.gtaboom.com/gta-6-treasure-hunting-2b73"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says the next sites unlock after two sets of treasure are delivered; gtaboom says clearing the first three sites unlocks the next wrecks.",
+   "powerpyx says Kenton's seven sites include two open-water sites near Belpoint and Bobcat Key, while gtaboom lists the first three as off Key Lento.",
+   "The follow-up check-in and the Maritime Dispute timing are from powerpyx only."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

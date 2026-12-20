@@ -1,0 +1,40 @@
+{
+ "id": "edit2",
+ "set": {
+  "hook": "After dark, a storm drain north of Millport leaks something glowing green.",
+  "anchor": "Storm drain or sewer opening on the road just south of Lake Tallaloko, north of Millport, East Lummox County.",
+  "clock": "After dark (about 10 PM or later)",
+  "party": "Either",
+  "steps": [
+   "Drive to the road just south of Lake Tallaloko, north of Millport, and walk down the embankment to the drain opening with green water.",
+   "Visit after dark; daytime visits show only empty pizza boxes.",
+   "Stay back and use zoom or binoculars, since getting close makes the creatures flee.",
+   "Aim the WAiNK app at the green ooze leaking from the crack in the wall, not at the water."
+  ],
+  "retry": "Getting too close makes the creatures jump into the water and retreat; watch from a distance.",
+  "finish": "The scan logs an Intriguing Substance landmark.",
+  "spoiler": "Four turtles and a rat (Splinter) gather beside two pizza boxes at night."
+ },
+ "addSources": ["https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/"],
+ "changes": [
+  "Location confirmed: the drain is north of Millport on the way to Lake Tallaloko, East Lummox County.",
+  "Added the spoiler payoff (turtles, Splinter, pizza) and the WAiNK scan step, both from the two pages.",
+  "Removed the flashlight retry, which no page read supports.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place it on the road north of Millport toward Lake Tallaloko, in East Lummox County, at a concrete or sewer drain.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/"]},
+  "trigger": {"summary": "Both pages say it appears at night and is scanned with the WAiNK app on the green ooze.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/", "https://www.gtaboom.com/gta-6-easter-eggs-and-secrets", "https://meowdb.com/gta6/easter-eggs"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Gtaside calls it a concrete storm drain while games.gg calls it a sewer opening.",
+   "Timing differs: gtaside says after dark, games.gg says after 10 PM in game.",
+   "gtaboom has no entry for it and meowdb has only a partial match with no location, so they add no support."
+  ],
+  "note": "gtaside and games.gg are different sites and do not credit each other."
+ }
+}

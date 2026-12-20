@@ -1,0 +1,38 @@
+{
+ "id": "m35",
+ "set": {
+  "anchor": "Lummox County woods, where Jason meets Bret Vogel after his text.",
+  "steps": [
+   "Finish the Chapter 2 mission Coffee Break, then wait for Bret Vogel's text as Jason.",
+   "Go to Lummox County alone and meet Bret; Lucia cannot be with you.",
+   "Ride in Bret's truck to the wooded hunting area and use Focus to track the deer.",
+   "Study the deer through the scope, then shoot it with the hunting rifle.",
+   "Load the carcass into the truck and unload it at the processing area in the cabin."
+  ],
+  "retry": "The text can arrive later than Coffee Break; check messages from Bret Vogel as Jason, and do not bring Lucia.",
+  "finish": "A hunting job completed and Bret's next hunting offers unlocked.",
+  "spoiler": "Pays $500 through BuckMe and a unique Killtelligence hunting rifle. Bret then offers more hunts for specific animals."
+ },
+ "addSources": ["https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-veteran-hunted-mission-walkthrough-deer-hunt/"],
+ "changes": [
+  "The trigger is Bret's text after Coffee Break, and Jason must go alone; Lucia cannot receive or join it, per both pages.",
+  "The job is a deer hunt: track, shoot and deliver the carcass to the cabin's processing area.",
+  "The reward ($500 and a unique rifle) is stated by games.gg only; powerpyx does not give a payout.",
+  "powerpyx ties the text to Jason saving $15,000, which games.gg does not mention; the lead's wording is kept."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the Veteran Hunted job in Lummox County, in the far north.", "urls": ["https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/", "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-veteran-hunted-mission-walkthrough-deer-hunt/"]},
+  "trigger": {"summary": "Both pages say Bret's text after Coffee Break starts the job for Jason alone, and that Lucia cannot be with him.", "urls": ["https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/", "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-veteran-hunted-mission-walkthrough-deer-hunt/"]}
+ },
+ "verification": {
+  "read": ["https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/", "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-veteran-hunted-mission-walkthrough-deer-hunt/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says the text arrives while Jason saves toward a $15,000 goal; games.gg says only that it arrives some time after Coffee Break.",
+   "The $500 payout and the unique rifle are on games.gg only; powerpyx does not state a payout.",
+   "Follow-up hunts (target decks) are described differently by sources; only the powerpyx follow-up is read here."
+  ],
+  "note": "The two read pages are independent; the lead's Killtelligence pin is not described on either page."
+ }
+}

@@ -7,23 +7,41 @@
   "region": "Vice City",
   "minutes": 30,
   "clock": "Day",
-  "party": "Open",
-  "hook": "A four-stop record hunt in the city.",
-  "anchor": "Start in La Perle with your phone’s scanner.",
-  "prep": "",
+  "party": "Either",
+  "hook": "A four-stop poster hunt in the city, tied to a hidden radio station.",
+  "anchor": "Start in La Perle with the WAiNK app on your phone.",
+  "prep": "Use the WAiNK app on Jason's or Lucia's phone.",
   "steps": [
-   "Scan the posters at Aunt Zola’s counter, TWA Ponya Tattoo’s entrance table and Drip Drops’ till. Finish upstairs in the Jack of Hearts studio in Crosstown."
+   "Scan the WAiNK posters at Aunt Zola's Soul Food in La Perle, at the entrance table of TWA Ponya Tattoo, and at the counter by the till at Drip Drops.",
+   "Finish in the second-floor recording studio of the Jack of Hearts club in Crosstown, once story progress reaches Chapter 3."
   ],
-  "retry": "Check the eastern booth and nearby tables. Studio access may depend on Chapter 3.",
-  "finish": "",
+  "retry": "Check the eastern booth and nearby tables in the Jack of Hearts studio. Most players report the studio opens around Chapter 3.",
+  "finish": "The Sniper of La Perle radio station unlocked.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-secret-radio-stations-how-to-unlock-kodak-blacks-sniper-of-la-perle-and-th"
+   "https://howtogta6.com/news/gta-6-secret-radio-stations-how-to-unlock-kodak-blacks-sniper-of-la-perle-and-th",
+   "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-secret-radio-stations-how-to-unlock-kodak-blacks-sniper-of-la-perle-and-th",
+    "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Aunt Zola's poster is on a wall by the entrance per howtogta6 but on a bulletin board beside the ATM per keengamer.",
+    "The Jack of Hearts studio poster is on a crate in the eastern booth per howtogta6 but on an equipment case by a fan per keengamer.",
+    "One source says The Vault station is a separate unlock with its own poster; neither read page links it to the Sniper route."
+   ],
+   "note": "Two independent fan sites agree on the four poster businesses and the Chapter 3 requirement; exact spots differ."
+  }
  },
  "maps": [
   {

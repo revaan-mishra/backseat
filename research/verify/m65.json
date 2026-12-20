@@ -1,0 +1,39 @@
+{
+ "id": "m65",
+ "set": {
+  "anchor": "Vice City districts; each lab appears as a purple search area on the map under Robberies.",
+  "steps": [
+   "After the mission Here, Kitty Kitty, talk to Tyrone in La Perle to start the Take Out Kitty Litter activity.",
+   "Find a lab by its marker on the map, or by a laundry van, orange vent tubes and pink smoke.",
+   "Clear the guards, then destroy the lab equipment with explosives or fire.",
+   "Look for paperwork on the counters before attacking, since a cook may set the lab on fire.",
+   "Once you have destroyed enough labs, wait for Tyrone's call about the Spin On This finale."
+  ],
+  "retry": "A lab you only visit pays nothing; destroy it. Destroyed labs stay destroyed and look burnt, so try another district for new ones.",
+  "finish": "Payouts of $2,000 to $2,500 through BuckMe for each lab destroyed.",
+  "spoiler": "Spin On This finale pays $10,000 once Tyrone calls; one source says after 15 labs. Clearing all 20 labs adds at least $40,000."
+ },
+ "addSources": ["https://finalboss.io/gta-6-kitty-litter-labs"],
+ "changes": [
+  "The labs are in Vice City districts (for example La Perle, Salton, Balsero, Crosstown and Little Cuba), not Across Leonida as the lead's region implies; the region field is left as it is and flagged below.",
+  "The 'Check Tyrone's contact' anchor is corrected: Tyrone starts the activity in La Perle after Here, Kitty Kitty.",
+  "Each lab pays $2,000 to $2,500 and is only paid if you destroy it, not just visit it.",
+  "The finale needs a number of labs that the sources disagree on: powerpyx says enough labs, finalboss says 15."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the labs across Vice City districts, marked as purple search areas or enterable labs on the map.", "urls": ["https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/", "https://finalboss.io/gta-6-kitty-litter-labs"]},
+  "trigger": {"summary": "Both pages say the Here, Kitty Kitty mission unlocks Tyrone's lab activity, which pays for each destroyed lab.", "urls": ["https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/", "https://finalboss.io/gta-6-kitty-litter-labs"]}
+ },
+ "verification": {
+  "read": ["https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/", "https://finalboss.io/gta-6-kitty-litter-labs"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx says there are 14 labs but lists only 12; finalboss says there are 20.",
+   "powerpyx says the finale needs enough labs; finalboss says Tyrone calls after 15 destroyed labs.",
+   "The lead says Across Leonida, but both pages place the labs in Vice City districts.",
+   "powerpyx says the lab activity starts after Here, Kitty Kitty; finalboss says Tyrone is spoken to after Dubious Provenance first."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

@@ -6,24 +6,44 @@
   "theme": "Photography",
   "region": "Little Hardin",
   "minutes": 30,
-  "clock": "Night",
-  "party": "Open",
-  "hook": "From the shoreline, line the rotating beam up with your subject. Take a second frame from the landing facing out to sea.",
-  "anchor": "Find St. Lucia Lighthouse on Little Hardin Island.",
+  "clock": "Around 00:00",
+  "party": "Either",
+  "hook": "The old lighthouse on Little Hardin Island has a ghostly story after midnight.",
+  "anchor": "St. Lucia Lighthouse, Little Hardin Island.",
   "prep": "",
   "steps": [
-   "Reach the lantern room around midnight. Stop moving and listen before checking the horizon."
+   "Go to St. Lucia Lighthouse on Little Hardin Island around midnight.",
+   "Climb to the top of the lighthouse.",
+   "Watch the two ghost keepers at the top."
   ],
-  "retry": "Allow a few in-game minutes at the top. Visibility affects the view.",
+  "retry": "Only the midnight timing is reported; no other conditions are known.",
   "finish": "",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://meowdb.com/gta6/easter-eggs"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The ghost keepers' story leads to a wreck at sea, a Cursed Knife, and a ghost ship on the horizon; one table also lists a sighting around 1:30 AM at sea.",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://meowdb.com/gta6/easter-eggs"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Only gtaside gives the midnight timing; meowdb gives no time.",
+    "Meowdb describes one keeper pushing another off the top, while gtaside describes the two keepers arguing.",
+    "The 1:30 AM sea sighting appears in one table on gtaside only."
+   ],
+   "note": "The two sites are independent; the timing is single-source."
+  }
  },
  "maps": [
   {

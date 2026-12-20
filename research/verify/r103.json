@@ -1,0 +1,37 @@
+{
+ "id": "r103",
+ "set": {
+  "anchor": "The Monument to Leonidan Supremacy in western Manifest Canyon, beside SR-73.",
+  "steps": [
+   "Drive north from Port Gellhorn on SR-73 into western Manifest Canyon to the monument.",
+   "Study the four horse statues and the pedestal glyph of the green horse, which gives the digit in the spoiler.",
+   "Shoot the traffic cone off the green horse's head to reveal the symbol beneath it.",
+   "Keep the digit for the Evergreen Cabin keypad at Lake Tallaloko."
+  ],
+  "retry": "One digit cannot open the cabin. You also need the other three landmarks and the clue emails from the offshore research lead.",
+  "finish": "The fourth digit of the cabin code.",
+  "spoiler": "The green horse gives the digit 4. The full cabin code is 7304 and needs all four digits."
+ },
+ "addSources": ["https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"],
+ "changes": [
+  "The monument is the Monument to Leonidan Supremacy on SR-73 in western Manifest Canyon; it is one of four landmarks, not a standalone secret.",
+  "The lead's 'photograph its markings' step is removed; neither page describes photographing the monument, and the digit comes from the green horse's glyph.",
+  "gtaside says visiting the monument is not required because the code is the same for everyone; games.gg says the monument supplies a required digit. The disagreement is recorded below.",
+  "The retry note is kept and extended to the other three landmarks and both clue emails."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the monument in western Manifest Canyon, reached by road from Port Gellhorn.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"]},
+  "trigger": {"summary": "Both pages say the monument gives one digit of the cabin code, which needs all four digits and the clue emails.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside says visiting the monument is not required because the code is the same for everyone; games.gg says the green horse must be read to get the digit.",
+   "gtaside says the monument is one of four clues; games.gg says the code also needs the other three landmarks and both clue emails.",
+   "The green horse's glyph gives the digit 4 on games.gg; gtaside does not name the horse colour."
+  ],
+  "note": "The two read pages are independent of each other."
+ }
+}

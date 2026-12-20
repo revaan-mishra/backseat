@@ -1,0 +1,51 @@
+{
+ "id": "r113",
+ "set": {
+  "anchor": "Concrete storm drain north of Millport, in the countryside between the town and Lake Tallaloko, near the lake's dam.",
+  "prep": "",
+  "steps": [
+   "Drive north of Millport toward Lake Tallaloko and find the concrete storm drain near the lake's dam and pumping station.",
+   "Go after dark, and walk toward the green steam coming from the drain.",
+   "Open WAiNK and scan the green ooze leaking from the wall beneath the stairs when the scan prompt appears."
+  ],
+  "finish": "A WAiNK Curiosities entry called Intriguing Substance, which counts toward the 100 WAiNK locations.",
+  "retry": "Go at night, around 7 PM in-game or later. Reports do not confirm that it appears during the day.",
+  "clock": "Night"
+ },
+ "addSources": ["https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"],
+ "changes": [
+  "Replaced 'follow the coloured seepage and look at the water' with the WAiNK scan of the green ooze under the stairs (gtaside.com and howtogta6.com).",
+  "Removed the flashlight tip: no page says to use one.",
+  "Finish added: WAiNK Curiosities entry 'Intriguing Substance' (howtogta6.com).",
+  "Night timing confirmed by both pages; the daytime question is left open."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A concrete storm drain just north of Millport, between the town and Lake Tallaloko, near the lake's dam.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"
+   ]
+  },
+  "trigger": {
+   "summary": "Visit after dark and use WAiNK to scan the green ooze leaking from the wall under the stairs.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com says the drain is just north of Millport; howtogta6.com places it in grid C7, north of Millport near the lake's dam and pumping station.",
+   "howtogta6.com says players report it works as Jason or Lucia; gtaside.com does not say which characters can do it."
+  ],
+  "note": "gtaside.com and howtogta6.com are independent and agree on location and the WAiNK scan trigger. The turtle reference is player-confirmed, not official."
+ }
+}

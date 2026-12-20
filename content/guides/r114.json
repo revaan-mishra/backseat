@@ -9,21 +9,38 @@
   "clock": "Day",
   "party": "Open",
   "hook": "For anyone who reads game covers in a game.",
-  "anchor": "Find Game Horde in Port Gellhorn.",
+  "anchor": "Inside Game Horde, the electronics store in Port Gellhorn marked with a headphones icon.",
   "prep": "",
   "steps": [
-   "Zoom in on individual boxes and look for a familiar post-apocalyptic cover composition."
+   "Go into the Game Horde electronics store in Port Gellhorn.",
+   "Look along the shelves of fictional JoySystem game cases for one called We Came Together.",
+   "Zoom in on the case's artwork and spine to read it."
   ],
-  "retry": "Use the phone camera if the shelf is difficult to read.",
-  "finish": "",
+  "retry": "",
+  "finish": "Nothing: it is a display case, not a playable game, and it gives no reward or achievement.",
   "sources": [
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://games.gg/grand-theft-auto-vi/guides/all-the-last-of-us-easter-eggs-in-gta-6/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://games.gg/grand-theft-auto-vi/guides/all-the-last-of-us-easter-eggs-in-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gtaside.com does not name the case; games.gg names it We Came Together and gives no shelf position."
+   ],
+   "note": "gtaside.com and games.gg are independent and agree on the store, the display-only nature, and no reward."
+  }
  },
  "maps": [
   {

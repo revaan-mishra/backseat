@@ -1,0 +1,49 @@
+{
+ "id": "r129",
+ "set": {
+  "steps": [
+   "Go to the warehouse beside the Black Eagle Ammu-Nation in Balsero and enter through the open garage or a side door.",
+   "Deal with the workers, dealing with armed ones first, since they turn hostile once you trespass.",
+   "Clear the boxes blocking the caged back room, using the forklift or, as Lucia, the gap by the fence.",
+   "Take the weapon case inside the cage."
+  ],
+  "retry": "Try a side door if the main bay is not usable. Once you have the rifle, lose any Wanted Level before leaving.",
+  "finish": "The free suppressed M306 TMR rifle."
+ },
+ "addSources": [
+  "https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/"
+ ],
+ "changes": [
+  "The lead said to search an unusual-equipment area in the adjoining warehouse; the pages say the item is a weapon case in a caged room behind boxes, next to the Black Eagle store.",
+  "Added the forklift or Lucia's fence-gap route to clear the boxes, which both pages describe."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the rifle in a warehouse beside the Black Eagle Ammu-Nation in Balsero, near the Griffin Shooting Range.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero",
+    "https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages describe entering the warehouse, clearing the boxes to reach the caged room, and taking the weapon case; neither needs a chapter or mission.",
+   "urls": [
+    "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero",
+    "https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/news/gta-6-secret-silenced-rifle-how-to-get-the-free-black-eagle-m306-tmr-in-balsero",
+   "https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "howtogta6 says to lose a Wanted Level after taking the rifle, but beebom says its article does not state that taking the rifle triggers one.",
+   "howtogta6 says Lucia only can use the fence gap; the pages describe it as a Lucia route and the forklift as open to any character."
+  ],
+  "note": "Two independent sites agree on the location and the steps; the wanted-level detail is inferred by one of them."
+ }
+}

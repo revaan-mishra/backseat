@@ -9,21 +9,41 @@
   "clock": "Day",
   "party": "Open",
   "hook": "A conversation by a memorial opens a longer hunt.",
-  "anchor": "Eastern Downtown on Catalan Boulevard.",
+  "anchor": "The Friends of Freedom memorial wall on Catalan Boulevard, eastern Downtown Vice City.",
   "prep": "",
   "steps": [
-   "Look for the seated veteran at the Friends of Freedom memorial wall. Talk to Jose."
+   "Go to the Friends of Freedom memorial wall on Catalan Boulevard in eastern Downtown Vice City.",
+   "Talk to the seated man beside the wall, Jose Bermudez, and pick the dialogue option about what really happened.",
+   "Note the apartment address he gives you, in Little Cuba."
   ],
-  "retry": "Check both ends of the wall before leaving.",
-  "finish": "",
+  "retry": "Pick the dialogue options about what really happened and about Russo; the conversation is what starts the longer hunt.",
+  "finish": "Jose's apartment address and the start of a longer hunt.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank"
+   "https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank",
+   "https://gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "The hunt continues to his apartment, then two hidden presidential bunkers (one on Sharktooth Island, one near Big Pine). It ends with a pistol, a rifle and a tank. Codes are player reports only.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-presidents-bunker-all-3-codes-and-how-to-get-the-free-tank",
+    "https://gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The lead calls him a veteran; gtaboom says he is Cuban and claims to have killed Russo, and does not describe him as a veteran.",
+    "Neither read page states a time of day for the encounter; one search snippet claims he is only there in daylight, which is unverified.",
+    "The bunker locations and codes come from player reports on howtogta6 and are not confirmed."
+   ],
+   "note": "The two pages are independent and do not credit each other."
+  }
  },
  "maps": [
   {

@@ -1,0 +1,36 @@
+{
+ "id": "r47",
+ "set": {
+  "anchor": "Jason's Chapter 1 house on Key Lento, in the front yard by the water.",
+  "steps": [
+   "Walk out to the front yard of Jason's Key Lento house and find the old sailboat by the water.",
+   "Check the dash screen, whose GPS still shows the Los Santos map.",
+   "Go inside through the back door and look at the book on the round table, before Chapter 1 ends."
+  ],
+  "retry": "Both the boat and the book appear only in Chapter 1 according to one source, so act before that chapter ends. Do not confuse it with Jason's fishing boat.",
+  "finish": "A short story set in Liberty City, read from the book (one source only)."
+ },
+ "addSources": ["https://gta6choices.com/locations/easter-eggs/michaels-boat-jasons-house"],
+ "changes": [
+  "The boat is in the front yard of Jason's Key Lento house by the water, not a generic home; the grid reference is only approximate.",
+  "The boat check is a GPS screen on the dash showing Los Santos; the lead's wording was vague.",
+  "The book is on a round table by the back door, per one source; the second source (gta6choices) does not mention a book and names a fishing magazine in the boathouse instead, so the book is unconfirmed.",
+  "The 'start outside if the interior is unavailable' retry tip is not supported by either page and was removed.",
+  "Rockstar has not confirmed that the boat belongs to Michael De Santa; both pages say so."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the old boat in the yard of Jason's Key Lento house, by the water.", "urls": ["https://howtogta6.com/secrets/michaels-boat", "https://gta6choices.com/locations/easter-eggs/michaels-boat-jasons-house"]},
+  "trigger": {"summary": "Both pages say to walk to the boat and check its dash GPS, which still shows Los Santos. The book is claimed by one page only.", "urls": ["https://howtogta6.com/secrets/michaels-boat", "https://gta6choices.com/locations/easter-eggs/michaels-boat-jasons-house"]}
+ },
+ "verification": {
+  "read": ["https://howtogta6.com/secrets/michaels-boat", "https://gta6choices.com/locations/easter-eggs/michaels-boat-jasons-house"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only howtogta6 mentions a book inside the house; gta6choices names an 'Off the Hook' fishing magazine in the boathouse instead.",
+   "howtogta6 says the boat and book are available only in Chapter 1, while gta6choices says the boat is available as soon as free roam opens.",
+   "Rockstar has not confirmed the boat is Michael De Santa's."
+  ],
+  "note": "The two read sites both mention the boat in Jason's yard but do not credit each other."
+ }
+}

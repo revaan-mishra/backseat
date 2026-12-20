@@ -1,0 +1,47 @@
+{
+ "id": "r137",
+ "set": {
+  "steps": [
+   "Go to the north side of Ambrosia to the Ambrosia Raceway.",
+   "Open the activity map filter and select Racing.",
+   "Select either of the two demolition races."
+  ],
+  "retry": "If the demolition races do not appear, check the Racing filter on the activity map.",
+  "party": "Either"
+ },
+ "addSources": [
+  "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+ ],
+ "changes": [
+  "Named the venue as Ambrosia Raceway, which powerpyx gives for the demolition series.",
+  "Party value 'Open' is not in the allowed list, so it is set to Either."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the two demolition races at Ambrosia Raceway on the north side of Ambrosia.",
+   "urls": [
+    "https://howtogta6.com/activities",
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+   ]
+  },
+  "trigger": {
+   "summary": "Only howtogta6 describes selecting the Racing filter on the activity map to find the two demolition events.",
+   "urls": [
+    "https://howtogta6.com/activities"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://howtogta6.com/activities",
+   "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx places the raceway in Kelly County (north Ambrosia), while this lead's region is Ambrosia; the region field is fixed and was not changed.",
+   "The trigger (Racing filter) is single-source; powerpyx confirms the demolition series but does not describe the filter."
+  ],
+  "note": "Location is supported by two independent sites; the filter path is single-source."
+ }
+}

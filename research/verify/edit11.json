@@ -1,0 +1,37 @@
+{
+ "id": "edit11",
+ "set": {
+  "hook": "A yellow and green off-roader with a dinosaur-sounding plate sits on a Millport lawn.",
+  "anchor": "Front lawn of a single-storey house in Millport, near the highway and a dirt road.",
+  "clock": "Any",
+  "party": "Either",
+  "steps": [
+   "Check the front lawns of single-storey houses in Millport, near the highway, for a yellow and green off-roader with a red roof.",
+   "Confirm the RAWWRR plate."
+  ],
+  "retry": "The car is locked; the pages say you would need a Slim Jim or to smash a window to get in.",
+  "spoiler": "It is a customised Vapid Montagne XL, styled after the Jurassic Park tour cars; the house has a screened porch, a paddling pool and a greenhouse."
+ },
+ "addSources": ["https://www.noobfeed.com/articles/gta-6-jurassic-park-car"],
+ "changes": [
+  "The 'set the camera near the front wheel' hook has no support on the pages read; replaced.",
+  "The Day clock has no support; changed to Any, since neither page gives a time.",
+  "The 'a photo from the street is enough' retry is not on the pages read; replaced with the locked-car detail both pages give.",
+  "Added the car model and house details from noobfeed.",
+  "Party value corrected from Open to Either, the allowed value."
+ ],
+ "evidence": {
+  "location": {"summary": "Both pages place the car on a single-storey house lawn in Millport, near the highway.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.noobfeed.com/articles/gta-6-jurassic-park-car"]},
+  "trigger": {"summary": "Both pages describe the same car, with the RAWWRR plate, and say it is locked.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.noobfeed.com/articles/gta-6-jurassic-park-car"]}
+ },
+ "verification": {
+  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://www.noobfeed.com/articles/gta-6-jurassic-park-car"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Noobfeed places the house in Millport, North Leonard County; the lead had Lummox, and gtaside gives no county for it.",
+   "Gtaside says the car is in Millport; noobfeed says it is near the highway and a dirt road, not given by gtaside."
+  ],
+  "note": "The two sites are independent and agree on the car and plate."
+ }
+}

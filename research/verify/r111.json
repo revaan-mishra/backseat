@@ -1,0 +1,43 @@
+{
+ "id": "r111",
+ "set": {
+  "anchor": "SOS Island in Leonida Bay, south of Bobcat Key and south of the Leviathan skeleton.",
+  "steps": [
+   "Land on SOS Island in Leonida Bay, south of Bobcat Key.",
+   "Find the phone lying in the sand and play it."
+  ],
+  "retry": "",
+  "finish": "You have watched the phone's last video; no reward is recorded on the pages read.",
+  "party": "Either"
+ },
+ "addSources": ["https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"],
+ "changes": [
+  "Walking the waterline is not on the page; replaced with 'find the phone and play it'.",
+  "Removed the overhead-camera tip: it is not on any page read.",
+  "Anchor clarified: SOS Island is south of Bobcat Key, south of the Leviathan (gtaside.com).",
+  "Party changed from 'Open' (not an allowed value) to 'Either'."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "SOS Island lies in Leonida Bay, south of Bobcat Key, below the Leviathan skeleton.",
+   "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]
+  },
+  "trigger": {
+   "summary": "Find the phone in the sand on the island and play it to watch the last video.",
+   "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx.com's underwater discoveries list has no SOS Island or phone entry, so the item is not confirmed by a second read page.",
+   "Search snippets describe the video differently (a private-island boast versus disturbing footage); no read page describes its content, so it is left out."
+  ],
+  "note": "Single readable source for location and trigger: gtaside.com. powerpyx.com was read but does not list the item. Remains single-source until a second page lists SOS Island."
+ }
+}

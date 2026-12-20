@@ -9,21 +9,46 @@
   "clock": "Day",
   "party": "Open",
   "hook": "The interesting part is outside the perimeter.",
-  "anchor": "Head north from Hamlet prison to the isolated barn.",
-  "prep": "",
+  "anchor": "The isolated barn north of the prison, near Ambrosia, with a tunnel under it.",
+  "prep": "Go alone; one source says a partner blocks the barn door from opening.",
   "steps": [
-   "Inspect the plans on the wall and the floor by the generator."
+   "Go to the barn north of the prison and break open the small side door.",
+   "Study the prison blueprints and photos on the wall board inside.",
+   "Climb down the ladder through the hole in the floor by the generator and follow the tunnel to its cave-in.",
+   "Take the unique pistol and the business card from beside the dead inmate.",
+   "Shoot through the boards to leave the tunnel.",
+   "Drive to the garage west of Ambrosia and enter the code from the spoiler on its keypad.",
+   "Register the car at a Pay 'n' Spray to keep it."
   ],
-  "retry": "Stay outside the prison grounds.",
-  "finish": "",
+  "retry": "Some players say entering the prison by parachute, plane or stunt jump raises the wanted level, so use the tunnel. Clear the armed people at the nearby house before going to the garage.",
+  "finish": "The unique Kalinga .50 pistol and the Emancipator Stallion muscle car.",
   "sources": [
-   "https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion"
+   "https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion",
+   "https://gtaside.com/tips/gta6/prison-tunnel/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
   "mode": "Free roam",
-  "type": "Lead"
+  "type": "Lead",
+  "spoiler": "Garage code 120113, written on the back of an auto repair business card found in the tunnel. The car is a blue Classique Emancipator Stallion.",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://howtogta6.com/news/gta-6-secret-prison-tunnel-garage-code-120113-the-kalinga-50-and-a-free-stallion",
+    "https://gtaside.com/tips/gta6/prison-tunnel/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "howtogta6 places the barn north of the Hamlet prison; gtaside places it north of Leonida State Prison in southern Kelly County.",
+    "gtaside says the barn door will not open with a partner present; howtogta6 says only that some players had trouble with both characters.",
+    "howtogta6 says the Stallion has nitrous and is bulletproof; gtaside does not confirm that and notes not all sources agree.",
+    "howtogta6 says a photo of a house on the wall board points to the car's location; gtaside does not mention it."
+   ],
+   "note": "Both pages are independent of each other; both are fan reports."
+  }
  },
  "maps": [
   {

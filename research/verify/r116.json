@@ -1,0 +1,48 @@
+{
+ "id": "r116",
+ "set": {
+  "anchor": "Residential streets on the east side of Capri, Mariana County: a house wrapped in a fumigation tent.",
+  "steps": [
+   "Cruise the residential streets on the east side of Capri.",
+   "Find the house wrapped in a fumigation tent.",
+   "Check the tent or house from the street; the guides disagree on whether you can go under or through the tent."
+  ],
+  "retry": "The guides disagree on entry: one says to slip under the tent and walk through it, another says to view it from the street. Do not expect the tent to be explained on screen.",
+  "finish": ""
+ },
+ "addSources": ["https://gta6choices.com/locations"],
+ "changes": [
+  "Location confirmed: residential streets on the east side of Capri (gtaside.com and gta6choices.com).",
+  "Removed 'exterior sighting only, no entrance needed': the pages disagree on entry, so the claim is not supported.",
+  "Trigger wording replaced with the disputed entry question, since no page confirms a single method.",
+  "Reference to Breaking Bad removed from the steps: no page read ties the house to it."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "A house under a fumigation tent on residential streets on the east side of Capri.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://gta6choices.com/locations"
+   ]
+  },
+  "trigger": {
+   "summary": "Disputed: gtaside.com's FAQ says to slip under the tent and walk through it; its table says to look from the street.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gta6choices.com/locations"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaside.com's FAQ says to slip under the tent and walk through it, while its table says to look from the street.",
+   "gta6choices.com files the house as disputed and does not say how to enter it."
+  ],
+  "note": "Location is on two independent sites. Trigger is single-source and conflicting, so it is not verified."
+ }
+}
