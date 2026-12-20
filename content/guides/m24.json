@@ -24,7 +24,8 @@
   ],
   "kind": "Side activity",
   "certainty": "Walkthrough",
-  "mode": "Side stories"
+  "mode": "Side stories",
+  "type": "Activity"
  },
  "maps": [
   {

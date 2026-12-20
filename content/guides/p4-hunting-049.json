@@ -20,12 +20,13 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Wildlife sighting",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Wildlife",
   "finish": "Mark this stop when you find Electric blue.",
-  "variable": true
+  "variable": true,
+  "type": "Encounter"
  },
  "maps": [
   {

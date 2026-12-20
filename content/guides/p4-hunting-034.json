@@ -21,12 +21,13 @@
    "https://gta6.fbritoferreira.com/",
    "https://gta6smash.com/guides/gta-6-rare-animals-white-otter-albino-raccoon-iguana/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Wildlife sighting",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Wildlife",
   "finish": "Mark this stop when you find A pale visitor after dark.",
-  "variable": true
+  "variable": true,
+  "type": "Encounter"
  },
  "maps": [
   {

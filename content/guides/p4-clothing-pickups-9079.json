@@ -20,11 +20,12 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Gear find",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Gear",
-  "finish": "Mark this stop when you find The snakeskin hut."
+  "finish": "Mark this stop when you find The snakeskin hut.",
+  "type": "Collectible"
  },
  "maps": [
   {

@@ -6,7 +6,7 @@ import { createStoreResolver } from '../../src/lib/stores.js';
 
 export const D = buildCatalogue();
 const allRoutes = [...D.routes, ...D.references];
-export const byId = Object.fromEntries([...allRoutes, ...D.fits, ...D.scenes, ...D.places.map(([id]) => ({ id }))].map(x => [x.id, x]));
+export const byId = Object.fromEntries([...allRoutes, ...D.pois, ...D.fits, ...D.scenes, ...D.places.map(([id]) => ({ id }))].map(x => [x.id, x]));
 export const places = createPlaceIndex(D);
 export const state = { saved: [], done: [], hidden: [], liked: [], seen: [] };
 export const planner = createPlanner({ D, byId, ...places, state: () => state });

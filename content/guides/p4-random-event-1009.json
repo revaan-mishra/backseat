@@ -20,12 +20,13 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Interior",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Interiors",
   "finish": "Mark this stop when you find The lobby ride.",
-  "conditional": true
+  "conditional": true,
+  "type": "Easter egg"
  },
  "maps": [
   {

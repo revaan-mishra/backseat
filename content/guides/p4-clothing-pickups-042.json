@@ -21,11 +21,12 @@
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=openmap%3Aclothing-pickups-042"
   ],
-  "kind": "Quick discovery",
+  "kind": "Gear find",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Gear",
-  "finish": "Mark this stop when you find The rooftop ramp."
+  "finish": "Mark this stop when you find The rooftop ramp.",
+  "type": "Collectible"
  },
  "maps": [
   {

@@ -21,7 +21,7 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Rare ride",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Rare rides",
@@ -32,7 +32,8 @@
    "vehicle",
    "picador",
    "hot rods"
-  ]
+  ],
+  "type": "Collectible"
  },
  "maps": [
   {

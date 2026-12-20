@@ -23,7 +23,7 @@
    "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos",
    "https://www.pushsquare.com/guides/gta-6-vice-city-flamingos-card-locations"
   ],
-  "kind": "Quick discovery",
+  "kind": "Collectible card",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Flamingos",
@@ -33,7 +33,8 @@
    "Vice City Flamingos",
    "collectible cards",
    "Port Gellhorn"
-  ]
+  ],
+  "type": "Collectible"
  },
  "maps": [
   {

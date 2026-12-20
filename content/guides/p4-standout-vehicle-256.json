@@ -20,11 +20,12 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Rare ride",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Rare rides",
-  "finish": "Mark this stop when you find Rock tour runway."
+  "finish": "Mark this stop when you find Rock tour runway.",
+  "type": "Collectible"
  },
  "maps": [
   {

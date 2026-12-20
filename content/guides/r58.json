@@ -29,7 +29,8 @@
   ],
   "kind": "Music discovery",
   "certainty": "Location guide",
-  "mode": "Free roam"
+  "mode": "Free roam",
+  "type": "Activity"
  },
  "maps": [
   {

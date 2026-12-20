@@ -24,7 +24,8 @@
   "kind": "Date / dialogue",
   "certainty": "Documented interaction",
   "spoiler": "Unique conversation about their past.",
-  "mode": "Free roam"
+  "mode": "Free roam",
+  "type": "Encounter"
  },
  "maps": [
   {

@@ -25,7 +25,8 @@
   "certainty": "Several guides",
   "spoiler": "Temporary boost to health, stamina and focus.",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

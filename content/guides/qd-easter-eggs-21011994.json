@@ -22,7 +22,7 @@
    "https://gta6help.com/map/?place=game%3Aeaster-eggs-21011994",
    "https://gtalab.site/articles/gta-6-lovers-lookout-wishing-well-heart-arch/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Easter egg",
   "certainty": "Reported map record (GTAVIMap); not checked in game",
   "mode": "Free roam",
   "mapPhoto": null,
@@ -33,7 +33,8 @@
    "Lucia",
    "Lovers Lookout"
   ],
-  "spoiler": "The arch scan adds a curiosity. No relationship boost is established."
+  "spoiler": "The arch scan adds a curiosity. No relationship boost is established.",
+  "type": "Easter egg"
  },
  "maps": [
   {

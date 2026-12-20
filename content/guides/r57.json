@@ -29,7 +29,8 @@
   ],
   "kind": "Hidden interaction",
   "certainty": "Location guide",
-  "mode": "Free roam"
+  "mode": "Free roam",
+  "type": "Encounter"
  },
  "maps": [
   {

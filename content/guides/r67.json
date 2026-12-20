@@ -29,7 +29,8 @@
   "spoiler": "A unique pistol and collectible hat are near the wagon.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "sessionExcluded": true
+  "sessionExcluded": true,
+  "type": "Encounter"
  },
  "maps": [
   {

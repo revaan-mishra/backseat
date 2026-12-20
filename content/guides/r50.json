@@ -35,7 +35,8 @@
   "spoiler": "An abduction begins a dream-and-rescue chain.",
   "next": "x01",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

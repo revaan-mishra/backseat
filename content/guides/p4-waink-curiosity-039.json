@@ -21,7 +21,7 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Wildlife sighting",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Wildlife",
@@ -35,7 +35,8 @@
    "snake",
    "stash",
    "environment"
-  ]
+  ],
+  "type": "Encounter"
  },
  "maps": [
   {

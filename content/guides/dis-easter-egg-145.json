@@ -20,11 +20,12 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Easter egg",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "mapPhoto": null
+  "mapPhoto": null,
+  "type": "Easter egg"
  },
  "maps": [
   {

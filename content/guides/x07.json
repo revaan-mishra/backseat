@@ -27,7 +27,8 @@
   "certainty": "Community guides; reward disputed",
   "spoiler": "A fictional HOA mystery culminates in a confrontation.",
   "mode": "Free roam",
-  "crossover": true
+  "crossover": true,
+  "type": "Side mission"
  },
  "maps": [
   {

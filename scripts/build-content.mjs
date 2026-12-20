@@ -6,6 +6,11 @@ export function buildCatalogue(root = 'content') {
   const out = { routes: [], references: [], fits: rd(`${root}/fits.json`), scenes: rd(`${root}/scenes.json`),
     collections: rd(`${root}/collections.json`), places: rd(`${root}/places.json`),
     anchors: { ...stray.anchors }, atlas: meta.atlas, questMaps: { ...stray.questMaps } };
+  // Points of interest are stored lean; constants every pin shares are filled in here.
+  out.pois = rd(`${root}/pois.json`).map(({ maps, ...p }) => {
+    out.questMaps[p.id] = maps;
+    return { ...p, poi: true, kind: 'Point of interest', type: 'Point of interest', mode: 'Free roam', clock: 'Any', party: 'Either' };
+  });
   for (const group of ['routes', 'references']) for (const id of order[group]) {
     const e = rd(`${root}/guides/${id}.json`);
     out[group].push(e.guide);

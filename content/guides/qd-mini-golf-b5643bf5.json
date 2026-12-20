@@ -20,12 +20,13 @@
   "sources": [
    "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5"
   ],
-  "kind": "Quick discovery",
+  "kind": "Activity",
   "certainty": "Game-file map record (GTAVIMap)",
   "mode": "Free roam",
   "mapPhoto": null,
   "category": "Activities",
-  "conditional": true
+  "conditional": true,
+  "type": "Activity"
  },
  "maps": [
   {

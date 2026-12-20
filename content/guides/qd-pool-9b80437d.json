@@ -21,7 +21,7 @@
    "https://gta6help.com/map/?place=game%3Apool-9b80437d",
    "https://playermanual.com/guides/gta-6-activities-minigames-nightlife/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Activity",
   "certainty": "Game-file map record (GTAVIMap)",
   "mode": "Free roam",
   "mapPhoto": null,
@@ -30,7 +30,8 @@
    "pool",
    "repeatable",
    "recreation"
-  ]
+  ],
+  "type": "Activity"
  },
  "maps": [
   {

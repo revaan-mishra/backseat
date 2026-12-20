@@ -24,7 +24,8 @@
   ],
   "kind": "Repeatable job",
   "certainty": "Walkthrough",
-  "mode": "Side stories"
+  "mode": "Side stories",
+  "type": "Side mission"
  },
  "maps": [
   {

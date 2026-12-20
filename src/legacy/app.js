@@ -15,7 +15,7 @@ const sourceURL=u=>{try{return new URL(u).protocol==='https:'?u:''}catch{return 
 const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return 'source'}};
 const currency=n=>'$'+Number(n).toLocaleString('en-US');
 const allRoutes=[...D.routes,...D.references];
-const all=[...allRoutes,...D.fits,...D.scenes,...D.places.map(([id])=>({id}))];
+const all=[...allRoutes,...D.pois,...D.fits,...D.scenes,...D.places.map(([id])=>({id}))];
 const byId=Object.fromEntries(all.map(x=>[x.id,x]));
 const {gaz,indexPlaces,placeStatus,mapPrecision}=createPlaceIndex(D);
 const {rank,sanitizeSessionConfig,cleanSession,sessionClockMatches,sessionPoint,buildSession,sessionTotal,replan}=createPlanner({D,byId,indexPlaces,placeStatus,state:()=>state});
@@ -94,7 +94,7 @@ function matchRoute(x,p){
  if(p.clock==='Day'&&night&&!flex)return false;
  if(p.clock==='Night'&&day&&!night&&!flex)return false;
  const terms=searchTerms(query.Explore);
- const hay=searchText([x.title,x.hook,x.anchor,x.theme,x.region,x.kind,x.category,x.prep,...(x.tags||[]),...x.steps,...(D.questMaps[x.id]||[]).flatMap(m=>[m.label,m.sourceName,indexPlaces.get(m.id)?.address])].join(' '));
+ const hay=searchText([x.title,x.hook,x.anchor,x.theme,x.region,x.kind,x.category,x.prep,...(x.tags||[]),...(x.steps||[x.note]),...(D.questMaps[x.id]||[]).flatMap(m=>[m.label,m.sourceName,indexPlaces.get(m.id)?.address])].join(' '));
  return terms.every(t=>hay.includes(t));
 }
 // Play Session: deterministic local planning. No console or live traffic access.
@@ -116,7 +116,7 @@ function sessionSummaryMap(stops){
 }
 function sessionStopList(stops,active=false){
  const current=active?activeSessionStop():null;
- return '<div class="session-stops">'+stops.map((st,i)=>{const r=byId[st.id],m=D.questMaps[r.id][0],now=current===st,from=sessionPoint(byId[stops.slice(0,i).reverse().find(t=>t.status!=='skipped')?.id]||{})||indexPlaces.get((state.session?.config||sessionConfig).start),to=sessionPoint(r),leg=from&&to?'<small>Map position: '+h(fullBearing(from,to))+' from '+h(from.name)+' (straight line)</small>':'';return '<article class="session-stop '+(now?'current':'')+'"><div class="session-number">'+(i+1)+'</div><div><div class="theme-label">'+h(st.status==='skipped'?'Skipped':st.status==='done'?'Discovered':now?'Next stop':r.kind)+' · '+h(r.region)+'</div><h3>'+h(r.title)+'</h3><p>'+h(r.hook)+'</p><small>'+h(m.label)+' · '+h(mapQuality(m))+'</small><small>~'+r.minutes+' min activity + '+st.travel+' min travel allowance · '+h(r.clock)+' · '+h(r.party)+'</small>'+leg+(now?'<div class="row">'+b('sessionRide','Start / resume ride →','primary')+b('sessionSwap','Swap','secondary')+b('sessionSkip','Skip','textbtn')+'</div>':'<div class="row">'+b('open:'+st.id,'View directions →','secondary')+'</div>')+'</div></article>'}).join('')+'</div>';
+ return '<div class="session-stops">'+stops.map((st,i)=>{const r=byId[st.id],m=D.questMaps[r.id][0],now=current===st,from=sessionPoint(byId[stops.slice(0,i).reverse().find(t=>t.status!=='skipped')?.id]||{})||indexPlaces.get((state.session?.config||sessionConfig).start),to=sessionPoint(r),leg=from&&to?'<small>Map position: '+h(fullBearing(from,to))+' from '+h(from.name)+' (straight line)</small>':'';return '<article class="session-stop '+(now?'current':'')+'"><div class="session-number">'+(i+1)+'</div><div><div class="theme-label">'+h(st.status==='skipped'?'Skipped':st.status==='done'?'Discovered':now?'Next stop':r.kind)+' · '+h(r.region)+'</div><h3>'+h(r.title)+'</h3><p>'+h(r.hook)+'</p><small>'+h(m.label)+' · '+h(mapQuality(m))+'</small><small>~'+r.minutes+' min activity + '+st.travel+' min travel allowance · '+h(r.clock)+' · '+h(r.party)+'</small>'+leg+(now?'<div class="row">'+(r.steps?b('sessionRide','Start / resume ride →','primary'):b('open:'+st.id,'Open this stop →','primary'))+b('sessionSwap','Swap','secondary')+b('sessionSkip','Skip','textbtn')+'</div>':'<div class="row">'+b('open:'+st.id,'View directions →','secondary')+'</div>')+'</div></article>'}).join('')+'</div>';
 }
 function sessionScreen(){
  const s=state.session,active=activeSessionStop();
@@ -125,15 +125,15 @@ function sessionScreen(){
   out+='<p class="lead">'+(active?'Take one stop at a time. If something isn’t available, swap or skip.':'Your session is finished. Discoveries stay saved; skipped stops remain available for another day.')+'</p><div class="session-stat"><strong>'+s.stops.filter(x=>x.status==='done').length+' / '+s.stops.length+'</strong><span>discovered</span><strong>~'+sessionTotal(s.stops)+' / '+s.config.minutes+' min</strong><span>planned, not elapsed</span></div>'+sessionSummaryMap(s.stops)+sessionStopList(s.stops,true);
   return out+(sessionNotice?'<p class="notice" role="status">'+h(sessionNotice)+'</p>':'')+'<div class="row">'+b('sessionNew',active?'End session & plan another':'Plan another session','secondary')+'</div>';
  }
- const regions=['All',...new Set(D.routes.map(r=>r.region))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
+ const regions=['All',...new Set([...D.routes,...D.pois].map(r=>r.region))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
  const start=indexPlaces.get(sessionConfig.start);
- out+='<p class="lead">Choose a starting place and an amount of real-world play time. We’ll suggest discoveries with mapped starts.</p><div class="session-form"><div class="session-field"><span>Starting point</span>'+(start?'<div class="starting-pin"><strong>'+h(start.address)+'</strong>'+b('sessionClearPin','Clear','textbtn')+'</div>':sessionSelect('region','Region (approximate)',regions.map(x=>[x,x==='All'?'Anywhere in Leonida':x])))+b('sessionChooseMap','Choose a mapped Atlas pin →','secondary full')+'</div><div class="session-field"><span>Time available</span><div class="session-time">'+[15,30,45,60,90].map(n=>b('sessionTime:'+n,n+'m','chip'+(sessionConfig.minutes===n?' active':''),'aria-pressed="'+(sessionConfig.minutes===n)+'"')).join('')+'</div></div>'+interests([['All','Surprise me'],['Side stories','Side stories'],['Supernatural','Mysteries & strange encounters'],['Hidden places','Hidden places'],['Slow living','Slow living'],['Cinema & cars','Cinema & cars'],['Music','Music & nightlife'],['Odd jobs','Odd jobs'],['Quick discovery','Quick discoveries'],['Easter eggs','Easter eggs'],['Activities','Activities'],['Sightseeing','Sightseeing'],['Underwater','Underwater (gear required)'],['Flamingos','Flamingos cards'],['Wildlife','Wildlife'],['Together','Together'],['Locals','Locals'],['Chance encounters','Chance encounters'],['Interiors','Interiors'],['Gear','Gear'],['Rare rides','Rare rides'],['Photography','Photography']])+ '<div class="session-pair">'+sessionSelect('clock','Game time',[['Flexible','Flexible / willing to wait'],['Day','Daylight'],['Night','Night']])+sessionSelect('party','Playing as',[['Either','Flexible'],['Solo','Solo'],['Jason','Jason'],['Lucia','Lucia'],['Duo','Together']])+'</div>'+b('sessionGenerate','Build my session →','primary full')+'</div><p class="sub">No GPS or live PS5 access. We use straight-line distance, not road routing; story unlocks, waiting and travel can change the time. A broad start assumes a five-minute initial journey.</p>';
+ out+='<p class="lead">Choose a starting place and an amount of real-world play time. We’ll suggest discoveries with mapped starts.</p><div class="session-form"><div class="session-field"><span>Starting point</span>'+(start?'<div class="starting-pin"><strong>'+h(start.address)+'</strong>'+b('sessionClearPin','Clear','textbtn')+'</div>':sessionSelect('region','Region (approximate)',regions.map(x=>[x,x==='All'?'Anywhere in Leonida':x])))+b('sessionChooseMap','Choose a mapped Atlas pin →','secondary full')+'</div><div class="session-field"><span>Time available</span><div class="session-time">'+[15,30,45,60,90].map(n=>b('sessionTime:'+n,n+'m','chip'+(sessionConfig.minutes===n?' active':''),'aria-pressed="'+(sessionConfig.minutes===n)+'"')).join('')+'</div></div>'+interests([['All','Surprise me'],['Side stories','Side stories'],['Supernatural','Mysteries & strange encounters'],['Hidden places','Hidden places'],['Slow living','Slow living'],['Cinema & cars','Cinema & cars'],['Music','Music & nightlife'],['Odd jobs','Odd jobs'],['Quick stops','Quick stops (map pins)'],['Easter eggs','Easter eggs'],['Activities','Activities'],['Sightseeing','Sightseeing'],['Underwater','Underwater (gear required)'],['Flamingos','Flamingos cards'],['Wildlife','Wildlife'],['Together','Together'],['Locals','Locals'],['Chance encounters','Chance encounters'],['Interiors','Interiors'],['Gear','Gear'],['Rare rides','Rare rides'],['Photography','Photography']])+ '<div class="session-pair">'+sessionSelect('clock','Game time',[['Flexible','Flexible / willing to wait'],['Day','Daylight'],['Night','Night']])+sessionSelect('party','Playing as',[['Either','Flexible'],['Solo','Solo'],['Jason','Jason'],['Lucia','Lucia'],['Duo','Together']])+'</div>'+b('sessionGenerate','Build my session →','primary full')+'</div><p class="sub">No GPS or live PS5 access. We use straight-line distance, not road routing; story unlocks, waiting and travel can change the time. A broad start assumes a five-minute initial journey.</p>';
  if(sessionDraft)out+=sessionDraft.length?'<section class="session-preview"><h2>Choose a plan</h2>'+planPicker()+'<p>~'+sessionTotal(sessionDraft)+' min of '+sessionConfig.minutes+' min · '+sessionDraft.length+' mapped '+(sessionDraft.length===1?'stop':'stops')+'</p>'+sessionSummaryMap(sessionDraft)+sessionStopList(sessionDraft)+b('sessionStart','Start this session →','primary full')+'</section>':'<div class="empty" role="status">No suitable mapped stops match these settings and time. Try more time, another region, a flexible character/time or another interest.</div>';
  return out;
 }
 function openSession(){sessionDetailReturn=false;tab='Explore';view='session';detail=null;modeRide=false;historyStack=[];sessionNotice='';render();}
 function updateSessionPref(k,v){sessionConfig=sanitizeSessionConfig({...sessionConfig,[k]:v});sessionDraft=null;render(true);}
-function sessionRide(){const st=activeSessionStop();if(!st)return;state.active=st.id;save();openId(st.id,true);}
+function sessionRide(){const st=activeSessionStop();if(!st)return;if(byId[st.id].steps){state.active=st.id;save()}openId(st.id,true);}
 function finishSessionStop(status){
  const st=activeSessionStop();if(!st)return;st.status=status;
  if(status==='done'&&!has('done',st.id))state.done.push(st.id);
@@ -152,23 +152,32 @@ function swapSessionStop(){
 }
 
 const collections=[
- ['Easter eggs','Easter eggs & mysteries','Supernatural','Secrets, references and strange details'],
+ ['Easter eggs','Easter eggs & mysteries','Supernatural','Secrets, puzzles and strange details'],
  ['Side stories','Side stories','Odd jobs','People, encounters and optional quests'],
  ['Activities','Activities','Cinema & cars','Races, games and everyday activities'],
- ['Sightseeing','Sightseeing','Slow living','Landmarks, curiosities and photo stops'],
- ['Underwater','Underwater','Hidden places','Wrecks and offshore discoveries'],
- ['Quick discoveries','Quick detours','map','Short stops with mapped locations'],
+ ['Collectibles','Collectibles','Cinema & cars','Rare rides, cards and gear to hunt down'],
+ ['POI','Points of interest','map','Mapped stops from community data, also a layer on the Atlas'],
  ['Flamingos','Vice City Flamingos','map','Collectible cards by player, colour and location'],
  ['Photography','Photo stops','Sightseeing','Camera angles to try at six mapped landmarks'],
- ['Guided outings','Guided outings','Explore','In-app step-by-step directions'],
+ ['Guided outings','All guides','Explore','Step-by-step directions and conditions'],
  ['Reference leads','Research leads','Hidden places','Incomplete or unverified directions']
-];
+].filter(c=>collectionRoutes(c[0]).length);
 function flamingosProgress(){
  const cards=D.routes.filter(r=>r.category==='Flamingos');
  const found=cards.filter(r=>has('done',r.id)).length;
  return found+' of '+cards.length+' found';
 }
-function collectionRoutes(scope){if(scope==='Photography')return D.routes.filter(r=>r.photoTip);if(scope==='All')return allRoutes;if(scope==='Guided outings')return D.routes.filter(r=>r.kind!=='Quick discovery');if(scope==='Quick discoveries')return D.routes.filter(r=>r.kind==='Quick discovery');if(scope==='Reference leads')return D.references;if(scope==='Side stories')return D.routes.filter(r=>r.mode==='Side stories');return D.routes.filter(r=>r.category===scope)}
+function collectionRoutes(scope){
+ if(scope==='Photography')return [...D.routes,...D.pois].filter(r=>r.photoTip);
+ if(scope==='POI')return D.pois;
+ if(scope==='All')return allRoutes;
+ if(scope==='Guided outings')return D.routes;
+ if(scope==='Reference leads')return D.references;
+ if(scope==='Side stories')return D.routes.filter(r=>r.mode==='Side stories');
+ if(scope==='Easter eggs')return D.routes.filter(r=>r.type==='Easter egg'||r.type==='Mystery'||r.category==='Easter eggs');
+ if(scope==='Collectibles')return D.routes.filter(r=>r.type==='Collectible');
+ return D.routes.filter(r=>r.category===scope)
+}
 function mappedDiscovery(r){if(!r)return false;const m=D.questMaps[r.id]?.[0];const p=m&&indexPlaces.get(m.id);return !r.reference&&p&&!m.conflict&&['point','landmark'].includes(m.kind)&&!placeStatus(p)&&!has('hidden',r.id)&&!has('done',r.id)}
 function chooseSurprise(){
  const pool=D.routes.filter(mappedDiscovery).filter(r=>!r.conditional&&!['Underwater','Flamingos'].includes(r.category)&&!/return days later|final ritual|several days|multi.day/i.test(r.clock));
@@ -185,7 +194,7 @@ function exploreHome(){
  const active=byId[state.active],activeCount=active?(state.steps[active.id]||[]).length:0;
  if(!surpriseId||!mappedDiscovery(byId[surpriseId])||byId[surpriseId].conditional||byId[surpriseId].category==='Flamingos')surpriseId=chooseSurprise();
  const pick=byId[surpriseId];
- let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' outings & discoveries</span></div>';
+ let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' guides · '+D.pois.length+' map stops</span></div>';
  out+='<div class="row discovery-actions">'+b('allSearch','Search Backseat','secondary')+b('reading','Field collections','secondary')+'</div>';
  out+='<div class="home-launch">'+sessionEntry()+'<div class="home-shortcuts">'+b('atlasHome',svg('Atlas')+'<span><strong>Find a place</strong><small>Interactive Atlas</small></span><em>›</em>','home-shortcut')+b('tab:Scenes',svg('Scenes')+'<span><strong>Set the scene</strong><small>Curated cinematic outings</small></span><em>›</em>','home-shortcut')+'</div></div>';
  out+='<div id="around19">'+around()+'</div>';
@@ -210,7 +219,7 @@ function exploreBrowse(){
  return s
 }
 function explore(){return explorePage==='browse'?exploreBrowse():exploreHome()}
-function nearbyDiscoveries(p,excluded=[],limit=4){if(!p||mapPrecision(p)==='area'||placeStatus(p))return [];return D.routes.filter(r=>mappedDiscovery(r)&&!r.conditional&&r.category!=='Flamingos'&&!excluded.includes(r.id)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<=3500).sort((a,b)=>a.d-b.d||rank(b.r)-rank(a.r)).slice(0,limit)}
+function nearbyDiscoveries(p,excluded=[],limit=4){if(!p||mapPrecision(p)==='area'||placeStatus(p))return [];return [...D.routes,...D.pois].filter(r=>mappedDiscovery(r)&&!r.conditional&&r.category!=='Flamingos'&&!excluded.includes(r.id)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<=3500).sort((a,b)=>a.d-b.d||rank(b.r)-rank(a.r)).slice(0,limit)}
 function nearbyCards(p,excluded=[]){const hits=nearbyDiscoveries(p,excluded);return hits.length?section('Discoveries nearby','<span>Straight-line distance</span>')+'<div class="nearby-discoveries">'+hits.map(({r,d})=>b('open:'+r.id,tone(r)+'<span><strong>'+h(r.title)+'</strong><small>'+h(r.category||r.theme)+' · ~'+r.minutes+' min</small></span><em>'+h(d<1000?Math.round(d)+' m':(d/1000).toFixed(1)+' km')+' ›</em>','nearby-discovery')).join('')+'</div>':''}
 function sources(x){return '<details><summary>Sources & reliability</summary><p>'+h(x.certainty||'Community guide')+'. '+(x.sources?.length>1?'Multiple listed guide links; not necessarily independent.':'One listed source; check reported conditions.')+' Durations are estimates, not in-game verification.</p><ul class="source-list">'+(x.sources||[]).map(u=>'<li><a href="'+attr(sourceURL(u))+'" target="_blank" rel="noopener noreferrer">'+h(hostOf(u))+' ↗</a></li>').join('')+'</ul></details>'}
 const questMapState=new Map();
@@ -257,7 +266,6 @@ function detailRoute(x){
  content+=segment19(guideLevels,level,'override');
  if(level==='Discover'&&!modeRide)return content+'<div class="panel"><h3>'+h(x.region)+'</h3><p>Choose Guide for a map and directions, or Reveal for available answers.</p></div>'+rabbit(x)+'</div>';
  if(inSession)content+='<div class="session-route-actions"><b>Current Play Session stop</b><p>Finish only when you have actually reached the discovery.</p><div class="row">'+b('sessionOpen','← Itinerary','secondary')+b('sessionSkip','Skip stop','textbtn')+'</div></div>';
- if(x.kind==='Quick discovery')content+='<p class="ref-banner">Map-based quick discovery: the site is mapped, but Backseat has not confirmed access, interactions or a specific quest trigger.</p>';
  if(x.reference)content+='<p class="ref-banner">Reference only. Directions here are from the earlier catalogue and may not be sufficient for a reliable trip.</p>';
  if(!x.reference&&!modeRide)content+='<div class="row route-start">'+b('ride:'+x.id,count?'Resume ride →':'Start ride →','primary')+b('routeLocate','Locate on map ↓','secondary')+'</div>';
  content+=routeMap(x);
@@ -282,6 +290,17 @@ function detailRoute(x){
  content+=rabbit(x)+nearbyCards(sessionPoint(x),[x.id]);
  content+='<div class="route-footer row">'+b('like:'+x.id,has('liked',x.id)?'Liked ✓':'More like this','secondary')+(inSession?b('sessionFinish','Mark discovered · next stop','secondary'):b('complete:'+x.id,done?'Undo discovered':'Mark discovered','secondary'))+'</div>'+b('hide:'+x.id,has('hidden',x.id)?'Show in recommendations':'Not interested','textbtn')+'</div>';
  return content;
+}
+function poiDetail(x){
+ const done=has('done',x.id),inSession=activeSessionStop()?.id===x.id,m=D.questMaps[x.id]?.[0];
+ let c='<div class="detail-wrap">'+detailBar(x.id)+'<div class="eyebrow">Point of interest · '+h(x.category||x.theme)+'</div><div class="detail-top"><h1 class="title">'+h(x.title)+'</h1>'+bookmark(x.id)+'</div><p class="lead">'+h(x.hook)+'</p><div class="factgrid">'+fact('Area',x.region)+fact('Map position',m?mapQuality(m):'Not pinned')+fact('Visit',x.minutes?'~'+x.minutes+' min':'Short stop')+'</div>';
+ if(inSession)c+='<div class="session-route-actions"><b>Current Play Session stop</b><p>Mark it only when you have actually reached the spot.</p><div class="row">'+b('sessionOpen','← Itinerary','secondary')+b('sessionSkip','Skip stop','textbtn')+'</div></div>';
+ c+='<p class="ref-banner">A mapped site from community map data. Backseat has not confirmed access, interactions or a quest trigger.</p>'+routeMap(x);
+ if(x.note)c+='<div class="panel"><h3>What to look for</h3><p>'+h(x.note)+'</p></div>';
+ if(x.photoTip)c+='<div class="panel"><h3>Try this shot</h3><p>'+h(x.photoTip)+'</p></div>';
+ if(x.variable)c+='<p class="small-note">Chance sighting · This pin marks a reported area. An appearance or repeat visit is never guaranteed.</p>';
+ c+='<div class="row route-footer">'+(inSession?b('sessionFinish','Reached it · next stop →','primary full'):b('complete:'+x.id,done?'Undo discovered':'Mark discovered','primary full'))+'</div>';
+ return c+sources(x)+rabbit(x)+nearbyCards(sessionPoint(x),[x.id])+b('hide:'+x.id,has('hidden',x.id)?'Show in recommendations':'Not interested','textbtn')+'</div>'
 }
 function photograph(f,detail=false){
  const personal=persistedPhotos[f.id],url=personal||((state.remote&&f.photo)?f.photo:'');
@@ -343,8 +362,8 @@ function fitDetail(f){
 function sceneCard(sc){const f=byId[sc.fit];return '<button class="scene-card" data-act="open:'+sc.id+'"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">'+h(sc.clock)+'</div><h3 class="headline">'+h(sc.title)+'</h3><p>'+h(sc.hook)+'</p></div></div><div class="scene-foot"><span>'+sc.stops.length+' stops · '+h(f.name)+'</span><span>→</span></div></button>'}
 function scenes(){return '<div class="eyebrow">LEONIDA • NIGHT DRIVE</div><h1 class="title">Set the scene.</h1><p class="lead">Choose a cinematic outing for a look, a suggested ride and a mapped set of stops. Open any stop to get its directions.</p><div class="spacer"></div>'+pageBlock(D.scenes,'scenes',sceneCard,'scene-grid')+'<p class="small-note">Music is a listening suggestion for your own soundtrack. These are not claimed to be on the in-game radio.</p>'}
 function sceneDetail(sc){const f=byId[sc.fit],stops=sc.stops.map(id=>byId[id]).filter(Boolean);return '<div class="detail-wrap">'+detailBar(sc.id)+'<div class="eyebrow">Cinematic outing · '+h(sc.clock)+'</div><div class="detail-top"><h1 class="title">'+h(sc.title)+'</h1>'+bookmark(sc.id)+'</div><p class="lead">'+h(sc.hook)+'</p><div class="panel"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">Wear this</div><h2 class="headline">'+h(f.name)+'</h2><p>'+h(f.who)+' · '+h(f.by)+'</p>'+b('open:'+f.id,'Shop the look →','textbtn')+'</div></div></div><div class="factgrid">'+fact('Ride',sc.ride)+fact('Soundtrack suggestion',sc.song)+'</div>'+sceneRouteMap(stops)+section('The route','<span>~'+stops.reduce((n,x)=>n+x.minutes,0)+' min + travel</span>')+'<div class="cards">'+stops.map(routeCard).join('')+'</div><div class="panel"><h3>Make it your own</h3><p class="sub">Use Photo Studio for a wide shot at the first stop. Leave time to drive between the locations; change the plan if the in-game clock makes a stop impractical.</p></div></div>'}
-function saved(){let list=(shelf==='Saved'?state.saved:shelf==='Discovered'?state.done:state.hidden).map(id=>byId[id]).filter(Boolean);return '<div class="eyebrow">YOUR BACKSEAT</div><h1 class="title">Saved & discoveries</h1>'+collections19()+'<p class="lead">Return to saved outfits and places, or review what you’ve already discovered.</p><div class="segment">'+['Saved','Discovered','Hidden'].map(v=>b('shelf:'+v,h(v),v===shelf?'active':'')).join('')+'</div>'+(list.length?'':'<div class="empty">'+({Saved:'Save a place, quest or outfit to find it again.',Discovered:'Mark an outing discovered after you visit it.',Hidden:'Items hidden from recommendations will appear here.'}[shelf])+' '+b('tab:Explore','Browse discoveries','secondary')+'</div>')+pageBlock(list,'saved',x=>indexPlaces.has(x.id)?placeLine(indexPlaces.get(x.id)):x.steps?routeCard(x):x.items?fitCard(x):sceneCard(x),'saved-grid')}
-function settings(){return '<div class="detail-wrap">'+b('back','← Back','back')+'<h1 class="title">Settings</h1><div class="panel"><h3>Local & private</h3><div class="setting-row"><div><b>Online outfit and reference images</b><p class="sub">Loads images directly from the source host. Routes, outfits and the interactive Atlas are built in.</p></div><input type="checkbox" id="remote" '+(state.remote?'checked':'')+' aria-label="Load online images"></div><div class="setting-row"><div><b>Device storage</b><p class="sub">'+(storageOK?'Your progress is stored in this browser.':'Browser storage is unavailable.')+' No account or telemetry.</p></div></div>'+b('export','Export progress','secondary full')+'<div class="spacer"></div>'+b('import','Import progress','secondary full')+'</div><div class="panel"><h3>Catalogue</h3><p>'+D.routes.filter(r=>r.kind!=='Quick discovery').length+' guided routes · '+D.routes.filter(r=>r.kind==='Quick discovery').length+' quick discoveries · '+D.references.length+' reference leads · '+D.fits.length+' outfits · '+D.scenes.length+' scenes.</p><p class="small-note">Navigation data updated 18 December 2026. Community pins are distinguished from landmarks and area estimates. No live console state or automatic GPS. Community guides can disagree and chance encounters can fail. Open sources only if you want to inspect evidence; they may contain spoilers.</p></div><div class="panel"><h3>iPhone access</h3><p class="small-note">Open Backseat in Safari and choose Share → Add to Home Screen. The app caches its guide and atlas on HTTPS. Community images need a connection.</p></div><p class="small-note">Independent personal fan companion. GTA VI, its map and game footage belong to their owners. Outfit imagery is attributed at each look. No affiliation with Rockstar Games.</p></div>'}
+function saved(){let list=(shelf==='Saved'?state.saved:shelf==='Discovered'?state.done:state.hidden).map(id=>byId[id]).filter(Boolean);return '<div class="eyebrow">YOUR BACKSEAT</div><h1 class="title">Saved & discoveries</h1>'+collections19()+'<p class="lead">Return to saved outfits and places, or review what you’ve already discovered.</p><div class="segment">'+['Saved','Discovered','Hidden'].map(v=>b('shelf:'+v,h(v),v===shelf?'active':'')).join('')+'</div>'+(list.length?'':'<div class="empty">'+({Saved:'Save a place, quest or outfit to find it again.',Discovered:'Mark an outing discovered after you visit it.',Hidden:'Items hidden from recommendations will appear here.'}[shelf])+' '+b('tab:Explore','Browse discoveries','secondary')+'</div>')+pageBlock(list,'saved',x=>indexPlaces.has(x.id)?placeLine(indexPlaces.get(x.id)):(x.steps||x.poi)?routeCard(x):x.items?fitCard(x):sceneCard(x),'saved-grid')}
+function settings(){return '<div class="detail-wrap">'+b('back','← Back','back')+'<h1 class="title">Settings</h1><div class="panel"><h3>Local & private</h3><div class="setting-row"><div><b>Online outfit and reference images</b><p class="sub">Loads images directly from the source host. Routes, outfits and the interactive Atlas are built in.</p></div><input type="checkbox" id="remote" '+(state.remote?'checked':'')+' aria-label="Load online images"></div><div class="setting-row"><div><b>Device storage</b><p class="sub">'+(storageOK?'Your progress is stored in this browser.':'Browser storage is unavailable.')+' No account or telemetry.</p></div></div>'+b('export','Export progress','secondary full')+'<div class="spacer"></div>'+b('import','Import progress','secondary full')+'</div><div class="panel"><h3>Catalogue</h3><p>'+D.routes.length+' guides · '+D.pois.length+' points of interest · '+D.references.length+' reference leads · '+D.fits.length+' outfits · '+D.scenes.length+' scenes.</p><p class="small-note">Navigation data updated 18 December 2026. Community pins are distinguished from landmarks and area estimates. No live console state or automatic GPS. Community guides can disagree and chance encounters can fail. Open sources only if you want to inspect evidence; they may contain spoilers.</p></div><div class="panel"><h3>iPhone access</h3><p class="small-note">Open Backseat in Safari and choose Share → Add to Home Screen. The app caches its guide and atlas on HTTPS. Community images need a connection.</p></div><p class="small-note">Independent personal fan companion. GTA VI, its map and game footage belong to their owners. Outfit imagery is attributed at each look. No affiliation with Rockstar Games.</p></div>'}
 let district='All',placeQuery='',center=null,atlasPage=1,planMode=false,localOnly=false,mapReturn=null;
 const mapCredit='<div class="map-caption">GTA VI Landmarks Data and Map Tiles © <a href="https://map.gtadb.org" target="_blank" rel="noreferrer">GTADB.org and contributors</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a> · cropped, filtered and annotated. Approximate game positions.</div>';
 // Draw the map in one logical coordinate space. The embedded bitmap is 4608 × 5632 (2x).
@@ -611,20 +630,21 @@ function atlasBrowser(candidates){
  return '<section class="atlas-browser"><div class="atlas-browser-head"><strong>Map of Leonida</strong><span>'+candidates.length.toLocaleString()+' matching places</span></div>'+cartography('atlas-main',entries,{home:true,categories:true,cluster:true,title:'Atlas of Leonida'})+'</section>';
 }
 function atlasFilters(){
- return '<div class="atlas-filterbox"><div class="search"><input id="placeSearch" type="search" placeholder="Street, town or venue" value="'+h(placeQuery)+'" aria-label="Search atlas">'+b('savedOnly',localOnly?'Saved ✓':'Saved','smallbtn','aria-pressed="'+localOnly+'"')+'</div><div class="map-filter-grid">'+['All','Activities','Interiors','Style','Motoring','Nightlife','Outdoors','Food','Shops','Sights','Other'].map(t=>b('category:'+t,(t==='All'?'<span class="map-all-symbol">≡</span>':mapSymbol(t))+h(t==='All'?'All places':MAP_TYPES[t].label),'map-filter'+(district===t?' active':''),'aria-pressed="'+(district===t)+'"')).join('')+'</div>'+((district!=='All'||localOnly||placeQuery)?'<div class="map-list-head"><span>Filtered'+(placeQuery?' · “'+h(placeQuery)+'”':'')+'</span>'+b('resetAtlas','Clear filters','textbtn')+'</div>':'')+'</div>';
+ return '<div class="atlas-filterbox"><div class="search"><input id="placeSearch" type="search" placeholder="Street, town or venue" value="'+h(placeQuery)+'" aria-label="Search atlas">'+b('savedOnly',localOnly?'Saved ✓':'Saved','smallbtn','aria-pressed="'+localOnly+'"')+'</div><div class="map-filter-grid">'+['All','POI','Activities','Interiors','Style','Motoring','Nightlife','Outdoors','Food','Shops','Sights','Other'].map(t=>b('category:'+t,(t==='All'?'<span class="map-all-symbol">≡</span>':mapSymbol(t==='POI'?'Activities':t))+h(t==='All'?'All places':t==='POI'?'Points of interest':MAP_TYPES[t].label),'map-filter'+(district===t?' active':''),'aria-pressed="'+(district===t)+'"')).join('')+'</div>'+((district!=='All'||localOnly||placeQuery)?'<div class="map-list-head"><span>Filtered'+(placeQuery?' · “'+h(placeQuery)+'”':'')+'</span>'+b('resetAtlas','Clear filters','textbtn')+'</div>':'')+'</div>';
 }
+const poiPlaces=new Set(D.pois.map(r=>D.questMaps[r.id]?.[0]?.id));
 const atlasIndex=new Map(gaz.map(a=>[a.id,searchText([a.address,...a.tags,...a.cats,...a.cats.map(c=>MAP_TYPES[c]?.label),norm(a.name)==='wehaveshoes'?'WHS':'',...Object.entries(STORE_ALIASES).filter(([_,names])=>names.some(n=>norm(n)===norm(a.name))).map(([alias])=>alias)].join(' '))]));
-for(const r of allRoutes)for(const m of D.questMaps[r.id]||[])if(atlasIndex.has(m.id))atlasIndex.set(m.id,atlasIndex.get(m.id)+' '+searchText([r.title,m.label,m.sourceName,r.category].join(' ')));
+for(const r of [...allRoutes,...D.pois])for(const m of D.questMaps[r.id]||[])if(atlasIndex.has(m.id))atlasIndex.set(m.id,atlasIndex.get(m.id)+' '+searchText([r.title,m.label,m.sourceName,r.category].join(' ')));
 function atlas(){
  const p=indexPlaces.get(center);
  const words=searchTerms(placeQuery),q=searchText(placeQuery);
- const candidates=gaz.filter(a=>a!==p&&(district==='All'||(district==='Other'?!a.cats.length:a.cats.includes(district)))&&(!localOnly||has('saved',a.id))&&words.every(w=>atlasIndex.get(a.id).includes(w)));
+ const candidates=gaz.filter(a=>a!==p&&(district==='All'||(district==='POI'?poiPlaces.has(a.id):district==='Other'?!a.cats.length:a.cats.includes(district)))&&(!localOnly||has('saved',a.id))&&words.every(w=>atlasIndex.get(a.id).includes(w)));
  const score=a=>searchText(a.name)===q?3:searchText(a.name).startsWith(q)?2:searchText(a.address).includes(q)?1:0;
  candidates.sort(p?(a,b)=>dist(a,p)-dist(b,p):(a,b)=>(q?score(b)-score(a):0)||Number(!!placeStatus(a))-Number(!!placeStatus(b))||a.name.localeCompare(b.name)); // usable places before closed / unconfirmed ones
  let out='<div class="eyebrow">Leonida atlas · '+gaz.length.toLocaleString()+' places</div>';
  if(sessionPicking)out+='<div class="atlas-pick-banner"><div><strong>Choose your starting place</strong><p>Search or tap a pin, then select Use as session start.</p></div>'+b('sessionPickCancel','← Planner','secondary')+'</div>';
  if(p){
-  const associated=allRoutes.filter(r=>D.questMaps[r.id]?.some(m=>m.id===p.id));
+  const associated=allRoutes.filter(r=>D.questMaps[r.id]?.some(m=>m.id===p.id)),here=D.pois.filter(r=>D.questMaps[r.id]?.some(m=>m.id===p.id));
   const outfits=D.fits.filter(f=>f.items.some(i=>i[2].split(', ').some(s=>storeLocations(s).some(q=>q.id===p.id))));
   out+=(placeTrail.length?b('previousPin','← '+h(indexPlaces.get(placeTrail.at(-1).center)?.name),'back'):'')+(mapReturn?b('returnPlace','← '+h(mapReturn.label),'back'):'')+b('clearPlace','← All locations','back')+'<div class="detail-top"><h1 class="headline">'+h(p.name)+'</h1>'+bookmark(p.id)+'</div><p class="map-place-heading">'+mapSymbol(mapType(p))+' '+h(p.area||'Leonida')+' · '+h(MAP_TYPES[mapType(p)].label)+'</p>';
   if(placeStatus(p))out+='<p class="notice">'+h(placeStatus(p))+'. Community map status; in-game access may vary.</p>';
@@ -632,7 +652,8 @@ function atlas(){
   out+=miniMap(p,1,candidates)+(mapPrecision(p)==='area'||placeStatus(p)?'<p class="notice">Choose a mapped, usable landmark as a starting point instead of an approximate or unavailable place.</p>':b('sessionFrom:'+p.id,sessionPicking?'Use as session start →':'Plan a session from here →','primary full'))+mapCredit;
   out+=toolsFor(p.id);if(!sessionPicking&&!placeStatus(p)&&mapPrecision(p)!=='area')out+=b('setBase:'+p.id,'Use as my location','secondary full');
   if(associated.length)out+=section('Guides using this pin')+associated.map(routeCard).join('');
-  out+=nearbyCards(p,associated.map(r=>r.id));out+=circuit(p);
+  if(here.length)out+=section('Points of interest here')+here.map(routeCard).join('');
+  out+=nearbyCards(p,[...associated,...here].map(r=>r.id));out+=circuit(p);
   if(outfits.length)out+=section('Looks listing this store')+'<div class="wardrobe-grid">'+outfits.slice(0,4).map(fitCard).join('')+'</div>';
   out+='<details class="nearby-search"><summary>Search around '+h(p.name)+'</summary>'+atlasFilters()+'</details>';
  }else{
@@ -763,7 +784,7 @@ function render(keep=false,persist=null){
  if(view==='session')out=sessionScreen();
  else if(view==='guide')out=glovebox();
  else if(view==='settings')out=settings();
- else if(view==='detail'){const x=byId[detail];out=x?.items?fitDetail(x):x?.stops?sceneDetail(x):x?detailRoute(x):explore()}
+ else if(view==='detail'){const x=byId[detail];out=x?.items?fitDetail(x):x?.stops?sceneDetail(x):x?.poi?poiDetail(x):x?detailRoute(x):explore()}
  else out=tab==='Atlas'?atlas():tab==='Wardrobe'&&planMode?shopping():tab==='Explore'?explore():tab==='Wardrobe'?wardrobe():tab==='Scenes'?scenes():saved();
  if(view==='settings')out+=options19();
  const html=firstRideInvite()+out,liveInput=persist&&MAIN.querySelector(persist);
@@ -780,7 +801,7 @@ function render(keep=false,persist=null){
  MAIN.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{const p=img.closest('.photo,.map-image');if(p){p.classList.add('failed');p.querySelector('.map-failure')?.classList.add('show');if(p.classList.contains('map-image'))img.style.display='none'}}));
  if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);if(MAIN.animate&&motion()==='smooth')MAIN.animate([{opacity:.72,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:155,easing:'ease-out'})}
 }
-function openId(id,ride=false){clearTimeout(searchTimer);if(!byId[id])return;remember(id);guideOverride=''; if(view==='session')sessionDetailReturn=true;else if(view==='list')restoreScroll=window.scrollY; else if(view==='detail'&&detail!==id)historyStack.push({detail,modeRide});view='detail';detail=id;modeRide=ride;if(byId[id].steps&&!has('seen',id)){state.seen.push(id);save()}render();}
+function openId(id,ride=false){clearTimeout(searchTimer);if(!byId[id])return;remember(id);guideOverride=''; if(view==='session')sessionDetailReturn=true;else if(view==='list')restoreScroll=window.scrollY; else if(view==='detail'&&detail!==id)historyStack.push({detail,modeRide});view='detail';detail=id;modeRide=ride;if((byId[id].steps||byId[id].poi)&&!has('seen',id)){state.seen.push(id);save()}render();}
 let historyStack=[],sessionDetailReturn=false;
 let settingsOrigin=null;
 function goBack(){if(view==='settings'&&settingsOrigin){view=settingsOrigin.view;const y=settingsOrigin.scroll;settingsOrigin=null;render();window.scrollTo(0,y);return}if(view==='guide'){closeGuide();return}if(view==='settings'&&guideSettingsReturn){guideSettingsReturn=false;view='guide';render();$('#guideHeading')?.focus({preventScroll:true});return}if(view==='detail'&&historyStack.length){const old=historyStack.pop();detail=old.detail;modeRide=old.modeRide;render();return}if(view==='detail'&&sessionDetailReturn){sessionDetailReturn=false;openSession();return}view='list';modeRide=false;detail=null;historyStack=[];render();window.scrollTo(0,restoreScroll)}
@@ -910,8 +931,8 @@ function drawer(title,content){
  d.innerHTML='<header><h2>'+h(title)+'</h2><button class="secondary" data-dismiss-tool>Close</button></header><div class="tool-body">'+content+'</div>';
  document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-dismiss-tool],[data-act]'))d.close()});d.showModal();return d
 }
-const index19=[...allRoutes,...D.fits,...D.scenes,...gaz].map(r=>{
- const kind=r.address?'Places':r.items?'Looks':r.stops?'Scenes':'Guides',name=r.name||r.title;
+const index19=[...allRoutes,...D.pois,...D.fits,...D.scenes,...gaz].map(r=>{
+ const kind=r.address?'Places':r.items?'Looks':r.stops?'Scenes':r.poi?'Points':'Guides',name=r.name||r.title;
  return {id:r.id,kind,name,text:searchText([name,r.address,r.region,r.style,r.who,r.hook,r.theme,r.ride,r.song,r.category,r.anchor,r.by,atlasIndex.get(r.id),...r.items?.flat()||[],...r.tags||[]].join(' '))}
 });
 function findEverything(q=''){
@@ -923,7 +944,7 @@ function findEverything(q=''){
   const hits=index19.filter(x=>words.every(t=>x.text.includes(t)));
   const pool=hits.filter(x=>searchKind==='All'||x.kind===searchKind);
   if(phrase)pool.sort((a,b)=>a.text.indexOf(phrase)===0?-Number(!b.text.startsWith(phrase)):Number(b.text.startsWith(phrase)));
-  d.querySelector('#search-kinds').innerHTML=['All','Guides','Places','Looks','Scenes'].map(k=>'<button class="chip '+(k===searchKind?'active':'')+'" data-kind="'+k+'">'+k+' '+(k==='All'?hits.length:hits.filter(x=>x.kind===k).length)+'</button>').join('');
+  d.querySelector('#search-kinds').innerHTML=['All','Guides','Points','Places','Looks','Scenes'].map(k=>'<button class="chip '+(k===searchKind?'active':'')+'" data-kind="'+k+'">'+k+' '+(k==='All'?hits.length:hits.filter(x=>x.kind===k).length)+'</button>').join('');
   d.querySelector('#matches').innerHTML=(pool.length?pool.slice((searchPage-1)*7,searchPage*7).map(x=>summaryLink(x.id,x.kind+' · '+(indexPlaces.get(x.id)?.area||byId[x.id]?.region||byId[x.id]?.style||byId[x.id]?.clock||'Leonida'))).join(''):'<p>No results. Try fewer words or another category.</p>')+'<div class="row">'+(searchPage>1?'<button class="secondary" data-delta="-1">Previous</button>':'')+(pool.length>searchPage*7?'<button class="secondary" data-delta="1">Next</button>':'')+'</div>'
  }
  input.oninput=()=>{searchQuery=input.value;searchPage=1;update()};
@@ -933,7 +954,7 @@ function findEverything(q=''){
 function around(){
  const p=indexPlaces.get(state.base);
  if(!p)return b('pickBase',svg('map')+' Around Me · choose a location','secondary full');
- const options=D.routes.filter(r=>mappedDiscovery(r)&&sessionClockMatches(r,{clock:state.period})&&!r.conditional&&!['Underwater','Flamingos'].includes(r.category)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<5000&&x.d>10).sort((a,b)=>a.d-b.d).slice(0,3);
+ const options=[...D.routes,...D.pois].filter(r=>mappedDiscovery(r)&&sessionClockMatches(r,{clock:state.period})&&!r.conditional&&!['Underwater','Flamingos'].includes(r.category)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<5000&&x.d>10).sort((a,b)=>a.d-b.d).slice(0,3);
  const shops=gaz.filter(q=>q!==p&&q.cats.includes('Style')&&!placeStatus(q)&&dist(p,q)<5000).sort((a,b)=>dist(p,a)-dist(p,b)).slice(0,2);
  return '<section class="panel"><div class="row between"><strong>Around '+h(p.name)+'</strong>'+b('pickBase','Change','textbtn')+'</div>'+segment19(['Flexible','Day','Night'],state.period,'period')+'<small>Within 5 km in a straight line · time based on guide notes</small>'+options.map(({r})=>summaryLink(r.id,fullBearing(p,sessionPoint(r))+' · '+r.clock)).join('')+(options.length?'':'<p>No matching stops nearby.</p>')+shops.map(q=>summaryLink(q.id,'Clothing · '+fullBearing(p,q))).join('')+'<div class="row">'+b('sessionFrom:'+p.id,'Plan from here','secondary')+b('unsetBase','Clear location','textbtn')+'</div></section>'
 }

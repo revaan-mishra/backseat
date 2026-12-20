@@ -20,12 +20,13 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Paired encounter",
   "certainty": "Community report",
   "mode": "Free roam",
   "category": "Together",
   "variable": true,
-  "spoiler": "The pair may drive away in your car, starting a chase."
+  "spoiler": "The pair may drive away in your car, starting a chase.",
+  "type": "Encounter"
  },
  "maps": [
   {

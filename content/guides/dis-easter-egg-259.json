@@ -20,11 +20,12 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Underwater discovery",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Underwater",
-  "mapPhoto": null
+  "mapPhoto": null,
+  "type": "Activity"
  },
  "maps": [
   {

@@ -22,7 +22,8 @@
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
-  "mode": "Side stories"
+  "mode": "Side stories",
+  "type": "Lead"
  },
  "maps": [],
  "anchor": null

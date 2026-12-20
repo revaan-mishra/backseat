@@ -31,7 +31,8 @@
   "mapCredit": "GTA BOOM / Rockstar Games · cursor marks Haymarket",
   "next": "x08",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

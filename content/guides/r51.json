@@ -34,7 +34,8 @@
   "spoiler": "An underground horror-themed boss encounter and unlocks.",
   "mode": "Free roam",
   "crossover": true,
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Side mission"
  },
  "maps": [
   {

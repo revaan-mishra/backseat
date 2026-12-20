@@ -27,7 +27,8 @@
   "certainty": "Community guides; trigger disputed; missable",
   "spoiler": "A hidden police compound and optional unique item.",
   "mode": "Free roam",
-  "crossover": true
+  "crossover": true,
+  "type": "Side mission"
  },
  "maps": [
   {

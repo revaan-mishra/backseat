@@ -1,3 +1,13 @@
+## 20 December 2026 — Points of interest and a new foundation
+
+- The 241 "quick discoveries" are split by their actual content. 187 templated map pins (identical preparation, payoff and retry text, two steps) become **points of interest**; the 54 hand-written ones stay as guides. The catalogue is now 127 guides, 57 leads and 187 points of interest. Saved, discovered and hidden items keep working: ids did not change.
+- Points of interest have their own Atlas layer, a lean detail page, a Points tab in search and a browse collection. Play Sessions prefer guides and use points of interest only to fill gaps, so short sessions still work.
+- Collections now follow a guide's type (Side mission, Easter egg, Mystery, Collectible, Activity, Encounter) instead of free-text kinds.
+- Personal outfit photos moved to IndexedDB so they can no longer crowd out saved progress. Existing photos migrate automatically.
+- Search keeps your cursor and keyboard while results update. Back buttons now match the browser's back gesture. Confirmation and naming dialogs are in-app. Undo is offered only for destructive actions.
+- Atlas search lists usable places before closed or demolished ones.
+- Source moved to Vite with generated offline caching, one JSON file per guide, unit tests and browser tests. Curated shelves and featured picks are data in `content/collections.json`.
+
 ## 19 December 2026 — Field collections
 
 - Added 45 quick discoveries and 46 waypoints, bringing the catalogue to 371 entries including 57 research leads.

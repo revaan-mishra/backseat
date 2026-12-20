@@ -27,7 +27,8 @@
   "spoiler": "An abduction and island escape.",
   "mode": "Free roam",
   "crossover": true,
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Side mission"
  },
  "maps": [
   {

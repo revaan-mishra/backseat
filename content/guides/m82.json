@@ -33,7 +33,8 @@
   "mapPhoto": "https://media.gtaboom.com/variants/1920/media/images/67/68/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-2-1.jpg",
   "mapCredit": "GTA BOOM / Rockstar Games · construction-site location",
   "mode": "Free roam",
-  "crossover": true
+  "crossover": true,
+  "type": "Side mission"
  },
  "maps": [
   {

@@ -24,7 +24,8 @@
   "theme": "Cinema & cars",
   "mode": "Free roam",
   "certainty": "Community vehicle guide. Availability may vary",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Collectible"
  },
  "maps": [
   {

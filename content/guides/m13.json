@@ -25,7 +25,8 @@
   "kind": "Side story",
   "certainty": "Walkthrough",
   "next": "m140",
-  "mode": "Side stories"
+  "mode": "Side stories",
+  "type": "Side mission"
  },
  "maps": [
   {

@@ -21,13 +21,14 @@
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=game%3Arandom-events-71f841c6"
   ],
-  "kind": "Quick discovery",
+  "kind": "Chance encounter",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Chance encounters",
   "finish": "Mark this stop when you find The nature talk.",
   "variable": true,
-  "conditional": true
+  "conditional": true,
+  "type": "Encounter"
  },
  "maps": [
   {

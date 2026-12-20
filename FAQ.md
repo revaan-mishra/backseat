@@ -22,3 +22,7 @@ Symbols & controls describes category icons, named references, named landmarks, 
 ### How do I find something without a specific destination?
 
 On Explore, choose a collection such as Easter eggs & mysteries, sightseeing or activities, or try Surprise me. Browse all lets you search by multiple words and narrow the results; applied filters are always shown. Selecting an Atlas pin surfaces nearby mapped discoveries; distances are not driving routes. Underwater stops need suitable in-game gear.
+
+**What is the difference between a guide and a point of interest?**
+
+A guide has step-by-step directions, conditions and usually a payoff. A point of interest is a community-mapped site with a short note: Backseat knows roughly where it is and what to look for, but has not confirmed access or a trigger. Points of interest live on the Atlas (choose the Points of interest filter), in search, and in Play Sessions when no guide fits; they can be saved and marked discovered like anything else.

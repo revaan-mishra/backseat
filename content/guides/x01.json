@@ -34,7 +34,8 @@
   "certainty": "Community guides; some details disputed",
   "spoiler": "A rescue can grant permanent stat boosts.",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

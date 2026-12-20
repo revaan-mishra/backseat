@@ -20,11 +20,12 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Activity",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Activities",
-  "finish": "Mark this stop when you find Clear the court."
+  "finish": "Mark this stop when you find Clear the court.",
+  "type": "Activity"
  },
  "maps": [
   {

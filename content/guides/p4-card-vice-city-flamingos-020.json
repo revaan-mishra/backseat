@@ -22,7 +22,7 @@
    "https://gta6help.com/map/?place=game%3Acards-flamingos-11e700df",
    "https://www.gta-companion.com/collectibles/card-sets/vice-city-flamingos"
   ],
-  "kind": "Quick discovery",
+  "kind": "Collectible card",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Flamingos",
@@ -32,7 +32,8 @@
    "Vice City Flamingos",
    "collectible cards",
    "Belville"
-  ]
+  ],
+  "type": "Collectible"
  },
  "maps": [
   {

@@ -12,15 +12,16 @@ for (const [id, name, x, y] of data.places) {
   unique(id); points.add(id);
   assert(name && Number.isFinite(x) && Number.isFinite(y) && x >= 0 && x <= 2304 && y >= 0 && y <= 2816, 'Invalid position ' + id);
 }
-for (const item of [...routes, ...data.fits, ...data.scenes]) unique(item.id);
+for (const item of [...routes, ...data.pois, ...data.fits, ...data.scenes]) unique(item.id);
 
 for (const r of routes) {
   assert(r.steps.length && r.title && r.minutes > 0, r.id);
   if (!r.reference) assert(data.questMaps[r.id]?.length, 'No map ' + r.id);
   for (const link of r.sources || []) https(link);
 }
+const mapped = [...routes, ...data.pois];
 for (const [id, ms] of Object.entries(data.questMaps)) {
-  assert(routes.some(x => x.id === id), 'Map for unknown guide ' + id);
+  assert(mapped.some(x => x.id === id), 'Map for unknown guide or point ' + id);
   for (const m of ms) {
     assert(points.has(m.id) && (!m.near || points.has(m.near)), id + ' broken map');
     assert(['area', 'point', 'landmark'].includes(m.kind), id + ' precision');
@@ -31,14 +32,25 @@ for (const [id, ms] of Object.entries(data.questMaps)) {
 for (const f of data.fits) { https(f.url); if (f.photo) https(f.photo); assert(f.items.length, f.id); }
 for (const sc of data.scenes) assert(data.fits.some(f => f.id === sc.fit) && sc.stops.every(id => data.routes.some(r => r.id === id)), sc.id);
 // Editorial data lives in content/collections.json and must point at real guides.
-const col = data.collections, guideIds = new Set(routes.map(r => r.id));
+const TYPES = ['Side mission', 'Easter egg', 'Mystery', 'Collectible', 'Activity', 'Encounter'];
+for (const r of data.routes) assert(TYPES.includes(r.type), `Guide ${r.id} has type "${r.type}"`);
+for (const r of data.references) assert(r.type === 'Lead', `Lead ${r.id} has type "${r.type}"`);
+// Points of interest: lean, mapped, sourced. Never carry guide-only fields (that is what makes a guide a guide).
+for (const p of data.pois) {
+  assert(p.title && p.hook && p.note && p.category && p.region && p.minutes > 0, 'Incomplete point of interest ' + p.id);
+  assert(data.questMaps[p.id]?.length === 1, 'Point of interest needs exactly one map pin: ' + p.id);
+  assert(!p.steps && !p.prep && !p.finish && !p.retry, p.id + ' has guide-only fields');
+  assert(p.sources?.length, 'No source for ' + p.id);
+  for (const u of p.sources) https(u);
+}
+const col = data.collections, guideIds = new Set([...routes, ...data.pois].map(r => r.id));
 assert(col.featured.every(id => guideIds.has(id)), 'featured references an unknown guide');
 for (const s of col.shelves) { assert(s.name && s.why && s.ids.length, 'Empty shelf ' + s.name); assert(s.ids.every(id => guideIds.has(id)), 'Shelf ' + s.name + ' references an unknown guide'); }
 for (const [from, [to, note]] of Object.entries(col.related)) assert(guideIds.has(from) && guideIds.has(to) && note, 'Bad related link ' + from);
 for (const f of data.fits) if (f.unlockGuide) assert(guideIds.has(f.unlockGuide), f.id + ' unlockGuide');
 // Region names come from one list; aliases are normalised, anything else must be added deliberately.
 const regions = JSON.parse(fs.readFileSync('content/regions.json', 'utf8'));
-for (const r of routes) assert(regions.regions.includes(r.region), 'Unknown region "' + r.region + '" on ' + r.id + (regions.aliases[r.region] ? ' (use "' + regions.aliases[r.region] + '")' : ''));
+for (const r of [...routes, ...data.pois]) assert(regions.regions.includes(r.region), 'Unknown region "' + r.region + '" on ' + r.id + (regions.aliases[r.region] ? ' (use "' + regions.aliases[r.region] + '")' : ''));
 for (const r of routes) for (const u of r.sources || []) assert(!r.sources.some((v, i) => v === u && r.sources.indexOf(v) !== i), 'Duplicate source on ' + r.id);
 
 const flamingos = data.routes.filter(r => r.category === 'Flamingos');
@@ -52,4 +64,4 @@ for (const card of flamingos) {
   matched.add(m.other);
   assert(card.steps.length >= 2 && card.prep && card.retry && card.spoiler, card.id);
 }
-console.log(`Validated ${routes.length} discoveries, ${points.size} positions, ${data.fits.length} outfits, ${data.scenes.length} scenes, ${col.shelves.length} shelves; 24 Flamingos verified.`);
+console.log(`Validated ${data.routes.length} guides, ${data.pois.length} points of interest, ${data.references.length} leads, ${points.size} positions, ${data.fits.length} outfits, ${data.scenes.length} scenes, ${col.shelves.length} shelves; 24 Flamingos verified.`);

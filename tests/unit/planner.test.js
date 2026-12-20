@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { D, byId, planner, state, resetState } from './helpers.js';
+import { dist } from '../../src/lib/geo.js';
 
 const { buildSession, sanitizeSessionConfig, sessionEligible, sessionTravel, sessionTotal, cleanSession, replan, sessionPoint } = planner;
 beforeEach(resetState);
@@ -88,6 +89,37 @@ describe('sessionEligible rules', () => {
     const a = D.routes.find(r => sessionEligible(r, sanitizeSessionConfig({ mood: 'Easter eggs' })));
     expect(a).toBeTruthy();
     expect(sessionEligible(a, sanitizeSessionConfig({ mood: 'Wildlife', second: 'Easter eggs' }))).toBe(true);
+  });
+});
+
+describe('points of interest in sessions', () => {
+  it('guides win whenever one fits; pins only fill the gaps', () => {
+    const c = sanitizeSessionConfig({ minutes: 90 });
+    const stops = buildSession(c);
+    const firstPin = stops.findIndex(s => byId[s.id].poi);
+    if (firstPin >= 0) {
+      // a pin was chosen, so no guide could have fit at that point
+      const before = stops.slice(0, firstPin);
+      const left = 90 - sessionTotal(before);
+      const prev = before.length ? sessionPoint(byId[before.at(-1).id]) : undefined;
+      for (const r of D.routes) if (sessionEligible(r, c) && !before.some(s => s.id === r.id)) {
+        const fits = r.minutes + sessionTravel(prev, sessionPoint(r)) <= left && (!prev || dist(prev, sessionPoint(r)) <= 8000);
+        expect(fits, r.id).toBe(false);
+      }
+    }
+  });
+  it('short sessions stay plannable using pins (15 min is mostly pins)', () => {
+    const stops = buildSession(sanitizeSessionConfig({ minutes: 15 }));
+    expect(stops.length).toBeGreaterThan(0);
+  });
+  it('the Quick stops interest plans pins only', () => {
+    const stops = buildSession(sanitizeSessionConfig({ minutes: 60, mood: 'Quick stops' }));
+    expect(stops.length).toBeGreaterThan(0);
+    for (const s of stops) expect(byId[s.id].poi).toBe(true);
+  });
+  it('a saved session may contain pins', () => {
+    const pin = D.pois.find(p => D.questMaps[p.id]?.length);
+    expect(cleanSession({ stops: [{ id: pin.id, travel: 5 }] }).stops.map(s => s.id)).toEqual([pin.id]);
   });
 });
 

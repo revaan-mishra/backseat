@@ -22,7 +22,8 @@
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
   "reference": true,
-  "mode": "Free roam"
+  "mode": "Free roam",
+  "type": "Lead"
  },
  "maps": [
   {

@@ -24,7 +24,8 @@
   "kind": "Car hunt",
   "theme": "Cinema & cars",
   "mode": "Free roam",
-  "certainty": "Community vehicle guide. Availability may vary"
+  "certainty": "Community vehicle guide. Availability may vary",
+  "type": "Collectible"
  },
  "maps": [
   {

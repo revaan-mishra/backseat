@@ -32,7 +32,8 @@
   "certainty": "Multiple guides; random spawn",
   "spoiler": "A woman appears in the passenger seat and may continue to haunt the car.",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

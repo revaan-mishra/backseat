@@ -30,7 +30,8 @@
   "spoiler": "A Skunk Ape sighting and a strange effigy.",
   "next": "m25",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

@@ -21,11 +21,12 @@
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=game%3Aeaster-eggs-7dbfc0fd"
   ],
-  "kind": "Quick discovery",
+  "kind": "Interior",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Interiors",
-  "finish": "Mark this stop when you find Under the highway."
+  "finish": "Mark this stop when you find Under the highway.",
+  "type": "Easter egg"
  },
  "maps": [
   {

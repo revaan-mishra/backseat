@@ -30,7 +30,8 @@
   "kind": "Hidden interaction",
   "certainty": "Reported location; mast disputed",
   "mode": "Free roam",
-  "category": "Easter eggs"
+  "category": "Easter eggs",
+  "type": "Encounter"
  },
  "maps": [
   {

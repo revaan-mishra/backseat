@@ -21,13 +21,14 @@
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464"
   ],
-  "kind": "Quick discovery",
+  "kind": "Chance encounter",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Chance encounters",
   "finish": "Mark this stop when you find A second visit to the marsh.",
   "variable": true,
-  "conditional": true
+  "conditional": true,
+  "type": "Encounter"
  },
  "maps": [
   {

@@ -1,7 +1,7 @@
 # Features
 
 - Play Session: 15–90 minute location-, interest-, character- and game-time-based mini-itineraries; up to three mapped stops, travel allowances, persistent session, skip/swap/complete. No live console data or guaranteed timing.
-- Explore: 73 guided outings, 241 map-based quick discoveries and 57 research leads. Curated responsive home, dedicated browse collections, punctuation-tolerant multi-word search, visible active filters, bounded pages and unvisited mapped Surprise me. Easter eggs & mysteries, side stories, activities, sightseeing, underwater, quick and guided collections. Nearby mapped discoveries are shown on Atlas and guide pages by straight-line distance.
+- Explore: 127 guides and 57 research leads, plus 187 points of interest (mapped stops with a short note, shown as an Atlas layer and in search). Curated responsive home, dedicated browse collections, punctuation-tolerant multi-word search, visible active filters, bounded pages and unvisited mapped Surprise me. Nearby mapped places are shown on Atlas and guide pages by straight-line distance.
 - Atlas: 2,784 locations, shared interactive maps with pan, pinch, zoom, fit, keyboard controls, named approximate localities, category/precision legends, cluster lists, nearby source-landmark bearings and matching waypoint directories; mapped quest waypoints, outfits, nearby places and Play Session starts. Community map accuracy varies; area-only markers are not exact targets.
 - Wardrobe: 135 outfits, community photos and attributed previews, item/store/price lists, owned items, saved looks and combined Store runs.
 - Scenes: 14 cinematic outings with mapped stops, suggested clothes, vehicle and soundtrack.

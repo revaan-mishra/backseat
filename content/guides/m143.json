@@ -27,7 +27,8 @@
   "certainty": "Multiple guides; missable",
   "spoiler": "No Paws Clause; selection of a unique item or cash.",
   "mode": "Free roam",
-  "crossover": true
+  "crossover": true,
+  "type": "Side mission"
  },
  "maps": [
   {

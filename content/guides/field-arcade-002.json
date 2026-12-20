@@ -21,7 +21,7 @@
    "https://gta6.fbritoferreira.com/",
    "https://www.gtabase.com/gta-6/map/?feature=arcade"
   ],
-  "kind": "Quick discovery",
+  "kind": "Activity",
   "certainty": "Community report",
   "mode": "Free roam",
   "category": "Activities",
@@ -29,7 +29,8 @@
    "minigame",
    "arcade",
    "recreation"
-  ]
+  ],
+  "type": "Activity"
  },
  "maps": [
   {

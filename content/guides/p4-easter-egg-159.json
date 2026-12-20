@@ -20,12 +20,13 @@
   "sources": [
    "https://gta6.fbritoferreira.com/"
   ],
-  "kind": "Quick discovery",
+  "kind": "Paired encounter",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Together",
   "finish": "Mark this stop when you find Three guard dogs.",
-  "variable": true
+  "variable": true,
+  "type": "Encounter"
  },
  "maps": [
   {
