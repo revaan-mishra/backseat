@@ -32,11 +32,15 @@ Choose **Around Me**, search for a landmark you recognise in the game and select
 
 ## Leonida, by the numbers
 
-| **2,738** map locations | **326** discoveries | **135** outfit recipes | **14** cinematic outings |
+| **2,784** map locations | **371** discoveries | **135** outfit recipes | **14** cinematic outings |
 | :---: | :---: | :---: | :---: |
-| Searchable, interactive Atlas | 73 guided · 196 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
+| Searchable, interactive Atlas | 73 guided · 241 quick · 57 leads | Jason, Lucia & duo looks | A look, a ride and a route |
 
-Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **73 guided outings, 196 quick discoveries, and 57 research leads**. Browse by Easter eggs & mysteries (108 entries), side stories, activities (38), sightseeing (35), underwater discoveries (16), quick detours and guided outings. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped outing, and Atlas pins and route guides surface nearby discoveries by straight-line distance. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
+**Explore → Field collections** brings together discoveries by what you want to do. Track 24 Vice City Flamingos cards by player and colour, look for rare wildlife, or pick one of six photo compositions. Choose Flamingos in Play Session for a dedicated card run. Marking a card discovered updates your local count. Backseat cannot read your save.
+
+The 45 new discoveries use 46 additional map positions. All 24 card locations match a second map listing within 32 metres. Floor, entrance and access still matter. Conditional visits such as the storm at the monument are available to browse without entering the automatic session queue.
+
+Explore opens with a curated home rather than a wall of filters and cards. The catalogue contains **73 guided outings, 241 quick discoveries, and 57 research leads**. Browse by Easter eggs & mysteries (108 entries), side stories, activities (40), sightseeing (35), underwater discoveries (16), quick detours and guided outings. Collections overlap: totals are not additive. Surprise me picks an unvisited mapped outing, and Atlas pins and route guides surface nearby discoveries by straight-line distance. Quick discoveries are source-mapped activities and unusual stops, not full quest walkthroughs. Of the original 73 guided experiences, 54 begin at a community-mapped destination, 12 at a named landmark, and 7 provide area orientation rather than an exact location. 51 reference leads have map points or area orientation; six have no reliable pin. **Map accuracy is explicit**: community-reported destination, named landmark, or area only. No live GPS or guarantee of encounter availability.
 
 ## Play Session — your next hour, planned
 
@@ -51,7 +55,7 @@ Choose 15, 30, 45, 60 or 90 minutes. Select a region or a precise Atlas starting
 
 | Explore | What you can do |
 | :--- | :--- |
-| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 326 entries with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
+| **Explore** | Start a Play Session, pick a discovery collection, or try Surprise me. Browse all 371 entries with multi-word search, visible active filters and six results per page. Nearby discoveries appear directly on location and guide screens. |
 | **Ride Mode** | Use interactive maps that fit mapped stops, distinct source-precision markers, a named waypoint directory, and named orientation landmarks with straight-line bearings; then follow one instruction at a time on your phone. Routes include preparation, approach, conditions to check, and retry guidance where available. Reveal puzzle answers or payoffs only when you choose. |
 | **Atlas** | Pan, pinch and zoom a shared map with named localities, distinct category symbols and a collapsible symbol guide. Search/filter before the map; expand clusters into a named list, inspect nearby reference landmarks and use a mapped Play Session start. |
 | **Wardrobe** | Browse film-inspired, streetwear, coastal, tailored and after-dark looks. See tagged clothing pieces, creator references, store names and known in-game prices. Save a look or attach your own screenshot locally. |

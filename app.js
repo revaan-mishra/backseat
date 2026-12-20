@@ -84,7 +84,7 @@ function routeCard(x){return '<article class="route-card"><button type="button" 
 function searchBox(value,placeholder){return '<div class="search"><input type="search" id="search" aria-label="'+attr(placeholder)+'" placeholder="'+attr(placeholder)+'" value="'+attr(value)+'" autocomplete="off">'+b('filters',showFilters?'Hide filters':'Filters','secondary','aria-expanded="'+showFilters+'"')+'</div>'}
 function matchRoute(x,p){
  if(p.exclude&&(has('done',x.id)||has('hidden',x.id)))return false;
- if(p.mode==='Cars'?(x.kind!=='Car hunt'&&x.theme!=='Cars'):p.mode!=='All'&&x.mode!==p.mode&&!x.crossover)return false;
+ if(p.mode==='Cars'?(x.kind!=='Car hunt'&&x.theme!=='Cars'&&x.category!=='Rare rides'):p.mode!=='All'&&x.mode!==p.mode&&!x.crossover)return false;
  if(p.theme!=='All'&&x.theme!==p.theme)return false;
  if(p.minutes!=='All'&&x.minutes>Number(p.minutes))return false;
  if(p.region!=='All'&&x.region!==p.region)return false;
@@ -93,14 +93,14 @@ function matchRoute(x,p){
  if(p.clock==='Day'&&night&&!flex)return false;
  if(p.clock==='Night'&&day&&!night&&!flex)return false;
  const terms=searchTerms(query.Explore);
- const hay=searchText([x.title,x.hook,x.anchor,x.theme,x.region,x.kind,x.category,x.prep,...x.steps,...(D.questMaps[x.id]||[]).flatMap(m=>[m.label,m.sourceName,indexPlaces.get(m.id)?.address])].join(' '));
+ const hay=searchText([x.title,x.hook,x.anchor,x.theme,x.region,x.kind,x.category,x.prep,...(x.tags||[]),...x.steps,...(D.questMaps[x.id]||[]).flatMap(m=>[m.label,m.sourceName,indexPlaces.get(m.id)?.address])].join(' '));
  return terms.every(t=>hay.includes(t));
 }
 function rank(x){let s=0;const first=['r1','r101','r50','r54','r87','r56','x02','r49','m83','r67','m25','x04'];s+=first.includes(x.id)?(first.length-first.indexOf(x.id))*1.5:0;s+=x.sources?.length>1?1:0;s-=x.reference?12:x.kind==='Quick discovery'?3:0;s+=D.questMaps[x.id]?.[0]?.kind==='point'?18:D.questMaps[x.id]?.[0]?.kind==='landmark'?8:-18;s+=has('saved',x.id)?5:0;s+=state.liked.filter(id=>byId[id]?.theme===x.theme).length*3;s-=has('seen',x.id)?5:0;s+= x.id.charCodeAt(0)%5/10;return s;}
 // Play Session: deterministic local planning. No console or live traffic access.
 function sanitizeSessionConfig(v={}){
  const allowed=['All',...new Set(D.routes.map(r=>r.region))];
- return {second:typeof v.second==='string'?v.second:'',start:D.places.some(p=>p[0]===v.start)?v.start:'',region:allowed.includes(v.region)?v.region:'All',minutes:[15,30,45,60,90].includes(Number(v.minutes))?Number(v.minutes):30,mood:['All','Side stories','Supernatural','Hidden places','Slow living','Cinema & cars','Music','Odd jobs','Quick discovery','Easter eggs','Activities','Sightseeing','Underwater'].includes(v.mood)?v.mood:'All',clock:['Flexible','Day','Night'].includes(v.clock)?v.clock:'Flexible',party:['Either','Solo','Jason','Lucia','Duo'].includes(v.party)?v.party:'Either'};
+ return {second:typeof v.second==='string'?v.second:'',start:D.places.some(p=>p[0]===v.start)?v.start:'',region:allowed.includes(v.region)?v.region:'All',minutes:[15,30,45,60,90].includes(Number(v.minutes))?Number(v.minutes):30,mood:['All','Side stories','Supernatural','Hidden places','Slow living','Cinema & cars','Music','Odd jobs','Quick discovery','Easter eggs','Activities','Sightseeing','Underwater','Flamingos','Wildlife','Together','Locals','Chance encounters','Interiors','Gear','Rare rides','Photography'].includes(v.mood)?v.mood:'All',clock:['Flexible','Day','Night'].includes(v.clock)?v.clock:'Flexible',party:['Either','Solo','Jason','Lucia','Duo'].includes(v.party)?v.party:'Either'};
 }
 function cleanSession(v){
  if(!v||!Array.isArray(v.stops))return null;
@@ -122,14 +122,15 @@ function sessionClockMatches(r,c){
  return !required||(c.clock==='Day'?!night:!day||night);
 }
 function sessionEligible(r,c){
- if(r.id==='field-random-event-059')return false;
+ if(r.conditional)return false;
  if(c.second)return sessionEligible(r,{...c,second:''})||sessionEligible(r,{...c,mood:c.second,second:''});
  const first=D.questMaps[r.id]?.[0],p=first&&indexPlaces.get(first.id);
  if(!p||first.conflict||!['point','landmark'].includes(first.kind)||placeStatus(p)||has('done',r.id)||has('hidden',r.id)||r.reference)return false;
  if(/return days later|final ritual|several days|multi.day/i.test(r.clock)||r.id==='r67')return false;
  if(c.region!=='All'&&!c.start&&r.region!==c.region)return false;
+ if(r.category==='Flamingos'&&c.mood!=='Flamingos')return false;
  if(r.category==='Underwater'&&c.mood!=='Underwater')return false;
- if(c.mood!=='All'&&(c.mood==='Side stories'?r.mode!=='Side stories':c.mood==='Quick discovery'?r.kind!=='Quick discovery':['Easter eggs','Activities','Sightseeing','Underwater'].includes(c.mood)?r.category!==c.mood:r.theme!==c.mood))return false;
+ if(c.mood!=='All'&&(c.mood==='Side stories'?r.mode!=='Side stories':c.mood==='Quick discovery'?r.kind!=='Quick discovery':['Easter eggs','Activities','Sightseeing','Underwater','Flamingos','Wildlife','Together','Locals','Chance encounters','Interiors','Gear','Rare rides','Photography'].includes(c.mood)?(c.mood==='Photography'?!r.photoTip:r.category!==c.mood):r.theme!==c.mood))return false;
  const allowed={Either:['Either','Solo','Jason','Lucia','Duo'],Solo:['Either','Solo','Jason','Lucia'],Jason:['Either','Solo','Jason'],Lucia:['Either','Solo','Lucia'],Duo:['Either','Duo']};
  return allowed[c.party].includes(r.party)&&sessionClockMatches(r,c);
 }
@@ -170,7 +171,7 @@ function sessionScreen(){
  }
  const regions=['All',...new Set(D.routes.map(r=>r.region))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
  const start=indexPlaces.get(sessionConfig.start);
- out+='<p class="lead">Choose a starting place and an amount of real-world play time. We’ll suggest discoveries with mapped starts.</p><div class="session-form"><div class="session-field"><span>Starting point</span>'+(start?'<div class="starting-pin"><strong>'+h(start.address)+'</strong>'+b('sessionClearPin','Clear','textbtn')+'</div>':sessionSelect('region','Region (approximate)',regions.map(x=>[x,x==='All'?'Anywhere in Leonida':x])))+b('sessionChooseMap','Choose a mapped Atlas pin →','secondary full')+'</div><div class="session-field"><span>Time available</span><div class="session-time">'+[15,30,45,60,90].map(n=>b('sessionTime:'+n,n+'m','chip'+(sessionConfig.minutes===n?' active':''),'aria-pressed="'+(sessionConfig.minutes===n)+'"')).join('')+'</div></div>'+interests([['All','Surprise me'],['Side stories','Side stories'],['Supernatural','Mysteries & strange encounters'],['Hidden places','Hidden places'],['Slow living','Slow living'],['Cinema & cars','Cinema & cars'],['Music','Music & nightlife'],['Odd jobs','Odd jobs'],['Quick discovery','Quick discoveries'],['Easter eggs','Easter eggs'],['Activities','Activities'],['Sightseeing','Sightseeing'],['Underwater','Underwater (gear required)']])+ '<div class="session-pair">'+sessionSelect('clock','Game time',[['Flexible','Flexible / willing to wait'],['Day','Daylight'],['Night','Night']])+sessionSelect('party','Playing as',[['Either','Flexible'],['Solo','Solo'],['Jason','Jason'],['Lucia','Lucia'],['Duo','Together']])+'</div>'+b('sessionGenerate','Build my session →','primary full')+'</div><p class="sub">No GPS or live PS5 access. We use straight-line distance, not road routing; story unlocks, waiting and travel can change the time. A broad start assumes a five-minute initial journey.</p>';
+ out+='<p class="lead">Choose a starting place and an amount of real-world play time. We’ll suggest discoveries with mapped starts.</p><div class="session-form"><div class="session-field"><span>Starting point</span>'+(start?'<div class="starting-pin"><strong>'+h(start.address)+'</strong>'+b('sessionClearPin','Clear','textbtn')+'</div>':sessionSelect('region','Region (approximate)',regions.map(x=>[x,x==='All'?'Anywhere in Leonida':x])))+b('sessionChooseMap','Choose a mapped Atlas pin →','secondary full')+'</div><div class="session-field"><span>Time available</span><div class="session-time">'+[15,30,45,60,90].map(n=>b('sessionTime:'+n,n+'m','chip'+(sessionConfig.minutes===n?' active':''),'aria-pressed="'+(sessionConfig.minutes===n)+'"')).join('')+'</div></div>'+interests([['All','Surprise me'],['Side stories','Side stories'],['Supernatural','Mysteries & strange encounters'],['Hidden places','Hidden places'],['Slow living','Slow living'],['Cinema & cars','Cinema & cars'],['Music','Music & nightlife'],['Odd jobs','Odd jobs'],['Quick discovery','Quick discoveries'],['Easter eggs','Easter eggs'],['Activities','Activities'],['Sightseeing','Sightseeing'],['Underwater','Underwater (gear required)'],['Flamingos','Flamingos cards'],['Wildlife','Wildlife'],['Together','Together'],['Locals','Locals'],['Chance encounters','Chance encounters'],['Interiors','Interiors'],['Gear','Gear'],['Rare rides','Rare rides'],['Photography','Photography']])+ '<div class="session-pair">'+sessionSelect('clock','Game time',[['Flexible','Flexible / willing to wait'],['Day','Daylight'],['Night','Night']])+sessionSelect('party','Playing as',[['Either','Flexible'],['Solo','Solo'],['Jason','Jason'],['Lucia','Lucia'],['Duo','Together']])+'</div>'+b('sessionGenerate','Build my session →','primary full')+'</div><p class="sub">No GPS or live PS5 access. We use straight-line distance, not road routing; story unlocks, waiting and travel can change the time. A broad start assumes a five-minute initial journey.</p>';
  if(sessionDraft)out+=sessionDraft.length?'<section class="session-preview"><h2>Choose a plan</h2>'+planPicker()+'<p>~'+sessionTotal(sessionDraft)+' min of '+sessionConfig.minutes+' min · '+sessionDraft.length+' mapped '+(sessionDraft.length===1?'stop':'stops')+'</p>'+sessionSummaryMap(sessionDraft)+sessionStopList(sessionDraft)+b('sessionStart','Start this session →','primary full')+'</section>':'<div class="empty" role="status">No suitable mapped stops match these settings and time. Try more time, another region, a flexible character/time or another interest.</div>';
  return out;
 }
@@ -202,15 +203,22 @@ const collections=[
  ['Sightseeing','Sightseeing','Slow living','Landmarks, curiosities and photo stops'],
  ['Underwater','Underwater','Hidden places','Wrecks and offshore discoveries'],
  ['Quick discoveries','Quick detours','map','Short stops with mapped locations'],
+ ['Flamingos','Vice City Flamingos','map','Collectible cards by player, colour and location'],
+ ['Photography','Photo stops','Sightseeing','Camera angles to try at six mapped landmarks'],
  ['Guided outings','Guided outings','Explore','In-app step-by-step directions'],
  ['Reference leads','Research leads','Hidden places','Incomplete or unverified directions']
 ];
 function searchText(value){return String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()}
 function searchTerms(value){return searchText(value).split(/\s+/).filter(Boolean)}
-function collectionRoutes(scope){if(scope==='All')return allRoutes;if(scope==='Guided outings')return D.routes.filter(r=>r.kind!=='Quick discovery');if(scope==='Quick discoveries')return D.routes.filter(r=>r.kind==='Quick discovery');if(scope==='Reference leads')return D.references;if(scope==='Side stories')return D.routes.filter(r=>r.mode==='Side stories');return D.routes.filter(r=>r.category===scope)}
+function flamingosProgress(){
+ const cards=D.routes.filter(r=>r.category==='Flamingos');
+ const found=cards.filter(r=>has('done',r.id)).length;
+ return found+' of '+cards.length+' found';
+}
+function collectionRoutes(scope){if(scope==='Photography')return D.routes.filter(r=>r.photoTip);if(scope==='All')return allRoutes;if(scope==='Guided outings')return D.routes.filter(r=>r.kind!=='Quick discovery');if(scope==='Quick discoveries')return D.routes.filter(r=>r.kind==='Quick discovery');if(scope==='Reference leads')return D.references;if(scope==='Side stories')return D.routes.filter(r=>r.mode==='Side stories');return D.routes.filter(r=>r.category===scope)}
 function mappedDiscovery(r){if(!r)return false;const m=D.questMaps[r.id]?.[0];const p=m&&indexPlaces.get(m.id);return !r.reference&&p&&!m.conflict&&['point','landmark'].includes(m.kind)&&!placeStatus(p)&&!has('hidden',r.id)&&!has('done',r.id)}
 function chooseSurprise(){
- const pool=D.routes.filter(mappedDiscovery).filter(r=>r.category!=='Underwater'&&!/return days later|final ritual|several days|multi.day/i.test(r.clock));
+ const pool=D.routes.filter(mappedDiscovery).filter(r=>!r.conditional&&!['Underwater','Flamingos'].includes(r.category)&&!/return days later|final ritual|several days|multi.day/i.test(r.clock));
  if(!pool.length)return null;
  let eligible=pool.filter(r=>!surpriseHistory.includes(r.id)&&!has('seen',r.id));if(!eligible.length)eligible=pool.filter(r=>!surpriseHistory.includes(r.id));if(!eligible.length){surpriseHistory=[];eligible=pool.filter(r=>r.id!==surpriseId);if(!eligible.length)eligible=pool;}
  const old=byId[surpriseId];const diverse=old?eligible.filter(r=>r.theme!==old.theme):eligible;if(diverse.length)eligible=diverse;
@@ -222,7 +230,7 @@ function discoveryCard(r){
 }
 function exploreHome(){
  const active=byId[state.active],activeCount=active?(state.steps[active.id]||[]).length:0;
- if(!surpriseId||!mappedDiscovery(byId[surpriseId]))surpriseId=chooseSurprise();
+ if(!surpriseId||!mappedDiscovery(byId[surpriseId])||byId[surpriseId].conditional||byId[surpriseId].category==='Flamingos')surpriseId=chooseSurprise();
  const pick=byId[surpriseId];
  let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' outings & discoveries</span></div>';
  out+='<div class="row discovery-actions">'+b('allSearch','Search Backseat','secondary')+b('reading','Field collections','secondary')+'</div>';
@@ -239,6 +247,7 @@ function exploreBrowse(){
  const p=state.prefs,base=collectionRoutes(catalogScope),pool=base.filter(x=>matchRoute(x,p)).sort((a,z)=>rank(z)-rank(a)),active=filterSummary(p);
  const terms=searchTerms(query.Explore),description=collections.find(c=>c[0]===catalogScope)?.[3]||'Search across all guides, quick stops and research leads.';
  let s=b('exploreHome','← Explore home','back')+'<div class="browse-heading"><h1 class="title">'+h(catalogScope==='All'?'Browse discoveries':collections.find(c=>c[0]===catalogScope)?.[1]||catalogScope)+'</h1><p class="sub">'+h(description)+'</p></div>'+searchBox(query.Explore,'Search all places, encounters, themes');
+ if(catalogScope==='Flamingos')s+='<section class="panel"><strong>'+flamingosProgress()+'</strong><p>Match the player and colour in your game. Mark each card discovered here to count it on this device.</p><details><summary>Reveal the set reward</summary><p>Guides report that the full set unlocks the Bubblegum filter cheat after the story.</p></details></section>';
  s+='<div class="browse-collection-strip" aria-label="Discovery collections">'+[['All','All'],...collections.map(c=>[c[0],c[1]])].map(([v,l])=>b('catalog:'+v,h(l)+' <small>'+collectionRoutes(v).length+'</small>','chip'+(catalogScope===v?' active':''),'aria-pressed="'+(catalogScope===v)+'"')).join('')+'</div>';
  s+='<div class="filter-summary">'+b('exclude',p.exclude?'Unvisited only ✓':'Include discovered','chip'+(p.exclude?' active':''),'aria-pressed="'+p.exclude+'"')+active.map(([k,v])=>b('pref:'+k+':All',h(v)+' ×','chip active','aria-label="Remove '+h(v)+' filter"')).join('')+(active.length?b('clearFilters','Clear filters','textbtn'):'')+'</div>';
  if(showFilters)s+='<div class="browse-filter-panel">'+segment(['All','Free roam','Side stories','Cars'],'mode',p.mode)+chips(['All',...new Set(allRoutes.map(x=>x.theme))],'theme',p.theme)+'<div class="filters">'+select('minutes',[['All','Any duration'],['15','≤15 min'],['30','≤30 min'],['45','≤45 min'],['60','≤60 min'],['90','≤90 min']],'Session duration')+select('clock',[['All','Any game time'],['Day','Daylight'],['Night','After dark']],'Game time')+select('party',[['All','Anyone'],['Solo','Solo'],['Jason','Jason'],['Lucia','Lucia'],['Duo','Together']],'Playing as')+select('region',[['All','All regions'],...Array.from(new Set(allRoutes.map(x=>x.region))).sort().map(x=>[x,x])],'Region')+'</div></div>';
@@ -248,7 +257,7 @@ function exploreBrowse(){
  return s
 }
 function explore(){return explorePage==='browse'?exploreBrowse():exploreHome()}
-function nearbyDiscoveries(p,excluded=[],limit=4){if(!p||mapPrecision(p)==='area'||placeStatus(p))return [];return D.routes.filter(r=>mappedDiscovery(r)&&!excluded.includes(r.id)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<=3500).sort((a,b)=>a.d-b.d||rank(b.r)-rank(a.r)).slice(0,limit)}
+function nearbyDiscoveries(p,excluded=[],limit=4){if(!p||mapPrecision(p)==='area'||placeStatus(p))return [];return D.routes.filter(r=>mappedDiscovery(r)&&!r.conditional&&r.category!=='Flamingos'&&!excluded.includes(r.id)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<=3500).sort((a,b)=>a.d-b.d||rank(b.r)-rank(a.r)).slice(0,limit)}
 function nearbyCards(p,excluded=[]){const hits=nearbyDiscoveries(p,excluded);return hits.length?section('Discoveries nearby','<span>Straight-line distance</span>')+'<div class="nearby-discoveries">'+hits.map(({r,d})=>b('open:'+r.id,tone(r)+'<span><strong>'+h(r.title)+'</strong><small>'+h(r.category||r.theme)+' · ~'+r.minutes+' min</small></span><em>'+h(d<1000?Math.round(d)+' m':(d/1000).toFixed(1)+' km')+' ›</em>','nearby-discovery')).join('')+'</div>':''}
 function sources(x){return '<details><summary>Sources & reliability</summary><p>'+h(x.certainty||'Community guide')+'. '+(x.sources?.length>1?'Multiple listed guide links; not necessarily independent.':'One listed source; check reported conditions.')+' Durations are estimates, not in-game verification.</p><ul class="source-list">'+(x.sources||[]).map(u=>'<li><a href="'+attr(sourceURL(u))+'" target="_blank" rel="noopener noreferrer">'+h(new URL(u).hostname.replace(/^www\./,''))+' ↗</a></li>').join('')+'</ul></details>'}
 const questMapState=new Map();
@@ -302,6 +311,9 @@ function detailRoute(x){
  if(!x.reference&&!modeRide)content+='<div class="row route-start">'+b('ride:'+x.id,count?'Resume ride →':'Start ride →','primary')+b('routeLocate','Locate on map ↓','secondary')+'</div>';
  content+=routeMap(x);
  if(!x.reference)content+=contextHint('ride','Ride mode shows one direction at a time. Map waypoints stay available; optional answers are tucked away.');
+ if(x.photoTip)content+='<div class="panel"><h3>Try this shot</h3><p>'+h(x.photoTip)+'</p></div>';
+ if(x.category==='Flamingos')content+=b('catalog:Flamingos','Vice City Flamingos · '+flamingosProgress()+' →','secondary full');
+ if(x.variable)content+='<p class="small-note">Chance sighting · This pin marks a reported area. An appearance or repeat visit is never guaranteed.</p>';
  if(x.prep)content+='<div class="panel"><h3>Before you head out</h3><div>'+h(x.prep)+'</div></div>';
  if(modeRide&&!x.reference){
   if(current<0){content+='<section class="ride-mode"><div class="eyebrow">Route complete</div><h2 class="headline">You reached the end.</h2><p>'+h(level==='Reveal'?x.finish:'Mark discovered after you have visited the site.')+'</p>'+(inSession?b('sessionFinish','Discovered · next stop →','primary full'):b('complete:'+x.id,done?'Undo completed':'Mark as discovered','primary full'))+'</section>';}
@@ -942,7 +954,7 @@ document.addEventListener('click',e=>{
   if(id==='atlas')atlasPage=Number(extra);else pages[id]=Number(extra);
   render(true);const section=$('#page-'+id);section?.focus({preventScroll:true});section?.scrollIntoView({block:'start',behavior:motion()});break
  }
- case 'catalog':{if(tab!=='Explore'||view!=='list'){tab='Explore';view='list';explorePage='home';historyStack=[];detail=null;sessionDetailReturn=false;mapReturn=null}const fromHome=explorePage==='home';if(fromHome){query.Explore='';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});save();}explorePage='browse';catalogScope=id;pages[tab==='Wardrobe'?'looks':'browse']=1;rotation=0;render(!fromHome);break;}
+ case 'catalog':{if(tab!=='Explore'||view!=='list'){tab='Explore';view='list';explorePage='home';historyStack=[];detail=null;sessionDetailReturn=false;mapReturn=null}const fromHome=explorePage==='home';if(fromHome||id==='Flamingos'||id==='Photography'){query.Explore='';Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All'});save();}explorePage='browse';catalogScope=id;pages[tab==='Wardrobe'?'looks':'browse']=1;rotation=0;render(!fromHome);break;}
  case 'exploreHome':explorePage='home';query.Explore='';showFilters=false;render();break;
  case 'clearFilters':Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All',exclude:false});pages[tab==='Wardrobe'?'looks':'browse']=1;save();render(true);break;
  case 'clearSearch':query.Explore='';pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);break;
@@ -1008,7 +1020,7 @@ function findEverything(q=''){
 function around(){
  const p=indexPlaces.get(state.base);
  if(!p)return b('pickBase',svg('map')+' Around Me · choose a location','secondary full');
- const options=D.routes.filter(r=>mappedDiscovery(r)&&sessionClockMatches(r,{clock:state.period})&&r.category!=='Underwater').map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<5000&&x.d>10).sort((a,b)=>a.d-b.d).slice(0,3);
+ const options=D.routes.filter(r=>mappedDiscovery(r)&&sessionClockMatches(r,{clock:state.period})&&!r.conditional&&!['Underwater','Flamingos'].includes(r.category)).map(r=>({r,d:dist(p,sessionPoint(r))})).filter(x=>x.d<5000&&x.d>10).sort((a,b)=>a.d-b.d).slice(0,3);
  const shops=gaz.filter(q=>q!==p&&q.cats.includes('Style')&&!placeStatus(q)&&dist(p,q)<5000).sort((a,b)=>dist(p,a)-dist(p,b)).slice(0,2);
  return '<section class="panel"><div class="row between"><strong>Around '+h(p.name)+'</strong>'+b('pickBase','Change','textbtn')+'</div>'+segment19(['Flexible','Day','Night'],state.period,'period')+'<small>Within 5 km in a straight line · time based on guide notes</small>'+options.map(({r})=>summaryLink(r.id,fullBearing(p,sessionPoint(r))+' · '+r.clock)).join('')+(options.length?'':'<p>No matching stops nearby.</p>')+shops.map(q=>summaryLink(q.id,'Clothing · '+fullBearing(p,q))).join('')+'<div class="row">'+b('sessionFrom:'+p.id,'Plan from here','secondary')+b('unsetBase','Clear location','textbtn')+'</div></section>'
 }
@@ -1028,6 +1040,10 @@ function followLink(){
  if(indexPlaces.has(id)){center=id;remember(id);setTab('Atlas')}else openId(id);return true
 }
 const shelves=[
+ ['A changing world','dis-easter-egg-066 dis-easter-egg-099 p4-waink-curiosity-039 p4-random-event-022 p4-random-event-382','Storms, chance events and places worth a return visit. Check the conditions before travelling.'],
+ ['Two at a time','qd-easter-eggs-21011994 p4-random-event-982 field-random-event-414 p4-easter-egg-159','Bring Jason and Lucia. Keep an ear out for dialogue.'],
+ ['After hours and odd colours','p4-hunting-034 p4-hunting-049 p4-hunting-052 p4-hunting-023','Four reported wildlife sightings. Look from a distance and bring the camera.'],
+ ['One more game','qd-pool-9b80437d field-arcade-002 p4-basketball-031 p4-basketball-047','A table, a cabinet and two unusual courts. Check each site for access.'],
  ['Messages from the coast','079 150 153 157','Four waterfront warnings. Compare the messages without assuming a shared quest.'],
  ['Play it by ear','128 235 qd-easter-eggs-b192b6cc qd-easter-eggs-f71824bc','Listen for familiar themes in a studio, a garage and on the road.'],
  ['After the credits','121 237 186 025 r81','Look for set dressing and references to film and television.'],
@@ -1039,16 +1055,21 @@ const shelves=[
  ['Strange neighbours','field-easter-egg-056 field-easter-egg-088 field-easter-egg-242 243','Look inside unusual homes and garages.'],
  ['No shopping required','170 174 111 176','Roadside jokes you can look for on foot.']
 ].map(([name,raw,why])=>({name,why,ids:raw.split(' ').map(id=>/^\d+$/.test(id)?'dis-easter-egg-'+id:id).filter(id=>byId[id])}));
-function readingRoom(){drawer('Field collections',shelves.map(s=>'<details><summary>'+h(s.name)+'</summary><p>'+h(s.why)+'</p>'+s.ids.map(id=>summaryLink(id)).join('')+'</details>').join('')+section('Browse by interest')+[...new Set(D.routes.map(r=>r.category).filter(Boolean))].map(cat=>b('catalog:'+cat,h(cat)+' · '+collectionRoutes(cat).length,'tool-link')).join(''))}
+function readingRoom(){drawer('Field collections',b('catalog:Flamingos','Vice City Flamingos · '+flamingosProgress()+' →','tool-link')+b('catalog:Photography','Photo stops · 6 compositions →','tool-link')+shelves.map(s=>'<details><summary>'+h(s.name)+'</summary><p>'+h(s.why)+'</p>'+s.ids.map(id=>summaryLink(id)).join('')+'</details>').join('')+section('Browse by interest')+[...new Set(D.routes.map(r=>r.category).filter(c=>c&&c!=='Flamingos'))].map(cat=>b('catalog:'+cat,h(cat)+' · '+collectionRoutes(cat).length,'tool-link')).join(''))}
 function rabbit(x){
+ if(x.category==='Flamingos'){
+  const origin=sessionPoint(x);
+  const next=collectionRoutes('Flamingos').filter(r=>r.id!==x.id&&mappedDiscovery(r)).sort((a,z)=>dist(origin,sessionPoint(a))-dist(origin,sessionPoint(z))).slice(0,2);
+  return next.length?section('Next cards nearby','<span>Straight-line distance</span>')+next.map(r=>summaryLink(r.id,r.region+' · '+(dist(origin,sessionPoint(r))/1000).toFixed(1)+' km')).join(''):'';
+ }
  const linked={'field-easter-egg-028':['field-easter-egg-027','The source points across the street to another room.'],'field-easter-egg-133':['field-easter-egg-134','A second community report describes a cat leading toward the cemetery.']};
  const t=shelves.find(s=>s.ids.includes(x.id)),direct=linked[x.id];
- const ids=(t?t.ids:D.routes.filter(r=>r.theme===x.theme&&mappedDiscovery(r)).sort((a,b)=>rank(b)-rank(a)).map(r=>r.id)).filter(id=>id!==x.id&&id!==direct?.[0]&&!has('hidden',id)&&!has('done',id)).slice(0,2);
+ const ids=(t?t.ids:D.routes.filter(r=>r.theme===x.theme&&mappedDiscovery(r)&&!r.conditional&&r.category!=='Flamingos').sort((a,b)=>rank(b)-rank(a)).map(r=>r.id)).filter(id=>id!==x.id&&id!==direct?.[0]&&!has('hidden',id)&&!has('done',id)).slice(0,2);
  return '<details><summary>Rabbit hole · '+h(t?.name||x.theme)+'</summary>'+(direct?summaryLink(...direct):'')+'<p>'+h(t?.why||'Related by theme. These are independent visits.')+'</p>'+ids.map(id=>summaryLink(id,'Thematic connection · '+byId[id].region)).join('')+b('reading','All collections','textbtn')+'</details>'
 }
 function reliability(m){
  if(!m)return '';
- const text=m.conflict?'Conflicting source positions. Check the area in game.':m.cross!=null?'Two map listings agree within '+Math.max(1,m.cross)+' m. Open GTA 6 Map · '+m.other:m.offset!=null?'Position checked against the listed dataset.':'Single listed map reference.';
+ const text=m.conflict?'Conflicting source positions. Check the area in game.':m.cross!=null?'Two map listings agree within '+Math.max(1,m.cross)+' m. Open GTA 6 Map and GTA6Help':m.offset!=null?'Position checked against the listed dataset.':'Single listed map reference.';
  return '<p class="small-note">'+h(text)+' Access and spawn conditions may vary.</p>'
 }
 function makePlans(){

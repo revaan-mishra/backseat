@@ -30,3 +30,15 @@ const hash=require('node:crypto').createHash('sha256');
 for(const f of files)hash.update(fs.readFileSync(f));
 assert(read('sw.js').includes(hash.digest('hex').slice(0,12)),'Offline cache fingerprint stale');
 console.log('Validated',routes.length,'discoveries,',points.size,'positions,',data.fits.length,'outfits,',data.scenes.length,'scenes and',files.length,'cached assets.')
+const set=data.routes.filter(r=>r.category==='Flamingos');
+assert.equal(set.length,24);
+assert.equal(new Set(set.map(r=>r.title)).size,24);
+const matched=new Set();
+for(const card of set){
+ const [m]=data.questMaps[card.id];
+ assert(m.sourceKey.startsWith('card-vice-city-flamingos-')&&m.other.startsWith('game:cards-flamingos-'),card.id);
+ assert(!matched.has(m.other)&&m.cross>=0&&m.cross<=32,card.id);
+ matched.add(m.other);
+ assert(card.steps.length>=2&&card.prep&&card.retry&&card.spoiler,card.id);
+}
+console.log('Verified 24 distinct Flamingos variants and matching secondary map records.');

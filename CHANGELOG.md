@@ -1,3 +1,10 @@
+## 19 December 2026 — Field collections
+
+- Added 45 quick discoveries and 46 waypoints, bringing the catalogue to 371 entries including 57 research leads.
+- Added local progress for the 24-card Vice City Flamingos set, nearest remaining cards and a dedicated session interest. General sessions and Surprise me omit individual cards.
+- Added wildlife, paired encounters, NPCs, interiors, cosmetic finds, vehicles and rooftop basketball. Revised weather and return-visit notes, and added six editorial photography prompts.
+- Added checks for card variants, map agreement and missing card instructions.
+
 ## 19 December 2026 — Exploration and wardrobe update
 
 - Added Around Me, cross-category search, named lists, recent items, individual links and undo.
