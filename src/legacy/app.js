@@ -297,7 +297,7 @@ function detailRoute(x){
  if(x.prep)content+='<div class="panel"><h3>Before you head out</h3><div>'+h(x.prep)+'</div></div>';
  if(modeRide&&!x.reference){
   if(current<0){content+='<section class="ride-mode"><div class="eyebrow">Route complete</div><h2 class="headline">You reached the end.</h2><p>'+h(level==='Reveal'?x.finish:'Mark discovered after you have visited the site.')+'</p>'+(inSession?b('sessionFinish','Discovered · next stop →','primary full'):b('complete:'+x.id,done?'Undo completed':'Mark as discovered','primary full'))+'</section>';}
-  else{content+='<section class="ride-mode"><div class="eyebrow">Step '+(current+1)+' of '+total+'</div><div class="progress-track"><div style="width:'+count/total*100+'%"></div></div><p>'+h(x.steps[current])+'</p><div class="row stretch">'+b('rideOff','All steps','secondary')+b('step:'+x.id+':'+current,'Done · next →','primary')+'</div></section>';}
+  else{content+='<section class="ride-mode"><div class="eyebrow">Step '+(current+1)+' of '+total+'</div><div class="progress-track"><div style="width:'+count/total*100+'%"></div></div><p id="ride-step" class="ride-step">'+h(x.steps[current])+'</p>'+(canSpeak?b('rideSpeak','Read aloud · '+(rideSpeak?'on':'off'),'textbtn ride-speak','aria-pressed="'+rideSpeak+'"'):'')+'<div class="row stretch">'+b('rideOff','All steps','secondary')+b('step:'+x.id+':'+current,'Done · next →','primary')+'</div></section>';}
  }
  if(modeRide&&!x.reference)content+='<details><summary>See remaining directions and clues</summary>';content+=section('Directions','<span>'+count+'/'+total+' steps</span>');
  
@@ -801,6 +801,25 @@ function patchAround(oldEl,newEl,newRoot){
 }
 // Stable key for a <details>: summary text up to the first ' · ' (counts change), plus its ordinal.
 function detailKeys(root){const seen={};return [...root.querySelectorAll('details')].map(el=>{const k=(el.querySelector('summary')?.textContent||'').split(' · ')[0].trim();seen[k]=(seen[k]||0)+1;return [el,k+'#'+seen[k]]})}
+const canSpeak='speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
+let wakeLock=null,rideSpeak=false,spokenKey='';
+try{rideSpeak=localStorage.getItem('backseat-speak')==='1'}catch{rideSpeak=false}
+async function setWake(on){
+ try{
+  if(on&&'wakeLock' in navigator&&!wakeLock&&document.visibilityState==='visible'){const lock=await navigator.wakeLock.request('screen');wakeLock=lock;lock.addEventListener('release',()=>{if(wakeLock===lock)wakeLock=null})}
+  else if(!on&&wakeLock){const lock=wakeLock;wakeLock=null;await lock.release()}
+ }catch{wakeLock=null}
+}
+// Keeps the screen on and optionally reads the current step aloud while a guide is in Ride mode.
+function rideEffects(){
+ const on=view==='detail'&&modeRide;setWake(on);
+ if(!canSpeak)return;
+ const el=on&&$('#ride-step');
+ if(!el||!rideSpeak){if(!on){window.speechSynthesis.cancel();spokenKey=''}return}
+ const key=detail+'|'+el.textContent;if(key===spokenKey)return;
+ spokenKey=key;window.speechSynthesis.cancel();window.speechSynthesis.speak(new SpeechSynthesisUtterance(el.textContent))
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')rideEffects()});
 function render(keep=false,persist=null){
  clearTimeout(searchTimer);clearTimeout(placeSearchTimer);
  document.documentElement.classList.toggle('large19',state.large);document.documentElement.classList.toggle('contrast19',state.contrast);document.documentElement.classList.toggle('quiet19',state.quiet);document.body?.classList.remove('locked');
@@ -827,6 +846,7 @@ function render(keep=false,persist=null){
  $('#nav').innerHTML=['Explore','Atlas','Wardrobe','Scenes','Saved'].map(t=>b('tab:'+t,svg(t)+'<span>'+t+'</span>',t===tab&&view!=='guide'?'active':'','aria-current="'+(t===tab&&view!=='guide'?'page':'false')+'"')).join('');
  MAIN.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{const p=img.closest('.photo,.map-image');if(p){p.classList.add('failed');p.querySelector('.map-failure')?.classList.add('show');if(p.classList.contains('map-image'))img.style.display='none'}}));
  if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);if(MAIN.animate&&motion()==='smooth')MAIN.animate([{opacity:.72,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:155,easing:'ease-out'})}
+ rideEffects();
 }
 function openId(id,ride=false){clearTimeout(searchTimer);if(!byId[id])return;remember(id);guideOverride=''; if(view==='session')sessionDetailReturn=true;else if(view==='list')restoreScroll=window.scrollY; else if(view==='detail'&&detail!==id)historyStack.push({detail,modeRide});view='detail';detail=id;modeRide=ride;if((byId[id].steps||byId[id].poi)&&!has('seen',id)){state.seen.push(id);save()}render();}
 let historyStack=[],sessionDetailReturn=false;
@@ -909,6 +929,7 @@ document.addEventListener('click',e=>{
  case 'resume':openId(id,true);break;
  case 'ride':state.active=id;save();modeRide=true;render(true);requestAnimationFrame(()=>$('.ride-mode')?.scrollIntoView({block:'center'}));break;
  case 'rideOff':modeRide=false;render(true);break;
+ case 'rideSpeak':rideSpeak=!rideSpeak;try{localStorage.setItem('backseat-speak',rideSpeak?'1':'0')}catch{/* storage unavailable */}spokenKey='';if(!rideSpeak&&canSpeak)window.speechSynthesis.cancel();render(true);break;
  case 'save':toggle('saved',id);btn.classList.toggle('on',has('saved',id));btn.setAttribute('aria-pressed',String(has('saved',id)));btn.setAttribute('aria-label',has('saved',id)?'Remove from saved':'Save');toast(has('saved',id)?'Saved':'Removed from saved');if(view==='list'&&(tab==='Saved'||(tab==='Atlas'&&localOnly)))render(true);break;
  case 'like':toggle('liked',id);render(true);toast(has('liked',id)?'Recommendations updated':'Preference removed');break;
  case 'hide':toggle('hidden',id);render(true);toast(has('hidden',id)?'Hidden from recommendations':'Restored');break;

@@ -294,3 +294,10 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .conflict-line{margin:8px 0 0;color:var(--muted);font-size:.9rem}
 .conflict-line .textbtn{color:var(--accent);padding:0 2px;text-decoration:underline;text-underline-offset:3px}
 .bulk-row{margin:6px 0 12px}
+
+/* Ride mode: easy to read at arm's length, one clear action */
+.ride-mode .ride-step{font-size:clamp(1.35rem,5.6vw,1.9rem);line-height:1.4;color:var(--ivory);margin:14px 0 18px;font-family:Georgia,'Times New Roman',serif}
+.ride-mode .row.stretch button{min-height:58px;font-size:1.05rem}
+.ride-mode .primary{flex:2}
+.ride-speak{display:block;margin:-6px 0 14px;color:var(--accent)}
+.ride-speak[aria-pressed="true"]{color:var(--sea)}
