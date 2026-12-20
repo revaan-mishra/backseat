@@ -1,0 +1,63 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n65",
+  "title": "Pfister Gentrifier Comet",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A rare Comet appears in Salton only after a Bluegrass egg throw and a lab raid, and then you must wait.",
+  "anchor": "Outside a Salton lab building on SW 7th Avenue, east of the airport.",
+  "prep": "Finish 'Here, Kitty Kitty' so the Kitty Litter labs open, and get the Key Cloner from Clonin' Keys, Makin' Gs.",
+  "steps": [
+   "Take an Easter egg from the bird's nest on top of the Bluegrass antenna mast and throw it off the platform.",
+   "Go to the Kitty Litter lab in Salton, climb the rear wall unit into the open upstairs window, and destroy the lab.",
+   "Wait two to four in-game days, sleeping or playing a story mission if the lot stays empty.",
+   "When the agent is outside on his phone, clone the key on the driver door and take the Comet before he drives off."
+  ],
+  "finish": "You own the Pfister Gentrifier Comet, a Comet S2 variant that is registerable from Chapter 3.",
+  "retry": "Save as soon as you see the car, because it may not reliably return if the agent drives away. Check the lot again at midday on each day.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/gentrifier-comet-salton",
+   "https://www.gtaboss.gg/gta-6/guides/gta-6-gentrifier-comet"
+  ],
+  "kind": "Car hunt",
+  "certainty": "Several guides agree on both steps; the wait time is disputed",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/gentrifier-comet-salton",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-gentrifier-comet"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The pages disagree on how long to wait: one says two to four days, the other says to check around noon for a few days.",
+    "One page says to use a Key Cloner on the agent's car, while the other says the Key Cloner is needed for the steal.",
+    "The gta6choices page describes the lab as the Salton Condo building, which the gtaboss page also names as the Salton Condo lab."
+   ],
+   "note": "Two sites agree on the trigger and the Salton lab. The waiting time and the timing of the steal are the disputed parts."
+  },
+  "spoiler": "Registration is $9,350 according to the gtaboss page."
+ },
+ "maps": [
+  {
+   "id": "L264",
+   "label": "Bluegrass radio mast (egg step; the lab is in Salton)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L264",
+   "near": "L264"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

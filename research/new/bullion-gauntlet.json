@@ -1,0 +1,53 @@
+{
+ "slug": "bullion-gauntlet",
+ "group": "guide",
+ "title": "Bullion Gauntlet",
+ "hook": "A muscle car is locked in a yellow cargo container at the Millport docks, and the container needs a cutting tool.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Car hunt",
+ "mode": "Free roam",
+ "region": "Lummox",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A yellow SCOOP cargo container at the bottom of a stack on the Millport docks, by the Millport Basin.",
+ "prep": "Get the Cut-Off Tool from the Chapter 3 mission Meet the Heders. Bring a vehicle or telehandler to clear the cargo blocking the doors.",
+ "steps": [
+  "Finish the Chapter 3 mission Meet the Heders to get the Cut-Off Tool.",
+  "Go to the Millport docks and clear the guards nearby.",
+  "Move the cargo blocking the yellow SCOOP container with a vehicle.",
+  "Hold the trigger to cut the padlock with the Cut-Off Tool, then drive the Gauntlet out."
+ ],
+ "finish": "You own the Bravado Gauntlet from the Ripped and Shredded set.",
+ "retry": "If the container is still blocked, push the cargo away first. Clear the docks guards before you start cutting.",
+ "spoiler": "",
+ "certainty": "Several guides agree on the container and the Cut-Off Tool",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gta6choices.com/locations/hidden-cars/bullion-gauntlet",
+  "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"
+ ],
+ "pins": [{"id": "L3437", "label": "Millport Basin, Lummox County (orientation only, near the docks)", "kind": "landmark"}],
+ "evidence": {
+  "location": {
+   "summary": "Both pages put the car in a yellow SCOOP container on the Millport docks.",
+   "urls": ["https://www.gta6choices.com/locations/hidden-cars/bullion-gauntlet", "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"]
+  },
+  "trigger": {
+   "summary": "Both pages say the Cut-Off Tool from Meet the Heders is needed, and the cargo blocking the doors must be cleared first.",
+   "urls": ["https://www.gta6choices.com/locations/hidden-cars/bullion-gauntlet", "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"]
+  }
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/hidden-cars/bullion-gauntlet", "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The gta6choices page describes the car as a Bravado Gauntlet with gold twin stripes, while the gtaboom page describes a silver muscle car with yellow underglow.",
+   "The gta6choices page says the car belongs to the Ripped and Shredded set, which the gtaboom page does not state.",
+   "Only the gtaboom page mentions guards at the docks, so the guard detail is single-source."
+  ],
+  "note": "Two sites agree on the container and the Cut-Off Tool trigger. The car's look conflicts and is left out of the record."
+ }
+}

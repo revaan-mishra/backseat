@@ -1,0 +1,54 @@
+{
+ "slug": "black-widow-emerus",
+ "group": "guide",
+ "title": "Progen Black Widow Emerus",
+ "hook": "A two-seat street racer sits in a yellow shipping container at the port, and a tool from Meet the Heders opens it.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Car hunt",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A yellow SCOOP container at ground level in the north-east cargo area of the Port Vice City docks.",
+ "prep": "Get the Cut-Off Tool from the Chapter 3 mission Meet the Heders. Reaching the port earlier does not open the container.",
+ "steps": [
+  "Finish the Chapter 3 mission Meet the Heders to get the Cut-Off Tool.",
+  "Go to the yellow SCOOP container at ground level in the Port Vice City docks.",
+  "Cut the padlock with the Cut-Off Tool.",
+  "Drive the Black Widow Emerus out of the container."
+ ],
+ "finish": "You own the Progen Black Widow Emerus, a Street Racer standout hypercar.",
+ "retry": "Port guards are nearby. Knock them out rather than kill them to keep your profile low.",
+ "spoiler": "",
+ "certainty": "Several guides agree on the container and the Cut-Off Tool",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gta6choices.com/locations/hidden-cars/black-widow-emerus",
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-black-widow-emerus-in-gta-6/",
+  "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"
+ ],
+ "pins": [{"id": "L689", "label": "Container Crane #9, Port Vice City (orientation only, near the container)", "kind": "landmark"}],
+ "evidence": {
+  "location": {
+   "summary": "All three pages put the car in a yellow SCOOP container at the Port Vice City docks.",
+   "urls": ["https://www.gta6choices.com/locations/hidden-cars/black-widow-emerus", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-black-widow-emerus-in-gta-6/", "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"]
+  },
+  "trigger": {
+   "summary": "All three pages say the Cut-Off Tool from Meet the Heders in Chapter 3 opens the container padlock.",
+   "urls": ["https://www.gta6choices.com/locations/hidden-cars/black-widow-emerus", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-black-widow-emerus-in-gta-6/", "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"]
+  }
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/hidden-cars/black-widow-emerus", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-black-widow-emerus-in-gta-6/", "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The gta6choices page says a Key Cloner may be needed for advanced security, while the games.gg page says no Key Cloner is required.",
+   "The gta6choices page cites GTABase for an advanced-security claim that games.gg and gtaboom do not confirm.",
+   "The games.gg page says the car is unlocked with no tracker, while the gta6choices page says to scan the car first."
+  ],
+  "note": "Three readable sites agree on location and the Cut-Off Tool trigger. The security and key-tool claims conflict and are not included as steps."
+ }
+}

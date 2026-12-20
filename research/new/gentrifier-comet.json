@@ -1,0 +1,53 @@
+{
+ "slug": "gentrifier-comet",
+ "group": "guide",
+ "title": "Pfister Gentrifier Comet",
+ "hook": "A rare Comet appears in Salton only after a Bluegrass egg throw and a lab raid, and then you must wait.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Car hunt",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 30,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Outside a Salton lab building on SW 7th Avenue, east of the airport.",
+ "prep": "Finish 'Here, Kitty Kitty' so the Kitty Litter labs open, and get the Key Cloner from Clonin' Keys, Makin' Gs.",
+ "steps": [
+  "Take an Easter egg from the bird's nest on top of the Bluegrass antenna mast and throw it off the platform.",
+  "Go to the Kitty Litter lab in Salton, climb the rear wall unit into the open upstairs window, and destroy the lab.",
+  "Wait two to four in-game days, sleeping or playing a story mission if the lot stays empty.",
+  "When the agent is outside on his phone, clone the key on the driver door and take the Comet before he drives off."
+ ],
+ "finish": "You own the Pfister Gentrifier Comet, a Comet S2 variant that is registerable from Chapter 3.",
+ "retry": "Save as soon as you see the car, because it may not reliably return if the agent drives away. Check the lot again at midday on each day.",
+ "spoiler": "Registration is $9,350 according to the gtaboss page.",
+ "certainty": "Several guides agree on both steps; the wait time is disputed",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gta6choices.com/locations/hidden-cars/gentrifier-comet-salton",
+  "https://www.gtaboss.gg/gta-6/guides/gta-6-gentrifier-comet"
+ ],
+ "pins": [{"id": "L264", "label": "Bluegrass radio mast (egg step; the lab is in Salton)", "kind": "landmark"}],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the lab in Salton and the egg throw at the Bluegrass antenna mast.",
+   "urls": ["https://www.gta6choices.com/locations/hidden-cars/gentrifier-comet-salton", "https://www.gtaboss.gg/gta-6/guides/gta-6-gentrifier-comet"]
+  },
+  "trigger": {
+   "summary": "Both pages say the egg throw and the Salton lab are done in either order, the car comes from Chapter 3, and a Key Cloner takes it.",
+   "urls": ["https://www.gta6choices.com/locations/hidden-cars/gentrifier-comet-salton", "https://www.gtaboss.gg/gta-6/guides/gta-6-gentrifier-comet"]
+  }
+ },
+ "verification": {
+  "read": ["https://www.gta6choices.com/locations/hidden-cars/gentrifier-comet-salton", "https://www.gtaboss.gg/gta-6/guides/gta-6-gentrifier-comet"],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The pages disagree on how long to wait: one says two to four days, the other says to check around noon for a few days.",
+   "One page says to use a Key Cloner on the agent's car, while the other says the Key Cloner is needed for the steal.",
+   "The gta6choices page describes the lab as the Salton Condo building, which the gtaboss page also names as the Salton Condo lab."
+  ],
+  "note": "Two sites agree on the trigger and the Salton lab. The waiting time and the timing of the steal are the disputed parts."
+ }
+}
