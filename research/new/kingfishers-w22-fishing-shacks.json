@@ -1,0 +1,73 @@
+{
+ "slug": "kingfishers-w22-fishing-shacks",
+ "group": "guide",
+ "title": "A quiet rifle in the swamp shacks",
+ "hook": "A gang-held fishing compound on the water keeps a rifle you cannot buy.",
+ "theme": "Hidden places",
+ "type": "Collectible",
+ "kind": "Weapon find",
+ "mode": "Free roam",
+ "region": "Mariana County",
+ "minutes": 25,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "The Kingfishers fishing shacks compound at Wetman Bay, Mariana County, reachable only by water.",
+ "prep": "A boat, full health and a strong close-range weapon. The compound is an Illegal Operation that depends on story progress (Donnie's robbery tip).",
+ "steps": [
+  "Unlock the Fishing Shacks robbery through the story so it shows on the map.",
+  "Take a boat through the swamp to the shacks at Wetman Bay.",
+  "Clear the Kingfishers gang members outside.",
+  "Enter the large red house on the dock and deal with the guard inside.",
+  "Open the weapon case on the table or desk and take the rifle."
+ ],
+ "finish": "The Kingfishers W-22 is unlocked for both Jason and Lucia; it cannot be modified.",
+ "retry": "If you cannot reach the compound, story progress has probably not unlocked it yet. If you lose the rifle, a weapon locker can return it (games.gg).",
+ "spoiler": "The weapon is the Kingfishers W-22, a suppressed small game rifle with a red dot sight, a unique variant of the Wortham W-22. Cocaine bricks are in the same room.",
+ "certainty": "Three guides agree; story-gated",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-kingfishers-w-22-silent-rifle-location/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-get-the-kingfishers-w-22-rifle-location-77599",
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+ ],
+ "pins": [
+  {
+   "id": "L3446",
+   "label": "Wetman Bay (search area for the fishing shacks)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Fishing Shacks compound at Wetman Bay, Mariana County, on water; rifle in a case in the waterside red house.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-kingfishers-w-22-silent-rifle-location/",
+    "https://xboxplay.games/gta-6/gta-6-how-to-get-the-kingfishers-w-22-rifle-location-77599",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Unlock the Fishing Shacks robbery, arrive by boat, beat the guards and open the weapon case in the house.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-kingfishers-w-22-silent-rifle-location/",
+    "https://xboxplay.games/gta-6/gta-6-how-to-get-the-kingfishers-w-22-rifle-location-77599",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-kingfishers-w-22-silent-rifle-location/",
+   "https://xboxplay.games/gta-6/gta-6-how-to-get-the-kingfishers-w-22-rifle-location-77599",
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only games.gg says the robbery tip comes from Donnie; the others only say it is unlocked through the story.",
+   "xboxplay places the compound in southwest Pelican Valley west of Cottonmouth Lake, while the other two name only Wetman Bay.",
+   "The exact spot of the weapon case is given as a table or desk; keengamer says a desk in the waterfront building."
+  ],
+  "note": "Three different sites; xboxplay itself says its details are unverified against the game."
+ }
+}

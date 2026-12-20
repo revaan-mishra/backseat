@@ -1,0 +1,51 @@
+{
+ "id": "p4-basketball-047",
+ "set": {
+  "prep": "Community pin. No guide I read matches it exactly.",
+  "steps": [
+   "Go to the pin about 100 m northwest of Docks in Balsero.",
+   "Look for the car park stairs and climb them.",
+   "Go through the open door and continue to the far end.",
+   "Find a basketball near the hoop and throw it through."
+  ],
+  "retry": "theclick.gg describes the Balsero hoop as reached by car park stairs, not a rooftop court. Rooftop courts described by the guides are elsewhere: Vice Beach (large exterior staircase) and Washington Beach (helicopter access)."
+ },
+ "addSources": [
+  "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+  "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+ ],
+ "changes": [
+  "Replaced 'second storey of the marked building' and 'open rooftop court' with the route theclick.gg gives for a Balsero hoop: car park stairs, open door, far end.",
+  "Added the basketball pickup and throw mechanic shared by powerpyx.com and theclick.gg."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "theclick.gg lists two Balsero hoops and one is up car park stairs; powerpyx.com does not mention Balsero or the Docks. Neither calls it a rooftop court.",
+   "urls": [
+    "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say you score by throwing a ball through the hoop and track it in the Progress Menu or map.",
+   "urls": [
+    "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+    "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+   "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The guide said a rooftop court, but theclick.gg describes the Balsero hoop as reached via car park stairs and powerpyx.com never mentions Balsero.",
+   "Matching this pin to the car park hoop is an inference, not stated by either page."
+  ],
+  "note": "powerpyx.com was read up to about character 100,000 of 107,000."
+ }
+}

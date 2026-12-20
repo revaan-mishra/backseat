@@ -1,0 +1,76 @@
+{
+ "slug": "drug-mule-kz59-sunken-speedboat",
+ "group": "guide",
+ "title": "A rifle under the floating parcels",
+ "hook": "Brown packages drift on the surface off the northern Keys, and something lies below.",
+ "theme": "Hidden places",
+ "type": "Collectible",
+ "kind": "Weapon find",
+ "mode": "Free roam",
+ "region": "Mariana County",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A sunken speedboat on the seabed off the north coast of the Riquezas Keys, northwest of Mile Zero Air Station.",
+ "prep": "A boat to reach open water and enough breath for one dive. No gear or code.",
+ "steps": [
+  "Go by boat to the north coast of the Riquezas Keys, northwest of Mile Zero Air Station.",
+  "Look for brown parcels floating on the surface.",
+  "Dive straight down beside them to the sunken white speedboat.",
+  "Swim around the wreck until the pickup prompt appears and take the rifle."
+ ],
+ "finish": "The Drug Mule KZ-59 is unlocked as a unique variant.",
+ "retry": "If the prompt does not appear, circle the wreck lower and closer.",
+ "spoiler": "The weapon is the Drug Mule KZ-59, an assault rifle (unique variant of the KZ-59).",
+ "certainty": "Three guides agree; fixed spot",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+  "https://rankedboost.com/gta/weapon/drug-mule-kz-59/"
+ ],
+ "pins": [
+  {
+   "id": "L354",
+   "label": "Mile Zero Air Station (orientation landmark; the wreck is northwest of it, offshore)",
+   "kind": "area"
+  },
+  {
+   "id": "L2033",
+   "label": "Riquezas Keys (search area)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Sunken speedboat off the north coast of the Riquezas Keys.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://rankedboost.com/gta/weapon/drug-mule-kz-59/"
+   ]
+  },
+  "trigger": {
+   "summary": "Dive to the wreck and pick the rifle up from underneath it.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://rankedboost.com/gta/weapon/drug-mule-kz-59/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://rankedboost.com/gta/weapon/drug-mule-kz-59/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Only rankedboost gives the Mile Zero Air Station bearing and the floating-parcel detail beyond keengamer's mention of floating packages.",
+   "games.gg calls it a sunken ship, while keengamer and rankedboost say speedboat."
+  ],
+  "note": "Three different sites. The wreck is separate from the existing crashed-plane guide."
+ }
+}

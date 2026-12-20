@@ -39,7 +39,13 @@
   "terminator-npc-radio-tower": "n46",
   "tootsie-the-runaway-cow": "n47",
   "turtles-in-the-storm-drain": "n48",
-  "vault-delivery-robbery": "n49"
+  "vault-delivery-robbery": "n49",
+  "donnies-hl-38-revolver": "n50",
+  "drug-mule-kz59-sunken-speedboat": "n51",
+  "griffin-bunker-type9-and-hauners-hat": "n52",
+  "kingfishers-w22-fishing-shacks": "n53",
+  "swamp-cabin-akulus-and-sm69": "n54",
+  "turnt-nipper-crashed-paraglider": "n55"
  },
  "verify": {
   "car49": "1ff2c1ad827d3798fbe9e34e9093806f649b0b1d",
@@ -103,6 +109,14 @@
   "car54": "50a717265e48bfbcc46f463251b8fa3c9aa735c2",
   "car55": "d6ef1dbade7013d537ca1033380456f709331987",
   "car62": "6f17fbbd4de019bbf600ee1ac3273b39a9ac7fb7",
-  "car63": "45015e631d7d9e1f3b91e7c95591bf05f2544e88"
+  "car63": "45015e631d7d9e1f3b91e7c95591bf05f2544e88",
+  "p4-basketball-031": "991b03f2655761fb3da2beb6e49cc7943e5702da",
+  "p4-basketball-047": "5ae649847391e7a4c2528087924fb8ff8b380d88",
+  "p4-clothing-pickups-9079": "adb91f0568b0ea849ff36dc153f6109ccc7dbe52",
+  "p4-hunting-023": "655325b281e3050e8347dcac71ac01a8fb7e740a",
+  "p4-hunting-052": "64fd65e17e7a593f502b2e19c9aae09ce952c15f",
+  "p4-standout-vehicle-065": "f160d632b490913006eb4cf4a67af9fc56d4c28c",
+  "p4-standout-vehicle-256": "03e9eda6ca9c60e3e9e09dbac6da9afc0e47f5a0",
+  "p4-waink-curiosity-039": "68f36a87303666348ed2aacfb8719c4480db9b07"
  }
 }

@@ -1,0 +1,73 @@
+{
+ "slug": "donnies-hl-38-revolver",
+ "group": "guide",
+ "title": "The revolver in the Blista's trunk",
+ "hook": "A one-off unique revolver sits in a car you are about to destroy.",
+ "theme": "Hidden places",
+ "type": "Collectible",
+ "kind": "Weapon find",
+ "mode": "Free roam",
+ "region": "Key Lento",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "In the trunk of Donnie's red Blista beside his trailer in Key Lento, during the Chapter 1 mission \"Don Gone\".",
+ "prep": "Make a manual save before starting the mission. Story missions cannot be replayed, so the save is the fallback.",
+ "steps": [
+  "Start the Chapter 1 mission \"Don Gone\" and go to Donnie's trailer in Key Lento.",
+  "Collect the required items from inside the trailer.",
+  "Deal with the attackers outside.",
+  "Open the trunk of Donnie's Blista before stowing the bag or using the fuel can.",
+  "Take the revolver and confirm the pickup alert appears.",
+  "Only then continue the mission and dispose of the car."
+ ],
+ "finish": "Donnie's H&L .38 is added to your weapons as a unique variant.",
+ "retry": "If you destroy or dispose of the car before looting the trunk, the revolver is lost for that playthrough. One guide says the only fixes are a manual save from before the mission or restarting; no guide read offers another way back.",
+ "spoiler": "The weapon is Donnie's H&L .38, a unique version of the Hawk & Little .38 revolver that cannot take attachments or tints (gtaboom).",
+ "certainty": "Three guides agree; mission-bound and missable",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://gtaboom.com/gta-6-donnies-hl-38-where-to-find-the-missable-revolver-in-chapter-1-ee60",
+  "https://gamesfuze.com/guides/how-to-get-donnies-revolver-in-gta-6/"
+ ],
+ "pins": [
+  {
+   "id": "L266",
+   "label": "Jason's House, Key Lento (area orientation only; Donnie's trailer is not in the places list)",
+   "kind": "area"
+  }
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Trunk of Donnie's Blista, parked at his trailer in Key Lento.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://gtaboom.com/gta-6-donnies-hl-38-where-to-find-the-missable-revolver-in-chapter-1-ee60",
+    "https://gamesfuze.com/guides/how-to-get-donnies-revolver-in-gta-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "During \"Don Gone\", open the car trunk and take the revolver before the car is destroyed.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://gtaboom.com/gta-6-donnies-hl-38-where-to-find-the-missable-revolver-in-chapter-1-ee60",
+    "https://gamesfuze.com/guides/how-to-get-donnies-revolver-in-gta-6/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://gtaboom.com/gta-6-donnies-hl-38-where-to-find-the-missable-revolver-in-chapter-1-ee60",
+   "https://gamesfuze.com/guides/how-to-get-donnies-revolver-in-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The pages give slightly different last-safe moments: before disposing of the car (keengamer), before stowing the bag (gamesfuze), before using the fuel can (gtaboom).",
+   "The map pin is an orientation landmark only; no read page names a map place for Donnie's trailer."
+  ],
+  "note": "Three different sites; none credits another."
+ }
+}

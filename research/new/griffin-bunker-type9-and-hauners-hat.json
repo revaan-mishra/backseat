@@ -1,0 +1,63 @@
+{
+ "slug": "griffin-bunker-type9-and-hauners-hat",
+ "group": "guide",
+ "title": "The bunker under the trailer",
+ "hook": "A trailer covered in antennas in Balsero has more below the kitchen floor than it shows.",
+ "theme": "Hidden places",
+ "type": "Collectible",
+ "kind": "Weapon find",
+ "mode": "Free roam",
+ "region": "Vice City",
+ "minutes": 15,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "A blue trailer with antennas and satellite dishes in a fenced lot southwest of Griffin Shooting Range, Balsero.",
+ "prep": "Nothing special. One guide ties the bunker to the Chapter 1 mission \"Building a Life\".",
+ "steps": [
+  "Go to the fenced lot southwest of Griffin Shooting Range in Balsero.",
+  "Enter through the gate and follow the red pipes to the trailer with antennas and dishes.",
+  "Inside, open the floor hatch in front of the kitchen stove.",
+  "Climb down the ladder into the bunker.",
+  "Take the machine pistol from the open case on the workbench.",
+  "Take the rocket launcher from the armory beside the safes."
+ ],
+ "finish": "Two unique weapons plus rockets and supplies from one bunker.",
+ "retry": "gtaboom says the hatch may not open early in the game; keengamer says Chapter 1 progress, specifically \"Building a Life\", comes first. Return after that mission.",
+ "spoiler": "Conspiracist Type 9 (machine pistol) is on the workbench. Hauners H-AT (rocket launcher) is in the armory.",
+ "certainty": "Two guides agree; unlock timing unclear",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {
+   "summary": "Antenna-covered trailer or RV in a Balsero lot or junkyard; hidden floor hatch to an underground bunker.",
+   "urls": [
+    "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Open the floor hatch inside the trailer, descend, and take the two weapons.",
+   "urls": [
+    "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gtaboom calls it a blue trailer and says the hatch may not open early, while keengamer calls it an RV in a Balsero junkyard and requires \"Building a Life\".",
+   "No place in places.tsv matches Griffin Shooting Range or the lot, so pins are empty."
+  ],
+  "note": "Two different sites; gtaboom does not confirm all four weapons on its page are Chapter 1 pickups."
+ }
+}

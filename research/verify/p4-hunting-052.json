@@ -1,0 +1,50 @@
+{
+ "id": "p4-hunting-052",
+ "set": {
+  "hook": "Look for a rare silver-coated coyote in forest and wetland country.",
+  "prep": "A rare variant, so a sighting is possible but never guaranteed.",
+  "steps": [
+   "Go to the pin about 290 m east of Big Pine in Mariana County; this spot comes from a community map report that no guide I read confirms.",
+   "Search the tree line and nearby wetland edges for coyotes.",
+   "Look for the silver coat among them before moving in close."
+  ],
+  "retry": "Leave the area and revisit later; guides call the variant rare and give no respawn interval. If nothing shows, try other forest and wetland areas."
+ },
+ "addSources": [
+  "https://www.gtaboss.gg/gta-6/animals/northern-silver-coyote",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+ ],
+ "changes": [
+  "Removed the 'west of Dome Depot' wording from the hook; the pin text and Big Pine anchor disagree on direction and no page I read mentions Dome Depot.",
+  "Replaced the 'cross into the woods' detail with a general forest and wetland search; gtaboss.gg and games.gg both say this rare variant lives in forests and wetlands but name no town or landmark."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages give only a general habitat (forests and wetlands); neither names Big Pine, Dome Depot or Mariana County, so the pin itself is unconfirmed.",
+   "urls": []
+  },
+  "trigger": {
+   "summary": "Both pages describe it as a rare variant found in forests and wetlands, so there is no fixed trigger, only a chance sighting.",
+   "urls": [
+    "https://www.gtaboss.gg/gta-6/animals/northern-silver-coyote",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gtaboss.gg/gta-6/animals/northern-silver-coyote",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/",
+   "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Neither readable guide mentions Big Pine or Mariana County, so the pin is a single-source map report.",
+   "A search snippet from an unread page placed this coyote on the Watson Bay to Hamlet marshlands, which differs from the Big Pine pin; it was not read."
+  ],
+  "note": "The interactive map was empty to the fetcher; the two guides confirm habitat and rarity only."
+ }
+}

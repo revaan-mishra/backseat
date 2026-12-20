@@ -1,0 +1,55 @@
+{
+ "id": "p4-waink-curiosity-039",
+ "set": {
+  "hook": "Return to Jason's burned house in Key Lento after Chapter 1.",
+  "prep": "Available after the Chapter 1 escape. Both guides advise waiting until about mid-Chapter 3 (around the mission Top Billing) when the police red zone clears; do not collect while police are chasing you.",
+  "steps": [
+   "Go to Jason's House in Key Lento once the police red zone has cleared.",
+   "Look under the back staircase beside the basketball area for Dolores the snake and her eggs.",
+   "Go upstairs to Jason's bedroom and check the floorboards beside the bed.",
+   "Open the metal lockbox to collect the Rainy Day Fund and the photographs."
+  ],
+  "retry": "Make sure you are at the original house. The lockbox is a one-time pickup, so it is empty after you take both items. Cash you stashed under the floorboards in Chapter 1 burns and is lost.",
+  "spoiler": "Dolores survived the fire and nests under the staircase; she cannot be fed or moved. The lockbox holds $5,000 and photographs."
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-return-to-jason-house-in-gta-6/",
+  "https://www.theclick.gg/gta-6-rainy-day-fund/"
+ ],
+ "changes": [
+  "Removed 'aim WAiNK at the snake' and the 'curiosity scan' claim; neither page mentions a WAiNK scan.",
+  "Merged the separate 'stash' marker: both pages put the metal lockbox under the bedroom floorboards in the same house.",
+  "Added the timing advice (wait for the red zone to clear, around Chapter 3) and that the pickup is one-time."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages put Dolores and her nest under the staircase beside the basketball area at Jason's burned house in Key Lento, and the lockbox under the upstairs bedroom floorboards.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-return-to-jason-house-in-gta-6/",
+    "https://www.theclick.gg/gta-6-rainy-day-fund/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both say to return after the Chapter 1 escape, wait for the red zone to clear around Chapter 3, and open the lockbox for $5,000 and photographs.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-return-to-jason-house-in-gta-6/",
+    "https://www.theclick.gg/gta-6-rainy-day-fund/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-return-to-jason-house-in-gta-6/",
+   "https://www.theclick.gg/gta-6-rainy-day-fund/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Neither page mentions a WAiNK scan of the snake, so the original curiosity-scan claim is unsupported.",
+   "Some players reportedly got in during Chapter 2, but both pages advise waiting for Chapter 3."
+  ],
+  "note": "Two independent sites agree on the location, timing and lockbox contents."
+ }
+}

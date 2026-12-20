@@ -1,0 +1,50 @@
+{
+ "id": "p4-basketball-031",
+ "set": {
+  "hook": "A community-mapped hoop near Port Gellhorn's marine repair yard.",
+  "prep": "Community pin. No guide I read describes this hoop.",
+  "steps": [
+   "Go to the pin about 110 m southeast of Hargrove Service Co. Marine Repair.",
+   "Look for a basketball near the hoop.",
+   "Pick it up and throw it through the hoop.",
+   "Check the basketball count in the Progress Menu under Activities, Sports, Basketball."
+  ],
+  "retry": "No page I read mentions a trailer blocking this hoop, so do not count on one. Scoring at each end of a court counts separately, so check the counter after your shot. If this spot is empty, other Port Gellhorn hoops are listed by the guides."
+ },
+ "addSources": [
+  "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+  "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+ ],
+ "changes": [
+  "Removed the 'trailer under the hoop' hook and steps; neither powerpyx.com nor theclick.gg mentions a trailer or the marine repair site.",
+  "Replaced them with the shared mechanic: find the nearby ball, throw it through the hoop, check the Progress Menu."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages list hoops in Port Gellhorn (one versus six) but neither names Hargrove Service Co. Marine Repair or a trailer.",
+   "urls": []
+  },
+  "trigger": {
+   "summary": "Both pages say you score by getting a ball through the hoop and track it under basketball in the Progress or map screens.",
+   "urls": [
+    "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+    "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+   "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx.com lists one Port Gellhorn hoop (south of town) while theclick.gg lists six, so the two cannot be matched to this pin.",
+   "The trailer detail is unsupported by any readable page."
+  ],
+  "note": "Mechanics agree across two sites; this specific hoop is a single-source map report."
+ }
+}

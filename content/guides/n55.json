@@ -1,0 +1,66 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n55",
+  "title": "A pistol hanging in the pines",
+  "theme": "Hidden places",
+  "region": "Mariana County",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A crashed aircraft dangles from a tree with something still on the seat.",
+  "anchor": "A crashed paramotor or paraglider rig caught in a pine tree at Bobcat Bight, Mariana County.",
+  "prep": "Any firearm and a way to reach the shore, such as a boat or vehicle. No combat.",
+  "steps": [
+   "Travel to Bobcat Bight and land on the sandy shore.",
+   "Walk inland through the low bushes to the tall pines.",
+   "Look up to find the rig hanging by its chute lines.",
+   "Shoot the lines until the rig falls.",
+   "Search the wreck and pick up the pistol."
+  ],
+  "finish": "The Turnt Nipper .38 is unlocked as a unique variant.",
+  "retry": "The spawn is fixed according to one guide, so check the pines near the shore again before assuming it is missing.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://rankedboost.com/gta/weapon/turnt-nipper-38/"
+  ],
+  "kind": "Weapon find",
+  "certainty": "Three guides agree on place and method; wording differs on the island",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://rankedboost.com/gta/weapon/turnt-nipper-38/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "The rig is called a paramotor (keengamer), a paraglider (games.gg) and a rig under a chute (rankedboost).",
+    "keengamer places Bobcat Bight on Capri Island, while rankedboost says a small island off the west coast of Mariana County; games.gg only names Bobcat Bight.",
+    "games.gg says only to collect it from the tree and does not mention shooting the lines."
+   ],
+   "note": "Three different sites."
+  },
+  "spoiler": "The weapon is the Turnt Nipper .38, a unique version of the Nipper .38 compact pistol."
+ },
+ "maps": [
+  {
+   "id": "L3443",
+   "label": "Bobcat Bight (search area)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L3443",
+   "near": "L3443"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

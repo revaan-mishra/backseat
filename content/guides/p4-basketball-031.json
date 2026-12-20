@@ -8,24 +8,44 @@
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
-  "hook": "This hoop has a parking problem.",
+  "hook": "A community-mapped hoop near Port Gellhorn's marine repair yard.",
   "anchor": "Kelly County · About 110 m southeast of Hargrove Service Co. Marine Repair",
-  "prep": "Community pin. Access can depend on your save.",
+  "prep": "Community pin. No guide I read describes this hoop.",
   "steps": [
-   "About 110 m southeast of Hargrove Service Co. Marine Repair. Use the pin for the final approach.",
-   "Check the space under the hoop for a trailer.",
-   "Move it clear before trying a shot."
+   "Go to the pin about 110 m southeast of Hargrove Service Co. Marine Repair.",
+   "Look for a basketball near the hoop.",
+   "Pick it up and throw it through the hoop.",
+   "Check the basketball count in the Progress Menu under Activities, Sports, Basketball."
   ],
-  "retry": "Check the access level against the map. Unlock and repeat conditions are unconfirmed.",
+  "retry": "No page I read mentions a trailer blocking this hoop, so do not count on one. Scoring at each end of a court counts separately, so check the counter after your shot. If this spot is empty, other Port Gellhorn hoops are listed by the guides.",
   "sources": [
-   "https://gta6.fbritoferreira.com/"
+   "https://gta6.fbritoferreira.com/",
+   "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+   "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
   ],
   "kind": "Activity",
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Activities",
   "finish": "Mark this stop when you find Clear the court.",
-  "type": "Activity"
+  "type": "Activity",
+  "verification": {
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-20",
+   "read": [
+    "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
+    "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
+   ],
+   "unreadable": [
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "conflicts": [
+    "powerpyx.com lists one Port Gellhorn hoop (south of town) while theclick.gg lists six, so the two cannot be matched to this pin.",
+    "The trailer detail is unsupported by any readable page."
+   ],
+   "note": "Mechanics agree across two sites; this specific hoop is a single-source map report."
+  }
  },
  "maps": [
   {

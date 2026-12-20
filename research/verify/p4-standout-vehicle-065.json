@@ -1,0 +1,59 @@
+{
+ "id": "p4-standout-vehicle-065",
+ "set": {
+  "prep": "Allow time to move heavy equipment. theclick.gg recommends having the Cut-Off Tool first; powerpyx.com notes many standouts need Chapter 3 abilities but names no specific story unlock.",
+  "steps": [
+   "Go to the pin about 380 m north of Mariana County Sheriff's Office; guides put the car at an old trainyard or rail yard in northern Mariana County.",
+   "Find the SCOOP container whose doors are blocked by other containers.",
+   "Use the nearby bulldozer to push the blocking containers aside.",
+   "Cut the lock on the freed container, then open it and check the truck for flame decals."
+  ],
+  "retry": "Guides disagree on the container colour (yellow versus orange), so look for any blocked SCOOP container at the yard. If it is empty, check whether you already collected the vehicle; a respawn is unconfirmed.",
+  "finish": "Mark this stop when you find Trainyard hot rod. Scan it with the WAiNK app or drive it once to add it to the Progress Menu.",
+  "spoiler": "Reported as the Caliente Picador, a flame-decal hot rod built from a 1972 Declasse Picador."
+ },
+ "addSources": [
+  "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+  "https://www.theclick.gg/gta-6-hot-rods-locations/",
+  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+ ],
+ "changes": [
+  "Added the tool needed: powerpyx.com says cut the lock and theclick.gg names the Cut-Off Tool.",
+  "Replaced 'open the container' with 'cut the lock'; the lock must be cut after the bulldozer clears the way.",
+  "Noted the container colour disagreement and that guides name different exact spots (Mariana County, old trainyard, Breakwater Quarry rail yard)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "powerpyx.com says Mariana County, allthings.how says an old trainyard in north Mariana County, and theclick.gg says the rail yard at Breakwater Quarry's southern edge.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "https://www.theclick.gg/gta-6-hot-rods-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "powerpyx.com and theclick.gg both say to push blocking containers aside with the nearby bulldozer and then cut the lock on the SCOOP container.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+    "https://www.theclick.gg/gta-6-hot-rods-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+   "https://www.theclick.gg/gta-6-hot-rods-locations/",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+  ],
+  "unreadable": [
+   "https://gta6.fbritoferreira.com/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "powerpyx.com says the container is yellow and theclick.gg says orange.",
+   "theclick.gg contradicts itself between Breakwater Quarry and North Mariana, and only allthings.how says trainyard and the 1972 Declasse Picador.",
+   "allthings.how does not mention the bulldozer or container, and powerpyx.com does not mention flame decals or the model year."
+  ],
+  "note": "Three separate sites agree on the container, bulldozer and Mariana County area; the 380 m pin offset is map-only."
+ }
+}
