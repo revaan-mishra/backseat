@@ -283,3 +283,14 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .home-collections.intents .home-collection:last-child:nth-child(odd){grid-column:1/-1;min-height:0}
 @media(min-width:720px){.home-collections.intents{grid-template-columns:repeat(3,minmax(0,1fr))}.home-collections.intents .home-collection:last-child:nth-child(odd){grid-column:auto}}
 .home-more{margin-top:22px}
+
+/* Requirement chips and source-disagreement line on guide pages */
+.req-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;padding:0}
+.req-chips .req{display:inline-flex;align-items:baseline;gap:7px;padding:6px 12px;border:1px solid var(--border);border-radius:999px;background:var(--panel);color:var(--ivory);font-size:.86rem;line-height:1.3}
+.req-chips .req small{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.req-chips .req.warning{border-color:var(--sun);color:var(--sun)}
+.req-chips .req.warning small{color:var(--sun)}
+.req-chips .req.time small,.req-chips .req.chapter small{color:var(--accent)}
+.conflict-line{margin:8px 0 0;color:var(--muted);font-size:.9rem}
+.conflict-line .textbtn{color:var(--accent);padding:0 2px;text-decoration:underline;text-underline-offset:3px}
+.bulk-row{margin:6px 0 12px}
