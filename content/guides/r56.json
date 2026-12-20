@@ -7,17 +7,17 @@
   "region": "Grassrivers",
   "minutes": 25,
   "clock": "Night suggested",
-  "party": "Jason",
+  "party": "Either",
   "hook": "Follow a sound off the road and into the trees.",
   "anchor": "Cottonmouth Lake, south-east shore; dirt tracks south of Hamlet",
-  "prep": "Manual save • sound on • Jason recommended",
+  "prep": "Night • Jason or Lucia • headphones help for the growl",
   "steps": [
-   "From Hamlet take the dirt tracks towards the south-east side of Cottonmouth Lake, rather than the paved highway.",
-   "Stop periodically and listen for a low growl. Click L3 + R3 together to use Focus and follow the direction of the sound.",
-   "If you spot something crouched by a carcass, approach on foot. Follow it into the vegetation when it leaves.",
-   "Search near where it disappeared for a human-shaped wooden figure tied to a tree, with flowers around it. Approach the figure."
+   "From Hamlet, head south along the marsh dirt roads to Cottonmouth Lake (Grassrivers) and drive its roads slowly, at night.",
+   "Listen for a low growl and use Focus to track where it comes from.",
+   "You may see a creature standing over an animal; it runs into the marsh when you approach on foot. Follow it.",
+   "One guide reports a tree effigy decorated with flowers where it vanishes. Inspecting it can knock you out and leave a glimpse of huge feet."
   ],
-  "finish": "The unusual woodland sequence has played. Consider visiting Kirk next.",
+  "finish": "The sighting has played. Kirk’s Skunk Ape questline is a separate chain that starts from a flyer; one guide says this sighting can lead into it.",
   "retry": "Random encounter. If the lake route is empty, try the track east of the Atlee River fishing dock below Boone Speedway; community reports describe multiple sighting locations.",
   "sources": [
    "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
@@ -31,7 +31,27 @@
   "next": "m25",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/skunk-ape-roadside-sighting",
+    "https://howtogta6.com/secrets/bigfoot",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-mysteries"
+   ],
+   "unreadable": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape"
+   ],
+   "conflicts": [
+    "Area name: Cottonmouth Lake in one guide, Pelican Valley in the other; both put it on the lake roads south of Hamlet.",
+    "The effigy (flowers, tied to a tree) is described by one guide; a third source describes branches or rope. Treat it as unconfirmed.",
+    "Reward: none (one guide) or a photo (another).",
+    "Earlier text had a Focus button combination, a manual-save and a paved-highway warning: none appear in the pages read, so they were removed.",
+    "Whether this leads into Kirk’s missions: separate chains in two guides, a tip in one."
+   ]
+  }
  },
  "maps": [
   {

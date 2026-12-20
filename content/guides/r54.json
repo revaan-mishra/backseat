@@ -10,15 +10,15 @@
   "party": "Either",
   "hook": "Board an isolated lab, restore power and investigate the records.",
   "anchor": "Pelican Valley, Mariana County — mapped research station and boathouse",
-  "prep": "Boat recommended • manual save",
+  "prep": "A boat is easiest • make a manual save first (a crab attack with button prompts happens during the sequence) • the VF5 SMG is a large weapon, so keep a vehicle handy",
   "steps": [
-   "Go to the research station pin in the marsh. The second pin marks the boathouse; use the water-side entrance.",
-   "Dock at the outpost and switch the breaker on the outside wall of the main house.",
-   "Search the back bedroom floorboards for the intact word among crossed-out names. Use that word at the office computer, then step away.",
-   "Inspect the research note in the small building. Apply the computer’s instruction to the successful specimen number and open the office safe.",
-   "Read the emergency code inside. Follow the dock to the boathouse and use its keypad."
+   "Reach the Pelican Valley outpost in Gullet Marsh (south-west Pelican Valley, Grassrivers). The main house, a smaller crab-filled lab and a boathouse at the end of the dock are one site. Map data lists a second pin for the boathouse; guides treat it as part of the same outpost.",
+   "Switch on the breaker on the outside wall of the main house to power the office computer.",
+   "Search the floorboards inside for scratched-out words and find the one that is not crossed out (guides place it in the back bedroom or a side room). Enter it at the computer.",
+   "Read the researcher’s note in the smaller lab: it gives a specimen number. The computer’s hint explains how to turn it into the safe code. Open the office safe.",
+   "Take the emergency code from the safe, walk to the boathouse at the end of the dock and use its keypad."
   ],
-  "finish": "The lab sequence is complete and the boathouse can be searched.",
+  "finish": "The boathouse is open. A stash bag and the VF5 SMG are reported there, with a little cash from the safe.",
   "retry": "If you cannot progress, reveal the puzzle solutions. If the sequence causes trouble, reload the save made before docking.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/giant-crab-research-station",
@@ -34,7 +34,24 @@
   "spoiler": "Computer CLEAVES; safe 0072; boathouse 0212. A mutant crab and unique item.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Mystery"
+  "type": "Mystery",
+  "verification": {
+   "status": "agreed",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/giant-crab-research-station",
+    "https://howtogta6.com/secrets/giant-crab"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Region label: Grassrivers in one guide, Mariana County in the other (both mean the Pelican Valley outpost).",
+    "Room with the floorboard word: back bedroom vs a side room.",
+    "Only one guide gives payoff amounts (a little over $1,000 and a $10,000 stash bag).",
+    "Earlier text said “crossed-out names” and “two pins”; the pages describe crossed-out words and a single outpost, so the wording was corrected."
+   ],
+   "note": "The two guides agree on every step and code, but their wording overlaps so heavily that a shared upstream source is likely. They are counted as one independent source."
+  }
  },
  "maps": [
   {

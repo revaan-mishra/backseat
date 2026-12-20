@@ -10,27 +10,45 @@
   "party": "Either",
   "hook": "A lighthouse has a secret that takes you out to sea before dawn.",
   "anchor": "St. Lucia Lighthouse, north tip of Little Hardin Island",
-  "prep": "Boat • scuba gear • binoculars useful • aim to arrive just after midnight. Boats reported behind the Waning Sands Pay N Spray.",
+  "prep": "A boat or jet ski (no bridge to the island) • binoculars help • scuba gear is already in the dock boat • a metal detector helps find the wreck • save first • be on the island by about midnight",
   "steps": [
-   "Take a boat north from Waning Sands to the narrow Little Hardin Island in the northeast of the map. Reach its northern tip around midnight. Observe the lighthouse lamp using binoculars or climb the outer stairs and two ladders.",
-   "After the scene, inspect the tower photo. Visit the ruined cottage west/northwest of the tower and read its blue fireplace logbook.",
-   "Take the nearby dock boat and equip the diving gear. Head east into the water by around 01:30.",
-   "When the engine stops and fog sets in, dive beneath the boat. Locate the submerged small vessel and retrieve its item.",
-   "Return to the lighthouse and look seaward from the top before daylight."
+   "Reach the north tip of Little Hardin Island (north-east coast, Leonard County) by boat or jet ski, ideally by about midnight. Watch the lighthouse lamp with binoculars, or climb the stairs and outer rungs to it.",
+   "Look near the foot of the tower for a photograph, then visit the ruined house to the west or north-west and read the logbook by the blue fireplace.",
+   "Take the boat at the dock by the house — the scuba gear is already aboard — and head east so you are on the water by about 01:30.",
+   "When the engine dies and fog closes in, dive below the boat to the small sunken wooden boat and take the knife.",
+   "Get back to the top of the lighthouse before dawn and look out to sea for the final sighting."
   ],
   "finish": "You have witnessed the full night sequence from tower to wreck and back.",
-  "retry": "If dawn arrives first, retry the following night. Start earlier for the boat section; a metal detector can help locate the wreck.",
+  "retry": "If dawn arrives first, wait for the next night (save first). If the engine will not restart after the dive, swim back. A metal detector makes the wreck easier to find.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/st-lucia-lighthouse-ghost-ship",
    "https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough",
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://gtaside.com/tips/gta6/easter-eggs/ghost-ship/"
   ],
   "kind": "Multi-stage encounter",
   "certainty": "Several guides; time-sensitive",
-  "spoiler": "Ghostly keepers, a cursed knife and a ghost ship.",
+  "spoiler": "Ghostly keepers, a cursed knife (a unique melee weapon that cannot be modified) and a ghost ship. The logbook points to 01:30 as the hour the ship appears.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/st-lucia-lighthouse-ghost-ship",
+    "https://gtaside.com/tips/gta6/easter-eggs/ghost-ship/"
+   ],
+   "unreadable": [
+    "https://www.pushsquare.com/guides/gta-6-ghost-ship-walkthrough"
+   ],
+   "conflicts": [
+    "Earlier version said boats were “behind the Waning Sands Pay N Spray” and “two ladders”: neither is supported by the pages read, so both were removed.",
+    "Reward: both guides give the knife; one adds that a trophy can pop, the other ties that trophy to the UFO encounter, so no trophy is listed.",
+    "One source places the first ghosts at 22:00–midnight; the guides agree on midnight and 01:30 for the rest."
+   ]
+  }
  },
  "maps": [
   {

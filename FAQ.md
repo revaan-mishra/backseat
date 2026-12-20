@@ -26,3 +26,7 @@ On Explore, choose a collection such as Easter eggs & mysteries, sightseeing or 
 **What is the difference between a guide and a point of interest?**
 
 A guide has step-by-step directions, conditions and usually a payoff. A point of interest is a community-mapped site with a short note: Backseat knows roughly where it is and what to look for, but has not confirmed access or a trigger. Points of interest live on the Atlas (choose the Points of interest filter), in search, and in Play Sessions when no guide fits; they can be saved and marked discovered like anything else.
+
+**How accurate are the guides?**
+
+Community guides disagree more than you might expect. Guides that have been re-checked carry a “Checked” line under Sources & reliability: *verified* means at least two independent guides agree on the location and trigger, *agreed* means the guides match but may share a source, and *single-source* means only one could be read. Anything the guides disagree about is listed there instead of being quietly picked. Guides without that line have not been re-checked yet. Backseat cannot test anything in-game itself.

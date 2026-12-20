@@ -10,16 +10,16 @@
   "party": "Either",
   "hook": "A three-location investigation with real-world-style puzzle solving.",
   "anchor": "Poppers Convenience Store, Watson Bay; then BURG facility and Evergreen Cabin",
-  "prep": "Chapter 3+ • phone camera • boat and dive gear",
+  "prep": "Chapter 2 complete, or Chapter 3 (guides disagree) • phone camera • scuba gear • a boat helps • go at night: resort security calls police if it sees you",
   "steps": [
-   "In Watson Bay, find Poppers. Open its Employee Only door and photograph the email displayed on the back-office PC using the in-game phone.",
-   "Head west of Mile Zero Air Station by boat to the yellow buoy. Dive to the BURG facility. At the computer near its sign, photograph the second email.",
-   "Travel to the gated Tallaloko Lakeside Resort on the western shore. Find Evergreen Cabin near the amphitheatre.",
-   "Optional full puzzle: inspect the four monument symbol sites at Blanco Memorial, Big Entrance on Dalton Island, the Tallaloko Amphitheater bell and the Manifest Canyon horse monument. Match their symbols using the photographed email table.",
-   "Enter the unlocked front door and climb the wooden stairs to the keypad. Derive the code by matching the emails and symbol clues, or reveal the answer.",
+   "In Watson Bay, find Poppers Convenience Store. Go through the Employees Only door and photograph — do not just read — the email on the back-office PC with the in-game phone.",
+   "Take a boat west of Mile Zero Air Station to the yellow buoy (one guide calls it a yellow platform). Dive to the BURG facility and photograph the second email on the computer by its sign.",
+   "Travel to the gated Tallaloko Lakeside Resort on the western shore and find Evergreen Cabin near the amphitheatre.",
+   "Optional full puzzle: the four monument symbols (Blanco Memorial, Big Entrance on Dalton Island, the Tallaloko Amphitheater bell, the Manifest Canyon horse monument). You can skip them if you already have the code.",
+   "Enter the unlocked front door and climb the wooden stairs to the keypad. The first email’s table turns the monument symbols into numbers.",
    "Search the hidden upstairs room, including its projector and wall markings."
   ],
-  "finish": "The hidden room is unlocked. Its later markings remain an open mystery.",
+  "finish": "The hidden room is open. The Tallaloko Knife and a jewellery lockbox are reported there. The projector slides and wall markings remain unexplained.",
   "retry": "If the code fails, retake both phone photos; simply reading the emails is insufficient. Watch for resort security.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room",
@@ -30,7 +30,25 @@
   "spoiler": "Reported solution 7304. Four additional clue sites: Blanco Memorial, Big Entrance on Dalton Island, amphitheatre bell and Manifest Canyon horse monument.",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Mystery"
+  "type": "Mystery",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room"
+   ],
+   "unreadable": [
+    "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+   ],
+   "conflicts": [
+    "Story requirement: the page says finish Chapter 2 and also “available from Chapter 3”.",
+    "The second email’s location is described as a yellow buoy in the directions and a yellow platform in the page’s location list.",
+    "Lockbox value ranges from about $60,000 to $67,200 across the page’s cited sources.",
+    "A boat is a suggestion in the cited sources, not a requirement."
+   ],
+   "note": "Only one page could be read, and it labels its own confidence “disputed”; the second listed source blocks automated reading."
+  }
  },
  "maps": [
   {

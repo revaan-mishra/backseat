@@ -9,17 +9,17 @@
   "clock": "After 02:00",
   "party": "Solo",
   "hook": "A roadside emergency in the woods becomes a much stranger night.",
-  "anchor": "Kelly County — reported abandoned-car road; Starlet Motel for orientation",
-  "prep": "Chapter 2+ • alone • torch recommended",
+  "anchor": "Kelly County — the back roads north-west of Starlet Motel (one guide says west); the motel is an orientation pin only",
+  "prep": "Chapter 2 or later • alone (Jason or Lucia) • around or after 02:00",
   "steps": [
-   "Drive to the marked abandoned-car location in Kelly County. Starlet Motel is a second map pin for orientation, not the encounter. If the first road is quiet, try the separately marked alternative.",
-   "After 2 AM, look for a stationary car with its doors ajar and its lights flashing. Park nearby.",
-   "Walk in the direction the headlights point, following the woodland track and signs on the ground.",
-   "Approach the bright clearing. Speak to the person there and agree to help.",
-   "Return along the track towards the stranded car. Let the encounter finish."
+   "Drive the back roads north-west of Starlet Motel in Kelly County to the marked encounter point. If the car is not there, drive away and come back on another night.",
+   "Around or after 02:00, look for a parked car with its doors open and its lights flashing. Stop nearby.",
+   "Follow the track into the woods towards a bright clearing (one guide mentions scattered clothes along the way).",
+   "Offer to help the woman you meet there; she asks you to fetch her car. Walk back to it.",
+   "Return along the track to the car and let the abduction play out."
   ],
-  "finish": "The roadside event has run its course. Keep the same character if you want the follow-up.",
-  "retry": "The timing and spawn can vary. Try the second marked encounter location on another night.",
+  "finish": "The abduction has played out and you wake three days later. A trophy is reported. Keep the same character if you want the follow-up.",
+  "retry": "The car does not appear every night: drive away and come back on another night. Make sure you are alone and past Chapter 2.",
   "sources": [
    "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location",
    "https://www.gta6choices.com/locations/easter-eggs/ufo-abduction-starlet-motel",
@@ -32,11 +32,29 @@
   ],
   "kind": "Chance encounter",
   "certainty": "Multiple guides; random spawn",
-  "spoiler": "An abduction begins a dream-and-rescue chain.",
+  "spoiler": "An abduction begins a dream-and-rescue chain. One guide describes a dream code leading to an alien bunker south of Hamlet and permanent stat boosts; that follow-up is single-source.",
   "next": "x01",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location",
+    "https://www.gta6choices.com/locations/easter-eggs/ufo-abduction-starlet-motel",
+    "https://howtogta6.com/secrets/alien-rescue"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Direction from Starlet Motel: north-west in two guides, west in one.",
+    "Start time: about 02:00 in all three; one source cited by a guide says 22:00.",
+    "Chapter 2 or later in two guides; the third gives no chapter.",
+    "An earlier version called the car “abandoned”, mentioned a torch, “signs on the ground” and a second marked road: none appear in the pages read, so they were removed.",
+    "The stat boosts and a neck implant on waking are each reported by one guide only."
+   ]
+  }
  },
  "maps": [
   {

@@ -1,3 +1,9 @@
+## 20 December 2026 — Guides re-checked against their sources
+
+- The 12 featured guides were re-read against their cited pages. Each now records what was checked, how many independent guides agree, and where they differ. Results: 7 verified, 2 agreed (but possibly sharing a source), 3 single-source.
+- Corrections found by the check: an unsupported “second pin” and wrong wording at the research station, a “do not leave the island” step that both sources contradict (Hyde Island is a hidden encounter, not a mission), “maintenance sign” (it is an out-of-order sign), an “abandoned” car that sources call parked, a missing main reward (the Patriarch DRX pistol at the reservoir), and the first Skunk Ape mission only starting at night.
+- Guide pages show a “Checked” line with the disagreements under Sources & reliability, and verified guides are tagged and ranked higher in recommendations.
+
 ## 20 December 2026 — Points of interest and a new foundation
 
 - The 241 "quick discoveries" are split by their actual content. 187 templated map pins (identical preparation, payoff and retry text, two steps) become **points of interest**; the 54 hand-written ones stay as guides. The catalogue is now 127 guides, 57 leads and 187 points of interest. Saved, discovered and hidden items keep working: ids did not change.

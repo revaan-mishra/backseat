@@ -10,22 +10,25 @@
   "party": "Either",
   "hook": "An enthusiast’s handmade flyer opens a chain of strange fieldwork.",
   "anchor": "Skeeter’s bar, Hamlet; alternative Xero on US-82 in Grassrivers",
-  "prep": "Free roam • phone contact • night",
+  "prep": "Chapter 1 • any Skunk Ape flyer • the first mission only starts at night (sleep in a bed to skip ahead) • a flashlight • later missions lock to the character who started the chain",
   "steps": [
-   "Read Kirk’s Skunk Ape flyer inside Skeeter’s in Hamlet; if absent, check the US-82 Xero station outside by the ATM.",
-   "Open phone Contacts and call Kirk after the flyer registers.",
-   "At night, follow the new map marker near Pelican River. Meet Kirk and follow his drone through the wetlands.",
-   "Finish the marked job and wait for his next text. Follow-up: inspect three carved effigies in Pelican Valley when Kirk contacts you; check messages after a few game days for the last night hunt near Cottonmouth Lake as Lucia."
+   "Read a Skunk Ape flyer — one is at Skeeter’s bar in Hamlet — so Kirk is added to your phone contacts.",
+   "Call Kirk from Contacts to start “Skunk Apeology 101”. It only starts at night.",
+   "Follow the night marker into the swamp and trail Kirk’s drone through the woods with your flashlight. Investigate the sound, the feeding site and the claw marks on a tree.",
+   "Chase the creature to a tree effigy and inspect it, then run back to the truck when a boar attacks. Kirk rescues you (reward $1,000).",
+   "Later Kirk texts again (it can take a while). Follow-ups: inspect three tree effigies in Pelican Valley, then, a few days on, “Help Kirk Find Mr. Mangrove” at night near Cottonmouth Lake as the character who did the earlier quests."
   ],
-  "finish": "The initial investigation ends and the next contact is ready when the game sends it.",
+  "finish": "The first mission ends with Kirk’s rescue and $1,000. The effigy mission pays nothing; the final hunt can give a unique tranquilizer rifle.",
   "retry": "If no contact appears, interact with the flyer again, not just a glance. If a subsequent job is absent, wait several in-game days and use the correct protagonist.",
   "sources": [
    "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape",
-   "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
+   "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+   "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+   "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
   ],
   "kind": "Side story",
   "certainty": "Multiple guides",
-  "spoiler": "Kirk’s three-part cryptid investigation.",
+  "spoiler": "Kirk’s three-part cryptid investigation. In the final hunt, shooting the creature pays $10,000 and other choices pay nothing; the missing man is named Harry Sherrick (one site).",
   "mode": "Side stories",
   "followups": [
    [
@@ -38,7 +41,25 @@
    ]
   ],
   "category": "Easter eggs",
-  "type": "Side mission"
+  "type": "Side mission",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+    "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+    "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
+   ],
+   "unreadable": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape"
+   ],
+   "conflicts": [
+    "Earlier text offered a fallback flyer at a US-82 Xero station and said the final hunt was “as Lucia”: neither is supported, so both were removed.",
+    "The first mission only starts at night; the earlier text omitted this."
+   ],
+   "note": "All readable pages are from one site (three pages), so this counts as a single source; the second listed source blocks automated reading."
+  }
  },
  "maps": [
   {

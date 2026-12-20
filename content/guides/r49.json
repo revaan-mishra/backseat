@@ -10,15 +10,15 @@
   "party": "Either",
   "hook": "Explore a boarded hotel, following the building’s clues instead of looking up a code.",
   "anchor": "Marbelle Hotel, NW 8th Street, one block east of Pawn & Gun, beside Pizza Pete",
-  "prep": "Torch • no active mission",
+  "prep": "Torch (flashlight) • no active mission (one guide) • the safe code is on the upper floor",
   "steps": [
-   "Start at Pawn & Gun near Nine1Nine and go one block east towards the elevated highway. Find the boarded three-storey Marbelle.",
-   "Walk around the side alley past graffiti and use the side or rear entrance. Turn on your torch.",
-   "Notice the keypad safe at the foot of the staircase. Leave it closed and climb to the upper landing.",
-   "Observe the changes in lighting and the writing on the left wall. Read the note on the roof for confirmation.",
-   "Return to the safe. Enter the code you discovered."
+   "Start at Pawn & Gun near Nine1Nine on NW 8th Street and go one block east towards the elevated highway. Find the boarded three-storey Marbelle Hotel beside a Pizza Pete.",
+   "Walk around the side alley and enter by the side or rear door. Turn on your torch.",
+   "Notice the keypad safe at the foot of the staircase but leave it for now. Several guides say entering the code first skips the haunting.",
+   "Climb to the upper landing. The lights die and red writing appears; the code is on the left wall. A note on the roof repeats it.",
+   "Return to the safe and enter the code."
   ],
-  "finish": "The hotel sequence resolves and the safe opens.",
+  "finish": "The safe opens. A Crowex watch and some cash are reported, plus a trophy in two guides.",
   "retry": "If you only want the safe solution, reveal the answer. Exploring upstairs first preserves the experience.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/marbelle-hotel-silent-hill",
@@ -32,7 +32,25 @@
   "mapCredit": "GTA BOOM / Rockstar Games · street north of elevated highway",
   "mode": "Free roam",
   "category": "Easter eggs",
-  "type": "Mystery"
+  "type": "Mystery",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/marbelle-hotel-silent-hill",
+    "https://howtogta6.com/secrets/silent-hill-hotel",
+    "https://www.gtaboom.com/how-to-trigger-the-gta-6-silent-hill-easter-egg-at-the-marbelle-hotel-4f21"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Roof note: one guide says it repeats the wall code, one says the code comes from it, one says it is not needed.",
+    "Cash: about $386 in the hands-on test, “a few thousand” in another source.",
+    "Where the card is found (top-floor dresser vs desk by the stairs) differs.",
+    "No time-of-day requirement is stated by two guides; the hands-on test ran in the evening."
+   ],
+   "note": "The first guide cites the third, so the second and third are the two independent sources."
+  }
  },
  "maps": [
   {

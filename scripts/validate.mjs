@@ -35,6 +35,20 @@ for (const sc of data.scenes) assert(data.fits.some(f => f.id === sc.fit) && sc.
 const TYPES = ['Side mission', 'Easter egg', 'Mystery', 'Collectible', 'Activity', 'Encounter'];
 for (const r of data.routes) assert(TYPES.includes(r.type), `Guide ${r.id} has type "${r.type}"`);
 for (const r of data.references) assert(r.type === 'Lead', `Lead ${r.id} has type "${r.type}"`);
+// Verification records: what was read, how many independent sources agree, and what conflicts.
+const STATUSES = ['verified', 'agreed', 'single-source', 'disputed'], verifiedCount = {};
+for (const r of routes) {
+  const v = r.verification; if (!v) continue;
+  assert(STATUSES.includes(v.status), `${r.id}: bad verification status "${v.status}"`);
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(v.checked), r.id + ': verification.checked must be YYYY-MM-DD');
+  assert(Array.isArray(v.read) && v.read.length >= 1, r.id + ': verification.read lists the pages actually read');
+  for (const u of [...v.read, ...(v.unreadable || [])]) { https(u); assert(r.sources.includes(u), `${r.id}: ${u} is read/unreadable but not in sources[]`); }
+  assert(Number.isInteger(v.independent) && v.independent >= 1 && v.independent <= v.read.length, r.id + ': independent must be 1..pages read');
+  assert(Array.isArray(v.conflicts) && v.conflicts.every(c => typeof c === 'string' && c.length > 8), r.id + ': conflicts must be descriptive strings');
+  if (v.status === 'verified') assert(v.independent >= 2, r.id + ': "verified" needs 2+ independent sources');
+  if (v.status === 'single-source') assert(v.independent === 1, r.id + ': single-source means exactly one');
+  verifiedCount[v.status] = (verifiedCount[v.status] || 0) + 1;
+}
 // Points of interest: lean, mapped, sourced. Never carry guide-only fields (that is what makes a guide a guide).
 for (const p of data.pois) {
   assert(p.title && p.hook && p.note && p.category && p.region && p.minutes > 0, 'Incomplete point of interest ' + p.id);
@@ -64,4 +78,5 @@ for (const card of flamingos) {
   matched.add(m.other);
   assert(card.steps.length >= 2 && card.prep && card.retry && card.spoiler, card.id);
 }
+console.log(`Verification: ${JSON.stringify(verifiedCount)} of ${data.routes.length} guides.`);
 console.log(`Validated ${data.routes.length} guides, ${data.pois.length} points of interest, ${data.references.length} leads, ${points.size} positions, ${data.fits.length} outfits, ${data.scenes.length} scenes, ${col.shelves.length} shelves; 24 Flamingos verified.`);

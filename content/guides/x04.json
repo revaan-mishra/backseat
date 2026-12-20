@@ -9,12 +9,12 @@
   "clock": "Sunset suggested",
   "party": "Duo",
   "hook": "A real conversation tucked inside a waterfront date.",
-  "anchor": "Downtown waterfront — Ferris wheel beside Sahara Arena",
-  "prep": "Jason with Lucia • call to hang out",
+  "anchor": "Downtown Vice City waterfront — the Top Fun fairground’s Ferris wheel at the pier",
+  "prep": "Jason with Lucia • call to hang out • sunset is the author’s choice for the view, not a requirement",
   "steps": [
-   "As Jason, call Lucia and choose to hang out. Pick her up and drive to the mapped Ferris wheel on the Downtown waterfront, beside Sahara Arena.",
-   "Walk into Top Fun fairground and find the Ferris wheel at the pier.",
-   "Choose a gondola and use the Sit prompt together. Listen through the entire ride; it lasts around three and a half real minutes."
+   "As Jason, call Lucia and choose to hang out. Pick her up and drive to the Top Fun fairground on the Downtown waterfront (by the marina off Catalan Way).",
+   "Walk into the fairground and find the Ferris wheel at the pier.",
+   "Pick a gondola and use the Sit prompt together. The conversation runs the whole ride, about three and a half real minutes."
   ],
   "finish": "The paired ride and conversation are finished.",
   "retry": "If the option is missing, check that Lucia is physically with you outside a story mission. Sunset is for atmosphere rather than a requirement.",
@@ -25,7 +25,21 @@
   "certainty": "Documented interaction",
   "spoiler": "Unique conversation about their past.",
   "mode": "Free roam",
-  "type": "Encounter"
+  "type": "Encounter",
+  "verification": {
+   "status": "single-source",
+   "independent": 1,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/easter-eggs/top-fun-ferris-wheel-date"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Earlier text placed the wheel “beside Sahara Arena”, which the page lists only as a nearby landmark.",
+    "Availability is unclear: the page says it opens with free roam, while its author rode it in Chapter 3."
+   ],
+   "note": "One guide only; no second source could be found."
+  }
  },
  "maps": [
   {
