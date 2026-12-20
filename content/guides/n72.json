@@ -1,0 +1,77 @@
+{
+ "group": "routes",
+ "guide": {
+  "id": "n72",
+  "title": "Sal's Chino with the JDGMNT plate",
+  "theme": "Cinema & cars",
+  "region": "Port Gellhorn",
+  "minutes": 40,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Help a battered vigilante settle a score at a bowling alley, and he will hand over his classic car.",
+  "anchor": "Complete Tools in Port Gellhorn where Sal is found, then Kingpin Bowling, then Sal's garage south of town.",
+  "prep": "Available from Chapter 2 after a story mission. Buy Sal an assault rifle and bring armour and ammo. The encounter has two parts, so plan for both.",
+  "steps": [
+   "Near Complete Tools in Port Gellhorn, find Sal wounded against a wall and agree to help him.",
+   "Bring your car to him, then buy him the cheapest assault rifle at a gun shop.",
+   "Drive to the start of the second part, just south of the Red Raccoon Diner, to begin the revenge fight.",
+   "At Kingpin Bowling, walk into the courtyard as bait and fight through the Kolts inside with Sal.",
+   "Drive Sal home to his wooden garage south of town, near Dirt Merchant, and wait for him to open it.",
+   "Drive the Chino out of the garage."
+  ],
+  "finish": "Sal's Chino, a black '65 Dundreary with pale racing stripes and a JDGMNT plate.",
+  "retry": "The reward may depend on a dialogue choice in the courtyard. If Sal dies at the start, the reward is lost for that run.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/sals-jdgmnt-chino",
+   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-dundreary-sal-s-chino"
+  ],
+  "kind": "Car hunt",
+  "certainty": "Two guide sites agree on the encounter and the garage; the start point and the reward details are partly disputed",
+  "mode": "Side stories",
+  "followups": [],
+  "type": "Collectible",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/sals-jdgmnt-chino",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-dundreary-sal-s-chino"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices says to bring the car to Sal and go to the garage with a break-in-free key handover, while gtaboss describes Sal's home garage as opening without a break-in; both agree no break-in is needed.",
+    "gtaboss says the reward may depend on a courtyard dialogue choice, which gta6choices does not mention.",
+    "gta6choices gives the start as Complete Tools and the garage as south of town near Dirt Merchants, while gtaboss places the garage in Kelly County.",
+    "The plate JDGMNT is confirmed by both pages, but gtaboss does not list the plate in its details."
+   ],
+   "note": "Multi-part encounter (start plus revenge fight), so it is marked as a session-excluded questline."
+  },
+  "spoiler": "Registering costs $5,300 and it sells for about $5,700 (gtaboss). Registering the car changes its plate, so keep it in a garage if you want to keep JDGMNT.",
+  "sessionExcluded": true
+ },
+ "maps": [
+  {
+   "id": "L2478",
+   "label": "Complete Tools, Port Gellhorn (encounter start)",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L2478",
+   "near": "L2478"
+  },
+  {
+   "id": "L3308",
+   "label": "Dirt Merchant, Port Gellhorn (Sal's garage is nearby)",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L3308",
+   "near": "L3308"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

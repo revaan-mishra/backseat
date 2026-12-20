@@ -1,0 +1,46 @@
+{
+ "slug": "tsunami-zorrusso-peacock-estates",
+ "group": "guide",
+ "title": "Tsunami Zorrusso in Peacock Estates",
+ "hook": "A supercar billed as bulletproof sits behind a gated mansion garage, but its tracker makes it a risky take.",
+ "theme": "Cinema & cars", "type": "Collectible", "kind": "Car hunt",
+ "mode": "Free roam", "region": "Vice City", "minutes": 15, "clock": "Any", "party": "Either",
+ "anchor": "Peacock Estates, a small island of mansions south of Peacock Bay, in a garage by the docks.",
+ "prep": "Needs the Key Cloner from the Chapter 3 mission Clonin' Keys, Makin' Gs. The car has an advanced tracker, so only drive it off if you can register advanced-tracker cars.",
+ "steps": [
+  "Go to Peacock Estates and find the gated mansion garage by the docks.",
+  "Climb the black metal gate or the wall beside the front entrance.",
+  "Break into the garage with the Break In prompt.",
+  "Use the Key Cloner at the driver's door to clone the key.",
+  "Drive off, keeping your speed up so the tracker does not trigger a wanted star."
+ ],
+ "finish": "A Granforma Zorrusso supercar with an alarm and an advanced tracker.",
+ "retry": "Guides disagree on which mansion holds it, so check the garage layout. If the tracker is active and you drive too slowly, you get a wanted star straight away.",
+ "spoiler": "Registration costs $87,400 and it sells for about $10,000, so it is only worth taking if you mean to keep it.",
+ "certainty": "Two guides agree on the garage and the Key Cloner; the exact mansion is disputed",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gta6choices.com/locations/hidden-cars/tsunami-zorrusso",
+  "https://www.gtaboom.com/gta-6-granforma-tsunami-zorrusso-location-138f"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {"summary": "Both pages place the car in a gated garage in Peacock Estates, Peacock Bay, Vice City.", "urls": ["https://www.gta6choices.com/locations/hidden-cars/tsunami-zorrusso", "https://www.gtaboom.com/gta-6-granforma-tsunami-zorrusso-location-138f"]},
+  "trigger": {"summary": "Both pages say the car opens from Chapter 3 with the Key Cloner, after breaking into the garage, and carries an advanced tracker.", "urls": ["https://www.gta6choices.com/locations/hidden-cars/tsunami-zorrusso", "https://www.gtaboom.com/gta-6-granforma-tsunami-zorrusso-location-138f"]}
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/tsunami-zorrusso",
+   "https://www.gtaboom.com/gta-6-granforma-tsunami-zorrusso-location-138f"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "gta6choices marks the exact mansion as disputed, while gtaboom names the second-last house at the end of the dock path on the north-east side.",
+   "gtaboom says no guards patrol the grounds; gta6choices does not mention guards.",
+   "gta6choices says to climb the wall or iron gate by the front entrance, while gtaboom says to climb the black metal gate.",
+   "The advanced tracker and the $87,400 registration cost are single-source details from each page, and both pages agree on them."
+  ],
+  "note": "No pin: Peacock Estates is not in places.tsv, so this is stored as a lead."
+ }
+}

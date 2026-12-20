@@ -1,0 +1,57 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n70",
+  "title": "Purple Drank Emerus in Chatfield Storage",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A purple hypercar is parked in a shipping container yard guarded by car thieves, and it costs nothing to take.",
+  "anchor": "Chatfield Storage and Logistics yard on the west side of Waxman Island, next to the Pay 'n' Spray.",
+  "prep": "Available from Chapter 2. Armed car thieves guard the yard, so bring weapons and armour.",
+  "steps": [
+   "Park at the Pay 'n' Spray on Waxman Island, next to the fenced container yard.",
+   "Climb the fence on the Pay 'n' Spray side at a section with no barbed wire, or come in from the water.",
+   "Clear the guards between the containers and in the security shack.",
+   "Press the button outside the security cabin to open the yard gate, before you get into the car.",
+   "Get into the purple Emerus parked in the open container and drive out through the gate."
+  ],
+  "finish": "A free Purple Drank Emerus, a hypercar with nitrous and no tracker.",
+  "retry": "If you get in before opening the gate, you can be boxed in while the guards close. Open the gate first.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/purple-drank-emerus",
+   "https://www.keengamer.com/articles/guides/gta-6-purple-drank-emerus-location-and-chatfield-storage-safe-code/",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-purple-drank-emerus-gta-6/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Three guides agree on the container and the free, untracked car",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 3,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/purple-drank-emerus",
+    "https://www.keengamer.com/articles/guides/gta-6-purple-drank-emerus-location-and-chatfield-storage-safe-code/",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-purple-drank-emerus-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "games.gg gives a sell value of $32,945, while gta6choices gives about $30,000 and KeenGamer gives no figure.",
+    "Registration: KeenGamer says free at Moses's garage in Chapter 2, games.gg says free at Moses or any Pay 'n' Spray, and gta6choices says $29,900.",
+    "The guards are described differently: KeenGamer says armed gang members, games.gg says a guard behind the cargo, and gta6choices says armed car thieves.",
+    "The safe code 5800 is only on gta6choices and is not confirmed by the other two pages."
+   ],
+   "note": "No pin: Chatfield Storage and the Waxman Pay 'n' Spray are not in places.tsv, so this is stored as a lead."
+  },
+  "spoiler": "The shack's upstairs safe has the code 5800, and the Quarter Mile ES9 pistol is in the same room. The safe holds about $9,000 (single source: gta6choices).",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

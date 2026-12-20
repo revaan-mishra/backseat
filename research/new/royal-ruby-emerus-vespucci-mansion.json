@@ -1,0 +1,47 @@
+{
+ "slug": "royal-ruby-emerus-vespucci-mansion",
+ "group": "guide",
+ "title": "Royal Ruby Emerus at Vespucci Mansion",
+ "hook": "A red hypercar sits inside a guarded island mansion, and you can take it early if you can get past the gate.",
+ "theme": "Cinema & cars", "type": "Collectible", "kind": "Car hunt",
+ "mode": "Free roam", "region": "Vice City", "minutes": 20, "clock": "Any", "party": "Either",
+ "anchor": "Vespucci Mansion on Neptune Circle, Vespucci Island, in the Rialto Islands.",
+ "prep": "Available from Chapter 2. Expect guards on the grounds and on the roof. Bring a way to open the gate, and a weapon for close fights.",
+ "steps": [
+  "Set a waypoint on the walled mansion on Neptune Circle, the middle Rialto island.",
+  "Get past the guards, either by jumping the fence or side wall or by coming at night or by water from the yacht dock.",
+  "Open the front gate on foot before you get into the car, since opening it is the loudest step.",
+  "Find the red supercar in the open garage by the front courtyard, or on the south side of the house, depending on which guide you trust.",
+  "Get in and drive out through the gate before the guards close in."
+ ],
+ "finish": "A free Royal Ruby Emerus, a hypercar with no lock and no tracker.",
+ "retry": "Take the car last, after looting the upstairs armory, so you are not trapped by the gate. Save once you are off the island.",
+ "spoiler": "The upstairs armory has two safes with no code, and a Kingpin Heathen rifle.",
+ "certainty": "Three guides agree on the mansion and the free, untracked car",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gta6choices.com/locations/hidden-cars/royal-ruby-emerus",
+  "https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/",
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-progen-royal-ruby-emerus-in-gta-6/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {"summary": "All three pages place the car at Vespucci Mansion on Neptune Circle, Vespucci Island, in a garage within the grounds.", "urls": ["https://www.gta6choices.com/locations/hidden-cars/royal-ruby-emerus", "https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-progen-royal-ruby-emerus-in-gta-6/"]},
+  "trigger": {"summary": "Pages agree the car is free, guarded, with no tracker, reachable from Chapter 2 by getting onto the grounds and opening the gate before driving out.", "urls": ["https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/", "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-progen-royal-ruby-emerus-in-gta-6/", "https://www.gta6choices.com/locations/hidden-cars/royal-ruby-emerus"]}
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/royal-ruby-emerus",
+   "https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-progen-royal-ruby-emerus-in-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "KeenGamer puts the car in the garage beside the front courtyard, while games.gg puts it in an open garage on the south side of the mansion.",
+   "Only gta6choices gives a price ($33,000 to sell, $29,900 to register); KeenGamer and games.gg do not.",
+   "gta6choices says a Moses registration makes it free, which is single-source and not in the other two pages."
+  ],
+  "note": "No pin: Vespucci Mansion is not in places.tsv, so this is stored as a lead."
+ }
+}

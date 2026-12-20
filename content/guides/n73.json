@@ -1,0 +1,55 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n73",
+  "title": "Seaspray Emerus in a Capri villa garage",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 15,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A race-spec hypercar is locked in a waterfront villa garage, and you need a key cloner to take it.",
+  "anchor": "A north-west Capri villa garage near Capri Sound.",
+  "prep": "Needs the Key Cloner, unlocked in Chapter 3. Some guides also say you need a Snap Gun to open the garage door. The car is alarmed and has an advanced tracker.",
+  "steps": [
+   "Find the waterfront villa in north-west Capri, near Capri Sound.",
+   "Get into the garden, and open the garage door, using a Snap Gun if you have one, or break it open.",
+   "Enter the garage and approach the car.",
+   "Clone the car's key with the Key Cloner.",
+   "Drive out on paved roads, as the car is alarmed and tracked."
+  ],
+  "finish": "A Progen Seaspray Emerus, a race-painted hypercar with an advanced tracker.",
+  "retry": "The car is alarmed, so stay on paved roads once you have it. Registration costs are disputed, so decide before you take it.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/seaspray-emerus",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-seaspray-emerus-gta-6/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Two guides agree on the villa garage and the Key Cloner; the Snap Gun and tracker details are disputed",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/seaspray-emerus",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-seaspray-emerus-gta-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices says a Snap Gun is needed to open the garage, while games.gg names only the Key Cloner and does not mention a Snap Gun.",
+    "games.gg gives a $59,900 registration cost, which gta6choices does not give.",
+    "gta6choices says the villa is by Capri Sound, while games.gg says access is through the property's garden.",
+    "games.gg says the car has an advanced tracker, which gta6choices does not state."
+   ],
+   "note": "No pin: Capri villa garage is not in places.tsv, so this is stored as a lead."
+  },
+  "spoiler": "Registration is listed at $59,900 by games.gg.",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

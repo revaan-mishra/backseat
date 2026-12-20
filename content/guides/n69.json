@@ -1,0 +1,55 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n69",
+  "title": "Oubliette Coquette in a La Perle container",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A rusted classic coupe is locked inside a SCOOP shipping container, and you need a specific tool to cut it open.",
+  "anchor": "A yellow SCOOP shipping container on the south side of La Perle.",
+  "prep": "Needs the Cut-Off Tool, unlocked in Chapter 3 after the mission that introduces SCOOP containers. A crowbar will not work.",
+  "steps": [
+   "Find the bright yellow SCOOP shipping container on the south side of La Perle.",
+   "Approach the container and use the Cut-Off Tool on its lock.",
+   "Keep the indicator inside the pink zone until the lock breaks.",
+   "Open the container and get into the Coquette '64 inside.",
+   "Drive it away; no extra unlocking step is needed."
+  ],
+  "finish": "A Retro standout '64 Coquette, a rusted modified car with the container's contents left behind.",
+  "retry": "The car is locked away in the container, so the Cut-Off Tool must be unlocked first. Sold container cars do not respawn.",
+  "sources": [
+   "https://www.gta6choices.com/locations/hidden-cars/oubliette-coquette",
+   "https://games.gg/grand-theft-auto-vi/guides/invetero-oubliette-coquette-shipping-container-location-grand-theft-auto-6/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Two guides agree on the container and the Cut-Off Tool",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-20",
+   "read": [
+    "https://www.gta6choices.com/locations/hidden-cars/oubliette-coquette",
+    "https://games.gg/grand-theft-auto-vi/guides/invetero-oubliette-coquette-shipping-container-location-grand-theft-auto-6/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "gta6choices says the Key Cloner may be needed (citing a blocked source), while games.gg says the car is unlocked and needs no extra step.",
+    "games.gg lists the tracker as standard, while gta6choices lists no tracker detail for this car.",
+    "games.gg gives $6,100 to register and $16,850 to sell; gta6choices gives no price.",
+    "gta6choices places it by the SCOOP container in La Perle, while games.gg gives only the south side of La Perle as a landmark."
+   ],
+   "note": "No pin: no SCOOP container is in places.tsv, so this is stored as a lead."
+  },
+  "spoiler": "Registering it at a Pay 'n' Spray costs $6,100, and selling it returns about $16,850. Key Cloner may be needed according to gta6choices (single source), but games.gg says no further unlock is needed.",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}
