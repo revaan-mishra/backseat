@@ -5,7 +5,7 @@
 <p>
 <a href="https://revaan-mishra.github.io/backseat/"><b>Open the app</b></a> &nbsp;·&nbsp;
 <a href="#what-you-can-do">What it does</a> &nbsp;·&nbsp;
-<a href="#how-sure-is-each-guide">How sure is each guide</a> &nbsp;·&nbsp;
+<a href="#whats-next">What's next</a> &nbsp;·&nbsp;
 <a href="#try-it">Run it</a> &nbsp;·&nbsp;
 <a href="#under-the-hood">Under the hood</a> &nbsp;·&nbsp;
 <a href="https://github.com/revaan-mishra/backseat/releases">Releases</a>
@@ -51,20 +51,14 @@ Backseat puts it in one place, built for the phone beside you. It is **explorati
 
 <img src="docs/features.svg" alt="Features" width="100%" />
 
-## How sure is each guide?
+## What's next
 
-<img src="docs/verification.svg" alt="How well the guides are confirmed" width="100%" />
+- Tiered hints for each step: a nudge, then directions, then the exact spot, then the answer.
+- A spoiler gate by story chapter, so you only see what fits where you are.
+- More vehicles, weapons and Strangers & Freaks guides as new pages appear.
+- A closer look at the Score Planner: heist prep checklists per target.
 
-Nothing here is copied from one site and trusted. Each guide is checked against the pages it cites, and the app works out a status from the evidence:
-
-| Status | Meaning |
-| --- | --- |
-| **Verified** | Two or more independent websites agree on both where it is and how it triggers. |
-| **Agreed** | The sources match, but they share an origin. |
-| **Single source** | Only one site supports it. Treat it as a lead. |
-| **Unconfirmed** | Nothing readable supports it yet. |
-
-Disagreements are listed on the guide, not hidden. GTA VI details are community-reported and some come from before release. The app has no link to your console, so your progress and position are only what you mark.
+Ideas welcome: open an [issue](https://github.com/revaan-mishra/backseat/issues).
 
 <details>
 <summary><b>How a play session works</b></summary>
