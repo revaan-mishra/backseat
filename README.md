@@ -17,10 +17,6 @@
 
 </div>
 
-<!-- stats:start -->
-182 guides · 77 leads · 187 map stops · 2,784 places · 135 outfits · 14 scenes · 119 verified guides
-<!-- stats:end -->
-
 ## Why it exists
 
 Open-world games bury things: odd encounters, hidden cars, quiet details nobody mentions. The guides are scattered across dozens of sites, they disagree with each other, and most are written for the start of the game.
@@ -152,7 +148,7 @@ flowchart LR
 npm run check        # lint, content validation, unit tests
 npm run e2e          # browser journeys against a production build (needs Chrome)
 npm run screenshots  # regenerates the screenshots in docs/screens
-npm run readme       # regenerates the animated art and the numbers in this file
+npm run readme       # regenerates the animated art
 ```
 
 Working on it? Read [HANDOFF.md](HANDOFF.md) first. Every update ships as its own [release](https://github.com/revaan-mishra/backseat/releases); the history is in [CHANGELOG.md](CHANGELOG.md).

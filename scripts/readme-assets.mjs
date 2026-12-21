@@ -178,8 +178,4 @@ ${embedded.map((s, i) => `<text class="c f${i}" x="190" y="772">${s.caption}</te
 </svg>
 `);
 
-// ---- text numbers for the README table (between markers) --------------------
-const readme = fs.readFileSync('README.md', 'utf8');
-const block = `<!-- stats:start -->\n${fmt(N.guides)} guides · ${fmt(N.leads)} leads · ${fmt(N.pois)} map stops · ${fmt(N.places)} places · ${N.fits} outfits · ${N.scenes} scenes · ${N.verified} verified guides\n<!-- stats:end -->`;
-if (readme.includes('<!-- stats:start -->')) fs.writeFileSync('README.md', readme.replace(/<!-- stats:start -->[\s\S]*?<!-- stats:end -->/, block));
 console.log('numbers', JSON.stringify(N), JSON.stringify(g), JSON.stringify(leads));
