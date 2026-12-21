@@ -109,7 +109,7 @@
 .navmap{position:relative;width:100%;height:clamp(300px,44vh,440px);background:#163740;isolation:isolate;border:1px solid #49666b;overflow:hidden;border-radius:15px;touch-action:none;cursor:grab;overscroll-behavior:contain}
 .navmap-home{height:clamp(390px,56vh,620px)}
 .navmap:active{cursor:grabbing}
-.navmap-plane{position:absolute;left:0;top:0;background:var(--atlas-image) center/100% 100% no-repeat;pointer-events:none;will-change:transform}
+.navmap-plane{position:absolute;left:0;top:0;background:var(--atlas-image) center/100% 100% no-repeat;pointer-events:none}
 .navmap-markers,.navmap-labels{position:absolute;inset:0;pointer-events:none}
 .navmap-labels{z-index:2}.navmap-markers{z-index:3}
 .map-symbol,.map-filter .map-all-symbol{display:inline-grid;place-items:center;flex:0 0 auto;width:23px;height:23px;border-radius:7px;background:var(--marker,#445b5b);color:#172b30;font-size:13px;font-weight:900;line-height:1;box-shadow:0 1px 3px #0003}
@@ -206,7 +206,7 @@
 .map-marker svg,.map-symbol svg,.map-cluster svg,.map-group-example svg{width:17px;height:17px;stroke-width:2}
 .map-marker.selected{background:#ffda8f;color:#152b31}
 .map-focus-name{position:absolute;z-index:5;max-width:58%;font-weight:750;font-size:13px;line-height:1.2;color:#101c20;background:#ffda8f;padding:7px 10px;box-shadow:0 3px 14px #0006;border-radius:8px;overflow-wrap:anywhere;pointer-events:none}
-.navmap-plane{filter:saturate(.65) contrast(1.1)}
+.navmap:after{content:"";position:absolute;inset:0;z-index:1;background:#163740;opacity:.22;pointer-events:none}
 .navmap .navmap-controls{display:flex;flex-wrap:wrap;justify-content:flex-end;width:112px;gap:3px}
 .navmap .navmap-controls button{min-width:48px;min-height:36px;padding:3px;font-size:11px}
 .navmap .navmap-controls button:is([data-camera=in],[data-camera=out]){font-size:19px}
