@@ -42,7 +42,25 @@
     "gta6choices calls it a Vapid Montagne XL; gtaside calls it an off-roader."
    ],
    "note": "gtaside is short and does not give the landmark houses."
-  }
+  },
+  "hints": [
+   [
+    "It is somewhere in Millport.",
+    "Look at the group of houses next to the highway in Millport."
+   ],
+   [
+    "There is a back way in.",
+    "A dirt road runs through the houses."
+   ],
+   [
+    "Look for the house with a bit of everything outdoors.",
+    "It has a screened porch, a greenhouse and a paddling pool."
+   ],
+   [
+    "The car is parked in plain sight.",
+    "On the front lawn: a yellow-green SUV with a red roof."
+   ]
+  ]
  },
  "maps": [
   {

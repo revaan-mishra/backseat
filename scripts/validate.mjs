@@ -18,6 +18,11 @@ for (const r of routes) {
   assert(r.steps.length && r.title && r.minutes > 0, r.id);
   if (!r.reference) assert(data.questMaps[r.id]?.length, 'No map ' + r.id);
   for (const link of r.sources || []) https(link);
+  if (r.hints) {
+    assert(Array.isArray(r.hints) && r.hints.length === r.steps.length, r.id + ' hints must align with steps');
+    assert(r.verification?.status === 'verified', r.id + ' hints only on verified guides');
+    r.hints.forEach((t, i) => { if (t) assert(Array.isArray(t) && t.length === 2 && t.every(v => typeof v === 'string' && v.length > 8) && t[0] !== t[1] && !t.includes(r.steps[i]), r.id + ' bad hint at step ' + i); });
+  }
 }
 const mapped = [...routes, ...data.pois];
 for (const [id, ms] of Object.entries(data.questMaps)) {

@@ -47,7 +47,25 @@
     "howtogta6 flags a possible different southern Vice-Dale mast; theclick reports no location dispute.",
     "howtogta6 says simply throw an egg; theclick specifies full charge from the top platform."
    ]
-  }
+  },
+  "hints": [
+   [
+    "Radio masts make good lookouts. Try north of Hamlet.",
+    "A tall radio mast inside a fenced base, a short way north of Hamlet."
+   ],
+   [
+    "It is a long way up. Keep climbing.",
+    "Use the ladders all the way to the top; allow several minutes."
+   ],
+   [
+    "Something is nesting up there.",
+    "Look on a platform near the top of the mast."
+   ],
+   [
+    "One thing in the nest is worth taking.",
+    "Take a painted egg, then go to an open edge of the platform."
+   ]
+  ]
  },
  "maps": [
   {

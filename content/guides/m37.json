@@ -61,7 +61,24 @@
     "A search snippet from other sites placed the club north or east of Port Gellhorn; the two pages read say Kelly County."
    ],
    "note": "games.gg and PowerPyx agree independently on location and trigger."
-  }
+  },
+  "hints": [
+   [
+    "A new marker has appeared in Kelly County.",
+    "Follow the Thrillbilly Mud Club marker to the club entrance."
+   ],
+   null,
+   null,
+   [
+    "You will need two wheels.",
+    "Rent a bike at Roostere's Rentals; the Sanchez costs more and is faster than the Manchez."
+   ],
+   [
+    "Do not come last.",
+    "Go to the marked race start, check in with the organizer and race 13 other riders."
+   ],
+   null
+  ]
  },
  "maps": [
   {

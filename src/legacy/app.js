@@ -362,6 +362,16 @@ function notePanel(id){
  return '<div class="panel note-panel"><h3>Your note</h3>'+(text?'<p class="note-text">'+h(text)+'</p>'+b('note:'+id,'Edit note','textbtn'):'<p class="sub">Keep a reminder about this, such as where you parked or what is still missing.</p>'+b('note:'+id,'Add a note','secondary'))+'</div>'
 }
 function fact(label,val){return '<div class="fact"><label>'+h(label)+'</label><strong>'+h(val)+'</strong></div>'}
+// Tiered hints: a step with `hints[i]=[nudge,directions]` shows a nudge first, then directions, then the full step.
+const HINT_TIERS=['Nudge','Directions'];
+let hintShown={};
+function hintLevel(x,i,level){const t=x.hints?.[i];if(!t||level==='Reveal')return 2;return hintShown[x.id+':'+i]||0}
+function hintBlock(x,i,level){
+ const lv=hintLevel(x,i,level),t=x.hints?.[i];
+ if(lv>=2||!t)return '<p id="ride-step" class="ride-step">'+h(x.steps[i])+'</p>';
+ const next=lv===0?'Need more? Show directions':'Show the full step';
+ return '<div class="hint-tier">'+HINT_TIERS[lv]+'</div><p id="ride-step" class="ride-step">'+h(t[lv])+'</p>'+b('stepHint:'+x.id+':'+i,next+' →','textbtn hint-more');
+}
 function detailRoute(x){
  const level=guideOverride||state.level;const checks=state.steps[x.id]||[],current=x.steps.findIndex((_,i)=>!checks.includes(i));
  const count=checks.length,total=x.steps.length,done=has('done',x.id),inSession=activeSessionStop()?.id===x.id;
@@ -379,7 +389,7 @@ function detailRoute(x){
  if(x.prep)content+='<div class="panel"><h3>Before you head out</h3><div>'+h(x.prep)+'</div></div>';
  if(modeRide&&!x.reference){
   if(current<0){content+='<section class="ride-mode"><div class="eyebrow">Route complete</div><h2 class="headline">You reached the end.</h2><p>'+h(level==='Reveal'?x.finish:'Mark discovered after you have visited the site.')+'</p>'+(inSession?b('sessionFinish','Discovered · next stop →','primary full'):b('complete:'+x.id,done?'Undo completed':'Mark as discovered','primary full'))+'</section>';}
-  else{content+='<section class="ride-mode"><div class="eyebrow">Step '+(current+1)+' of '+total+'</div><div class="progress-track"><div style="width:'+count/total*100+'%"></div></div><p id="ride-step" class="ride-step">'+h(x.steps[current])+'</p>'+(canSpeak?b('rideSpeak','Read aloud · '+(rideSpeak?'on':'off'),'textbtn ride-speak','aria-pressed="'+rideSpeak+'"'):'')+'<div class="row stretch">'+b('rideOff','All steps','secondary')+b('step:'+x.id+':'+current,'Done · next →','primary')+'</div></section>';}
+  else{content+='<section class="ride-mode"><div class="eyebrow">Step '+(current+1)+' of '+total+'</div><div class="progress-track"><div style="width:'+count/total*100+'%"></div></div>'+hintBlock(x,current,level)+''+(canSpeak?b('rideSpeak','Read aloud · '+(rideSpeak?'on':'off'),'textbtn ride-speak','aria-pressed="'+rideSpeak+'"'):'')+'<div class="row stretch">'+b('rideOff','All steps','secondary')+b('step:'+x.id+':'+current,'Done · next →','primary')+'</div></section>';}
  }
  if(modeRide&&!x.reference)content+='<details><summary>See remaining directions and clues</summary>';content+=section('Directions','<span>'+count+'/'+total+' steps</span>');
  
@@ -1046,6 +1056,7 @@ document.addEventListener('click',e=>{
  case 'like':toggle('liked',id);render(true);toast(has('liked',id)?'Recommendations updated':'Preference removed');break;
  case 'hide':toggle('hidden',id);render(true);toast(has('hidden',id)?'Hidden from recommendations':'Restored');break;
  case 'complete':toggle('done',id);if(has('done',id)&&state.active===id){state.active=null;save()}modeRide=false;render(true);toast(has('done',id)?'Discovered · nice detour':'Discovery undone');break;
+ case 'stepHint':{const k=id+':'+extra;hintShown[k]=(hintShown[k]||0)+1;render(true)}break;
  case 'step':markSteps(id,Number(extra));render(true);if(modeRide)requestAnimationFrame(()=>$('.ride-mode')?.scrollIntoView({block:'center'}));break;
  case 'bought':{const [fit,i]=id.split('-'),piece=norm(byId[fit].items[i][0]);if(ownedPieces().has(piece))state.bought=state.bought.filter(key=>{const [k,n]=key.split('-');return norm(byId[k]?.items?.[n]?.[0])!==piece});else state.bought.push(id);save()}render(true);break;
  case 'pref':changePref(id,extra);break;
