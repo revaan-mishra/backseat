@@ -43,7 +43,26 @@
     "Scrapbook location disagrees: trunk (howtogta6) vs trunk, back of shed or workbench (gta6choices)."
    ],
    "note": "Two independent sites agree on place and trunk."
-  }
+  },
+  "hints": [
+   [
+    "Head up into the hills near an old gold mine.",
+    "Rockledge Road, at the south edge of Bonanza, north of the MacAlister Gold Mine."
+   ],
+   [
+    "Follow a minor road until it runs out.",
+    "A dirt side road ends at a house and a dark timber shed."
+   ],
+   [
+    "The shed is the way in.",
+    "Sources disagree on whether the side door is locked: try it first, and force it if it will not open."
+   ],
+   [
+    "Look in the old car.",
+    "Open the trunk of the rusty green '74 Vamos inside the shed."
+   ],
+   null
+  ]
  },
  "maps": [
   {

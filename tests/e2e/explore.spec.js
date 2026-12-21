@@ -168,3 +168,18 @@ test('Library hub: Back returns to Explore and the map button opens the Atlas', 
   await act(page, 'hubMap:Cars').click();
   await expect(page.locator('[data-navmap]').first()).toBeVisible();
 });
+
+test('Ride mode reveals a hinted step in tiers: nudge, directions, full step', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'allSearch').click();
+  await page.locator('#all-search').fill('Jurassic tour car');
+  await page.locator('dialog [data-act^="open:"]').first().click();
+  await actStarts(page, 'ride:').click();
+  await expect(page.locator('.hint-tier')).toHaveText('Nudge');
+  await expect(page.locator('#ride-step')).not.toContainText('Millport houses');
+  await actStarts(page, 'stepHint:').click();
+  await expect(page.locator('.hint-tier')).toHaveText('Directions');
+  await actStarts(page, 'stepHint:').click();
+  await expect(page.locator('.hint-tier')).toHaveCount(0);
+  await expect(page.locator('#ride-step')).toContainText('Set a waypoint');
+});

@@ -59,7 +59,7 @@ Open research items:
 
 Each step: edit, `npm run check` and `npm run e2e`, look at it at 390px width, then release.
 
-1. **Tiered hints per step** (Nudge, Directions, Exact spot, Answer). Needs an optional `hints` field per step in `content/guides`; start with verified guides.
+1. **Tiered hints per step** (started). A verified guide may carry `hints`: an array the same length as `steps`, each entry `null` or `[nudge, directions]`; the full step is the last tier. Ride mode shows Nudge, then Directions, then the step (Reveal level skips straight to the step). `validate.mjs` enforces the shape. Done for r45, r122, r80, m37, x02; write hints only from what the step already says, never new facts. Next: add them to more verified guides, and show the tiers outside Ride mode if wanted.
 2. **Spoiler gate by story chapter**, driven by a new `chapter` field on guides. The owner is about 90% through the story, so this is lower value for them.
 3. **More hubs polish:** Eggs, Encounters and Stories hubs reuse the Cars screen but have no hub-specific facets (theme, time of day).
 4. **Atlas map-first layout** and a lighter Layers sheet; split the catalogue out of the main bundle.

@@ -51,7 +51,27 @@
     "The earlier lockbox value range is not given on either page read, so no dollar figure is kept."
    ],
    "note": "Two independent sites (FinalBoss, KeenGamer) agree on location, code and photo requirement."
-  }
+  },
+  "hints": [
+   [
+    "A shop in Watson Bay has a computer worth using.",
+    "Poppers Convenience Store: the employee office behind the shop."
+   ],
+   [
+    "Something is hidden under the water near an air station.",
+    "Dive beneath the yellow buoy west of Mile Zero Air Station and swim through the opening."
+   ],
+   [
+    "The code leads to a cabin by a lake.",
+    "The gated Tallaloko Lakeside Resort, on the western shore of Lake Tallaloko."
+   ],
+   null,
+   [
+    "Something upstairs is locked.",
+    "Climb the stairs in the cabin to the keypad beside the locked door."
+   ],
+   null
+  ]
  },
  "maps": [
   {
