@@ -12,7 +12,7 @@ export function themeCounts(items, doneIds) {
 // ctx: { recent: string[], seen: string[], done: string[], last: item[], near: (item) => metres | null, allItems: item[] }
 export function weightOf(x, ctx) {
   const counts = ctx.counts || themeCounts(ctx.allItems || [], ctx.done || []);
-  let w = x.poi ? 0.35 : 1;
+  let w = x.poi ? 0.06 : 1;
   w *= 0.6 + 1 / (1 + (counts[x.theme] || 0));
   const status = x.verification?.status;
   if (status === 'verified') w *= 1.25; else if (status === 'single-source' || status === 'unconfirmed') w *= 0.8;
@@ -42,7 +42,7 @@ export function whyPicked(x, ctx) {
   const d = ctx.near ? ctx.near(x) : null;
   if (d != null && d < 4000) return (d < 1000 ? Math.round(d / 10) * 10 + ' m' : (d / 1000).toFixed(1) + ' km') + ' from your start point.';
   const counts = themeCounts(ctx.allItems || [], ctx.done || []);
-  if (!counts[x.theme]) return 'You haven’t done anything in ' + x.theme.toLowerCase() + ' yet.';
+  if ((ctx.done || []).length && !counts[x.theme]) return 'You haven’t done anything in ' + x.theme.toLowerCase() + ' yet.';
   if (x.verification?.status === 'verified') return 'Confirmed by independent sources.';
   return 'Something you haven’t opened yet.';
 }

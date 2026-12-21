@@ -15,13 +15,14 @@ test('search understands nicknames and small typos', async ({ page }) => {
   await expect(page.locator('dialog #matches')).toContainText('alien');
 });
 
-test('a guide page lists requirement chips and flags disagreeing sources', async ({ page }) => {
+test('a guide page lists requirement chips and shows a quiet confidence chip', async ({ page }) => {
   await skipIntro(page);
   await act(page, 'allSearch').click();
   await page.locator('#all-search').fill('midnight passenger');
   await page.locator('dialog [data-act^="open:"]').first().click();
   await expect(page.locator('.req-chips .req').first()).toBeVisible();
-  await expect(page.locator('.conflict-line')).toContainText('Sources disagree');
+  await expect(page.locator('.conf-chip')).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('Sources disagree');
   await act(page, 'openSources').click();
   await expect(page.locator('#sources-panel')).toHaveJSProperty('open', true);
 });
