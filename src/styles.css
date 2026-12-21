@@ -368,3 +368,4 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .glyph-tile{box-shadow:inset 0 1px 0 #ffffff14}
 @media (max-width:420px){.title{letter-spacing:-1.4px}}
 .pick-for-you{margin:0 0 14px}.pick-for-you .eyebrow{margin:0 0 8px 2px}.pick-why{color:var(--sea)!important;font-size:12px!important;margin:-2px 0 11px!important;font-weight:650}.discovery-content .row{flex-wrap:nowrap;gap:7px}.discovery-content .row .primary,.discovery-content .row .secondary{min-height:44px;padding:10px 12px;font-size:14px}.discovery-content .row .primary,.discovery-content .row .secondary{white-space:nowrap}
+.discovery-content .row>*{min-width:0}.discovery-content .row .primary,.discovery-content .row .secondary{flex:1 1 auto;padding:10px 8px}.discovery-content .row .icon-button{flex:0 0 42px;min-width:42px;padding:0}
