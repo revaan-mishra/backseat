@@ -1,10 +1,19 @@
+## 21 December 2026 — Releases v1.23.0 to v1.26.0
+
+- **Calmer confidence:** the "Sources disagree on N details" line is gone. Guides show a small status chip (Verified, Sources agree, One source, Unconfirmed) that opens the Sources panel; notes from checking sit there, not on the guide.
+- **One count everywhere:** every item sits in exactly one Library hub, and Saved progress uses the same hubs, so the numbers match. New Weapons and Leads hubs, a cross-hub "What's left to find" list, and fixed car names.
+- **Wardrobe and Scenes rebuilt:** search first, one scrolling chip row, filters tucked into a sheet, photo-led cards, "Show more" instead of pages, a time-of-day filter for scenes and a sticky Store run bar.
+- **Desktop:** a side rail replaces the bottom bar from 900px, wider pages, two-column lists, Pick and Play session side by side.
+- **Content:** 8 more weapon finds, 27 more guides re-checked against their sources, the arcade guide corrected.
+- **Tooling:** pull requests run lint, validate, unit and browser tests; the release script waits for them and stamps the version into `package.json`.
+
 ## 21 December 2026 — Releases v1.11.0 to v1.20.0
 
-- **Library:** Explore now leads with type-first hubs (Cars & vehicles, Easter eggs, Encounters, Side stories, Flamingo cards, Map stops, Outfits), each with a progress ring. The Cars hub lists all 55 cars A to Z with a Found checkbox, region and kind filters, bulk "already found", an alphabet strip and a map view.
+- **Library:** Explore now leads with type-first hubs (Cars & vehicles, Easter eggs, Encounters, Side stories, Flamingo cards, Map stops, Outfits), each with a progress ring. The Cars hub lists all 53 cars A to Z with a Found checkbox, region and kind filters, bulk "already found", an alphabet strip and a map view.
 - **Pick for you:** a weighted, non-repeating suggestion card on Explore; search moved to the header.
 - **Map:** scrolling over a focused map no longer zooms it, and the heavy image filter was replaced with a light overlay.
 - **UI polish:** press and hover feedback, smoother transitions, a nav active indicator.
-- **Content:** 4 more cars, a duplicate lead merged, 55 leads moved onto the six standard themes. The catalogue is now 183 guides and 79 leads.
+- **Content:** 4 more cars, a duplicate lead merged, 53 leads moved onto the six standard themes. The catalogue is now 183 guides and 79 leads.
 
 ## 21 December 2026 — Releases v1.1.0 to v1.9.0
 

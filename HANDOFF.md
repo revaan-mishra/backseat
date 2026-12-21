@@ -2,15 +2,15 @@
 
 Read this first in a fresh session. It says what exists, how to work on it safely, and what is left, in small independently shippable steps.
 
-## State at handoff (21 Dec 2026, release v1.22.0)
+## State at handoff (21 Dec 2026, release v1.26.0)
 
 - **Live:** https://revaan-mishra.github.io/backseat/ (GitHub Pages, source = GitHub Actions). Repo: `revaan-mishra/backseat`, default branch `main`. Every small update ships as its own tagged minor release (`v1.N.0`).
-- **Release in one command:** `RELEASE_PATHS="path ..." scripts/release.sh "message"` (checks, commit, push, PR, merge, next tag, fresh branch). `RELEASE_PATHS` stages only those paths, which matters while research agents write untracked files. Never force-push `main`.
-- **Catalogue:** 183 guides, 79 leads, 187 map stops, 135 outfits, 14 scenes, 2,784 map places. `npm run readme` redraws the README art and stats from the catalogue; `npm run screenshots` retakes the phone screens.
+- **Release in one command:** `RELEASE_PATHS="path ..." scripts/release.sh "message"` (checks, commit, push, PR, waits for the PR checks including browser tests, merge, next tag, fresh branch; it also stamps the version into `package.json`). `RELEASE_PATHS` stages only those paths, which matters while research agents write untracked files. Never force-push `main`.
+- **Catalogue:** 186 guides, 84 leads, 187 map stops, 135 outfits, 14 scenes, 2,784 map places. `npm run readme` redraws the README art and stats from the catalogue; `npm run screenshots` retakes the phone screens.
 - **Explore home:** Pick for you (weighted, non-repeating, `src/lib/pick.js`), Plan a play session, Library tiles, Around me, extra links. Search is a header icon (`allSearch`).
-- **Library (`src/lib/hubs.js`, `hubScreen()` and `libraryTiles()` in `app.js`):** type-first hubs: Cars & vehicles (53), Easter eggs, Encounters, Side stories, Flamingo cards, plus Map stops, Outfits and Atlas tiles. A hub is an A-Z list with a Found checkbox, folded filters, a bulk "already found" action with Undo, an alphabet strip and a "Show on map" layer on the Atlas. Add a hub by adding an entry to `HUBS` (classifier by test function).
-- **Also done:** nickname and typo search, requirement chips, "sources disagree" line, Ride mode (wake lock, read-aloud), progress overview, notes, Score Planner (banks, stores, getaway, loot ledger), Atlas Guides and Banks layers, map fix (scrolling over a focused map no longer zooms it), UI polish pass, README overhaul.
-- **Not done:** tiered hints per step, chapter-based spoiler gate, more weapons, a refresh of the Cars hub kinds (inferred from text, some may be off), Wardrobe and Scenes screens have not had the polish pass. 24 guides are Flamingo cards checked on the map rather than by web pages.
+- **Library (`src/lib/hubs.js`, `hubScreen()` and `libraryTiles()` in `app.js`):** type-first hubs. Every item belongs to exactly one hub (first matching test in `HUBS`): Cars & vehicles (53), Flamingo cards, Weapons, Easter eggs, Encounters, Side stories, Leads, More finds; plus Map stops, Outfits and a cross-hub "What's left to find" list. A hub is an A-Z list with a Found checkbox, folded filters, a bulk "already found" action with Undo, an alphabet strip and a "Show on map" layer. Saved progress uses the same hub assignment (`hubOverview`), so the numbers match the Library. Odd car titles are fixed in `VEHICLE_OVERRIDES`.
+- **Also done:** nickname and typo search, requirement chips, a quiet confidence chip (Verified / Sources agree / One source / Unconfirmed, tapping it opens Sources & reliability), Ride mode (wake lock, read-aloud), progress overview, notes, Score Planner (banks, stores, getaway, loot ledger), Atlas Guides and Banks layers, map fix (scrolling over a focused map no longer zooms it), UI polish pass, README overhaul.
+- **Not done:** tiered hints per step, chapter-based spoiler gate, hub-specific facets (time of day, party), splitting the catalogue out of the main JS bundle, Atlas map-first layout. 24 guides are Flamingo cards checked on the map rather than by web pages. Accessibility and the third-party image default were deliberately left as they are (owner decision, 21 Dec).
 - **Open question:** the owner reported the map looking tinted and markers "moving" after scrolling. Two causes were fixed (wheel hijack, heavy image filter) but the tint was never reproduced; if it returns, ask for browser and device, and a screenshot before and after scrolling.
 
 ## Run it
@@ -19,7 +19,7 @@ Read this first in a fresh session. It says what exists, how to work on it safel
 npm install
 npm run dev          # http://127.0.0.1:5173
 npm run check        # lint + validate + unit tests (what CI runs, minus build)
-npm run e2e          # 18 browser journeys in installed Google Chrome, against a production build
+npm run e2e          # 31 browser journeys in installed Google Chrome, against a production build
 npm run build        # dist/
 ```
 Node 20+. `src/generated/` is built from `content/` by `npm run content` (dev/build do it for you; never edit it).
@@ -52,8 +52,8 @@ Rules are enforced in `scripts/research/lib.mjs`, not by trust: **verified** nee
 
 Open research items:
 - Done 21 Dec: the 10 rejected car patches were redone from pages actually read and applied; the 14 Easter egg candidates were researched (14 guides added); 7 unconfirmed guides were re-checked; 5 robbery entries added (1 guide, 4 leads) with `research/robbery-notes.md`.
-- **Weapons:** not started (Dexerto's wiki returns only navigation text to the fetcher; find other list pages).
-- **Still unchecked:** about 100 guides and leads; list them with `python3 -c` over `src/generated/catalogue.json` where `verification` is missing (27 guides besides the 24 Flamingos cards, which were checked structurally, plus 57 of 63 leads). Use `unconfirmed` guides first: dis-easter-egg-066/099/145, field-arcade-002, p4-clothing-pickups-042, p4-random-event-235/382.
+- **Weapons:** 13 finds exist (Weapons hub). More can be added the same way.
+- **Checking state (21 Dec):** every guide and lead except the 24 Flamingo cards has a verification status. Still `unconfirmed`: dis-easter-egg-066, dis-easter-egg-145, p4-hunting-023, r104 and one more; r131 and r132 patches were rejected twice for citing unread pages (redo them with pages actually read). Single-source guides can be re-run through the same patch flow.
 
 ## What is next (small, independently shippable)
 
@@ -62,8 +62,8 @@ Each step: edit, `npm run check` and `npm run e2e`, look at it at 390px width, t
 1. **Tiered hints per step** (Nudge, Directions, Exact spot, Answer). Needs an optional `hints` field per step in `content/guides`; start with verified guides.
 2. **Spoiler gate by story chapter**, driven by a new `chapter` field on guides. The owner is about 90% through the story, so this is lower value for them.
 3. **More hubs polish:** Eggs, Encounters and Stories hubs reuse the Cars screen but have no hub-specific facets (theme, time of day).
-4. **Polish Wardrobe and Scenes** the way Explore and Cars were polished (row density, progress, empty states).
-5. **More research** (always Haiku agents, see below): weapons, remaining unchecked leads, the Buckingham Swift car (sources disagreed and gave no trigger).
+4. **Atlas map-first layout** and a lighter Layers sheet; split the catalogue out of the main bundle.
+5. **More research** (always Haiku agents, see below): more weapons, single-source re-checks, the Buckingham Swift (sources call it a helicopter, no trigger found).
 
 ## Lessons that cost time (do not repeat)
 
