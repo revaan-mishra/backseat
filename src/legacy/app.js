@@ -4,6 +4,7 @@ import {prepChips,sortChips} from '../lib/chips.js';
 import {progressOverview} from '../lib/progress.js';
 import {TARGET_KINDS,classifyTarget,targetsByKind,getaway,changeLoot,atRisk,depositCash,sellGoods,emptyLoot,freshLook} from '../lib/score.js';
 import {ATLAS_WIDTH,ATLAS_HEIGHT,ATLAS_M_PER_UNIT,dist,relative,fullBearing} from '../lib/geo.js';
+import {choose,whyPicked,pushRecent} from '../lib/pick.js';
 import {createPlaceIndex} from '../lib/places.js';
 import {createPlanner} from '../lib/planner.js';
 import {createStoreResolver} from '../lib/stores.js';
@@ -31,7 +32,7 @@ function save(){try{localStorage.setItem('backseat3',JSON.stringify(state));stor
 function has(k,id){return state[k].includes(id)}
 function toggle(k,id){state[k]=has(k,id)?state[k].filter(x=>x!==id):[...state[k],id];save()}
 function markSteps(id,i){let s=state.steps[id]||[];state.steps[id]=s.includes(i)?s.filter(x=>x!==i):[...s,i];save()}
-let tab='Explore',view='list',detail=null,query={Explore:'',Wardrobe:''},shelf='Saved',showFilters=false,catalogScope='All',modeRide=false,uploadTarget=null,restoreScroll=0,sortFits='Curated',explorePage='home',surpriseId=null,surpriseHistory=[];
+let tab='Explore',view='list',detail=null,query={Explore:'',Wardrobe:''},shelf='Saved',showFilters=false,catalogScope='All',modeRide=false,uploadTarget=null,restoreScroll=0,sortFits='Curated',explorePage='home',surpriseId=null,pickWhy='';
 const MAIN=$('#main');
 const icons={
  Explore:'<path d="m21 3-6.8 17-3.1-7.2L4 9.8 21 3Z"/><path d="M11 13l4-4"/>',
@@ -221,16 +222,22 @@ function collectionRoutes(scope){
  return D.routes.filter(r=>r.category===scope)
 }
 function mappedDiscovery(r){if(!r)return false;const m=D.questMaps[r.id]?.[0];const p=m&&indexPlaces.get(m.id);return !r.reference&&p&&!m.conflict&&['point','landmark'].includes(m.kind)&&!placeStatus(p)&&!has('hidden',r.id)&&!has('done',r.id)}
-function chooseSurprise(){
- const pool=D.routes.filter(mappedDiscovery).filter(r=>!r.conditional&&!['Underwater','Flamingos'].includes(r.category)&&!/return days later|final ritual|several days|multi.day/i.test(r.clock));
- if(!pool.length)return null;
- let eligible=pool.filter(r=>!surpriseHistory.includes(r.id)&&!has('seen',r.id));if(!eligible.length)eligible=pool.filter(r=>!surpriseHistory.includes(r.id));if(!eligible.length){surpriseHistory=[];eligible=pool.filter(r=>r.id!==surpriseId);if(!eligible.length)eligible=pool;}
- const old=byId[surpriseId];const diverse=old?eligible.filter(r=>r.theme!==old.theme):eligible;if(diverse.length)eligible=diverse;
- const picked=eligible[Math.floor(Math.random()*eligible.length)];surpriseHistory.push(picked.id);return picked.id
+function shownRecent(){try{return JSON.parse(localStorage.getItem('backseat-shown')||'[]').filter(id=>byId[id])}catch{return []}}
+function pickContext(){
+ const recent=shownRecent(),from=state.base?indexPlaces.get(state.base):null;
+ return {recent,seen:state.seen,done:state.done,allItems:[...D.routes,...D.pois],last:recent.slice(-3).map(id=>byId[id]).filter(Boolean),near:from?x=>{const q=sessionPoint(x);return q?dist(from,q):null}:null};
 }
-function discoveryCard(r){
+function chooseSurprise(){
+ const pool=[...D.routes,...D.pois].filter(mappedDiscovery).filter(r=>!r.conditional&&!['Underwater','Flamingos'].includes(r.category)&&!/return days later|final ritual|several days|multi.day/i.test(r.clock||''));
+ const ctx=pickContext(),picked=choose(pool,ctx);
+ if(!picked)return null;
+ pickWhy=whyPicked(picked,ctx);
+ try{localStorage.setItem('backseat-shown',JSON.stringify(pushRecent(ctx.recent,picked.id)))}catch{}
+ return picked.id
+}
+function discoveryCard(r,why,another){
  const m=D.questMaps[r.id]?.[0],p=m&&indexPlaces.get(m.id),loc=p?.area||r.region,css=p?'--map-x:'+Math.max(0,Math.min(100,p.x/ATLAS_WIDTH*100))+'%;--map-y:'+Math.max(0,Math.min(100,p.y/ATLAS_HEIGHT*100))+'%':'';
- return '<article class="discovery-feature"><div class="discovery-art" style="'+css+'"><span>'+svg(r.theme)+'</span><small>'+h(r.category||r.theme)+'</small></div><div class="discovery-content"><div class="discovery-location">'+h(loc)+' · ~'+r.minutes+' min · '+h(m?mapQuality(m):'No pin')+'</div><h3>'+h(r.title)+'</h3><p>'+h(state.level==='Discover'?r.theme:r.hook)+'</p><div class="row">'+b('open:'+r.id,'View guide →','primary')+bookmark(r.id)+'</div></div></article>'
+ return '<article class="discovery-feature"><div class="discovery-art" style="'+css+'"><span>'+svg(r.theme)+'</span><small>'+h(r.category||r.theme)+'</small></div><div class="discovery-content"><div class="discovery-location">'+h(loc)+' · ~'+r.minutes+' min · '+h(m?mapQuality(m):'No pin')+'</div><h3>'+h(r.title)+'</h3><p>'+h(state.level==='Discover'?r.theme:r.hook)+'</p>'+(why?'<p class="pick-why">'+h(why)+'</p>':'')+'<div class="row">'+b('open:'+r.id,r.steps?'Start →':'Open →','primary')+(another?b('shuffle','Another ↻','secondary'):'')+bookmark(r.id)+'</div></div></article>'
 }
 function exploreHome(){
  const active=byId[state.active],activeCount=active?(state.steps[active.id]||[]).length:0;
@@ -245,14 +252,12 @@ function exploreHome(){
   ['atlasHome','Look at the map','map','Browse every place on the Atlas',gaz.length.toLocaleString()+' places']
  ];
  let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' guides · '+D.pois.length+' map stops</span></div>';
- out+=b('allSearch',svg('Explore')+'<span>Search guides, places and looks</span>','home-searchbtn');
+ out+=pick?'<div class="pick-for-you"><div class="eyebrow">Pick for you</div>'+discoveryCard(pick,pickWhy,true)+'</div>':'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
  out+='<div class="home-launch single">'+sessionEntry()+'</div>';
  if(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
  out+=section('What are you after?',b('catalog:All','Browse all '+allRoutes.length+' →','textbtn'))+'<div class="home-collections intents">'+intents.map(([act,label,icon,desc,count])=>b(act,'<span class="collection-icon">'+svg(icon)+'</span><span class="collection-copy"><strong>'+h(label)+'</strong><small>'+h(desc)+'</small><span>'+h(count)+'</span></span><em>›</em>','home-collection')).join('')+'</div>';
  out+='<div id="around19">'+around()+'</div>';
- out+=section('Surprise me',pick?b('shuffle','Show another ↻','textbtn'):'');
- out+=pick?discoveryCard(pick):'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
- out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+b('scoreOpen','<strong>Score planner</strong><span>Banks, stores and getaways →</span>','home-more-link')+'</div></div>';return out
+  out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+b('scoreOpen','<strong>Score planner</strong><span>Banks, stores and getaways →</span>','home-more-link')+'</div></div>';return out
 }
 function filterSummary(p){return [['mode','Type'],['theme','Theme'],['minutes','Duration'],['clock','Time'],['party','Character'],['region','Region']].filter(([k])=>p[k]!=='All').map(([k,label])=>[k,label+': '+(k==='minutes'?'≤'+p[k]+' min':p[k])])}
 function exploreBrowse(){
