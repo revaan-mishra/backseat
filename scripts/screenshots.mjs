@@ -18,6 +18,12 @@ try {
   await page.locator('#firstRide [data-act="intro:skip"]').first().click();
   await wait(400);
   await shot('explore');
+  await act('hub:Cars').click();
+  await startsWith('hubFound:').click();
+  await wait(300);
+  await page.evaluate(() => document.querySelector('#toast')?.classList.remove('show'));
+  await shot('cars');
+  await act('exploreHome').click();
 
   await act('allSearch').click();
   await page.locator('#all-search').fill('midnight passenger');

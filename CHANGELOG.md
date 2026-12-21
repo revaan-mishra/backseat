@@ -1,3 +1,11 @@
+## 21 December 2026 — Releases v1.11.0 to v1.20.0
+
+- **Library:** Explore now leads with type-first hubs (Cars & vehicles, Easter eggs, Encounters, Side stories, Flamingo cards, Map stops, Outfits), each with a progress ring. The Cars hub lists all 55 cars A to Z with a Found checkbox, region and kind filters, bulk "already found", an alphabet strip and a map view.
+- **Pick for you:** a weighted, non-repeating suggestion card on Explore; search moved to the header.
+- **Map:** scrolling over a focused map no longer zooms it, and the heavy image filter was replaced with a light overlay.
+- **UI polish:** press and hover feedback, smoother transitions, a nav active indicator.
+- **Content:** 4 more cars, a duplicate lead merged, 55 leads moved onto the six standard themes. The catalogue is now 183 guides and 79 leads.
+
 ## 21 December 2026 — Releases v1.1.0 to v1.9.0
 
 - **v1.1.0:** nickname and typo search; an "I've already done all of these" action with Undo; requirement chips and a "sources disagree" line on guides; Atlas Guides and Banks layers, nearest-first from your start point; Ride mode with a screen wake lock, larger text and optional read-aloud; progress overview, personal notes, named plan options with an elapsed timer; the Score Planner; 14 Easter egg guides, robbery entries, and 10 car guides re-verified.
