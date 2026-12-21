@@ -28,12 +28,12 @@ test('a guide page lists requirement chips and flags disagreeing sources', async
 
 test('bulk "already done" marks a whole group and Undo restores it', async ({ page }) => {
   await skipIntro(page);
-  await act(page, 'catalog:Collectibles').click();
-  const bulk = page.locator('[data-act^="bulkDone:"]').first();
+  await act(page, 'hub:Cars').click();
+  const bulk = page.locator('[data-act^="hubBulk:"]').first();
   await expect(bulk).toBeVisible();
   await bulk.click();
   await page.locator('dialog [data-yes]').click();
-  await expect(page.locator('#toast')).toContainText('marked done');
+  await expect(page.locator('#toast')).toContainText('marked found');
   expect((await stored(page)).done.length).toBeGreaterThan(5);
   await act(page, 'undo19').click();
   expect((await stored(page)).done.length).toBe(0);
@@ -135,4 +135,34 @@ test('plain scrolling over a focused map scrolls the page; only pinch or ctrl-sc
   expect(await plane.evaluate(e => e.style.transform)).toBe(before);
   await box.evaluate(e => e.dispatchEvent(new WheelEvent('wheel', { deltaY: -120, ctrlKey: true, bubbles: true, cancelable: true })));
   await expect.poll(() => plane.evaluate(e => e.style.transform)).not.toBe(before);
+});
+
+test('Library: find a car in two taps, tick Found, filter and clear', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'hub:Cars').click();
+  await expect(page.locator('main h1')).toContainText('Cars');
+  expect(await page.locator('.hub-row').count()).toBeGreaterThan(40);
+  await expect(page.locator('.hub-row').filter({ hasText: 'Infernus' }).first()).toBeVisible();
+  const first = page.locator('[data-act^="hubFound:"]').first();
+  await first.click();
+  await expect(page.locator('.hub-sub')).toContainText('1 of');
+  expect((await stored(page)).done.length).toBe(1);
+  await act(page, 'hubMissing').click();
+  await expect(page.locator('.hub-row.found')).toHaveCount(0);
+  await act(page, 'hubRegion:Capri').click();
+  const n = await page.locator('.hub-row').count();
+  expect(n).toBeGreaterThan(0);
+  expect(n).toBeLessThan(40);
+  await act(page, 'hubClear').first().click();
+  expect(await page.locator('.hub-row').count()).toBeGreaterThan(40 - 1);
+});
+
+test('Library hub: Back returns to Explore and the map button opens the Atlas', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'hub:Cards').click();
+  await act(page, 'exploreHome').click();
+  await expect(page.locator('.library')).toBeVisible();
+  await act(page, 'hub:Cars').click();
+  await act(page, 'hubMap:Cars').click();
+  await expect(page.locator('[data-navmap]').first()).toBeVisible();
 });
