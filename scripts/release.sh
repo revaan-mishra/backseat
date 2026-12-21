@@ -12,9 +12,7 @@ npm run check
 # Set RELEASE_PATHS="README.md docs" to release only those paths (useful while other files are still changing).
 if [ -n "${RELEASE_PATHS:-}" ]; then git add $RELEASE_PATHS; else git add -A; fi
 if ! git diff --cached --quiet; then
-  git commit -q -m "$msg
-
-Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+  git commit -q -m "$msg"
 fi
 git push -q -u origin "$branch"
 
