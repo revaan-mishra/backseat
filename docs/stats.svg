@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Catalogue size: 182 guides, 77 leads, 187 map stops, 2784 atlas places, 135 outfit recipes, 119 verified guides">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Catalogue size: 182 guides, 76 leads, 187 map stops, 2784 atlas places, 135 outfit recipes, 119 verified guides">
 <style>
  .n{font-family:Georgia, 'Times New Roman', serif;fill:#fcf4e5;font-size:50px}
  .k{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#aebdc0;font-size:12px;letter-spacing:2.2px}
@@ -15,7 +15,7 @@
  <rect class="bar" style="animation-delay:0.4s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
 <g transform="translate(204,0)"><g class="tile" style="animation-delay:0.12s">
  <rect x="0" y="0" width="192" height="150" rx="18" fill="#18292d" stroke="#31464a"/>
- <text class="n" x="22" y="84">77</text>
+ <text class="n" x="22" y="84">76</text>
  <text class="k" x="22" y="112">LEADS</text>
  <rect class="bar" style="animation-delay:0.52s" x="22" y="126" width="48" height="4" rx="2" fill="#f7bd87"/></g></g>
 <g transform="translate(408,0)"><g class="tile" style="animation-delay:0.24s">
