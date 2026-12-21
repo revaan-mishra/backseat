@@ -1,0 +1,58 @@
+{
+ "slug": "typhoon-squalo-washington-beach",
+ "group": "guide",
+ "title": "Typhoon Squalo",
+ "hook": "An Ultimate Edition boat that shows up in Washington Beach late in the story.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Ultimate Edition reward (boat)",
+ "mode": "Free roam",
+ "region": "Vice Beach",
+ "minutes": 10,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Washington Beach, Vice Beach. The boat is docked there during Chapter 4.",
+ "prep": "You need the Ultimate Edition. The boat only appears from Chapter 4.",
+ "steps": [
+  "Reach Chapter 4 of the story; the boat is not there before that.",
+  "Go to Washington Beach in Vice Beach.",
+  "Find the boat docked there and board it.",
+  "Claim it by sitting in the driver's seat.",
+  "Optionally, take the explosive-weapons crate that is aboard."
+ ],
+ "finish": "The Typhoon Squalo is claimed for your garage.",
+ "retry": "If you are still in Chapter 3, come back later. If the boat is missing, look around the Washington Beach docks.",
+ "spoiler": "",
+ "certainty": "Two guides agree on the Ultimate Edition and Chapter 4; they disagree on whether it stays after Chapter 4",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+  "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {
+   "summary": "Both pages put the boat docked at Washington Beach, Vice Beach. Neither gives a canal or a landmark.",
+   "urls": ["https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/", "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"]
+  },
+  "trigger": {
+   "summary": "Both say it is an Ultimate Edition exclusive that appears during Chapter 4.",
+   "urls": ["https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/", "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "One page says the boat persists in Washington Beach after the story, while the other says it is not available after Chapter 4.",
+   "The boat is spelled Shizu on one page and Shitzu on the other; the name is otherwise the same.",
+   "The explosive-weapons crate aboard the boat is mentioned only by one page.",
+   "Neither page I read gives the exact dock or landmark inside Washington Beach; the pin is left empty for that reason."
+  ],
+  "note": "Both readable sources are guide sites; no canal or hotel landmark is taken from any unread or blocked page."
+ }
+}
