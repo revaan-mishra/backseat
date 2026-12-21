@@ -122,3 +122,17 @@ test('Atlas offers "Plan a score here" on banks only, and Back returns step by s
   await act(page, 'scoreClose').click();
   await expect(page.locator('h1.headline')).toContainText('Druthers State Bank');   // back to where you came from
 });
+
+test('plain scrolling over a focused map scrolls the page; only pinch or ctrl-scroll zooms', async ({ page }) => {
+  await skipIntro(page);
+  await act(page, 'tab:Atlas').click();
+  const box = page.locator('[data-navmap]').first();
+  await box.focus();
+  const plane = box.locator('.navmap-plane');
+  const before = await plane.evaluate(e => e.style.transform);
+  const prevented = await box.evaluate(e => { const ev = new WheelEvent('wheel', { deltaY: -120, bubbles: true, cancelable: true }); e.dispatchEvent(ev); return ev.defaultPrevented });
+  expect(prevented).toBe(false);
+  expect(await plane.evaluate(e => e.style.transform)).toBe(before);
+  await box.evaluate(e => e.dispatchEvent(new WheelEvent('wheel', { deltaY: -120, ctrlKey: true, bubbles: true, cancelable: true })));
+  await expect.poll(() => plane.evaluate(e => e.style.transform)).not.toBe(before);
+});

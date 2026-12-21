@@ -681,7 +681,7 @@ function mountNavigationMaps(){
   clusterList.addEventListener('click',e=>{if(e.target.closest('[data-group-close]'))clusterList.hidden=true});
   let frame=0;
   function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;if(box.isConnected)draw()})}
-  box.addEventListener('wheel',e=>{if(!e.ctrlKey&&document.activeElement!==box)return;e.preventDefault();const r=box.getBoundingClientRect();zoom(cam.z*Math.exp(-e.deltaY*.002),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  box.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const r=box.getBoundingClientRect();zoom(cam.z*Math.exp(-e.deltaY*.002),e.clientX-r.left,e.clientY-r.top)},{passive:false});
   box.addEventListener('dblclick',e=>{if(e.target.closest('button'))return;const r=box.getBoundingClientRect();zoom(cam.z*1.8,e.clientX-r.left,e.clientY-r.top)});
   box.addEventListener('pointerdown',e=>{if(e.target.closest('.navmap-controls,.pin-preview'))return;dragged=false;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});last=null});
   box.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;const prev=pointers.get(e.pointerId);if(!dragged&&pointers.size===1&&Math.hypot(e.clientX-prev.x,e.clientY-prev.y)<5)return;box.setPointerCapture?.(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pointers.size===2){const [a,b]=[...pointers.values()],d=Math.hypot(a.x-b.x,a.y-b.y);if(last){const r=box.getBoundingClientRect();zoom(cam.z*d/last,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);dragged=true}last=d;}else if(Math.abs(e.clientX-prev.x)+Math.abs(e.clientY-prev.y)>0){cam.x-=(e.clientX-prev.x)/cam.z;cam.y-=(e.clientY-prev.y)/cam.z;dragged=true;schedule()}});
