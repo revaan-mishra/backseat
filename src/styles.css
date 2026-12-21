@@ -466,3 +466,8 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
  .home-top .pick-for-you .discovery-card,.home-top .pick-for-you>article{flex:1}
  .detail-wrap{max-width:760px}
 }
+/* Tap targets: 44px minimum (review quick win) */
+#nav button{min-height:48px}
+.quick-tools .textbtn,.segment button{min-height:44px}
+.detail-wrap .textbtn{min-height:44px}
+h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
