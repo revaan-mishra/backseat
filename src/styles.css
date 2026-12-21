@@ -371,9 +371,9 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .discovery-content .row>*{min-width:0}.discovery-content .row .primary,.discovery-content .row .secondary{flex:1 1 auto;padding:10px 8px}.discovery-content .row .icon-button{flex:0 0 42px;min-width:42px;padding:0}
 
 /* Library: type-first hubs */
-.library{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:560px){.library{grid-template-columns:1fr 1fr}}
-@media(min-width:900px){.library{grid-template-columns:repeat(3,1fr)}}
+.library{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+@media(min-width:900px){.library{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:559px){.lib-tile{flex-direction:column;align-items:flex-start;gap:10px;padding:13px;min-height:0}.lib-copy small{display:none}.lib-copy strong{font-size:15px}}
 .lib-tile{display:flex;align-items:center;gap:14px;text-align:left;padding:14px;border:1px solid var(--border);border-radius:18px;background:var(--panel);color:var(--ivory);min-height:84px}
 .lib-ring{position:relative;display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;color:var(--accent,#b5e2d4)}
 .lib-ring .ring{position:absolute;inset:-1px;width:48px;height:48px}
@@ -384,7 +384,7 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .lib-tile:nth-child(1) .lib-count{color:#f7bd87}.lib-tile:nth-child(2) .lib-count{color:#c9b4ff}.lib-tile:nth-child(3) .lib-count{color:#b5e2d4}.lib-tile:nth-child(4) .lib-count{color:#ff9f80}.lib-tile:nth-child(5) .lib-count{color:#ff8fb1}.lib-tile:nth-child(6) .lib-count{color:#9fd0e8}.lib-tile:nth-child(7) .lib-count{color:#ffb3c7}
 @media (prefers-reduced-motion:no-preference){.lib-tile{animation:lib-in .45s ease-out both;animation-delay:calc(var(--i,0)*55ms)}@keyframes lib-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
 .hub-head{position:sticky;top:calc(65px + env(safe-area-inset-top,0px));z-index:6;margin:0 -18px 6px;padding:12px 18px 10px;background:#101c20f2;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff10}
-.hub-title{display:flex;align-items:center;gap:14px}.hub-title .title{font-size:32px;margin:0}.hub-title .eyebrow{margin:0 0 2px}
+.hub-title{display:flex;align-items:center;gap:14px}.hub-title .title{font-size:28px;margin:0}.hub-title .eyebrow{margin:0 0 2px}
 .hub-progress{height:5px;border-radius:5px;background:#ffffff14;overflow:hidden;margin:12px 0 8px}.hub-progress div{height:100%;border-radius:5px;background:var(--accent);transition:width .5s cubic-bezier(.2,.8,.2,1)}
 .hub-sub{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted)}.hub-sub strong{color:var(--ivory)}.hub-sub .smallbtn svg{width:16px;height:16px}
 .hub-filters{margin:6px 0 4px}.hub-filters .chip.clear{color:var(--sun);border-color:#ff835d66}.hub-filters .count{margin-left:auto;padding-left:8px;white-space:nowrap}
@@ -404,3 +404,6 @@ button{transition:background-color .16s,color .16s,border-color .16s,opacity .16
 .alpha-strip{position:fixed;right:max(2px,calc((100vw - 960px)/2));top:50%;transform:translateY(-50%);z-index:8;display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 1px;font-size:10px;font-weight:800;max-height:60dvh;overflow:hidden}
 .alpha-strip a{color:var(--accent,var(--sea));text-decoration:none;min-width:22px;min-height:18px;display:grid;place-items:center;border-radius:6px}.alpha-strip a:active{background:#ffffff1a}
 .explore-home~.alpha-strip{display:none}
+
+.hub-filters{border:0;padding:0;margin:6px 0 4px;background:none}.hub-filters summary{display:flex;align-items:center;justify-content:space-between;list-style:none;min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:13px;background:var(--panel);font-size:14px}.hub-filters summary::-webkit-details-marker{display:none}.hub-filters summary span{color:var(--muted);font-weight:500;font-size:12px}.hub-filters summary:after{content:"▾";color:var(--muted);margin-left:8px}.hub-filters[open] summary:after{content:"▴"}.hub-filters .chipbar{margin:8px 0 0}
+.map-cluster{min-width:40px;min-height:40px}
