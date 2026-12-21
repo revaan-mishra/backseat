@@ -1,0 +1,55 @@
+{
+ "slug": "clunker-556-brooks-boatworks",
+ "group": "guide",
+ "title": "The Clunker 556 at Brooks Boatworks",
+ "hook": "A unique 556 rifle waits in a small office at a Port Gellhorn boatworks, reached during an illegal operation.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Weapon find",
+ "mode": "Free roam", "region": "Port Gellhorn", "minutes": 15, "clock": "Any", "party": "Either",
+ "anchor": "Brooks Boatworks in Port Gellhorn, in the small second-floor office on the east side.",
+ "prep": "Available through the illegal operation or robbery opportunity at Brooks Boatworks.",
+ "steps": [
+  "Start the illegal operation or robbery opportunity at Brooks Boatworks in Port Gellhorn.",
+  "Go to the second floor of the building.",
+  "Enter the small office on the east side.",
+  "Take the Clunker 556 rifle."
+ ],
+ "finish": "You have the Clunker 556, a unique variant.",
+ "retry": "It is tied to the operation at Brooks Boatworks; if the operation is not offered, check again later.",
+ "spoiler": "",
+ "certainty": "Two sites agree on Brooks Boatworks and the rifle; they name the trigger differently.",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+  "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+ ],
+ "pins": [{"id": "L322", "label": "Dry Dock, Port Gellhorn, orientation only: Brooks Boatworks is in the same port", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the Clunker 556 at Brooks Boatworks in Port Gellhorn.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "games.gg lists it as an Illegal Operation reward; PowerPyx lists it as a robbery opportunity, and both say the gun is free.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "games.gg calls the trigger an Illegal Operation, while PowerPyx calls it a robbery opportunity.",
+   "The exact floor and room differ in detail: PowerPyx gives the second floor east side, games.gg gives only the boatworks."
+  ],
+  "note": "Two independent sites agree on place; the trigger wording differs."
+ }
+}

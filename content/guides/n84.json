@@ -1,0 +1,62 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n84",
+  "title": "The Gun Nut SMS-01 in a Key Lento beach house",
+  "theme": "Hidden places",
+  "region": "Key Lento",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A sniper rifle is left on a kitchen counter in a beach house, but getting in means dealing with an armed homeowner.",
+  "anchor": "A beach house in south-east Key Lento, near The Wonder Whale shop.",
+  "prep": "A way to get into the house; expect an armed homeowner.",
+  "steps": [
+   "Go to the beach house in south-east Key Lento, near The Wonder Whale shop.",
+   "Use the Break Open option to enter the house.",
+   "Deal with the armed homeowner.",
+   "Take the weapon case from the kitchen counter."
+  ],
+  "finish": "You have the Gun Nut SMS-01, a unique sniper rifle.",
+  "retry": "The second source places the rifle at a rooftop easter egg in Washington Beach, so check both places if the house is empty.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "One source places it in a Key Lento beach house; the other places it at a Washington Beach rooftop.",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "Keengamer places the Gun Nut SMS-01 in a Key Lento beach house, while PowerPyx places it at a Washington Beach rooftop easter egg.",
+    "PowerPyx ties the rifle to a drug-deal easter egg, while Keengamer describes a house entry with an armed homeowner."
+   ],
+   "note": "Two independent sites that disagree on both place and trigger, so this stays a lead."
+  },
+  "reference": true
+ },
+ "maps": [
+  {
+   "id": "L332",
+   "label": "Wonder Whale, Key Lento: the shop the house is next to",
+   "kind": "landmark",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "community landmark",
+   "sourceKey": "L332",
+   "near": "L332"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}

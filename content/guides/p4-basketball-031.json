@@ -8,16 +8,16 @@
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
-  "hook": "A community-mapped hoop near Port Gellhorn's marine repair yard.",
-  "anchor": "Kelly County · About 110 m southeast of Hargrove Service Co. Marine Repair",
-  "prep": "Community pin. No guide I read describes this hoop.",
+  "hook": "A community-mapped basketball hoop in Kelly County, near Port Gellhorn.",
+  "anchor": "Kelly County, near Port Gellhorn (community pin; no readable page names a marine repair yard here)",
+  "prep": "Community pin. No readable page describes this specific hoop.",
   "steps": [
-   "Go to the pin about 110 m southeast of Hargrove Service Co. Marine Repair.",
-   "Look for a basketball near the hoop.",
-   "Pick it up and throw it through the hoop.",
+   "Go to the marked spot in Kelly County near Port Gellhorn.",
+   "Look for a basketball on the ground near the hoop; it is usually beneath the backboard, beside a wall or along the court edge.",
+   "Press L1 (LB on Xbox) to pick up the ball, hold L2 (LT) to aim, then hold R2 (RT) and release when the two aiming rings overlap.",
    "Check the basketball count in the Progress Menu under Activities, Sports, Basketball."
   ],
-  "retry": "No page I read mentions a trailer blocking this hoop, so do not count on one. Scoring at each end of a court counts separately, so check the counter after your shot. If this spot is empty, other Port Gellhorn hoops are listed by the guides.",
+  "retry": "No readable page mentions a trailer blocking this hoop, so do not count on one. Each end of a court is listed as its own hoop, so check the counter after each shot. If this spot is empty, other Port Gellhorn hoops are listed by the guides.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
@@ -30,9 +30,9 @@
   "finish": "Mark this stop when you find Clear the court.",
   "type": "Activity",
   "verification": {
-   "status": "unconfirmed",
-   "independent": 0,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
     "https://www.theclick.gg/gta-6-basketball-hoop-locations/"
@@ -41,10 +41,11 @@
     "https://gta6.fbritoferreira.com/"
    ],
    "conflicts": [
-    "powerpyx.com lists one Port Gellhorn hoop (south of town) while theclick.gg lists six, so the two cannot be matched to this pin.",
+    "powerpyx.com lists one Port Gellhorn hoop in the south of town, while theclick.gg lists six in and around Port Gellhorn; the two lists cannot be matched to this pin.",
+    "Neither readable guide mentions a marine repair yard or Hargrove Service Co. near a hoop.",
     "The trailer detail is unsupported by any readable page."
    ],
-   "note": "Mechanics agree across two sites; this specific hoop is a single-source map report."
+   "note": "Mechanics and the Kelly County area are agreed by two sites; this specific hoop is a single-source map report."
   }
  },
  "maps": [

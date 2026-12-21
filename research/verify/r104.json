@@ -1,38 +1,51 @@
 {
  "id": "r104",
  "set": {
-  "anchor": "The sunken BURG research station offshore, beyond the southwest base or west of Mile Zero Air Station; a yellow buoy marks the spot.",
+  "anchor": "Offshore: the sunken BURG station is reported west of Mile Zero Air Station under a yellow buoy. games.gg places a different dive spot, Belpoint Strait, and calls the exact station location unconfirmed.",
   "steps": [
-   "Get scuba gear and a boat, then head offshore to the sunken BURG station marked by a yellow buoy.",
-   "Dive under the buoy and swim into the station; the laptop is in the central room.",
-   "On the laptop, open Zanda Burg's email and take a photo when the game asks.",
-   "Open the safe on the shelf using the code in the spoiler to take the meteorite.",
-   "Confirm the photo before travelling to the Evergreen Cabin on the west bank of Lake Tallaloko."
-  ],
-  "retry": "Reading the email alone may not count; confirm the photo before travelling. The station is offshore, not inland.",
-  "finish": "A meteorite shard to sell, and the photo needed for the cabin door clue.",
-  "spoiler": "The safe code is 80085; it holds a meteorite you can sell. The photo of Zanda's email is one of two clues for the Lake Tallaloko cabin door."
+   "Get scuba gear and a boat, then head offshore to the reported sunken BURG station.",
+   "Dive down to the facility and look for the computer inside."
+  ]
  },
- "addSources": ["https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"],
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/"
+ ],
  "changes": [
-  "The station is offshore and marked by a yellow buoy west of Mile Zero Air Station per xboxplay; gtaside places it past the southwest military base, so the reference point is disputed.",
-  "The Goose Key pin is not supported by either page: gtaside says the page does not place it on Goose Key and xboxplay places it in Mariana County.",
-  "The laptop email and photo step is from gtaside only; xboxplay does not mention it.",
-  "The safe code 80085 and the meteorite reward are from both pages."
+  "The safe code is removed from the spoiler: it appears only in search snippets, not on any page read, so no read page supports it.",
+  "Steps no longer mention the laptop's email or the Goose Key location: games.gg, the second page read, says nothing about Zanda Burg's email or a photo, and does not place the station on Goose Key.",
+  "The anchor now says games.gg names a different spot (Belpoint Strait) and calls the station location unconfirmed, so the two read pages disagree on where it is.",
+  "The photo trigger and the meteorite reward remain on gtaside.com only; the second read page does not confirm either."
  ],
  "evidence": {
-  "location": {"summary": "Both pages describe a sunken BURG station offshore, reached by boat with scuba gear, on the south-west side of the map.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"]},
-  "trigger": {"summary": "Only gtaside describes the laptop email and photo trigger; xboxplay describes the safe and the meteorite, but not the photo.", "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]}
+  "location": {
+   "summary": "xboxplay.games places the station west of Mile Zero Air Station under a yellow buoy; games.gg names a different dive spot at Belpoint Strait and says the station location is unconfirmed. The two pages disagree.",
+   "urls": [
+    "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/"
+   ]
+  },
+  "trigger": {
+   "summary": "Only gtaside.com describes the laptop and photo trigger. games.gg and xboxplay do not confirm it.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/"
+   ]
+  }
  },
  "verification": {
-  "read": ["https://gtaside.com/tips/gta6/easter-eggs/", "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"],
-  "unreadable": [],
+  "read": [
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/"
+  ],
+  "unreadable": [
+   "https://www.magicgameworld.com/?p=151861 (blocked host; search snippet only)"
+  ],
   "sharedOrigin": false,
   "conflicts": [
-   "gtaside places the station past the southwest military base; xboxplay places it west of Mile Zero Air Station, under a yellow buoy.",
-   "The laptop photo trigger is on gtaside only; xboxplay mentions a computer reading Facility 5 and no photo.",
-   "The Goose Key pin does not match either page; xboxplay says Mariana County and gtaside does not place it on Goose Key."
+   "games.gg places the dive spot at Belpoint Strait and says the station location is unconfirmed, while xboxplay places it west of Mile Zero Air Station under a yellow buoy.",
+   "The safe code 80085 appears only in search snippets and is not on any read page, so it was removed.",
+   "The laptop email and photo trigger are on gtaside.com only; games.gg does not mention them."
   ],
-  "note": "The two read pages are independent; the photo trigger is not yet confirmed by a second site."
+  "note": "Still single-source for the trigger. The location is contested between two readable pages, so the item is not verified."
  }
 }

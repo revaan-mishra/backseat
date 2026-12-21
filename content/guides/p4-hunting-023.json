@@ -8,21 +8,23 @@
   "minutes": 15,
   "clock": "Any",
   "party": "Either",
-  "hook": "Look for a rare pale alligator in wetland water.",
-  "anchor": "Mariana County · About 450 m northeast of Cottonmouth Lake",
+  "hook": "Look for a rare pale alligator in Leonida's wetland water.",
+  "anchor": "Leonida wetlands (general); a Mariana County fan-map spot near US-82 is unconfirmed",
   "prep": "A rare variant, so a sighting is possible but never guaranteed. Keep your distance, as it is dangerous up close.",
   "steps": [
-   "Go to the pin about 450 m northeast of Cottonmouth Lake in Mariana County; this spot comes from a community map report that no guide I read confirms.",
+   "Go to a Leonida wetland; one fan-map entry marks a spot near US-82 in Mariana County, but no second page confirms it.",
    "Scan the water and banks from a distance for a pale or white alligator.",
    "If you plan to hunt it, use a long-range weapon such as the Shrewsbury SM-69 rather than closing in."
   ],
-  "retry": "Leave the area and revisit later; guides call it rare and give no respawn interval. Guides also point to other wetlands, such as near the Hamlet fishing area, so try those if this one is empty.",
+  "retry": "Leave the area and revisit later; guides call it rare and give no respawn interval. games.gg also places a rare spawn near the Hamlet fishing area, so try there if this one is empty.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://www.gtaboss.gg/gta-6/animals/albino-american-alligator",
    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
    "https://www.gtaboom.com/Alligators",
-   "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+   "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+   "https://libertycity.net/map/gta6/5593-albino-gators.html",
+   "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/albino-american-alligator/"
   ],
   "kind": "Wildlife sighting",
   "certainty": "Community map report",
@@ -34,21 +36,24 @@
   "verification": {
    "status": "unconfirmed",
    "independent": 0,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "read": [
     "https://www.gtaboss.gg/gta-6/animals/albino-american-alligator",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
-    "https://www.gtaboom.com/Alligators"
+    "https://www.gtaboom.com/Alligators",
+    "https://libertycity.net/map/gta6/5593-albino-gators.html"
    ],
    "unreadable": [
     "https://gta6.fbritoferreira.com/",
-    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+    "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/albino-american-alligator/"
    ],
    "conflicts": [
-    "No readable guide places an albino alligator at Cottonmouth Lake; the pin is a single-source map report.",
-    "games.gg points to the Hamlet fishing area, while gtaboom.com only describes alligators in the Grassrivers wetlands and does not mention the albino variant."
+    "libertycity.net places an Albino Gators spot in Mariana County near US-82, while games.gg places a rare albino spawn near the Hamlet fishing area.",
+    "gtaboss.gg places the albino alligator only in Leonida wetlands, with no county, town or lake.",
+    "No readable page mentions Cottonmouth Lake, so the 450 m pin placement cannot be confirmed.",
+    "The Dexerto albino alligator article was cut off, so its location could not be checked."
    ],
-   "note": "The interactive map was empty to the fetcher; the guides confirm habitat and rarity only."
+   "note": "Location is disputed between sites and the trigger rests mainly on gtaboss.gg; remains unconfirmed."
   }
  },
  "maps": [

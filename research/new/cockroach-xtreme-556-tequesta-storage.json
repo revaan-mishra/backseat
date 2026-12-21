@@ -1,0 +1,55 @@
+{
+ "slug": "cockroach-xtreme-556-tequesta-storage",
+ "group": "lead",
+ "title": "The Cockroach Xtreme 556 hidden behind toilet paper in Tequesta",
+ "hook": "A suppressed rifle sits behind a fake wall of toilet paper bales in a Tequesta storage space.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Weapon find",
+ "mode": "Free roam", "region": "Vice City", "minutes": 5, "clock": "Any", "party": "Either",
+ "anchor": "In Tequesta, Vice City, between the airport and Tequesta Retreat, in a storage space behind a row of toilet paper bales.",
+ "prep": "Available once you have entered the Tequesta area in Chapter 3.",
+ "steps": [
+  "Go to the Tequesta area, between the airport and Tequesta Retreat.",
+  "Find the storage space or garage described in the guide.",
+  "Walk past the row of toilet paper bales near the entrance.",
+  "Take the suppressed Cockroach Xtreme 556 from the crates behind the bales."
+ ],
+ "finish": "You have the Cockroach Xtreme 556, a free unique suppressed rifle with pre-installed attachments.",
+ "retry": "The two sources name different buildings; if the storage unit is not there, look for the garage of the Sunrise Motel in Tequesta.",
+ "spoiler": "",
+ "certainty": "Both pages place the rifle behind a stack of toilet paper in Tequesta; they name different buildings.",
+ "sessionExcluded": false,
+ "sources": [
+  "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705",
+  "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+ ],
+ "pins": [{"id": "L227", "label": "Tequesta on the Water, Tequesta, orientation only: the storage space is in the Tequesta area", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Both pages put the rifle in Tequesta behind toilet paper bales, but xboxplay says a Doomsday Prepper storage unit while Keengamer says the garage of the Sunrise Motel.",
+   "urls": [
+    "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705",
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages describe the rifle as free and reachable by forcing the door or entering the building; no trigger or timer is described.",
+   "urls": [
+    "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705",
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705",
+   "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "xboxplay says the rifle is in a Doomsday Prepper storage unit between the airport and Tequesta Retreat, while Keengamer says it is in the garage of the Sunrise Motel in Tequesta.",
+   "xboxplay says entry is by forcing the unit door or breaking the wall, while Keengamer does not describe the entry method."
+  ],
+  "note": "Two independent sites; they agree on the toilet paper concealment but not the building, so this stays a lead."
+ }
+}

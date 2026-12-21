@@ -1,0 +1,54 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n83",
+  "title": "The Crabshack VF5 at the Pelican Valley outpost",
+  "theme": "Hidden places",
+  "region": "Grassrivers",
+  "minutes": 10,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "An abandoned crab research site in the swamps holds a free unique SMG for anyone willing to get past its locked boat shack.",
+  "anchor": "The abandoned crab research outpost in the south-west of Pelican Valley, in the swamp, reached by boat or vehicle.",
+  "prep": "A boat or vehicle to reach the outpost. Chapter 1 or later.",
+  "steps": [
+   "Reach the abandoned crab research outpost in the south-west of Pelican Valley.",
+   "Find the boat shack or boathouse at the outpost.",
+   "Work through the locked shack: restore power at the power box, use the computer, then open the safe and the keypad.",
+   "Get out of the shack after the escape sequence.",
+   "Take the Crabshack VF5 from inside."
+  ],
+  "finish": "You have the Crabshack VF5, a free unique SMG.",
+  "retry": "If the shack is locked and you cannot find the sequence, leave and come back later; one guide describes the shack as a simple find with no puzzle.",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Two guides agree on the outpost and the free SMG; they differ on whether a puzzle is involved.",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
+   "read": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "One page describes a multi-step puzzle at the shack (power box, computer, safe, keypad); the other page and the all-weapons list describe a simple boathouse pickup with no puzzle.",
+    "The all-weapons list places the gun in the boathouse of the research outpost, while the best-early-game page places it in a shack; both are the same building."
+   ],
+   "note": "Keengamer appears twice but is one site; games.gg is an independent second source."
+  },
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

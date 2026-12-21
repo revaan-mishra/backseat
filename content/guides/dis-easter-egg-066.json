@@ -8,18 +8,19 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Either",
-  "hook": "A mapped easter egg near Grayson; what makes it notable is not documented.",
-  "anchor": "Burning House · Grayson",
+  "hook": "A map-listed easter egg house in Grayson; no readable page says what it does.",
+  "anchor": "Burning House, Grayson (Lummox County), near the Williams Guest House",
   "prep": "Only the location is documented. No readable page says what the house does.",
   "steps": [
-   "Go to Grayson and find the Burning House, close to the Williams Guest House.",
+   "Go to Grayson and find the Burning House, near the Williams Guest House.",
    "Look the property over and note anything unusual; no page says what to look for."
   ],
   "finish": "Mark discovered once you have found the listed spot; no reward or special behavior is documented.",
-  "retry": "No readable page describes any change, rebuilding or fire, so the house may simply look static.",
+  "retry": "No readable page describes any change, rebuilding or fire, so the house may simply look static. A different San Andreas-linked house with a hidden garage board is reported in Belville, which may be the one meant.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
-   "https://libertycity.net/map/gta6/5613-burning-house.html"
+   "https://libertycity.net/map/gta6/5613-burning-house.html",
+   "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
   ],
   "kind": "Easter egg",
   "certainty": "Community map report",
@@ -38,18 +39,20 @@
   "verification": {
    "status": "unconfirmed",
    "independent": 0,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "read": [
-    "https://libertycity.net/map/gta6/5613-burning-house.html"
+    "https://libertycity.net/map/gta6/5613-burning-house.html",
+    "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
    ],
    "unreadable": [
     "https://gta6.fbritoferreira.com/"
    ],
    "conflicts": [
-    "No readable page supports the idea that the house changes between visits; the map entry has no description at all.",
-    "A web search for the Burning House returned no article beyond the single map entry."
+    "Dexerto places a San Andreas-linked house with a hidden garage board in Belville, not Grayson; it may be a different house.",
+    "The libertycity.net entry lists coordinates and nearby landmarks but no description of any change or event.",
+    "No second readable site places the Burning House in Grayson."
    ],
-   "note": "One readable source, location only. The interactive map returns only its page title."
+   "note": "Single source for location and no readable source for trigger; remains unconfirmed."
   }
  },
  "maps": [

@@ -1,0 +1,57 @@
+{
+ "slug": "hunters-laird-350-roadside-hamlet",
+ "group": "lead",
+ "title": "The hunters' Laird 350 on a roadside near Hamlet",
+ "hook": "A roadside hunting accident south of Hamlet can end with a free sniper rifle, but only if you help the injured hunter.",
+ "theme": "Hidden places", "type": "Encounter", "kind": "Weapon find",
+ "mode": "Free roam", "region": "Hamlet", "minutes": 10, "clock": "Any", "party": "Either",
+ "anchor": "A roadside hunting accident south of Hamlet, near the Grassrivers edge.",
+ "prep": "A vehicle to retrieve the hunters' truck and to drive the injured hunter to a hospital.",
+ "steps": [
+  "Find the roadside hunting accident south of Hamlet, near Grassrivers.",
+  "Retrieve the hunters' truck without starting a fight.",
+  "Drive the injured hunter to a hospital.",
+  "Take the Hunter's Laird 350 sniper rifle as the reward."
+ ],
+ "finish": "You have the Hunter's Laird 350, a free unique sniper rifle.",
+ "retry": "This encounter is random; if it is not active, return to the area later.",
+ "spoiler": "",
+ "certainty": "Two sites agree on the reward; they describe the encounter as random.",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+  "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+ ],
+ "pins": [{"id": "L262", "label": "Hamlet Water Tower, orientation only: the encounter is on the road south of Hamlet", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Keengamer says the hunting accident is south of Hamlet near Grassrivers; PowerPyx lists the gun under random hunter events without a place.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  "trigger": {
+   "summary": "PowerPyx lists it as a random hunters event reward; Keengamer says to retrieve the truck and drive the hunter to hospital.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Keengamer says the encounter is on a road south of Hamlet, while the other Keengamer page calls it a roadside encounter in Grassrivers near Hamlet.",
+   "PowerPyx lists the gun as a random hunters event, and gives no location, so only the reward is confirmed by a second site."
+  ],
+  "note": "Keengamer is one site counted once; PowerPyx confirms the reward but not the place."
+ }
+}
