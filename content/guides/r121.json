@@ -4,22 +4,25 @@
   "id": "r121",
   "title": "Dom’s Gauntlet",
   "region": "Lummox",
-  "anchor": "Grayson, Sid Thompson’s house",
+  "anchor": "Grayson, behind Sid Thompson's house, northeast of the town marker near the railway",
   "prep": "",
   "steps": [
    "From the Grayson town marker, head northeast toward the railway along San Malo Bay.",
-   "Look among the wooden houses near the train station and the Pay 'n' Spray for Sid Thompson's house.",
-   "Go around the back and check the open wooden shed for a rusted light-blue '69 Gauntlet with a supercharger poking through the hood."
+   "Find Sid Thompson's wooden house among the houses by the train tracks and the Pay 'n' Spray.",
+   "Check the rear yard for a rusted, faded-blue 1969 Gauntlet with an exposed supercharger (one guide places it under an open-sided shed in the rear yard).",
+   "Enter the car with the normal vehicle-entry control and drive away; no key cloner is needed."
   ],
-  "retry": "The car is behind the house, out of sight of the road. It is not locked.",
-  "hook": "Grayson, Sid Thompson’s house",
+  "retry": "The car is behind the house and is not locked; it does not need a key cloner.",
+  "hook": "A rusted muscle car is parked behind a house in Grayson.",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
-  "finish": "You have a free rusted Bravado Gauntlet Custom; it can be registered with Moses from Chapter 2 and resprayed black at the Grayson Pay 'n' Spray for the movie look.",
+  "finish": "You have a Bravado DriveShaft Gauntlet, a special version of the Gauntlet Custom. Keeping it requires registration with Moses after the Chapter 2 'Moses' mission; the first registration is free if still available.",
   "sources": [
    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://gtaside.com/tips/gta6/easter-eggs/",
+   "https://games.gg/grand-theft-auto-vi/guides/how-to-find-dom-torettos-charger-in-gta-6/",
+   "https://beebom.com/gta-6-doms-charger-location/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
@@ -27,19 +30,20 @@
   "certainty": "Community vehicle guide. Availability may vary",
   "type": "Collectible",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
-    "https://gtaside.com/tips/gta6/easter-eggs/"
+    "https://games.gg/grand-theft-auto-vi/guides/how-to-find-dom-torettos-charger-in-gta-6/",
+    "https://beebom.com/gta-6-doms-charger-location/"
    ],
    "unreadable": [],
    "conflicts": [
-    "gtaside does not name Sid Thompson, the town marker or the railway; those details come from gta6choices only.",
-    "gtaside calls it Dom's Charger and does not mention a Gauntlet."
+    "Beebom places the car behind the house with no shed, while games.gg places it under an open-sided shed in the rear yard.",
+    "games.gg says the car is inspired by Dom's Charger but is not the Charger itself, while Beebom says it closely resembles the 1970 Charger R/T.",
+    "games.gg gives a $23,750 fee if the free registration is no longer available; Beebom mentions no fee."
    ],
-   "note": "Trigger details (unlocked, open shed) are from one site only."
+   "note": "games.gg and Beebom are different sites and both were read."
   }
  },
  "maps": [

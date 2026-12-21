@@ -1,35 +1,50 @@
 {
  "id": "p4-hunting-034",
  "set": {
-  "hook": "A rare pale raccoon only shows itself after dark.",
-  "prep": "The Wortham W-22 is recommended; heavier guns damage the carcass. A sighting is never guaranteed.",
+  "anchor": "Leonida (forests, wetlands, built-up areas); the Key Lento pin is an unconfirmed map report",
+  "prep": "Wortham W-22 recommended; larger guns damage the carcass. Hunt at night.",
   "steps": [
-   "Go to the pin in Key Lento after nightfall.",
-   "Search the nearby ground and surroundings for a pale raccoon.",
-   "If it is daytime, sleep at a safehouse until night, then return.",
-   "Hunt it with the Wortham W-22 to keep the carcass intact."
+   "Start at the map pin in Key Lento (unconfirmed) after nightfall, or any forest or wetland area of Leonida.",
+   "Search the area for a pale albino raccoon.",
+   "Hunt it with the Wortham W-22 so the carcass is not damaged."
   ],
-  "retry": "It is a rare variant, so expect several passes. Other guides point to forests, wetlands and towns around Leonida, and the Key Lento pin is only a map report."
-  ,"anchor": "Key Lento; the pin is about 80 m south of Key Lento Kahuna (unconfirmed map report)"
+  "retry": "It is a rare, nocturnal variant, so search at night. The Key Lento pin is only a map report and is not confirmed by the pages read."
  },
+ "addSources": [
+  "https://wikily.gg/gta-6/animals/northern-albino-raccoon"
+ ],
  "changes": [
-  "Removed the 'garage entrance' and 'doorway' details; no page I read mentions a garage.",
-  "Added the Wortham W-22 tip and that it is nocturnal and rare (gtaboss.gg).",
-  "Noted that gtaboss.gg does not mention Key Lento and says the animal ranges over forests, wetlands and towns."
+  "Key Lento is not confirmed: the pages read place the raccoon in Leonida generally, with no Key Lento or Kelly County mention.",
+  "Removed 'sleep at a safehouse until night' and 'expect several passes': neither page read supports them.",
+  "Night hunting and the Wortham W-22 are confirmed by both pages read."
  ],
  "evidence": {
-  "location": {"summary": "gtaboss.gg says it appears in forests, wetlands and built-up areas around Leonida, without naming Key Lento.", "urls": ["https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon"]},
-  "trigger": {"summary": "Nocturnal rare variant; search at night.", "urls": ["https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon"]}
+  "location": {
+   "summary": "Both pages place the Northern Albino Raccoon in Leonida, in forests, wetlands and built-up areas, with no specific town.",
+   "urls": [
+    "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon",
+    "https://wikily.gg/gta-6/animals/northern-albino-raccoon"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say the animal is nocturnal, hunted after dark with the Wortham W-22, and that larger guns damage the carcass.",
+   "urls": [
+    "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon",
+    "https://wikily.gg/gta-6/animals/northern-albino-raccoon"
+   ]
+  }
  },
- "addSources": ["https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon"],
  "verification": {
-  "read": ["https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon"],
-  "unreadable": ["https://gta6smash.com/guides/gta-6-rare-animals-white-otter-albino-raccoon-iguana/"],
+  "read": [
+   "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon",
+   "https://wikily.gg/gta-6/animals/northern-albino-raccoon"
+  ],
+  "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "Search snippets of other guides point to Kelly County near the Saputka River, while this guide pins Key Lento; gtaboss.gg names neither.",
-   "gta6smash.com was not read, so the original second source is unconfirmed."
+   "The Key Lento pin is not named on either page read; it remains an unconfirmed map report.",
+   "Unread search results point to Kelly County near the Saputka River, which the pages read do not mention."
   ],
-  "note": "One readable article, which confirms night and rarity but not Key Lento."
+  "note": "gtaboss and wikily are different sites and both were read."
  }
 }

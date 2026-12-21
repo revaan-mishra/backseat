@@ -9,12 +9,12 @@
   "clock": "Any",
   "party": "Either",
   "hook": "A stranger offers information in exchange for a cigarette.",
-  "anchor": "La Perle, Vice City · About 50 m east of Jeudy's Food Depot",
+  "anchor": "Vice City, La Perle area (map pin; exact spot unconfirmed)",
   "prep": "Carry a cigarette for the exchange.",
   "steps": [
-   "Go to the pin about 50 m east of Jeudy's Food Depot in La Perle. Treat it as the final approach; the marker page lists the supermarket as a nearby place.",
-   "Approach on foot and wait for the man to ask for a cigarette.",
-   "If you have one, hand it over and listen to his tip."
+   "Go to the map pin in La Perle, Vice City, on foot. The exact spot is an unconfirmed map report.",
+   "Wait for the man to ask you for a cigarette.",
+   "Give him a cigarette and listen to the tip he offers in return."
   ],
   "retry": "Leave the area and revisit another time. No reliable respawn interval is known; it is a random event, so a sighting is not guaranteed.",
   "sources": [
@@ -22,7 +22,8 @@
    "https://gta6.fbritoferreira.com/l/random-event-969/",
    "https://exploregta6.com/locations/random-event",
    "https://gta.wiki/w/Random_Events_in_GTA_VI",
-   "https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event"
+   "https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event",
+   "https://gtascoop.com/guides/gta-6-random-encounters/"
   ],
   "kind": "Local encounter",
   "certainty": "Community map report",
@@ -31,26 +32,25 @@
   "finish": "Mark this stop when you find A small favour.",
   "variable": true,
   "type": "Encounter",
-  "spoiler": "The map marker says only that he gives you a tip in return; another listing says a similar Vice City cigarette man tells you about a San4San studio.",
+  "spoiler": "He gives a tip in return. One guide says the tip marks a gang hideout.",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
     "https://gta6.fbritoferreira.com/l/random-event-969/",
-    "https://exploregta6.com/locations/random-event",
-    "https://gta.wiki/w/Random_Events_in_GTA_VI"
+    "https://gtascoop.com/guides/gta-6-random-encounters/"
    ],
    "unreadable": [
     "https://mapmaster.io/games/grand-theft-auto-6/guides/Random%20Event",
     "https://gta6.fbritoferreira.com/"
    ],
    "conflicts": [
-    "exploregta6.com lists an Old Man Asks for a Cigarette event about 35 m from Caledonia Boulevard Garage, not near Jeudy's Food Depot; it may be a different spawn.",
-    "gta.wiki lists only Cigarette Trick (a man performs a trick), not a tip-off.",
-    "mapmaster.io could not be read for this entry."
+    "GTAScoop says the cigarette exchange marks a gang hideout, while the map page says the man gives a tip.",
+    "The map page gives game coordinates in the Vice City district and does not name La Perle.",
+    "The map page gives no distance to Jeudy's Food Depot."
    ],
-   "note": "Single-source for this marker."
+   "note": "The map page and GTAScoop are different sites and both were read."
   }
  },
  "maps": [

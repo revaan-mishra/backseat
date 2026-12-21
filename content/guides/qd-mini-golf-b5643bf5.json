@@ -9,18 +9,19 @@
   "clock": "Any",
   "party": "Either",
   "hook": "Play an abandoned dinosaur-themed mini-golf course near Frogswater.",
-  "anchor": "Dino Golf · Frogswater, Kelly County",
+  "anchor": "Dino Golf, Frogswater, Kelly County (farmland south of town, near the Thrillbilly Mud Club)",
   "prep": "Free to play, with no ticket and no story progression needed.",
   "steps": [
    "Go to Frogswater in Kelly County and head to the farmland just south of town, near the Thrillbilly Mud Club.",
-   "Enter the abandoned dinosaur-themed Dino Golf course.",
-   "Play the 18 holes in any order; a driving range and a WAiNK location are also here."
+   "Enter the abandoned dinosaur-themed Dino Golf course; you can play without buying a ticket.",
+   "Play the 18 holes in any order."
   ],
   "finish": "You reached the reported site and found what you wanted to see. Mark discovered only if you actually visited.",
-  "retry": "No readable page supports the claim that the club goes missing after the story.",
+  "retry": "No story requirement is listed on the pages read.",
   "sources": [
    "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5",
-   "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/",
+   "https://allthings.how/gta-6-golf-course-locations-mini-golf/"
   ],
   "kind": "Activity",
   "certainty": "Game-file map record (GTAVIMap)",
@@ -30,19 +31,20 @@
   "conditional": true,
   "type": "Activity",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/"
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/",
+    "https://allthings.how/gta-6-golf-course-locations-mini-golf/"
    ],
    "unreadable": [
     "https://gta6help.com/map/?place=game%3Amini-golf-b5643bf5"
    ],
    "conflicts": [
-    "keengamer gives no start steps for Dino Golf specifically."
+    "The allthings course card says 18 holes, while a summary table on the same page says the hole count is not stated."
    ],
-   "note": "Single readable source; a second search snippet agreed but was not read."
+   "note": "KeenGamer and allthings are different sites and agree on location and free entry."
   }
  },
  "maps": [

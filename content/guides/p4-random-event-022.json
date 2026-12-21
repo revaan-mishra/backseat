@@ -9,21 +9,21 @@
   "clock": "Night",
   "party": "Either",
   "hook": "A howling voice carries across a swamp lake after dark.",
-  "anchor": "Mariana County, Grassrivers swamp; the pin is about 350 m west of Cannon Sound",
-  "prep": "Radio off, and drive slowly. She is not marked on the map and a sighting is never guaranteed.",
+  "anchor": "Longneck Trail, east side of Cottonmouth Lake, Grassrivers (Mariana County swamp), just south of Hamlet",
+  "prep": "Radio off and drive slowly (one guide). She is not marked on the map and a sighting is never guaranteed.",
   "steps": [
-   "Go to the pin in Mariana County after dark; the map pin is the starting point, not a confirmed meeting spot.",
-   "Drive slowly with the radio off and listen for a woman praying, then howling, across the water.",
-   "Park on the road and walk to the swamp's edge to meet her.",
-   "Let her finish talking.",
-   "For the second visit, wait a few in-game days (sleeping at a safehouse skips time), then return to the same stretch of road after dark."
+   "Go to Longneck Trail along the east side of Cottonmouth Lake after dark. Drive slowly with the radio off.",
+   "Pull over on the road, leave the car, and walk to the swamp's edge, following the sound of her praying and then howling.",
+   "Listen to the conversation until it ends.",
+   "For the second visit, let a few in-game days pass and return to the same stretch of road after dark."
   ],
-  "retry": "If she is not there, try again on another night. Games.gg gives no exact hour and no reliable respawn interval.",
+  "retry": "If she is not there, try another night. A sighting is not guaranteed.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464",
    "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/",
-   "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+   "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/",
+   "https://gtascoop.com/guides/gta-6-random-encounters/"
   ],
   "kind": "Chance encounter",
   "certainty": "Community map report",
@@ -34,22 +34,23 @@
   "conditional": true,
   "type": "Encounter",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/"
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-swamp-witch-location-second-encounter-and-what/",
+    "https://gtascoop.com/guides/gta-6-random-encounters/"
    ],
    "unreadable": [
-    "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464",
-    "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/",
+    "https://gta6help.com/map/?place=game%3Arandom-events-5fafe464"
    ],
    "conflicts": [
-    "Games.gg places her on Longneck Trail by Cottonmouth Lake; the map record puts the pin about 350 m west of Cannon Sound, and no readable page confirms that offset.",
-    "Search snippets of the unreadable Dexerto page mention three meetings; games.gg only describes a first and a second visit.",
-    "Only one readable site (games.gg) supports this, so it stays single-source."
+    "The map pin is about 350 m west of Cannon Sound, but both pages read place her on the road by Cottonmouth Lake.",
+    "games.gg documents two visits and a third without details; other search results report three meetings in total.",
+    "The radio-off and slow-driving detail comes from games.gg only; GTAScoop does not mention it."
    ],
-   "note": "Only one readable article found; Dexerto is navigation-only and the map pages are unreadable."
+   "note": "games.gg and GTAScoop are different sites and both were read."
   }
  },
  "maps": [

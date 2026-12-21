@@ -9,19 +9,19 @@
   "clock": "Night",
   "party": "Either",
   "hook": "A rare pale raccoon only shows itself after dark.",
-  "anchor": "Key Lento; the pin is about 80 m south of Key Lento Kahuna (unconfirmed map report)",
-  "prep": "The Wortham W-22 is recommended; heavier guns damage the carcass. A sighting is never guaranteed.",
+  "anchor": "Leonida (forests, wetlands, built-up areas); the Key Lento pin is an unconfirmed map report",
+  "prep": "Wortham W-22 recommended; larger guns damage the carcass. Hunt at night.",
   "steps": [
-   "Go to the pin in Key Lento after nightfall.",
-   "Search the nearby ground and surroundings for a pale raccoon.",
-   "If it is daytime, sleep at a safehouse until night, then return.",
-   "Hunt it with the Wortham W-22 to keep the carcass intact."
+   "Start at the map pin in Key Lento (unconfirmed) after nightfall, or any forest or wetland area of Leonida.",
+   "Search the area for a pale albino raccoon.",
+   "Hunt it with the Wortham W-22 so the carcass is not damaged."
   ],
-  "retry": "It is a rare variant, so expect several passes. Other guides point to forests, wetlands and towns around Leonida, and the Key Lento pin is only a map report.",
+  "retry": "It is a rare, nocturnal variant, so search at night. The Key Lento pin is only a map report and is not confirmed by the pages read.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://gta6smash.com/guides/gta-6-rare-animals-white-otter-albino-raccoon-iguana/",
-   "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon"
+   "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon",
+   "https://wikily.gg/gta-6/animals/northern-albino-raccoon"
   ],
   "kind": "Wildlife sighting",
   "certainty": "Community map report",
@@ -31,20 +31,19 @@
   "variable": true,
   "type": "Encounter",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon"
+    "https://www.gtaboss.gg/gta-6/animals/northern-albino-raccoon",
+    "https://wikily.gg/gta-6/animals/northern-albino-raccoon"
    ],
-   "unreadable": [
-    "https://gta6smash.com/guides/gta-6-rare-animals-white-otter-albino-raccoon-iguana/"
-   ],
+   "unreadable": [],
    "conflicts": [
-    "Search snippets of other guides point to Kelly County near the Saputka River, while this guide pins Key Lento; gtaboss.gg names neither.",
-    "gta6smash.com was not read, so the original second source is unconfirmed."
+    "The Key Lento pin is not named on either page read; it remains an unconfirmed map report.",
+    "Unread search results point to Kelly County near the Saputka River, which the pages read do not mention."
    ],
-   "note": "One readable article, which confirms night and rarity but not Key Lento."
+   "note": "gtaboss and wikily are different sites and both were read."
   }
  },
  "maps": [

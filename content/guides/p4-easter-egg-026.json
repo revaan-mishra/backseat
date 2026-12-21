@@ -9,20 +9,21 @@
   "clock": "Any",
   "party": "Either",
   "hook": "A dormant robot in a fenced compound hides a stash.",
-  "anchor": "Domestobot compound; map pin is about 30 m southeast of Levelheaded Machining Co., Balsero (xboxplay.games says Salton, south of Ammu-Nation)",
-  "prep": "Be ready to climb a fence and break a locked door. No special requirements are listed.",
+  "anchor": "Salton, Vice City: the Levelheaded Co. building against the elevated highway, just south of the Ammu-Nation",
+  "prep": "Be ready to climb a fence or break a locked door. No other requirement is listed.",
   "steps": [
-   "Find the fenced compound with the derelict building near the pin (one guide places it south of the Ammu-Nation in Salton).",
-   "Hop the metal fence at the compound boundary.",
-   "Climb the red bin leaning on the building to reach the roof, then drop into the courtyard.",
-   "Break open the locked door on the right and pass the inner doors to the room.",
-   "Stand in front of Domestobot, hold L2 and press R1 to make him open his chest."
+   "Go to the Levelheaded Co. building in Salton, just south of the Ammu-Nation on the north side of the highway.",
+   "Get in one of two ways: walk into the back lot under the highway and use the gray metal door by the back wall, or hop the compound's metal fence, climb a red bin onto the roof, and break the locked door on the right.",
+   "Go through the inner doors to the room with Domestobot, beside a red toolbox.",
+   "Stand in front of Domestobot, hold L2 and press R1 (LT then RB on Xbox) to make him open his chest. Shooting him does nothing.",
+   "Loot the chest: take the marked bills, the cocaine and the watch."
   ],
   "retry": "Shooting him does nothing. If the compound is not at the pin, check Salton south of the Ammu-Nation, since the sources disagree on the area.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://gta6help.com/map/?place=game%3Aeaster-eggs-7dbfc0fd",
-   "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687"
+   "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687",
+   "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27"
   ],
   "kind": "Interior",
   "certainty": "Community map report",
@@ -30,22 +31,23 @@
   "category": "Interiors",
   "finish": "Domestobot opens his chest; see the spoiler for the loot.",
   "type": "Easter egg",
-  "spoiler": "Per xboxplay.games the chest holds roughly $3,000 in items: narcotics and Marked Bills (both sellable to a fence) and a Crowex Submerge watch collectible.",
+  "spoiler": "About $3,000 in total: roughly $1,800 in marked bills, $1,200 in cocaine (sellable to a fence), and a Crowex Submerge watch (a collectible that counts toward the luxury watches).",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
+    "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27",
     "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687"
    ],
    "unreadable": [
     "https://gta6help.com/map/?place=game%3Aeaster-eggs-7dbfc0fd"
    ],
    "conflicts": [
-    "The map pin is by Levelheaded Machining Co. in Balsero, while xboxplay.games says Salton, south of the Ammu-Nation; no page connects Balsero to Domestobot.",
-    "Only xboxplay.games was readable, so location and trigger are single-source."
+    "The map pin sits near Levelheaded Machining Co. in Balsero, while both pages read place the building in Salton.",
+    "The stash is named cocaine on GTABoom and narcotics on xboxplay, with the same overall value."
    ],
-   "note": "One readable article; the other cited source is a map page that could not be read."
+   "note": "GTABoom and xboxplay are different sites and both were read."
   }
  },
  "maps": [

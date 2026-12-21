@@ -1,6 +1,52 @@
-{"id":"car49",
-"set":{"prep":"Chapter 3 onward; the Key Cloner from the mission \"Clonin' Keys, Makin' Gs\" is needed to take it.","steps":["Head to Dolos Exotic Car Rental on North Vice Avenue in Crosstown, across from the hospital.","Search the small gated lot and open parking area for the Honeycomb Emerus.","Use the Key Cloner on it and drive away."],"retry":"The car does not always spawn. Leave the area and come back later, or reload a nearby save."},
-"addSources":["https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"],
-"changes":["Added the Key Cloner requirement and Chapter 3 mission name, which the gta6choices page states.","Replaced the vague 'follow the boundary' and 'check interiors' wording with the page's gated-lot description and its spawn-not-guaranteed tip."],
-"evidence":{"location":{"summary":"Both pages place it at Dolos Exotic Car Rental.","urls":["https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"]},"trigger":{"summary":"Only gta6choices describes the trigger (Key Cloner, may not spawn); the second page just says to find it there.","urls":["https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus"]}},
-"verification":{"read":["https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus","https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"],"unreadable":[],"sharedOrigin":false,"conflicts":["Key Cloner requirement and the not-always-spawning note appear only on gta6choices; allthings.how says only that the car is found at Dolos."],"note":"meowdb and gamebrief do not list this car."}}
+{
+ "id": "car49",
+ "set": {
+  "anchor": "Dolos Exotic Car Rental, North Vice Avenue, Crosstown (small gated lot)",
+  "prep": "Chapter 3 onward; the Key Cloner from the mission 'Clonin' Keys, Makin' Gs' is needed. The car is alarmed and carries an Advanced Tracker (one guide).",
+  "steps": [
+   "Head to Dolos Exotic Car Rental on North Vice Avenue in Crosstown, opposite the hospital.",
+   "Search the small gated lot for the Honeycomb Emerus.",
+   "Clear the thugs near the lot first, because the car is alarmed and carries an Advanced Tracker.",
+   "Use the Key Cloner on the car and drive away."
+  ],
+  "retry": "The car does not always spawn (one guide). If the lot looks empty, leave and come back later, or reload a nearby save."
+ },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-honeycomb-emerus-gta-6/"
+ ],
+ "changes": [
+  "Added the alarm and Advanced Tracker, from games.gg; these were missing from the earlier record.",
+  "Clarified that thugs near the lot should be cleared first (games.gg).",
+  "The 'does not always spawn' note comes from GTA6Choices alone and is kept as single-page detail."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the Honeycomb Emerus at Dolos Exotic Car Rental in Crosstown, Vice City.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-honeycomb-emerus-gta-6/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say you need the Key Cloner, available only after Chapter 3 progress.",
+   "urls": [
+    "https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus",
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-honeycomb-emerus-gta-6/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gta6choices.com/locations/hidden-cars/honeycomb-emerus",
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-progen-honeycomb-emerus-gta-6/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "games.gg places the rental lot in south Crosstown, while GTA6Choices places it on North Vice Avenue.",
+   "The non-spawning note is on GTA6Choices only; games.gg says nothing about spawning.",
+   "The Key Cloner mission name appears on GTA6Choices only; games.gg ties the Key Cloner to Chapter 3 without naming the mission."
+  ],
+  "note": "Two sites agree on the rental business and the Key Cloner requirement."
+ }
+}

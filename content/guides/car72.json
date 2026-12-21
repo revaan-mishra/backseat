@@ -4,15 +4,16 @@
   "id": "car72",
   "title": "Emancipator Stallion",
   "region": "Ambrosia",
-  "anchor": "West Ambrosia loop toward Frogswater",
-  "prep": "Save first. No clue is needed for the code.",
+  "anchor": "Ambrosia farm, east of Port Gellhorn; the garage behind the main farmhouse",
+  "prep": "No key cloner or Slim Jim is named on the pages read. The farm residents attack if you linger.",
   "steps": [
-   "Find the wooden garage just west of Ambrosia, between the town and Frogswater.",
-   "Go to the keypad beside the grey side door, not the roll-up door.",
-   "Enter the code from the spoiler and check the Stallion inside."
+   "Go to the farm in Ambrosia, mid-map east of Port Gellhorn, and find the garage behind the main farmhouse.",
+   "Deal with the farm residents first; they attack if you linger.",
+   "Enter the code from the spoiler on the keypad securing the garage.",
+   "Check the Classique Emancipator Stallion. One page says it is parked outside the garage."
   ],
-  "retry": "Use the small door keypad, not the roll-up door.",
-  "hook": "West Ambrosia loop toward Frogswater",
+  "retry": "The farm residents attack if you linger, so deal with them before using the keypad.",
+  "hook": "A farm garage east of Port Gellhorn hides a Stallion.",
   "minutes": 15,
   "party": "Either",
   "clock": "Any",
@@ -22,7 +23,9 @@
    "https://rarethief.com/gta-vi-garage-codes-guide/",
    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
    "https://www.gta-companion.com/guides/hidden-cars",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+   "https://patchcrazy.co.uk/classique-emancipator-stallion-location-in-gta-6/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
@@ -31,21 +34,19 @@
   "type": "Collectible",
   "spoiler": "Code 120113 opens the keypad.",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://rarethief.com/gta-vi-garage-codes-guide/",
-    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
-    "https://www.gta-companion.com/guides/hidden-cars"
+    "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+    "https://patchcrazy.co.uk/classique-emancipator-stallion-location-in-gta-6/"
    ],
    "unreadable": [],
    "conflicts": [
-    "Gamebrief and gta-companion do not cover this car.",
-    "Code is confirmed by only one read page."
+    "The earlier record placed the garage west of Ambrosia near Frogswater, while both pages read place it east of Port Gellhorn.",
+    "xboxplay says the Stallion is parked outside the garage; patchcrazy does not say where the car sits."
    ],
-   "note": "Trigger single-source."
+   "note": "xboxplay and patchcrazy are different sites and both give code 120113."
   }
  },
  "maps": [

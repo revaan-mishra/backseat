@@ -1,50 +1,53 @@
 {
  "id": "car71",
  "set": {
-  "prep": "Key Cloner from Randy, unlocked in the Chapter 3 mission Clonin' Keys, Makin' Gs.",
+  "anchor": "Sunrise Premium Autos, El Joven Boulevard, northern tip of Southside (blue Banshee at the back of the showroom)",
+  "prep": "Key Cloner from Randy, unlocked in the Chapter 3 mission 'Clonin' Keys, Makin' Gs'. The Banshee is keyless and has an Advanced Tracker, so lose the police after the escape.",
   "steps": [
-   "Find Sunrise Premium Autos on El Joven Boulevard at the north tip of Southside, next to an Illegal Goods Store.",
-   "Enter through the main door and go to the back of the showroom to the blue Banshee.",
-   "Approach the driver's door, select the clone option and finish the prompt.",
-   "Line the car up with the front glass and drive straight through the windows."
+   "Find Sunrise Premium Autos on El Joven Boulevard at the northern tip of Southside.",
+   "Walk to the back of the showroom floor to the blue Banshee.",
+   "Approach the driver's door and use the Clone Key prompt, then start the engine.",
+   "Line the car up with the large front window and drive straight through the glass onto the road."
   ],
-  "retry": "If the clone option is missing, finish Randy's Chapter 3 mission Clonin' Keys, Makin' Gs first. If you stall on the frame, reverse and realign."
+  "retry": "If the clone option is missing, finish Randy's Chapter 3 mission first. The Capital Offense trophy pops once you are clear of the building."
  },
  "addSources": [
-  "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
-  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-bravado-banshee-gta-6/"
  ],
  "changes": [
-  "Removed the VCIA reference and the pink-zone detail; the read page names neither.",
-  "Named the Chapter 3 Key Cloner mission and street instead of 'introductory job'."
+  "Removed 'next to an Illegal Goods Store' and 'enter the main door': neither is in the pages read.",
+  "Added the Advanced Tracker and the Capital Offense trophy (KeenGamer).",
+  "Escape advice corrected: the Banshee is driven straight at the front window (games.gg and KeenGamer)."
  ],
  "evidence": {
   "location": {
-   "summary": "Blue Banshee in Sunrise Premium Autos, Southside, next to an Illegal Goods Store.",
+   "summary": "Both pages place the blue Banshee on the showroom floor of Sunrise Premium Autos on El Joven Boulevard, northern Southside.",
    "urls": [
-    "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
-    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-bravado-banshee-gta-6/",
+    "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/"
    ]
   },
   "trigger": {
-   "summary": "Clone its key with the Chapter 3 Key Cloner and drive through the window.",
+   "summary": "Both pages say the Key Cloner from the Chapter 3 mission is needed, then use the Clone Key prompt at the driver's door.",
    "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-bravado-banshee-gta-6/",
     "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/"
    ]
   }
  },
  "verification": {
   "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-bravado-banshee-gta-6/",
    "https://www.keengamer.com/articles/guides/gta-6-capital-offense-trophy-blue-banshee-showroom-location/",
-   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "Gamebrief does not list the showroom Banshee and cites one unverified Banshee at Sweet Bay Inn in Capri.",
-   "Allthings does not describe how to take the car."
+   "GameBrief does not list the showroom Banshee and mentions only an unverified Banshee near Capri.",
+   "Allthings lists the Sunrise showroom Banshee but gives no way to take it."
   ],
-  "note": "Trigger details single-source."
+  "note": "games.gg and KeenGamer are different sites and agree on location and trigger."
  }
 }

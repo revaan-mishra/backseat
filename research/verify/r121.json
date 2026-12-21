@@ -1,46 +1,55 @@
 {
  "id": "r121",
  "set": {
-  "prep": "",
+  "hook": "A rusted muscle car is parked behind a house in Grayson.",
+  "anchor": "Grayson, behind Sid Thompson's house, northeast of the town marker near the railway",
   "steps": [
    "From the Grayson town marker, head northeast toward the railway along San Malo Bay.",
-   "Look among the wooden houses near the train station and the Pay 'n' Spray for Sid Thompson's house.",
-   "Go around the back and check the open wooden shed for a rusted light-blue '69 Gauntlet with a supercharger poking through the hood."
+   "Find Sid Thompson's wooden house among the houses by the train tracks and the Pay 'n' Spray.",
+   "Check the rear yard for a rusted, faded-blue 1969 Gauntlet with an exposed supercharger (one guide places it under an open-sided shed in the rear yard).",
+   "Enter the car with the normal vehicle-entry control and drive away; no key cloner is needed."
   ],
-  "retry": "The car is behind the house, out of sight of the road. It is not locked.",
-  "finish": "You have a free rusted Bravado Gauntlet Custom; it can be registered with Moses from Chapter 2 and resprayed black at the Grayson Pay 'n' Spray for the movie look."
+  "finish": "You have a Bravado DriveShaft Gauntlet, a special version of the Gauntlet Custom. Keeping it requires registration with Moses after the Chapter 2 'Moses' mission; the first registration is free if still available.",
+  "retry": "The car is behind the house and is not locked; it does not need a key cloner."
  },
+ "addSources": [
+  "https://games.gg/grand-theft-auto-vi/guides/how-to-find-dom-torettos-charger-in-gta-6/",
+  "https://beebom.com/gta-6-doms-charger-location/"
+ ],
  "changes": [
-  "Removed 'daylight helps' prep: no page says so.",
-  "Added light-blue colour, '69 Gauntlet Custom, unlocked, and that it is free in free roam.",
-  "gtaside only confirms the old wooden house in Grayson and supercharger."
+  "Location detail: Beebom says the car is behind the house, not in a shed; games.gg says it is under an open-sided shed in the rear yard. Recorded as a conflict; the step allows both.",
+  "Removed 'out of sight of the road': neither page read supports it.",
+  "Removed 'light-blue': the pages read describe the car as rusted and faded blue.",
+  "Removed the 'supercharger poking through the hood' wording in favour of the pages' 'exposed supercharger'."
  ],
  "evidence": {
   "location": {
-   "summary": "Behind Sid Thompson's wooden house in Grayson, Lummox County, in an open shed.",
+   "summary": "Both pages place the car behind Sid Thompson's house in Grayson, northern Leonida, near the railway northeast of the town marker.",
    "urls": [
-    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
-    "https://gtaside.com/tips/gta6/easter-eggs/"
+    "https://games.gg/grand-theft-auto-vi/guides/how-to-find-dom-torettos-charger-in-gta-6/",
+    "https://beebom.com/gta-6-doms-charger-location/"
    ]
   },
   "trigger": {
-   "summary": "Free roam, unlocked; no mission.",
+   "summary": "Both pages say the car is not locked and can be driven away without a key cloner or other equipment.",
    "urls": [
-    "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger"
+    "https://games.gg/grand-theft-auto-vi/guides/how-to-find-dom-torettos-charger-in-gta-6/",
+    "https://beebom.com/gta-6-doms-charger-location/"
    ]
   }
  },
  "verification": {
   "read": [
-   "https://www.gta6choices.com/locations/hidden-cars/driveshaft-gauntlet-doms-charger",
-   "https://gtaside.com/tips/gta6/easter-eggs/"
+   "https://games.gg/grand-theft-auto-vi/guides/how-to-find-dom-torettos-charger-in-gta-6/",
+   "https://beebom.com/gta-6-doms-charger-location/"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "gtaside does not name Sid Thompson, the town marker or the railway; those details come from gta6choices only.",
-   "gtaside calls it Dom's Charger and does not mention a Gauntlet."
+   "Beebom places the car behind the house with no shed, while games.gg places it under an open-sided shed in the rear yard.",
+   "games.gg says the car is inspired by Dom's Charger but is not the Charger itself, while Beebom says it closely resembles the 1970 Charger R/T.",
+   "games.gg gives a $23,750 fee if the free registration is no longer available; Beebom mentions no fee."
   ],
-  "note": "Trigger details (unlocked, open shed) are from one site only."
+  "note": "games.gg and Beebom are different sites and both were read."
  }
 }

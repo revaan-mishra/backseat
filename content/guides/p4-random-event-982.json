@@ -8,15 +8,16 @@
   "minutes": 10,
   "clock": "Any",
   "party": "Duo",
-  "hook": "Listen for Lucia to point out activity on the bridge.",
-  "anchor": "Kelly County · By Bridge",
-  "prep": "Bring Jason and Lucia. The marker says you get two chances to jump.",
+  "hook": "Jason and Lucia can be talked into a dare on a river bridge.",
+  "anchor": "Frogswater river bridge, Kelly County (east of Port Gellhorn)",
+  "prep": "Chapter 2 or later. Both Jason and Lucia must be together.",
   "steps": [
-   "Go to the bridge near the pin. Treat the pin as the final approach.",
-   "Bring both characters to the bridge deck.",
-   "When Lucia points out people jumping, agree to the dare and jump together."
+   "Drive with Jason and Lucia together to the river bridge in Frogswater, Kelly County.",
+   "Stop and talk to the two locals on the bridge.",
+   "Agree to the dare and jump in together.",
+   "Expect one local to drive off in your car while you are in the water; you can chase the thief on an ATV from under the bridge."
   ],
-  "retry": "The report says two chances are offered; if you missed them, leave and return later. No reliable respawn interval is known, and it is unclear whether this is the same event as the Frogswater bridge dare.",
+  "retry": "Walking away causes no immediate theft. The encounter is treated as a single meeting, and whether it repeats is unconfirmed.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://gta6.fbritoferreira.com/l/random-event-982/",
@@ -27,15 +28,14 @@
   "certainty": "Community map report",
   "mode": "Free roam",
   "category": "Together",
-  "finish": "Mark this stop once you have taken the jump together; the report says jumping together gives a boost and a special outcome.",
+  "finish": "Jumping together raises Jason and Lucia's relationship. No cash or item is reported.",
   "variable": true,
   "type": "Encounter",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://gta6.fbritoferreira.com/l/random-event-982/",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-bridge-jumpers-should-you-jump-and-how-to-get-your-car-back/",
     "https://gta6encounters.com/encounters/frogswater-bridge-jump/"
    ],
@@ -43,10 +43,11 @@
     "https://gta6.fbritoferreira.com/"
    ],
    "conflicts": [
-    "Only the map marker describes the two-chances version with Lucia pointing out the jumpers; games.gg and gta6encounters.com describe a stop-and-talk dare in Frogswater instead.",
-    "The marker coordinates differ from the Frogswater dare marker (random-event-414), so it is unclear whether this is the same event or a second bridge."
+    "The map marker describes two chances with Lucia pointing out jumpers, while both pages read describe a stop-and-talk dare.",
+    "The map marker coordinates differ from the Frogswater dare entry, so it is unclear whether they are the same event.",
+    "Whether the dare repeats is unconfirmed; games.gg says to treat the first meeting as the only one."
    ],
-   "note": "Single-source for the specifics; the general bridge dare is covered under field-random-event-414."
+   "note": "games.gg and gta6encounters are different sites and both were read."
   }
  },
  "maps": [

@@ -1,0 +1,63 @@
+{
+ "id": "x02",
+ "set": {
+  "anchor": "Poppers Convenience Store, Watson Bay; then the underwater BURG facility and Evergreen Cabin at Tallaloko Lakeside Resort",
+  "prep": "Chapter 2 complete (one page says Chapter 3) • phone camera, using the in-game Take Photo prompt • scuba gear from Kenton in Key Lento • a boat or scuba gear is needed to reach the BURG site • go at night: the resort is guarded",
+  "clock": "Night suggested",
+  "steps": [
+   "In Watson Bay, go into Poppers Convenience Store, use the computer in the employee office behind the store, and photograph the email with the in-game phone.",
+   "Dive beneath the yellow buoy west of Mile Zero Air Station, swim through the opening, and photograph the second email on the computer by the BURG sign.",
+   "Travel to the gated Tallaloko Lakeside Resort on the western shore of Lake Tallaloko and find the large wooden cabin with a stone chimney and an Evergreen sign.",
+   "Optional: find the four monuments that supply the code digits. Skip this if you already have the code.",
+   "Go into the cabin, climb the stairs to the keypad beside the locked upstairs door, and enter the code from the spoiler.",
+   "Go up to the ritual room and take the Tallaloko Knife from the candle circle. Check the jewelry box on the side table."
+  ],
+  "finish": "The ritual room is open. The Tallaloko Knife is in the candle circle, and valuables are in a jewelry box.",
+  "retry": "If the code is rejected, make sure both emails were photographed with the in-game camera; reading them is not enough. Resort security calls police if it sees you.",
+  "spoiler": "Reported keypad code 7304, built from the four monuments in colour order: Gold 7, Bronze 3, Black 0, Green 4 (per one guide)."
+ },
+ "addSources": [
+  "https://finalboss.io/gta-6-tallaloko-cabin-code-7304",
+  "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
+ ],
+ "changes": [
+  "Removed 'near the amphitheatre' for the cabin: both pages read place the cabin on the resort's western shore with no amphitheatre link.",
+  "Removed the unlocked front door: the pages read put the keypad beside the locked upstairs door.",
+  "Removed the projector and wall-marking details: neither page read mentions them.",
+  "Corrected the reward: the knife is in the candle circle and the valuables are in a jewelry box on the side table.",
+  "Added scuba gear from Kenton as a requirement for the BURG dive (KeenGamer)."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place Evergreen Cabin at the Tallaloko Lakeside Resort on the western shore of Lake Tallaloko, with a guarded resort.",
+   "urls": [
+    "https://finalboss.io/gta-6-tallaloko-cabin-code-7304",
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages require photographing the BURG email and the Poppers email, then entering code 7304 at the upstairs keypad.",
+   "urls": [
+    "https://finalboss.io/gta-6-tallaloko-cabin-code-7304",
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://finalboss.io/gta-6-tallaloko-cabin-code-7304",
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
+  ],
+  "unreadable": [
+   "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+  ],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The story requirement is Chapter 2 on one page and Chapter 3 on the other, so Chapter 2 is treated as the safer assumption.",
+   "The second email's dive spot is a yellow buoy in one section and a yellow platform west of the runway in another.",
+   "Scuba gear from Kenton is the stated dive requirement on KeenGamer, while FinalBoss mentions Kenton's boat instead.",
+   "The earlier lockbox value range is not given on either page read, so no dollar figure is kept."
+  ],
+  "note": "Two independent sites (FinalBoss, KeenGamer) agree on location, code and photo requirement."
+ }
+}

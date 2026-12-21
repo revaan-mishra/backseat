@@ -1,0 +1,53 @@
+{
+ "id": "m31",
+ "set": {
+  "anchor": "Starlet Motel reception office posters, then the overgrown warehouse beside Moses' garage in Port Gellhorn",
+  "steps": [
+   "Inspect a Missing Persons poster: the Starlet Motel reception office, or the wall outside the 24/7 south of Delights.",
+   "Go to the overgrown warehouse beside Moses' garage in Port Gellhorn and get in through the front shutter, or crawl through the opening on the building's right side.",
+   "Inspect the three pictures in the lockers, then report three bodies in any order: the junkyard east of the Pay 'n' Spray (the pink car's trunk), the trailer beneath the water tower, and a third body in a car or pond (the sources disagree on which).",
+   "After all three are reported, the 'Return to the trophy room' objective starts the next mission."
+  ],
+  "retry": "If the warehouse is not obvious, check both sides of Moses' shop: guides place it directly north of the shop or across the road from it.",
+  "spoiler": "The quest concerns a serial killer."
+ },
+ "addSources": [
+  "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/"
+ ],
+ "changes": [
+  "Removed the solo and duo outcomes and the mine finale: neither page read supports them.",
+  "Removed 'gap between two red barrels' and 'daylight helps': not in the pages read.",
+  "Warehouse position: PowerPyx says directly north of Moses' shop, while KeenGamer says across the road just east of Moses' garage; recorded as a conflict.",
+  "Third body: PowerPyx says a small pond between the airstrip and town, while KeenGamer says a car in a lake west of town near Wild Hog Point; recorded as a conflict."
+ ],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the missing-persons poster at the Starlet Motel and the warehouse beside Moses' shop in Port Gellhorn.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say that after reporting all three bodies, a trophy-room objective starts the next mission.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "The warehouse is directly north of Moses' shop on PowerPyx but across the road just east of Moses' garage on KeenGamer.",
+   "The third body is in a pond between the airstrip and town on PowerPyx but in a car at a lake west of town on KeenGamer.",
+   "The solo and duo outcomes and the mine finale appear on neither page read."
+  ],
+  "note": "PowerPyx and KeenGamer are different sites and both were read."
+ }
+}
