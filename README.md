@@ -21,7 +21,7 @@
 
 Open-world games bury things: odd encounters, hidden cars, quiet details nobody mentions. The guides are scattered across dozens of sites, they disagree with each other, and most are written for the start of the game.
 
-Backseat puts it in one place, built for the phone beside you. It is **exploration first**: tell it what you feel like doing and it points you somewhere good, with just enough direction and no spoilers until you ask. When two sources disagree, it says so.
+Backseat puts it in one place, built for the phone beside you. It is **exploration first**: tell it what you feel like doing and it points you somewhere good, with just enough direction and no spoilers until you ask. Every guide carries a quiet status chip, and the details of how it was checked are one tap away.
 
 <table>
 <tr>
@@ -30,10 +30,10 @@ Backseat puts it in one place, built for the phone beside you. It is **explorati
 ### What you can do
 
 - **Find something.** Search that understands nicknames and typos. A Library of hubs for cars, Easter eggs, encounters, side stories and cards, each with its own list and progress.
-- **Browse the Library.** The Cars hub lists every hidden and rare ride A to Z, with a Found checkbox, region and kind filters, and a map view.
+- **Browse the Library.** Every hub lists its finds A to Z with a Found checkbox, region and kind filters and a map view, and "What's left to find" gathers everything you haven't ticked.
 - **Plan a session.** Pick your time, a start point and a mood. Get up to three nearby stops you can swap or skip.
 - **Follow a guide.** Requirements up front. Ride mode shows one step at a time in large type, keeps the screen awake and can read steps aloud.
-- **Check the confidence.** Every guide shows how well it is confirmed and where the sources disagree.
+- **Check the confidence.** Every guide shows a small status chip (verified, sources agree, one source, unconfirmed); tap it for how it was checked.
 - **Keep track.** Mark what you've found, add notes, see progress by category.
 - **Plan a score.** Pick a bank or store, see where to change your look and lie low, and track the take.
 
