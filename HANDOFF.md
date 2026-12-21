@@ -73,7 +73,7 @@ Each step: edit, `npm run lint && npm run e2e`, look at it at 375px width, commi
 - **Dev server restarts under a script** can leave duplicate modal dialogs; repeated clean runs behave correctly.
 - **Never force-push `main`.** The repo's history was continued with a replay of local commits onto `origin/main`; keep using normal commits.
 - **Pages is set to "GitHub Actions".** Do not switch it back to "deploy from branch": `main` holds source, not a built site.
-- **Commit attribution:** end commits with the `Co-Authored-By` line your session instructs. Local commits used the placeholder author `Backseat Dev <dev@backseat.local>`; set your own identity if you prefer.
+- **Commit attribution:** no `Co-Authored-By` line; the owner asked for commits to carry only their name. Early local commits used the placeholder author `Backseat Dev <dev@backseat.local>`; set your own identity if you prefer.
 - **Paraphrase sources.** Never copy guide text; quote at most a few words. Place names, codes and item names may be exact.
 
 ## Product decisions already made (do not reopen without the owner)
