@@ -118,7 +118,7 @@ const ICON = {
   bag: '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M4 14h16"/>',
 };
 const cards = [
-  ['search', 'Find something to do', 'Nickname and typo friendly search. Five plain starting points instead of a wall of filters.'],
+  ['search', 'Find something to do', 'Nickname and typo friendly search. A Library of hubs: cars, eggs, encounters, stories and cards.'],
   ['route', 'Plan a session', 'Pick your time, a start point and a mood. Up to three nearby stops you can swap or skip.'],
   ['check', 'Trust what you read', 'Every guide says how well it is confirmed, and where the sources disagree.'],
   ['map', 'Use the map', `${fmt(N.places)} places with layers for guides, shops and banks, nearest first.`],
@@ -151,7 +151,7 @@ ${cards.map(([icon, title, text], i) => {
 `);
 
 // ---- phone carousel (screenshots embedded, since SVG images cannot load external files) ----
-const shots = [['explore', 'Find something to do'], ['guide', 'Know what it needs'], ['ride', 'One step at a time'], ['atlas', 'Browse the map'], ['score', 'Plan the getaway'], ['progress', 'Keep track']];
+const shots = [['explore', 'Find something to do'], ['cars', 'Every car in one list'], ['guide', 'Know what it needs'], ['ride', 'One step at a time'], ['atlas', 'Browse the map'], ['score', 'Plan the getaway'], ['progress', 'Keep track']];
 const embedded = shots.map(([name, caption]) => {
   const src = `docs/screens/${name}.jpg`, tmp = `docs/screens/.tmp-${name}.jpg`;
   execFileSync('sips', ['-Z', '844', '-s', 'format', 'jpeg', '-s', 'formatOptions', '66', src, '--out', tmp], { stdio: 'ignore' });

@@ -29,7 +29,8 @@ Backseat puts it in one place, built for the phone beside you. It is **explorati
 
 ### What you can do
 
-- **Find something.** Search that understands nicknames and typos. Five plain starting points instead of a wall of filters.
+- **Find something.** Search that understands nicknames and typos. A Library of hubs for cars, Easter eggs, encounters, side stories and cards, each with its own list and progress.
+- **Browse the Library.** The Cars hub lists every hidden and rare ride A to Z, with a Found checkbox, region and kind filters, and a map view.
 - **Plan a session.** Pick your time, a start point and a mood. Get up to three nearby stops you can swap or skip.
 - **Follow a guide.** Requirements up front. Ride mode shows one step at a time in large type, keeps the screen awake and can read steps aloud.
 - **Check the confidence.** Every guide shows how well it is confirmed and where the sources disagree.
