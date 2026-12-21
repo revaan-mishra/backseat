@@ -1,0 +1,56 @@
+{
+ "slug": "naughty-boy-airboat-buckskin-swamp",
+ "group": "guide",
+ "title": "Naughty Boy Airboat",
+ "hook": "A one-off airboat tied up at a small dock deep in Buckskin Swamp.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Standout vehicle (Airgator custom)",
+ "mode": "Free roam",
+ "region": "Kelly County",
+ "minutes": 5,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "Buckskin Swamp in Kelly County, at a small dock next to a campsite.",
+ "prep": "Nothing special. Watch the water when you arrive, since the dock is in the swamp.",
+ "steps": [
+  "Head into Buckskin Swamp in Kelly County.",
+  "Find the small wooden dock next to a campsite where the propeller airboat is tied up.",
+  "Get in the airboat and start the engine.",
+  "Undock and drive it away to add it to your Standout vehicles."
+ ],
+ "finish": "The Naughty Boy Airboat is yours and is added to the Standout list.",
+ "retry": "If the airboat is not at the dock, leave the area and come back, or save and reload. Standout vehicles sit at fixed spots.",
+ "spoiler": "",
+ "certainty": "Two guides agree on the swamp and dock; the exact placement is described differently",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-airgator-naughty-boy-airboat",
+  "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/"
+ ],
+ "pins": [],
+ "evidence": {
+  "location": {
+   "summary": "Both pages put the airboat docked in Buckskin Swamp in Kelly County, at a small dock.",
+   "urls": ["https://www.gtaboss.gg/gta-6/map/standout-vehicles-airgator-naughty-boy-airboat", "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/"]
+  },
+  "trigger": {
+   "summary": "Both pages describe it as a standout found in the world, with no mission or unlock condition listed; you simply find it and take it.",
+   "urls": ["https://www.gtaboss.gg/gta-6/map/standout-vehicles-airgator-naughty-boy-airboat", "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/"]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-airgator-naughty-boy-airboat",
+   "https://www.powerpyx.com/gta-6-swamp-style-standout-vehicle-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "One page places it in the middle of Buckskin Swamp, while the other says it is tied up just outside a campsite.",
+   "The key type needed to take it is not stated on either page I read.",
+   "One page says it cannot be registered and has no tracker; the other page does not cover this point."
+  ],
+  "note": "No pin is set because no listed place fits the swamp; this will be stored as a lead."
+ }
+}

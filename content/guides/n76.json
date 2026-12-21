@@ -1,0 +1,57 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n76",
+  "title": "The Infernus in the police garage",
+  "theme": "Cinema & cars",
+  "region": "Vice City",
+  "minutes": 30,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "Randy's wish list has one supercar hidden high up in a police station car park.",
+  "anchor": "Crosstown Police Station parking garage on NW 9th Street, Crosstown, Vice City, on the top floor (level seven).",
+  "prep": "Finish Clonin' Keys, Makin' Gs first to get the Key Cloner. Randy's Wish List must have sent the location. Expect an advanced tracker and possibly police.",
+  "steps": [
+   "Finish the Chapter 3 mission that gives you the Key Cloner, then check Map > Robberies for Randy's Wish List.",
+   "Confirm Randy has sent the Infernus location; if level seven is empty, check that he has.",
+   "Go to the side keypad door of the Crosstown police garage and enter the code from the spoiler, or use the yellow lift on the south side instead.",
+   "Climb to the seventh level, where the Infernus is parked.",
+   "Clone the key with the Key Cloner rather than smashing the window.",
+   "Escape the garage and the police, then lose the tracker signal before going to Randy.",
+   "Repair the car at the gas station near Randy's place if it is damaged, then deliver it to his showroom in Balsero."
+  ],
+  "finish": "The Infernus is delivered to Randy and paid out, minus any damage; the list moves on.",
+  "retry": "If the car is missing from level seven, check that Randy has sent the location. If you are chased, keep moving, lose the wanted level, and avoid the police building before you deliver it.",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-infernus-supercar-gta-6/",
+   "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-infernus-location-code-and-payout-8bc2"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Two guides agree on the garage, level and trigger; payout details differ",
+  "mode": "Side stories",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
+   "read": [
+    "https://games.gg/grand-theft-auto-vi/guides/where-to-find-pegassi-infernus-supercar-gta-6/",
+    "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-infernus-location-code-and-payout-8bc2"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "One page gives a condition bonus of up to $10,000; the other gives a $7,500 condition bonus on a sample delivery.",
+    "The yellow lift is on the south side according to one page and in the south-west corner according to the other.",
+    "Only one page describes a stunt jump on level nine for the escape; the other does not mention it.",
+    "Only one page says the car can be kept after Randy unlocks registration at a Pay 'n' Spray; the other only describes delivering it to Randy."
+   ],
+   "note": "Two independent guide sites agree on location, level, code and trigger; the Randy's Wish List record in this folder also lists this car as one of many, so the two records overlap."
+  },
+  "spoiler": "Side door keypad code 5270, then climb to level seven. The yellow lift is an alternative with no code.",
+  "reference": true
+ },
+ "maps": null,
+ "anchor": null,
+ "links": null
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "interdimensional-youga-mount-kalaga",
+ "group": "guide",
+ "title": "Interdimensional Youga",
+ "hook": "A psychedelic van that seems to hover in the Lummox backcountry until you walk up to it.",
+ "theme": "Cinema & cars",
+ "type": "Collectible",
+ "kind": "Standout vehicle (Fine Art set)",
+ "mode": "Free roam",
+ "region": "Lummox",
+ "minutes": 5,
+ "clock": "Any",
+ "party": "Either",
+ "anchor": "South-west Lummox County, in or near Mount Kalaga National Park. Guides differ on whether it sits at a campsite or on a cliffside.",
+ "prep": "Nothing special. It is available once free roam opens.",
+ "steps": [
+  "Open the map and head to the south-west part of Mount Kalaga National Park in Lummox County.",
+  "Search the area for the Youga van; one guide says it sits at a campsite, another says a cliffside.",
+  "Walk up to the van. If it is hovering, it lands as you approach.",
+  "Get in and drive away to add it to your Progress Menu."
+ ],
+ "finish": "The Interdimensional Youga is added to your Standout vehicles, and you can claim it.",
+ "retry": "The exact spot is approximate in the guides. If it does not appear, leave the area and come back, or save and reload. Standout vehicles spawn at fixed spots.",
+ "spoiler": "",
+ "certainty": "Two guides agree on the area and the trigger; the exact spot and appearance differ between them",
+ "sessionExcluded": false,
+ "sources": [
+  "https://gta6choices.com/locations/hidden-cars/interdimensional-youga",
+  "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-interdimensional-youga/"
+ ],
+ "pins": [{"id": "L530", "label": "Mount Kalaga, Lummox County (search area, exact spot not confirmed)", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Pages place it in south-west Lummox County around Mount Kalaga National Park. One says an abandoned campsite, another a cliffside, so the exact spot is not agreed.",
+   "urls": ["https://gta6choices.com/locations/hidden-cars/interdimensional-youga", "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/", "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-interdimensional-youga/"]
+  },
+  "trigger": {
+   "summary": "Both main pages say it hovers until you approach, then lands; you get in and drive it. Neither describes a key or mission requirement.",
+   "urls": ["https://gta6choices.com/locations/hidden-cars/interdimensional-youga", "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/"]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://gta6choices.com/locations/hidden-cars/interdimensional-youga",
+   "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+   "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-interdimensional-youga/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "One page says the van sits at an abandoned campsite in the park, while another puts it at a cliffside in South West Lummox County.",
+   "One page describes a psychedelic 1974 Youga, while another describes an orange VW minibus.",
+   "gta6choices says getting in unlocks a livery at Vice Vinyl; powerpyx says driving it once or scanning it with the Waink app adds it to the Progress Menu.",
+   "Criticalhits says the spot is a player-submitted map point, and gta6choices says the pin moves once five players agree; the exact spot is not confirmed."
+  ],
+  "note": "Three sites read; gta6choices and powerpyx are the two main sources for trigger and appearance. The gta6choices page lists its own sources, so independence is not fully checked."
+ }
+}
