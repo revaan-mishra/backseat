@@ -7,7 +7,7 @@ const CAR_SOURCE = /hidden-cars|car-location|rare-car|vehicle/i;
 const NOT_CAR = /^(outfit unlock|weapon find|collectible card|robbery guide)/i;
 
 export function isCar(x) {
-  if (!x || x.category === 'Flamingos' || NOT_CAR.test(x.kind || '')) return false;
+  if (!x || x.category === 'Flamingos' || NOT_CAR.test(x.kind || '') || /wish list/i.test(x.title || '')) return false;
   if (CAR_KINDS.test(x.kind || '') || x.category === 'Rare rides') return true;
   if (x.theme !== 'Cinema & cars') return false;
   const text = (x.title || '') + ' ' + (x.hook || '');

@@ -33,7 +33,7 @@ function save(){try{localStorage.setItem('backseat3',JSON.stringify(state));stor
 function has(k,id){return state[k].includes(id)}
 function toggle(k,id){state[k]=has(k,id)?state[k].filter(x=>x!==id):[...state[k],id];save()}
 function markSteps(id,i){let s=state.steps[id]||[];state.steps[id]=s.includes(i)?s.filter(x=>x!==i):[...s,i];save()}
-let hubMapIds=new Set();
+let hubMapIds=new Set(),hubMapLabel='';
 let tab='Explore',view='list',detail=null,query={Explore:'',Wardrobe:''},shelf='Saved',showFilters=false,catalogScope='All',modeRide=false,uploadTarget=null,restoreScroll=0,sortFits='Curated',explorePage='home',surpriseId=null,pickWhy='',hubFilter={region:'All',kind:'All',missing:false};
 const MAIN=$('#main');
 const icons={
@@ -239,16 +239,16 @@ function chooseSurprise(){
 }
 function discoveryCard(r,why,another){
  const m=D.questMaps[r.id]?.[0],p=m&&indexPlaces.get(m.id),loc=p?.area||r.region,css=p?'--map-x:'+Math.max(0,Math.min(100,p.x/ATLAS_WIDTH*100))+'%;--map-y:'+Math.max(0,Math.min(100,p.y/ATLAS_HEIGHT*100))+'%':'';
- return '<article class="discovery-feature"><div class="discovery-art" style="'+css+'"><span>'+svg(r.theme)+'</span><small>'+h(r.category||r.theme)+'</small></div><div class="discovery-content"><div class="discovery-location">'+h(loc)+' · ~'+r.minutes+' min · '+h(m?mapQuality(m):'No pin')+'</div><h3>'+h(r.title)+'</h3><p>'+h(state.level==='Discover'?r.theme:r.hook)+'</p>'+(why?'<p class="pick-why">'+h(why)+'</p>':'')+'<div class="row">'+b('open:'+r.id,r.steps?'Start →':'Open →','primary')+(another?b('shuffle','Another ↻','secondary'):'')+bookmark(r.id)+'</div></div></article>'
+ return '<article class="discovery-feature"><div class="discovery-art" style="'+css+'"><span>'+svg(r.theme)+'</span><small>'+h(r.category||r.theme)+'</small></div><div class="discovery-content"><div class="discovery-location">'+h(loc)+' · ~'+r.minutes+' min · '+h(m?mapQuality(m):'No pin')+'</div><h3>'+h(r.title)+'</h3><p>'+h(state.level==='Discover'?r.theme:r.hook)+'</p>'+(why?'<p class="pick-why">'+h(why)+'</p>':'')+'<div class="row">'+b('open:'+r.id,'Open →','primary')+(another?b('shuffle','Another ↻','secondary'):'')+bookmark(r.id)+'</div></div></article>'
 }
 function exploreHome(){
  const active=byId[state.active],activeCount=active?(state.steps[active.id]||[]).length:0;
  if(!surpriseId||!mappedDiscovery(byId[surpriseId])||byId[surpriseId].conditional||byId[surpriseId].category==='Flamingos')surpriseId=chooseSurprise();
  const pick=byId[surpriseId];
  let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' guides · '+D.pois.length+' map stops</span></div>';
+ if(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
  out+=pick?'<div class="pick-for-you"><div class="eyebrow">Pick for you</div>'+discoveryCard(pick,pickWhy,true)+'</div>':'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
  out+='<div class="home-launch single">'+sessionEntry()+'</div>';
- if(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
  out+=section('Library',b('catalog:All','Browse all '+allRoutes.length+' →','textbtn'))+libraryTiles();
  out+='<div id="around19">'+around()+'</div>';
   out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+b('scoreOpen','<strong>Score planner</strong><span>Banks, stores and getaways →</span>','home-more-link')+'</div></div>';return out
@@ -278,6 +278,7 @@ function libraryTiles(){
  const tiles=HUBS.map((hub,i)=>{const items=hubItems(hub,pool),pr=hubProgress(items,state.done);return b('hub:'+hub.id,'<span class="lib-ring" style="--accent:'+hub.accent+'">'+ring(pr.pct,hub.accent)+'<span class="lib-glyph">'+svg(hub.glyph)+'</span></span><span class="lib-copy"><strong>'+h(hub.label)+'</strong><small>'+h(hub.blurb)+'</small><span class="lib-count">'+(pr.found?pr.found+' of '+pr.total+' found':pr.total+' to find')+(pr.pct===100?' ✓':'')+'</span></span>','lib-tile','style="--i:'+i+'"')});
  tiles.push(b('catalog:POI','<span class="lib-ring" style="--accent:#9fd0e8"><span class="lib-glyph">'+svg('map')+'</span></span><span class="lib-copy"><strong>Map stops</strong><small>Mapped places worth a detour</small><span class="lib-count">'+D.pois.length+' stops</span></span>','lib-tile','style="--i:5"'));
  tiles.push(b('tab:Wardrobe','<span class="lib-ring" style="--accent:#ffb3c7"><span class="lib-glyph">'+svg('Wardrobe')+'</span></span><span class="lib-copy"><strong>Outfits</strong><small>Recipes, shops and prices</small><span class="lib-count">'+D.fits.length+' looks</span></span>','lib-tile','style="--i:6"'));
+ tiles.push(b('atlasHome','<span class="lib-ring" style="--accent:#b5e2d4"><span class="lib-glyph">'+svg('Atlas')+'</span></span><span class="lib-copy"><strong>Atlas</strong><small>Browse every place</small><span class="lib-count">'+gaz.length.toLocaleString()+' places</span></span>','lib-tile','style="--i:7"'));
  return '<div class="library">'+tiles.join('')+'</div>'
 }
 function hubScreen(){
@@ -288,9 +289,10 @@ function hubScreen(){
  let out=b('exploreHome','← Explore','back')+'<div class="hub-head" style="--accent:'+hub.accent+'"><div class="hub-title"><span class="lib-ring">'+ring(pr.pct,hub.accent)+'<span class="lib-glyph">'+svg(hub.glyph)+'</span></span><div><div class="eyebrow">Library</div><h1 class="title">'+h(hub.label)+'</h1></div></div>';
  out+='<div class="hub-progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+pr.total+'" aria-valuenow="'+pr.found+'" aria-label="Found"><div style="width:'+pr.pct+'%"></div></div><div class="hub-sub"><span><strong>'+pr.found+'</strong> of '+pr.total+' found</span>'+b('hubMap:'+hub.id,svg('map')+' Show on map','smallbtn')+'</div></div>';
  if(pr.found<pr.total)out+='<div class="bulk-row">'+b('hubBulk:'+hub.id,'I’ve already found all '+(hubFilter.region==='All'&&hubFilter.kind==='All'?'the remaining '+(pr.total-pr.found):'listed below'),'textbtn')+'</div>';
- out+='<div class="hub-filters"><div class="chipbar" aria-label="Region">'+regions.map(r=>b('hubRegion:'+r,h(r==='All'?'All regions':r),'chip'+(hubFilter.region===r?' active':''),'aria-pressed="'+(hubFilter.region===r)+'"')).join('')+'</div>';
+ const filtered=hubFilter.region!=='All'||hubFilter.kind!=='All'||hubFilter.missing;
+ out+='<details class="hub-filters"'+(filtered?' open':'')+'><summary>Filters<span>'+list.length+' shown</span></summary><div class="chipbar" aria-label="Region">'+regions.map(r=>b('hubRegion:'+r,h(r==='All'?'All regions':r),'chip'+(hubFilter.region===r?' active':''),'aria-pressed="'+(hubFilter.region===r)+'"')).join('')+'</div>';
  if(kinds.length>1)out+='<div class="chipbar" aria-label="Kind">'+kinds.map(k=>b('hubKind:'+k,h(k==='All'?'All kinds':k),'chip'+(hubFilter.kind===k?' active':''),'aria-pressed="'+(hubFilter.kind===k)+'"')).join('')+'</div>';
- out+='<div class="chipbar">'+b('hubMissing','Not found yet','chip'+(hubFilter.missing?' active':''),'aria-pressed="'+hubFilter.missing+'"')+(hubFilter.region!=='All'||hubFilter.kind!=='All'||hubFilter.missing?b('hubClear','Clear filters','chip clear'):'')+'<span class="count">'+list.length+' shown</span></div></div>';
+ out+='<div class="chipbar">'+b('hubMissing','Not found yet','chip'+(hubFilter.missing?' active':''),'aria-pressed="'+hubFilter.missing+'"')+(filtered?b('hubClear','Clear filters','chip clear'):'')+'</div></details>';
  if(!list.length)return out+'<div class="empty">Nothing matches these filters.<br>'+b('hubClear','Clear filters','secondary')+'</div>';
  let letter='',rows='';const letters=[];
  for(const x of list){const L=letterOf(x),done=has('done',x.id),{livery,model}=splitTitle(x.title),conf=x.verification?.status;
@@ -726,7 +728,7 @@ function atlasBrowser(candidates){
  return '<section class="atlas-browser"><div class="atlas-browser-head"><strong>Map of Leonida</strong><span>'+candidates.length.toLocaleString()+' matching places</span></div>'+cartography('atlas-main',entries,{home:true,categories:true,cluster:true,title:'Atlas of Leonida'})+'</section>';
 }
 function atlasFilters(){
- return '<div class="atlas-filterbox"><div class="search"><input id="placeSearch" type="search" placeholder="Street, town or venue" value="'+h(placeQuery)+'" aria-label="Search atlas">'+b('savedOnly',localOnly?'Saved ✓':'Saved','smallbtn','aria-pressed="'+localOnly+'"')+'</div><div class="map-filter-grid">'+['All','Guides','POI','Banks','Activities','Interiors','Style','Motoring','Nightlife','Outdoors','Food','Shops','Sights','Other'].map(t=>b('category:'+t,(t==='All'?'<span class="map-all-symbol">≡</span>':mapSymbol(t==='POI'||t==='Guides'?'Activities':t==='Banks'?'Shops':t))+h(t==='All'?'All places':t==='POI'?'Points of interest':EXTRA_LAYERS[t]||MAP_TYPES[t].label),'map-filter'+(district===t?' active':''),'aria-pressed="'+(district===t)+'"')).join('')+'</div>'+((district!=='All'||localOnly||placeQuery)?'<div class="map-list-head"><span>Filtered'+(placeQuery?' · “'+h(placeQuery)+'”':'')+'</span>'+b('resetAtlas','Clear filters','textbtn')+'</div>':'')+'</div>';
+ return '<div class="atlas-filterbox"><div class="search"><input id="placeSearch" type="search" placeholder="Street, town or venue" value="'+h(placeQuery)+'" aria-label="Search atlas">'+b('savedOnly',localOnly?'Saved ✓':'Saved','smallbtn','aria-pressed="'+localOnly+'"')+'</div><div class="map-filter-grid">'+['All','Guides','POI','Banks','Activities','Interiors','Style','Motoring','Nightlife','Outdoors','Food','Shops','Sights','Other'].map(t=>b('category:'+t,(t==='All'?'<span class="map-all-symbol">≡</span>':mapSymbol(t==='POI'||t==='Guides'?'Activities':t==='Banks'?'Shops':t))+h(t==='All'?'All places':t==='POI'?'Points of interest':EXTRA_LAYERS[t]||MAP_TYPES[t].label),'map-filter'+(district===t?' active':''),'aria-pressed="'+(district===t)+'"')).join('')+'</div>'+((district!=='All'||localOnly||placeQuery)?'<div class="map-list-head"><span>'+(district==='Hub'?'Showing '+h(hubMapLabel):'Filtered')+(placeQuery?' · “'+h(placeQuery)+'”':'')+'</span>'+b('resetAtlas','Clear filters','textbtn')+'</div>':'')+'</div>';
 }
 const poiPlaces=new Set(D.pois.map(r=>D.questMaps[r.id]?.[0]?.id));
 function hubPlaceSet(){return new Set([...hubMapIds].flatMap(id=>(D.questMaps[id]||[]).map(m=>m.id)))}
@@ -1044,7 +1046,7 @@ document.addEventListener('click',e=>{
  case 'hubMissing':hubFilter={...hubFilter,missing:!hubFilter.missing};render(true);break;
  case 'hubClear':hubFilter={region:'All',kind:'All',missing:false};render(true);break;
  case 'hubFound':{const was=has('done',id);toggle('done',id);if(!was&&navigator.vibrate)navigator.vibrate(12);render(true);toast(was?'Unmarked: '+byId[id].title:'Found: '+byId[id].title);break}
- case 'hubMap':{const hub=HUBS.find(x=>x.id===id);hubMapIds=new Set(hubItems(hub,allRoutes).map(x=>x.id));mapReturn=null;sessionPicking=false;atlasBrowseState=null;center=null;placeQuery='';district='Hub';localOnly=false;atlasPage=1;resetMap('atlas-main');setTab('Atlas');break}
+ case 'hubMap':{const hub=HUBS.find(x=>x.id===id);hubMapIds=new Set(hubItems(hub,allRoutes).map(x=>x.id));mapReturn=null;sessionPicking=false;atlasBrowseState=null;center=null;placeQuery='';district='Hub';hubMapLabel=hub.label+' · '+hubMapIds.size;localOnly=false;atlasPage=1;resetMap('atlas-main');setTab('Atlas');break}
  case 'exploreHome':explorePage='home';query.Explore='';showFilters=false;render();break;
  case 'clearFilters':Object.assign(state.prefs,{mode:'All',theme:'All',minutes:'All',clock:'All',party:'All',region:'All',exclude:false});pages[tab==='Wardrobe'?'looks':'browse']=1;save();render(true);break;
  case 'clearSearch':query.Explore='';pages[tab==='Wardrobe'?'looks':'browse']=1;render(true);break;

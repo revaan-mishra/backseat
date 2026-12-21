@@ -147,6 +147,7 @@ test('Library: find a car in two taps, tick Found, filter and clear', async ({ p
   await first.click();
   await expect(page.locator('.hub-sub')).toContainText('1 of');
   expect((await stored(page)).done.length).toBe(1);
+  await page.locator('.hub-filters summary').click();
   await act(page, 'hubMissing').click();
   await expect(page.locator('.hub-row.found')).toHaveCount(0);
   await act(page, 'hubRegion:Capri').click();
