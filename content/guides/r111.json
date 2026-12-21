@@ -9,17 +9,19 @@
   "clock": "Day",
   "party": "Either",
   "hook": "Something left behind on a remote beach.",
-  "anchor": "SOS Island in Leonida Bay, south of Bobcat Key and south of the Leviathan skeleton.",
+  "anchor": "SOS Island in Leonida Bay, a tiny palm-tree island reached by boat; the sources place it near the military air base and differ on the nearest landmark.",
   "prep": "",
   "steps": [
-   "Land on SOS Island in Leonida Bay, south of Bobcat Key.",
-   "Find the phone lying in the sand and play it."
+   "Take a boat to SOS Island in Leonida Bay.",
+   "Beach on the island and look near the rubbish SOS sign.",
+   "Pick up the phone lying in the sand and choose View Media to play the clip."
   ],
   "retry": "",
   "finish": "You have watched the phone's last video; no reward is recorded on the pages read.",
   "sources": [
    "https://gtaside.com/tips/gta6/easter-eggs/",
-   "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+   "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+   "https://prodigygamers.com/2026/11/19/gta-6-sos-island-location-unsolved-mystery-sendbeer-secret-phone-video/"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
@@ -29,17 +31,17 @@
   "verification": {
    "status": "single-source",
    "independent": 1,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "read": [
     "https://gtaside.com/tips/gta6/easter-eggs/",
-    "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+    "https://prodigygamers.com/2026/11/19/gta-6-sos-island-location-unsolved-mystery-sendbeer-secret-phone-video/"
    ],
    "unreadable": [],
    "conflicts": [
-    "powerpyx.com's underwater discoveries list has no SOS Island or phone entry, so the item is not confirmed by a second read page.",
-    "Search snippets describe the video differently (a private-island boast versus disturbing footage); no read page describes its content, so it is left out."
+    "gtaside.com says south of Bobcat Key, while prodigygamers.com says just north of the military air base in Leonida Bay.",
+    "theclick.gg and another search snippet describe the island as off Marina County; the read pages put it in Leonida Bay."
    ],
-   "note": "Single readable source for location and trigger: gtaside.com. powerpyx.com was read but does not list the item. Remains single-source until a second page lists SOS Island."
+   "note": "Two independent read sites now agree on where it is (Leonida Bay) and how the phone triggers. The landmark differs."
   }
  },
  "maps": [

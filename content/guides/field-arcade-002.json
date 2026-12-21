@@ -1,78 +1,78 @@
 {
- "group": "routes",
- "guide": {
-  "id": "field-arcade-002",
-  "title": "Diner arcade",
-  "theme": "Hidden places",
-  "region": "Grayson",
-  "minutes": 10,
-  "clock": "Any",
-  "party": "Either",
-  "hook": "Play Bang For Your Buck, an outdoor arcade shooter, at the marked spot near Grayson.",
-  "anchor": "Grayson (community map pin; no readable page confirms a cabinet or diner here)",
-  "prep": "Free to play. It can only be played at an arcade cabinet, not on the home console.",
-  "steps": [
-   "Travel to the marked spot in Grayson and look for an arcade cabinet.",
-   "Stand at the Bang For Your Buck cabinet and press the interact prompt (Triangle on PlayStation).",
-   "Shoot bucks (male deer) for points and avoid shooting does."
+  "group": "routes",
+  "guide": {
+    "id": "field-arcade-002",
+    "title": "Arcade cabinets",
+    "theme": "Hidden places",
+    "region": "Grayson",
+    "minutes": 10,
+    "clock": "Any",
+    "party": "Either",
+    "hook": "Play Bang For Your Buck, an outdoor arcade shooter, at a street arcade cabinet.",
+    "anchor": "Port Gellhorn (outside Bargain World) or Southside (Gator Plaza); the Grayson map pin is not supported by any readable page",
+    "prep": "Free to play. It can only be played at an arcade cabinet, not on the home console.",
+    "steps": [
+      "Travel to a documented cabinet, such as the one outside Bargain World in Port Gellhorn or the one at Gator Plaza in Southside.",
+      "Stand at the cabinet and press the interact prompt (Triangle on PlayStation).",
+      "Shoot the bucks (deer with antlers) for points and avoid shooting the does."
+    ],
+    "finish": "Mark discovered once you have found the cabinet.",
+    "retry": "No readable page places a cabinet in Grayson or at a diner, so the Grayson pin may be inexact. Use the documented cabinets in Port Gellhorn or Southside instead.",
+    "sources": [
+      "https://gta6.fbritoferreira.com/",
+      "https://www.gtabase.com/gta-6/map/?feature=arcade",
+      "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
+      "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
+      "https://libertycity.net/map/gta6/arcade-machines/",
+      "https://gta.wiki/w/Bang_For_Your_Buck",
+      "https://xboxplay.games/gta-6/gta-6-every-arcade-game-locations-how-to-play-guide-77717",
+      "https://www.dexerto.com/wikis/gta-6/arcade-locations/"
+    ],
+    "kind": "Activity",
+    "certainty": "Community report",
+    "mode": "Free roam",
+    "category": "Activities",
+    "tags": [
+      "minigame",
+      "arcade",
+      "recreation"
+    ],
+    "type": "Activity",
+    "verification": {
+      "status": "verified",
+      "independent": 2,
+      "checked": "2026-12-21",
+      "read": [
+        "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
+        "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
+        "https://xboxplay.games/gta-6/gta-6-every-arcade-game-locations-how-to-play-guide-77717",
+        "https://libertycity.net/map/gta6/arcade-machines/"
+      ],
+      "unreadable": [
+        "https://gta6.fbritoferreira.com/",
+        "https://www.dexerto.com/wikis/gta-6/arcade-locations/"
+      ],
+      "conflicts": [
+        "The Grayson map pin and the diner name have no readable support; games.gg and allthings.how place the cabinets in Port Gellhorn and Southside.",
+        "The libertycity.net arcade list names Bang For Your Buck entries with no town, so it cannot confirm any location.",
+        "xboxplay.games says only that cabinets are dotted around the open world, with no named place."
+      ],
+      "note": "Location is agreed by two sites for the documented cabinets only; the Grayson pin is unsupported and was not moved because pins are not editable here."
+    }
+  },
+  "maps": [
+    {
+      "id": "Qfield-arcade-002",
+      "label": "Bargain World Thrift Store, Port Gellhorn (orientation landmark)",
+      "kind": "landmark",
+      "provider": "Open GTA 6 Map",
+      "url": "https://gta6.fbritoferreira.com/",
+      "verification": "Community report",
+      "sourceKey": "arcade-002",
+      "sourceName": "Bang For Your Buck",
+      "near": "L3307",
+      "offset": 0
+    }
   ],
-  "finish": "Mark discovered once you have found the cabinet.",
-  "retry": "No readable page confirms a cabinet in Grayson or at a diner; if you find none, the pin may be inexact. Two cabinets are documented outside Bargain World Thrift Store in Port Gellhorn and at Gator Plaza in Southside, beside Peter's Sports Bar.",
-  "sources": [
-   "https://gta6.fbritoferreira.com/",
-   "https://www.gtabase.com/gta-6/map/?feature=arcade",
-   "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
-   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
-   "https://libertycity.net/map/gta6/arcade-machines/",
-   "https://gta.wiki/w/Bang_For_Your_Buck",
-   "https://xboxplay.games/gta-6/gta-6-every-arcade-game-locations-how-to-play-guide-77717",
-   "https://www.dexerto.com/wikis/gta-6/arcade-locations/"
-  ],
-  "kind": "Activity",
-  "certainty": "Community report",
-  "mode": "Free roam",
-  "category": "Activities",
-  "tags": [
-   "minigame",
-   "arcade",
-   "recreation"
-  ],
-  "type": "Activity",
-  "verification": {
-   "status": "unconfirmed",
-   "independent": 0,
-   "checked": "2026-12-20",
-   "read": [
-    "https://allthings.how/gta-6-bang-for-your-buck-arcade/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
-    "https://libertycity.net/map/gta6/arcade-machines/",
-    "https://gta.wiki/w/Bang_For_Your_Buck",
-    "https://xboxplay.games/gta-6/gta-6-every-arcade-game-locations-how-to-play-guide-77717"
-   ],
-   "unreadable": [
-    "https://gta6.fbritoferreira.com/",
-    "https://www.dexerto.com/wikis/gta-6/arcade-locations/"
-   ],
-   "conflicts": [
-    "No readable page mentions a Grayson cabinet or a diner; a search summary of Dexerto's list says one is near Grayson, but that site only returns navigation text and was not read.",
-    "The libertycity.net list names 15 Bang For Your Buck cabinets but no Grayson location."
-   ],
-   "note": "Trigger and rules agree across three independent sites; the Grayson location is unsupported."
-  }
- },
- "maps": [
-  {
-   "id": "Qfield-arcade-002",
-   "label": "Diner arcade",
-   "kind": "landmark",
-   "provider": "Open GTA 6 Map",
-   "url": "https://gta6.fbritoferreira.com/",
-   "verification": "Community report",
-   "sourceKey": "arcade-002",
-   "sourceName": "Bang For Your Buck",
-   "near": "L2650",
-   "offset": 0
-  }
- ],
- "anchor": null
+  "anchor": null
 }

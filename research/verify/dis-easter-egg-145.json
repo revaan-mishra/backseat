@@ -1,15 +1,29 @@
 {
  "id": "dis-easter-egg-145",
- "set": {},
+ "set": {
+  "hook": "A map-listed easter egg reported in Leonida; no readable page confirms it.",
+  "anchor": "Freedom Raft, Leonida (community map pin; no readable page confirms its position)",
+  "prep": "No readable page documents this raft; treat it as an unconfirmed map report.",
+  "steps": [
+   "Open the map and find the Freedom Raft pin, which is a community report only.",
+   "Visit the pin and look for the reported raft; no readable page confirms it is offshore or drifting."
+  ],
+  "finish": "Mark discovered once you have found the reported feature; no reward is guaranteed.",
+  "retry": "Searches found no readable article describing a Freedom Raft, so it may not exist or may not be where marked."
+ },
  "addSources": [],
- "changes": [],
+ "changes": [
+  "Removed the offshore position and the drifting-raft approach: no page read in this check supports them.",
+  "The hook and anchor now say that no readable page confirms the raft.",
+  "A search summary describes the raft in Leonida countryside rather than offshore; that page was not read, so the conflict is recorded instead of picking a winner."
+ ],
  "evidence": {
   "location": {
-   "summary": "No readable page mentions a Freedom Raft.",
+   "summary": "No readable page supports a location. A search summary of a Liberty City map page describes it in Leonida countryside, but that page was not read.",
    "urls": []
   },
   "trigger": {
-   "summary": "No readable page mentions a Freedom Raft.",
+   "summary": "No readable page describes how the raft appears or triggers.",
    "urls": []
   }
  },
@@ -20,8 +34,10 @@
   ],
   "sharedOrigin": false,
   "conflicts": [
-   "A web search for a Freedom Raft easter egg returned no article that mentions it; the only offshore secret found was an unrelated kraken."
+   "A search summary of a Liberty City map page places the Freedom Raft in Leonida countryside, not offshore; the page was not read.",
+   "Several search phrasings for the Freedom Raft returned no article that mentions it.",
+   "A search summary mentioned an unrelated offshore kraken easter egg, which does not confirm this raft."
   ],
-  "note": "The interactive map returns only its page title, so nothing could be verified."
+  "note": "Nothing could be verified from a readable page; kept as unconfirmed."
  }
 }

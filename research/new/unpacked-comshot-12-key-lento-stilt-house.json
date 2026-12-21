@@ -1,0 +1,57 @@
+{
+ "slug": "unpacked-comshot-12-key-lento-stilt-house",
+ "group": "guide",
+ "title": "The Unpacked Comshot 12 in a Key Lento stilt house",
+ "hook": "A shotgun waits upstairs in a stilt house on the north-west coast of Key Lento, near the mini mart.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Weapon find",
+ "mode": "Free roam", "region": "Key Lento", "minutes": 5, "clock": "Any", "party": "Either",
+ "anchor": "A stilt house on the north-west coast of Key Lento, north-west of the mini mart.",
+ "prep": "A way to reach Key Lento. Available during Chapter 1.",
+ "steps": [
+  "Go to the stilt house on the north-west coast of Key Lento, north-west of the mini mart.",
+  "Enter the house and go up to the upper floor.",
+  "Go into the bathroom behind the door next to the bedroom.",
+  "Take the Unpacked Comshot 12 shotgun."
+ ],
+ "finish": "You have the Unpacked Comshot 12, a free unique shotgun.",
+ "retry": "The pages disagree on the bedroom and bathroom layout; if you do not find it upstairs, check the bathroom off the bedroom.",
+ "spoiler": "",
+ "certainty": "Two independent sites agree on the house, the upper floor and the free shotgun.",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+ ],
+ "pins": [{"id": "L332", "label": "Key Lento, orientation only: the Wonder Whale shop area; the stilt house is north-west near the mini mart", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Keengamer and PowerPyx both place the Unpacked Comshot 12 in a Key Lento stilt house north-west of the mini mart; games.gg names only Key Lento.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "Both pages say the gun is free and sits upstairs in the house, in the bathroom area.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Keengamer describes an upstairs bedroom plus an adjoining bathroom, while PowerPyx describes a bathroom behind a door on the upper floor.",
+   "games.gg gives only Key Lento and says the location details are on a linked guide, so its location is not independently detailed."
+  ],
+  "note": "Keengamer and PowerPyx are independent sites; the pin is an orientation landmark, not the house itself."
+ }
+}

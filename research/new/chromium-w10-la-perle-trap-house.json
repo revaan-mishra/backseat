@@ -1,0 +1,54 @@
+{
+ "slug": "chromium-w10-la-perle-trap-house",
+ "group": "guide",
+ "title": "The Chromium W-10 at a La Perle trap house",
+ "hook": "A unique W-10 sits in a trap house in north Vice City, reached through an illegal operation.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Weapon find",
+ "mode": "Free roam", "region": "Vice City", "minutes": 15, "clock": "Any", "party": "Either",
+ "anchor": "A trap house in La Perle, north Vice City, in the south-east bedroom.",
+ "prep": "Available through the illegal operation or robbery opportunity at the trap house.",
+ "steps": [
+  "Start the illegal operation or robbery opportunity at the La Perle trap house in north Vice City.",
+  "Go to the south-east bedroom of the house.",
+  "Take the Chromium W-10 from inside."
+ ],
+ "finish": "You have the Chromium W-10, a unique variant.",
+ "retry": "The operation is tied to a robbery opportunity; if it is not offered, check the map later.",
+ "spoiler": "",
+ "certainty": "Two sites agree on the trap house and the W-10; they name the trigger differently.",
+ "sessionExcluded": false,
+ "sources": [
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+  "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+ ],
+ "pins": [{"id": "L408", "label": "Jeudy's Food Depot, La Perle, orientation only: the trap house is in north La Perle", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Both pages place the Chromium W-10 in the La Perle trap house in north Vice City.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  },
+  "trigger": {
+   "summary": "games.gg lists it under an Illegal Operation and PowerPyx lists it under robbery opportunities; both say it is a free unique gun obtained through that activity.",
+   "urls": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "games.gg says it is obtained through an Illegal Operation, while PowerPyx lists it as a robbery opportunity.",
+   "games.gg gives no room detail; PowerPyx places it in the south-east bedroom."
+  ],
+  "note": "Two independent sites; the activity name differs between them."
+ }
+}

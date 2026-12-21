@@ -12,17 +12,17 @@
   "anchor": "Start at Island Dreams Boat Charters in Key Lento.",
   "prep": "",
   "steps": [
-   "After the Chapter 1 mission Island Dreams, get scuba gear from Kenton's yellow charter boat, or from the set on the dock beside his shop in Key Lento.",
-   "Stop the boat in a purple circle on the map and dive.",
-   "Select the metal detector from the weapon wheel, sweep until the signal turns green, and follow it to the chest.",
-   "Dig up the buried chest using the on-screen prompts, then open it.",
-   "Return the treasure to Kenton and choose Treasures to sell it."
+   "After the Chapter 1 mission Island Dreams, get the scuba gear from Kenton's yellow Island Dreams boat (the stern) or from the set on the dock beside his shop in Key Lento.",
+   "Use the metal detector from the weapon wheel to find buried treasure on the seabed around the wreck.",
+   "Return finds to Kenton at his shop counter in Island Dreams Boat Charters and choose Treasures to hand them in or sell them."
   ],
   "retry": "Gear can also be found on other boats and docks, and the detector helps with buried finds.",
   "finish": "",
   "sources": [
    "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33",
-   "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
+   "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+   "https://finalboss.io/gta-6-kenton-underwater-discoveries"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
@@ -30,20 +30,20 @@
   "mode": "Free roam",
   "type": "Lead",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://howtogta6.com/news/gta-6-scuba-diving-where-to-get-free-scuba-gear-find-kentons-treasure-and-all-33",
-    "https://www.keengamer.com/articles/guides/gta-6-island-dreams-walkthrough-treasure-locations/"
+    "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+    "https://finalboss.io/gta-6-kenton-underwater-discoveries"
    ],
    "unreadable": [],
    "conflicts": [
-    "keengamer places the scuba tanks on Kenton's boat by the swim platform and does not mention the dock; howtogta6 also mentions a second set on the dock.",
-    "keengamer says treasure is handed to Kenton on his charter boat, while howtogta6 says it is sold at his counter in Key Lento.",
-    "The page does not say whether the gear is free; howtogta6 says it cannot be bought and is found on boats and docks."
+    "keengamer.com says the gear is on the boat's stern and on the dock by the shop; finalboss.io gives only the yellow boat's rear.",
+    "keengamer.com says treasure can be sold at Kenton's counter; finalboss.io says finds are only handed in to complete sets.",
+    "The metal detector being added to the weapon wheel is stated by keengamer.com only; finalboss.io says only that it is used on the seabed."
    ],
-   "note": "Two independent sites agree on the detector steps and on Island Dreams as the unlock; turn-in and gear spots differ."
+   "note": "Two independent read sites agree on the Island Dreams unlock and the Key Lento shop hand-in; gear and selling details are disputed."
   }
  },
  "maps": [

@@ -1,45 +1,50 @@
 {
  "id": "dis-easter-egg-066",
  "set": {
-  "hook": "A mapped easter egg near Grayson; what makes it notable is not documented.",
-  "clock": "Any",
+  "hook": "A map-listed easter egg house in Grayson; no readable page says what it does.",
+  "anchor": "Burning House, Grayson (Lummox County), near the Williams Guest House",
   "prep": "Only the location is documented. No readable page says what the house does.",
   "steps": [
-   "Go to Grayson and find the Burning House, close to the Williams Guest House.",
+   "Go to Grayson and find the Burning House, near the Williams Guest House.",
    "Look the property over and note anything unusual; no page says what to look for."
   ],
   "finish": "Mark discovered once you have found the listed spot; no reward or special behavior is documented.",
-  "retry": "No readable page describes any change, rebuilding or fire, so the house may simply look static."
+  "retry": "No readable page describes any change, rebuilding or fire, so the house may simply look static. A different San Andreas-linked house with a hidden garage board is reported in Belville, which may be the one meant."
  },
- "addSources": [],
+ "addSources": [
+  "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+ ],
  "changes": [
-  "The claim that the property changes or is rebuilt between visits has no readable support; the map entry only lists it as an easter egg near Grayson, so the hook, prep and steps now say the behavior is undocumented.",
-  "The clock value 'Multiple visits' had no support and was reset to Any."
+  "Removed the premise that the house changes: the only readable map entry gives a name, location and nearby landmarks, and no behaviour.",
+  "The anchor and hook now say the Grayson location rests on one map entry (libertycity.net).",
+  "Dexerto places a San Andreas-linked house in Belville, Leonard County, which may be a different house; it is recorded as a conflict."
  ],
  "evidence": {
   "location": {
-   "summary": "A community map entry lists the Burning House as an easter egg near Grayson, with the Williams Guest House among the nearby places.",
+   "summary": "libertycity.net places the Burning House in Grayson, Lummox County, near the Williams Guest House; this rests on one site. Dexerto's house is in Belville, Leonard County.",
    "urls": [
     "https://libertycity.net/map/gta6/5613-burning-house.html"
    ]
   },
   "trigger": {
-   "summary": "No readable page describes any trigger or behavior.",
+   "summary": "No readable page describes how the house triggers, changes or rewards anything.",
    "urls": []
   }
  },
  "verification": {
   "read": [
-   "https://libertycity.net/map/gta6/5613-burning-house.html"
+   "https://libertycity.net/map/gta6/5613-burning-house.html",
+   "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
   ],
   "unreadable": [
    "https://gta6.fbritoferreira.com/"
   ],
   "sharedOrigin": false,
   "conflicts": [
-   "No readable page supports the idea that the house changes between visits; the map entry has no description at all.",
-   "A web search for the Burning House returned no article beyond the single map entry."
+   "Dexerto places a San Andreas-linked house with a hidden garage board in Belville, not Grayson; it may be a different house.",
+   "The libertycity.net entry lists coordinates and nearby landmarks but no description of any change or event.",
+   "No second readable site places the Burning House in Grayson."
   ],
-  "note": "One readable source, location only. The interactive map returns only its page title."
+  "note": "Single source for location and no readable source for trigger; remains unconfirmed."
  }
 }

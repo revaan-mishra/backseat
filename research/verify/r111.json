@@ -1,43 +1,47 @@
 {
  "id": "r111",
  "set": {
-  "anchor": "SOS Island in Leonida Bay, south of Bobcat Key and south of the Leviathan skeleton.",
+  "anchor": "SOS Island in Leonida Bay, a tiny palm-tree island reached by boat; the sources place it near the military air base and differ on the nearest landmark.",
   "steps": [
-   "Land on SOS Island in Leonida Bay, south of Bobcat Key.",
-   "Find the phone lying in the sand and play it."
-  ],
-  "retry": "",
-  "finish": "You have watched the phone's last video; no reward is recorded on the pages read.",
-  "party": "Either"
+   "Take a boat to SOS Island in Leonida Bay.",
+   "Beach on the island and look near the rubbish SOS sign.",
+   "Pick up the phone lying in the sand and choose View Media to play the clip."
+  ]
  },
- "addSources": ["https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"],
+ "addSources": [
+  "https://prodigygamers.com/2026/11/19/gta-6-sos-island-location-unsolved-mystery-sendbeer-secret-phone-video/"
+ ],
  "changes": [
-  "Walking the waterline is not on the page; replaced with 'find the phone and play it'.",
-  "Removed the overhead-camera tip: it is not on any page read.",
-  "Anchor clarified: SOS Island is south of Bobcat Key, south of the Leviathan (gtaside.com).",
-  "Party changed from 'Open' (not an allowed value) to 'Either'."
+  "The steps no longer say south of Bobcat Key or south of the Leviathan skeleton: gtaside.com's wording was not confirmed, and prodigygamers.com places the island north of the military air base.",
+  "The trigger is now confirmed: the phone lies in the sand near the SOS sign, and View Media plays the clip, per prodigygamers.com.",
+  "Location in Leonida Bay is agreed by both read pages; the nearest landmark is disputed."
  ],
  "evidence": {
   "location": {
-   "summary": "SOS Island lies in Leonida Bay, south of Bobcat Key, below the Leviathan skeleton.",
-   "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]
+   "summary": "gtaside.com and prodigygamers.com both put SOS Island in Leonida Bay; prodigygamers.com places it just north of the military air base, while the earlier wording said south of Bobcat Key.",
+   "urls": [
+    "https://gtaside.com/tips/gta6/easter-eggs/",
+    "https://prodigygamers.com/2026/11/19/gta-6-sos-island-location-unsolved-mystery-sendbeer-secret-phone-video/"
+   ]
   },
   "trigger": {
-   "summary": "Find the phone in the sand on the island and play it to watch the last video.",
-   "urls": ["https://gtaside.com/tips/gta6/easter-eggs/"]
+   "summary": "prodigygamers.com says the phone lies on the sand near the SOS sign and View Media plays the clip; gtaside.com does not contradict this.",
+   "urls": [
+    "https://prodigygamers.com/2026/11/19/gta-6-sos-island-location-unsolved-mystery-sendbeer-secret-phone-video/"
+   ]
   }
  },
  "verification": {
   "read": [
    "https://gtaside.com/tips/gta6/easter-eggs/",
-   "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+   "https://prodigygamers.com/2026/11/19/gta-6-sos-island-location-unsolved-mystery-sendbeer-secret-phone-video/"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "powerpyx.com's underwater discoveries list has no SOS Island or phone entry, so the item is not confirmed by a second read page.",
-   "Search snippets describe the video differently (a private-island boast versus disturbing footage); no read page describes its content, so it is left out."
+   "gtaside.com says south of Bobcat Key, while prodigygamers.com says just north of the military air base in Leonida Bay.",
+   "theclick.gg and another search snippet describe the island as off Marina County; the read pages put it in Leonida Bay."
   ],
-  "note": "Single readable source for location and trigger: gtaside.com. powerpyx.com was read but does not list the item. Remains single-source until a second page lists SOS Island."
+  "note": "Two independent read sites now agree on where it is (Leonida Bay) and how the phone triggers. The landmark differs."
  }
 }

@@ -9,20 +9,19 @@
   "clock": "Day",
   "party": "Open",
   "hook": "Start offshore and finish in the mountains.",
-  "anchor": "The sunken BURG research station offshore, beyond the southwest base or west of Mile Zero Air Station; a yellow buoy marks the spot.",
+  "anchor": "Offshore: the sunken BURG station is reported west of Mile Zero Air Station under a yellow buoy. games.gg places a different dive spot, Belpoint Strait, and calls the exact station location unconfirmed.",
   "prep": "",
   "steps": [
-   "Get scuba gear and a boat, then head offshore to the sunken BURG station marked by a yellow buoy.",
-   "Dive under the buoy and swim into the station; the laptop is in the central room.",
-   "On the laptop, open Zanda Burg's email and take a photo when the game asks.",
-   "Open the safe on the shelf using the code in the spoiler to take the meteorite.",
-   "Confirm the photo before travelling to the Evergreen Cabin on the west bank of Lake Tallaloko."
+   "Get scuba gear and a boat, then head offshore to the reported sunken BURG station.",
+   "Dive down to the facility and look for the computer inside."
   ],
   "retry": "Reading the email alone may not count; confirm the photo before travelling. The station is offshore, not inland.",
   "finish": "A meteorite shard to sell, and the photo needed for the cabin door clue.",
   "sources": [
    "https://gtaside.com/tips/gta6/easter-eggs/",
-   "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"
+   "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/",
+   "https://www.magicgameworld.com/?p=151861 (blocked host; search snippet only)"
   ],
   "kind": "Reference lead",
   "certainty": "Earlier catalogue; not a full guided route",
@@ -31,20 +30,23 @@
   "type": "Lead",
   "spoiler": "The safe code is 80085; it holds a meteorite you can sell. The photo of Zanda's email is one of two clues for the Lake Tallaloko cabin door.",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "unconfirmed",
+   "independent": 0,
+   "checked": "2026-12-21",
    "read": [
     "https://gtaside.com/tips/gta6/easter-eggs/",
-    "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"
+    "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-underwater-research-facility-location/"
    ],
-   "unreadable": [],
+   "unreadable": [
+    "https://www.magicgameworld.com/?p=151861 (blocked host; search snippet only)"
+   ],
    "conflicts": [
-    "gtaside places the station past the southwest military base; xboxplay places it west of Mile Zero Air Station, under a yellow buoy.",
-    "The laptop photo trigger is on gtaside only; xboxplay mentions a computer reading Facility 5 and no photo.",
-    "The Goose Key pin does not match either page; xboxplay says Mariana County and gtaside does not place it on Goose Key."
+    "games.gg places the dive spot at Belpoint Strait and says the station location is unconfirmed, while xboxplay places it west of Mile Zero Air Station under a yellow buoy.",
+    "The safe code 80085 appears only in search snippets and is not on any read page, so it was removed.",
+    "The laptop email and photo trigger are on gtaside.com only; games.gg does not mention them."
    ],
-   "note": "The two read pages are independent; the photo trigger is not yet confirmed by a second site."
+   "note": "Still single-source for the trigger. The location is contested between two readable pages, so the item is not verified."
   }
  },
  "maps": [

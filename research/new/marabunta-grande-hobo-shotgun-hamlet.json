@@ -1,0 +1,57 @@
+{
+ "slug": "marabunta-grande-hobo-shotgun-hamlet",
+ "group": "lead",
+ "title": "The Marabunta Grande Hobo shotgun near Hamlet",
+ "hook": "A free shotgun sits in a storage building south of Hamlet, close to the highway.",
+ "theme": "Hidden places", "type": "Collectible", "kind": "Weapon find",
+ "mode": "Free roam", "region": "Hamlet", "minutes": 5, "clock": "Any", "party": "Either",
+ "anchor": "An industrial storage building south of Hamlet, near the highway.",
+ "prep": "A vehicle helps; the building is near the highway.",
+ "steps": [
+  "Drive to the industrial storage building south of Hamlet, near the highway.",
+  "Enter the building and find the weapon case.",
+  "Take the Marabunta Grande Hobo shotgun from the case.",
+  "Pick up the cash nearby if you want it."
+ ],
+ "finish": "You have the Marabunta Grande Hobo, a free unique shotgun.",
+ "retry": "One source says the gun appears only in a random warehouse encounter in Hamlet, so it may not be there on every visit; check again later.",
+ "spoiler": "",
+ "certainty": "Two sources place the shotgun in a Hamlet warehouse; they disagree on whether it is a fixed spot or a random encounter.",
+ "sessionExcluded": false,
+ "sources": [
+  "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+  "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+  "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+ ],
+ "pins": [{"id": "L262", "label": "Hamlet Water Tower, orientation only: the storage building is south of Hamlet", "kind": "area"}],
+ "evidence": {
+  "location": {
+   "summary": "Keengamer places the shotgun in an industrial storage building south of Hamlet near the highway; a second keengamer page says a warehouse behind a Hamlet pawn shop.",
+   "urls": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  "trigger": {
+   "summary": "PowerPyx says the gun only appears in a Hamlet warehouse random encounter, which conflicts with Keengamer's fixed-spot description.",
+   "urls": [
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ]
+  }
+ },
+ "verification": {
+  "read": [
+   "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+  ],
+  "unreadable": [],
+  "sharedOrigin": false,
+  "conflicts": [
+   "Keengamer's article places it in an industrial storage building south of Hamlet, while its weapons list places it in a warehouse behind a Hamlet pawn shop.",
+   "PowerPyx says the gun appears only in a random Hamlet warehouse encounter, while Keengamer describes a fixed spot.",
+   "The Hamlet pawn shop named in the weapons list does not appear in the places list, so no matching pin was used."
+  ],
+  "note": "Keengamer is one site counted once; PowerPyx is independent but disagrees on how the gun is reached."
+ }
+}

@@ -9,19 +9,21 @@
   "clock": "Any",
   "party": "Either",
   "hook": "Look for a rare silver-coated coyote in forest and wetland country.",
-  "anchor": "Mariana County · About 290 m east of Big Pine",
+  "anchor": "Leonida forests and wetlands; the fan-map hunting spot near Big Pine, Mariana County, is unconfirmed",
   "prep": "A rare variant, so a sighting is possible but never guaranteed.",
   "steps": [
-   "Go to the pin about 290 m east of Big Pine in Mariana County; this spot comes from a community map report that no guide I read confirms.",
+   "Go to the marked hunting spot near Big Pine in Mariana County, or to other forest and wetland country in Leonida.",
    "Search the tree line and nearby wetland edges for coyotes.",
-   "Look for the silver coat among them before moving in close."
+   "Look for the silver coat among them, watching from a distance before moving in close."
   ],
   "retry": "Leave the area and revisit later; guides call the variant rare and give no respawn interval. If nothing shows, try other forest and wetland areas.",
   "sources": [
    "https://gta6.fbritoferreira.com/",
    "https://www.gtaboss.gg/gta-6/animals/northern-silver-coyote",
    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
-   "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+   "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+   "https://libertycity.net/map/gta6/5593-albino-gators.html",
+   "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-silver-coyote/"
   ],
   "kind": "Wildlife sighting",
   "certainty": "Community map report",
@@ -31,22 +33,24 @@
   "variable": true,
   "type": "Encounter",
   "verification": {
-   "status": "unconfirmed",
-   "independent": 0,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
     "https://www.gtaboss.gg/gta-6/animals/northern-silver-coyote",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
+    "https://libertycity.net/map/gta6/5593-albino-gators.html"
    ],
    "unreadable": [
     "https://gta6.fbritoferreira.com/",
-    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+    "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-silver-coyote/"
    ],
    "conflicts": [
-    "Neither readable guide mentions Big Pine or Mariana County, so the pin is a single-source map report.",
-    "A search snippet from an unread page placed this coyote on the Watson Bay to Hamlet marshlands, which differs from the Big Pine pin; it was not read."
+    "libertycity.net places a Northern Silver Coyote hunting location near Big Pine in Mariana County, while gtaboss.gg and games.gg name no county.",
+    "A search summary of a GTABase page places the silver coyote in Grassrivers, not Big Pine; that page was not read.",
+    "The Dexerto article text was cut off, so its location and trigger could not be checked."
    ],
-   "note": "The interactive map was empty to the fetcher; the two guides confirm habitat and rarity only."
+   "note": "Habitat is supported by two sites; the Big Pine pin rests on one fan-map mention and remains unconfirmed."
   }
  },
  "maps": [

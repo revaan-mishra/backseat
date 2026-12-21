@@ -1,0 +1,62 @@
+{
+ "group": "references",
+ "guide": {
+  "id": "n82",
+  "title": "The Cockroach Xtreme 556 hidden behind toilet paper in Tequesta",
+  "theme": "Hidden places",
+  "region": "Vice City",
+  "minutes": 5,
+  "clock": "Any",
+  "party": "Either",
+  "hook": "A suppressed rifle sits behind a fake wall of toilet paper bales in a Tequesta storage space.",
+  "anchor": "In Tequesta, Vice City, between the airport and Tequesta Retreat, in a storage space behind a row of toilet paper bales.",
+  "prep": "Available once you have entered the Tequesta area in Chapter 3.",
+  "steps": [
+   "Go to the Tequesta area, between the airport and Tequesta Retreat.",
+   "Find the storage space or garage described in the guide.",
+   "Walk past the row of toilet paper bales near the entrance.",
+   "Take the suppressed Cockroach Xtreme 556 from the crates behind the bales."
+  ],
+  "finish": "You have the Cockroach Xtreme 556, a free unique suppressed rifle with pre-installed attachments.",
+  "retry": "The two sources name different buildings; if the storage unit is not there, look for the garage of the Sunrise Motel in Tequesta.",
+  "sources": [
+   "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705",
+   "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+  ],
+  "kind": "Reference lead",
+  "certainty": "Both pages place the rifle behind a stack of toilet paper in Tequesta; they name different buildings.",
+  "mode": "Free roam",
+  "followups": [],
+  "type": "Lead",
+  "verification": {
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
+   "read": [
+    "https://xboxplay.games/gta-6/gta-6-cockroach-xtreme-556-assault-rifle-location-77705",
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "unreadable": [],
+   "conflicts": [
+    "xboxplay says the rifle is in a Doomsday Prepper storage unit between the airport and Tequesta Retreat, while Keengamer says it is in the garage of the Sunrise Motel in Tequesta.",
+    "xboxplay says entry is by forcing the unit door or breaking the wall, while Keengamer does not describe the entry method."
+   ],
+   "note": "Two independent sites; they agree on the toilet paper concealment but not the building, so this stays a lead."
+  },
+  "reference": true
+ },
+ "maps": [
+  {
+   "id": "L227",
+   "label": "Tequesta on the Water, Tequesta, orientation only: the storage space is in the Tequesta area",
+   "kind": "area",
+   "provider": "GTADB",
+   "url": "https://map.gtadb.org",
+   "verification": "description-derived area",
+   "sourceKey": "L227",
+   "near": "L227"
+  }
+ ],
+ "anchor": null,
+ "links": null
+}
