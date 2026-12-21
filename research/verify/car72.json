@@ -1,52 +1,54 @@
 {
  "id": "car72",
  "set": {
-  "prep": "Save first. No clue is needed for the code.",
+  "hook": "A farm garage east of Port Gellhorn hides a Stallion.",
+  "anchor": "Ambrosia farm, east of Port Gellhorn; the garage behind the main farmhouse",
+  "prep": "No key cloner or Slim Jim is named on the pages read. The farm residents attack if you linger.",
   "steps": [
-   "Find the wooden garage just west of Ambrosia, between the town and Frogswater.",
-   "Go to the keypad beside the grey side door, not the roll-up door.",
-   "Enter the code from the spoiler and check the Stallion inside."
+   "Go to the farm in Ambrosia, mid-map east of Port Gellhorn, and find the garage behind the main farmhouse.",
+   "Deal with the farm residents first; they attack if you linger.",
+   "Enter the code from the spoiler on the keypad securing the garage.",
+   "Check the Classique Emancipator Stallion. One page says it is parked outside the garage."
   ],
-  "spoiler": "Code 120113 opens the keypad.",
-  "retry": "Use the small door keypad, not the roll-up door."
+  "retry": "The farm residents attack if you linger, so deal with them before using the keypad."
  },
  "addSources": [
-  "https://rarethief.com/gta-vi-garage-codes-guide/",
-  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
-  "https://www.gta-companion.com/guides/hidden-cars"
+  "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+  "https://patchcrazy.co.uk/classique-emancipator-stallion-location-in-gta-6/"
  ],
  "changes": [
-  "Removed the 'neglected house' and walking around the back; read pages describe a wooden garage between Ambrosia and Frogswater.",
-  "Code moved out of the steps into the spoiler."
+  "Location corrected: the pages read put the garage behind a farmhouse in Ambrosia, east of Port Gellhorn, not west of Ambrosia toward Frogswater.",
+  "Removed the small-door keypad versus roll-up door detail: neither page read describes it.",
+  "Removed 'save first' and 'no clue is needed': neither page read says so.",
+  "Removed 'Frogswater' from the hook and steps: neither page read mentions Frogswater."
  ],
  "evidence": {
   "location": {
-   "summary": "Wooden garage west of Ambrosia toward Frogswater.",
+   "summary": "Both pages place the garage on an Ambrosia farm, east of Port Gellhorn, behind the main farmhouse.",
    "urls": [
-    "https://rarethief.com/gta-vi-garage-codes-guide/",
-    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+    "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+    "https://patchcrazy.co.uk/classique-emancipator-stallion-location-in-gta-6/"
    ]
   },
   "trigger": {
-   "summary": "Enter 120113 on the keypad by the grey side door.",
+   "summary": "Both pages say the locked back garage opens with the keypad code, and that the residents attack if you linger.",
    "urls": [
-    "https://rarethief.com/gta-vi-garage-codes-guide/"
+    "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+    "https://patchcrazy.co.uk/classique-emancipator-stallion-location-in-gta-6/"
    ]
   }
  },
  "verification": {
   "read": [
-   "https://rarethief.com/gta-vi-garage-codes-guide/",
-   "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
-   "https://www.gta-companion.com/guides/hidden-cars"
+   "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+   "https://patchcrazy.co.uk/classique-emancipator-stallion-location-in-gta-6/"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "Gamebrief and gta-companion do not cover this car.",
-   "Code is confirmed by only one read page."
+   "The earlier record placed the garage west of Ambrosia near Frogswater, while both pages read place it east of Port Gellhorn.",
+   "xboxplay says the Stallion is parked outside the garage; patchcrazy does not say where the car sits."
   ],
-  "note": "Trigger single-source."
+  "note": "xboxplay and patchcrazy are different sites and both give code 120113."
  }
 }

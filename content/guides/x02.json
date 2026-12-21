@@ -6,48 +6,51 @@
   "theme": "Hidden places",
   "region": "Lummox",
   "minutes": 60,
-  "clock": "Any • cabin night suggested",
+  "clock": "Night suggested",
   "party": "Either",
   "hook": "A three-location investigation with real-world-style puzzle solving.",
-  "anchor": "Poppers Convenience Store, Watson Bay; then BURG facility and Evergreen Cabin",
-  "prep": "Chapter 2 complete, or Chapter 3 (guides disagree) • phone camera • scuba gear • a boat helps • go at night: resort security calls police if it sees you",
+  "anchor": "Poppers Convenience Store, Watson Bay; then the underwater BURG facility and Evergreen Cabin at Tallaloko Lakeside Resort",
+  "prep": "Chapter 2 complete (one page says Chapter 3) • phone camera, using the in-game Take Photo prompt • scuba gear from Kenton in Key Lento • a boat or scuba gear is needed to reach the BURG site • go at night: the resort is guarded",
   "steps": [
-   "In Watson Bay, find Poppers Convenience Store. Go through the Employees Only door and photograph — do not just read — the email on the back-office PC with the in-game phone.",
-   "Take a boat west of Mile Zero Air Station to the yellow buoy (one guide calls it a yellow platform). Dive to the BURG facility and photograph the second email on the computer by its sign.",
-   "Travel to the gated Tallaloko Lakeside Resort on the western shore and find Evergreen Cabin near the amphitheatre.",
-   "Optional full puzzle: the four monument symbols (Blanco Memorial, Big Entrance on Dalton Island, the Tallaloko Amphitheater bell, the Manifest Canyon horse monument). You can skip them if you already have the code.",
-   "Enter the unlocked front door and climb the wooden stairs to the keypad. The first email’s table turns the monument symbols into numbers.",
-   "Search the hidden upstairs room, including its projector and wall markings."
+   "In Watson Bay, go into Poppers Convenience Store, use the computer in the employee office behind the store, and photograph the email with the in-game phone.",
+   "Dive beneath the yellow buoy west of Mile Zero Air Station, swim through the opening, and photograph the second email on the computer by the BURG sign.",
+   "Travel to the gated Tallaloko Lakeside Resort on the western shore of Lake Tallaloko and find the large wooden cabin with a stone chimney and an Evergreen sign.",
+   "Optional: find the four monuments that supply the code digits. Skip this if you already have the code.",
+   "Go into the cabin, climb the stairs to the keypad beside the locked upstairs door, and enter the code from the spoiler.",
+   "Go up to the ritual room and take the Tallaloko Knife from the candle circle. Check the jewelry box on the side table."
   ],
-  "finish": "The hidden room is open. The Tallaloko Knife and a jewellery lockbox are reported there. The projector slides and wall markings remain unexplained.",
-  "retry": "If the code fails, retake both phone photos; simply reading the emails is insufficient. Watch for resort security.",
+  "finish": "The ritual room is open. The Tallaloko Knife is in the candle circle, and valuables are in a jewelry box.",
+  "retry": "If the code is rejected, make sure both emails were photographed with the in-game camera; reading them is not enough. Resort security calls police if it sees you.",
   "sources": [
    "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room",
-   "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+   "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+   "https://finalboss.io/gta-6-tallaloko-cabin-code-7304",
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
   ],
   "kind": "Multi-stage puzzle",
   "certainty": "Solved entrance; further mystery open",
-  "spoiler": "Reported solution 7304. Four additional clue sites: Blanco Memorial, Big Entrance on Dalton Island, amphitheatre bell and Manifest Canyon horse monument.",
+  "spoiler": "Reported keypad code 7304, built from the four monuments in colour order: Gold 7, Bronze 3, Black 0, Green 4 (per one guide).",
   "mode": "Free roam",
   "category": "Easter eggs",
   "type": "Mystery",
   "verification": {
-   "status": "single-source",
-   "independent": 1,
-   "checked": "2026-12-20",
+   "status": "verified",
+   "independent": 2,
+   "checked": "2026-12-21",
    "read": [
-    "https://www.gta6choices.com/locations/easter-eggs/evergreen-cabin-ritual-room"
+    "https://finalboss.io/gta-6-tallaloko-cabin-code-7304",
+    "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/"
    ],
    "unreadable": [
     "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
    ],
    "conflicts": [
-    "Story requirement: the page says finish Chapter 2 and also “available from Chapter 3”.",
-    "The second email’s location is described as a yellow buoy in the directions and a yellow platform in the page’s location list.",
-    "Lockbox value ranges from about $60,000 to $67,200 across the page’s cited sources.",
-    "A boat is a suggestion in the cited sources, not a requirement."
+    "The story requirement is Chapter 2 on one page and Chapter 3 on the other, so Chapter 2 is treated as the safer assumption.",
+    "The second email's dive spot is a yellow buoy in one section and a yellow platform west of the runway in another.",
+    "Scuba gear from Kenton is the stated dive requirement on KeenGamer, while FinalBoss mentions Kenton's boat instead.",
+    "The earlier lockbox value range is not given on either page read, so no dollar figure is kept."
    ],
-   "note": "Only one page could be read, and it labels its own confidence “disputed”; the second listed source blocks automated reading."
+   "note": "Two independent sites (FinalBoss, KeenGamer) agree on location, code and photo requirement."
   }
  },
  "maps": [

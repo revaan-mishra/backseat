@@ -1,52 +1,51 @@
 {
  "id": "car67",
  "set": {
-  "prep": "Cut-Off Tool required for the Gellhorn container (Chapter 3 ability).",
+  "anchor": "Gellhorn International Raceway, north side outside the main building (container); alternative: car at the south entrance of Ambrosia Raceway",
+  "prep": "Cut-Off Tool from the Chapter 3 mission 'Meet the Heders' (needed for the Gellhorn container).",
   "steps": [
-   "Choose a spot: the sealed yellow SCOOP container at the north end of Gellhorn Raceway, or the open car outside the south entrance of Ambrosia Raceway.",
-   "At Gellhorn, find the container and use the Cut-Off Tool on its lock.",
-   "At Ambrosia no tool is needed; the car is parked outside.",
-   "Inspect the car and line up a clear exit."
+   "Choose a spot: the locked container on the north side of Gellhorn International Raceway, or the car parked at the south entrance of Ambrosia Raceway.",
+   "At Gellhorn, use the Cut-Off Tool on the container's padlock and drive the car out.",
+   "At Ambrosia no tool is needed; the car is parked outside the south entrance."
   ],
-  "retry": "Reports on the Gellhorn container differ (behind the mod shop vs. the north end); search the raceway grounds."
+  "retry": "Reports on the container's colour differ (yellow or orange). If the car is not at the container, search the raceway grounds."
  },
- "addSources": [
-  "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
-  "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
-  "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
- ],
+ "addSources": [],
  "changes": [
-  "Ambrosia copy is reported open outside the south entrance, not in a container; steps rewritten so the container and Cut-Off Tool apply to Gellhorn only.",
-  "Removed the claim that the container is separate from the drag-strip workshop; no read page supports it."
+  "The container is on the north side outside the main building (GTA6Choices), not behind a mod shop; PowerPyx confirms the Gellhorn container and the Cut-Off Tool.",
+  "Removed 'inspect the car and line up a clear exit': not in the pages read.",
+  "Cut-Off Tool source named: the Chapter 3 mission 'Meet the Heders' (GTA6Choices)."
  ],
  "evidence": {
   "location": {
-   "summary": "Blue Drake Penumbra at Gellhorn Raceway (container) and Ambrosia Raceway (outside).",
+   "summary": "PowerPyx and GTA6Choices place the car in a container at Gellhorn Raceway; PowerPyx also lists the Ambrosia Raceway spot.",
    "urls": [
     "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
-    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+    "https://www.gta6choices.com/locations/hidden-cars/blue-drake-penumbra-container"
    ]
   },
   "trigger": {
-   "summary": "Gellhorn copy needs the Cut-Off Tool; Ambrosia copy is parked outside.",
+   "summary": "PowerPyx and GTA6Choices both say the Gellhorn container needs the Cut-Off Tool.",
    "urls": [
-    "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/"
+    "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+    "https://www.gta6choices.com/locations/hidden-cars/blue-drake-penumbra-container"
    ]
   }
  },
  "verification": {
   "read": [
    "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+   "https://www.gta6choices.com/locations/hidden-cars/blue-drake-penumbra-container",
    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
   ],
   "unreadable": [],
   "sharedOrigin": false,
   "conflicts": [
-   "Gamebrief lists no Blue Drake Penumbra, only a Penumbra FF in a locked garage on Vespucci Island, and calls it a different car.",
-   "Allthings places it only at Ambrosia Raceway, not Gellhorn.",
-   "Cut-Off Tool source mission not stated on read pages."
+   "Allthings places the Penumbra at Ambrosia Raceway only, not Gellhorn.",
+   "GameBrief does not cover the Blue Drake Penumbra; it lists only a Penumbra FF in a Vespucci Island garage.",
+   "GTA6Choices says the container colour varies between sources."
   ],
-  "note": "Allthings and powerpyx agree on Ambrosia; Gellhorn container single-source among read pages."
+  "note": "PowerPyx and GTA6Choices are different sites; PowerPyx is the existing source for the Ambrosia spot."
  }
 }

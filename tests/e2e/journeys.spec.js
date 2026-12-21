@@ -275,3 +275,19 @@ test('browser Back leaves a guide, in-app Back leaves it too, with no stale entr
   await expect(page.locator('.browse-heading')).toHaveCount(0);              // back on Explore home
   await expect(page.locator('h1.title').first()).toHaveText('Explore Leonida.');
 });
+
+test('wardrobe loads more looks in place and scenes filter by time of day', async ({ page }) => {
+  await openApp(page);
+  await page.locator('#firstRide [data-act="intro:skip"]').first().click();
+  await act(page, 'tab:Wardrobe').click();
+  const cards = page.locator('.wardrobe-grid .fit-card');
+  await expect(cards).toHaveCount(12);
+  await act(page, 'more:looks').click();
+  await expect(cards).toHaveCount(24);
+  await act(page, 'tab:Scenes').click();
+  await expect(page.locator('.scene-card')).toHaveCount(14);
+  await act(page, 'sceneClock:Night').click();
+  const n = await page.locator('.scene-card').count();
+  expect(n).toBeGreaterThan(0);
+  expect(n).toBeLessThan(14);
+});

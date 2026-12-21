@@ -78,6 +78,10 @@ function openChoices(key){
  MAIN.querySelector('[data-act="choose:'+key+'"]')?.focus({preventScroll:true})};
  d.showModal()
 }
+function moreBlock(items,key,card,cls,size=12){
+ const shown=Math.min(items.length,(pages[key]||1)*size),left=items.length-shown;
+ return '<section class="page-block" id="page-'+key+'" tabindex="-1"><div class="'+cls+'">'+items.slice(0,shown).map(card).join('')+'</div>'+(left>0?'<div class="more-row"><span>Showing '+shown+' of '+items.length+'</span>'+b('more:'+key,'Show '+Math.min(size,left)+' more','secondary')+'</div>':items.length>size?'<p class="more-end">That’s all '+items.length+'.</p>':'')+'</section>'
+}
 function pageBlock(items,key,card,cls){
  const size=key==='atlas'?8:6,total=Math.max(1,Math.ceil(items.length/size)),page=Math.min(total,key==='atlas'?atlasPage:pages[key]),offset=(page-1)*size;
  const nav=total>1?'<div class="pager">'+b('page:'+key+':'+(page-1),'← Previous','secondary',page===1?'disabled':'')+'<span>'+page+' / '+total+'</span>'+b('page:'+key+':'+(page+1),'Next →','secondary',page===total?'disabled':'')+'</div>':'';
@@ -246,8 +250,9 @@ function exploreHome(){
  const pick=byId[surpriseId];
  let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' guides · '+D.pois.length+' map stops</span></div>';
  if(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
+ out+='<div class="home-top">';
  out+=pick?'<div class="pick-for-you"><div class="eyebrow">Pick for you</div>'+discoveryCard(pick,pickWhy,true)+'</div>':'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
- out+='<div class="home-launch single">'+sessionEntry()+'</div>';
+ out+='<div class="home-launch single">'+sessionEntry()+'</div>';out+='</div>';
  out+=section('Library',b('catalog:All','Browse all '+allRoutes.length+' →','textbtn'))+libraryTiles();
  out+='<div id="around19">'+around()+'</div>';
   out+='<div class="home-more">'+b('tab:Scenes','<strong>Scenes</strong><span>Look, ride and route →</span>','home-more-link')+b('catalog:Guided outings','<strong>All guides</strong><span>'+collectionRoutes('Guided outings').length+' step-by-step routes →</span>','home-more-link')+b('catalog:Reference leads','<strong>Research leads</strong><span>'+D.references.length+' less certain →</span>','home-more-link')+b('reading','<strong>Field collections</strong><span>Curated trails →</span>','home-more-link')+b('scoreOpen','<strong>Score planner</strong><span>Banks, stores and getaways →</span>','home-more-link')+'</div></div>';return out
@@ -413,14 +418,13 @@ function wardrobe(){
  if(sortFits==='Owned first'){const owned=ownedPieces();pool.sort((a,b)=>fitStats(b,owned).count/b.items.length-fitStats(a,owned).count/a.items.length)}
  if(sortFits==='Price low')pool.sort((a,z)=>(a.completeCost?a.knownCost:Infinity)-(z.completeCost?z.knownCost:Infinity));
  if(sortFits==='Saved first')pool.sort((a,z)=>Number(has('saved',z.id))-Number(has('saved',a.id)));
- let s='<div class="eyebrow">LEONIDA • STYLE</div><h1 class="title">Wardrobe</h1><p class="lead">Choose a look, save it, and use Store run to map the pieces you still need.</p>'+segment(['All','Jason','Lucia','Duo'],'who',p.who)+chips(styles,'style',p.style)+searchBox(query.Wardrobe,'Search looks, pieces, stores');
- s+='<div class="row">'+b('studioSort','Use my wardrobe','secondary')+b('pref:style:Screen icons','Screen icons','textbtn')+(compare.length?b('showCompare','Compare ('+compare.length+')','textbtn'):'')+'</div>';
- s+=b('plan','Store run · combine saved looks →','secondary full')+contextHint('wardrobe-v2','Tap an outfit for its actual reference photo, item list and mapped stores. Save looks to combine their shopping lists.');s+=chips(['Screenshots','With images','All recipes'],'photos',p.photos);
- if(showFilters)s+='<div class="filters">'+select('budget',[['All','Any budget'],['250','≤ $250'],['500','≤ $500'],['1000','≤ $1,000'],['2500','≤ $2,500']],'Outfit budget')+choice('sort','Sort looks',['Curated','Price low','Saved first','Owned first'].map(v=>[v,v]),sortFits)+b('resetFits','Reset','smallbtn')+'</div>';
- s+=section('The collection','<span>'+pool.length+' looks</span>')+pageBlock(pool,'looks',fitCard,'wardrobe-grid');
+ const nSaved=D.fits.filter(f=>has('saved',f.id)).length,narrowed=p.photos!=='Screenshots'||p.budget!=='All'||sortFits!=='Curated';
+ let s='<div class="eyebrow">LEONIDA • STYLE</div><h1 class="title">Wardrobe</h1><p class="lead">'+D.fits.length+' looks with item lists, prices and mapped stores. Save the ones you like, then run the shops.</p>'+segment(['All','Jason','Lucia','Duo'],'who',p.who)+searchBox(query.Wardrobe,'Search looks, pieces, stores')+'<div class="chip-scroll">'+chips(styles,'style',p.style)+'</div>';
+ if(showFilters)s+='<div class="filters-sheet"><div class="filters-row"><span>Photos</span>'+chips(['Screenshots','With images','All recipes'],'photos',p.photos)+'</div><div class="filters">'+select('budget',[['All','Any budget'],['250','≤ $250'],['500','≤ $500'],['1000','≤ $1,000'],['2500','≤ $2,500']],'Outfit budget')+choice('sort','Sort looks',['Curated','Price low','Saved first','Owned first'].map(v=>[v,v]),sortFits)+b('resetFits','Reset','smallbtn')+'</div></div>';
+ s+=section('The collection','<span>'+pool.length+' looks'+(narrowed?' · filtered':'')+'</span>')+moreBlock(pool,'looks',fitCard,'wardrobe-grid',12);
  if(!pool.length)s+='<div class="empty">No matching looks. '+b('resetFits','Reset filters','secondary')+' '+b('pref:photos:All recipes','See all outfits','textbtn')+'</div>';
 
- return s+'<p class="small-note">Images are sourced from GTA Fits and attributed community video previews. They load from the creator host when online. Looks without a matched still only appear in All outfits.</p>';
+ return s+'<p class="small-note">Images are sourced from GTA Fits and attributed community video previews and load from the creator host when online. Looks without a matched still only appear under All outfits.</p>'+(nSaved||compare.length?'<div class="store-bar">'+(nSaved?b('plan','Store run · '+nSaved+' saved '+(nSaved===1?'look':'looks')+' →','primary'):'')+(compare.length?b('showCompare','Compare ('+compare.length+')','secondary'):'')+'</div>':'');
 }
 function shopOverview(shops,key){
  const candidates=[...new Map(shops.flatMap(s=>storeLocations(s)).map(p=>[p.id,p])).values()];
@@ -457,8 +461,13 @@ function fitDetail(f){
  s+='<div class="panel"><h3>Wear it somewhere</h3>'+D.scenes.filter(sc=>sc.fit===f.id).map(sc=>b('open:'+sc.id,h(sc.title)+' →','secondary full')).join('')+(D.scenes.some(sc=>sc.fit===f.id)?'':b(' tab:Scenes'.trim(),'Browse cinematic scenes →','secondary full'))+'</div></div>';
  return s;
 }
-function sceneCard(sc){const f=byId[sc.fit];return '<button class="scene-card" data-act="open:'+sc.id+'"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">'+h(sc.clock)+'</div><h3 class="headline">'+h(sc.title)+'</h3><p>'+h(sc.hook)+'</p></div></div><div class="scene-foot"><span>'+sc.stops.length+' stops · '+h(f.name)+'</span><span>→</span></div></button>'}
-function scenes(){return '<div class="eyebrow">LEONIDA • NIGHT DRIVE</div><h1 class="title">Set the scene.</h1><p class="lead">Choose a cinematic outing for a look, a suggested ride and a mapped set of stops. Open any stop to get its directions.</p><div class="spacer"></div>'+pageBlock(D.scenes,'scenes',sceneCard,'scene-grid')+'<p class="small-note">Music is a listening suggestion for your own soundtrack. These are not claimed to be on the in-game radio.</p>'}
+const CLOCK_GROUPS={Daytime:['Daylight','Day','Any; reserve an hour'],'Golden hour':['Late afternoon','Sunset','Dusk into night'],Night:['Night','After dark','Club hours','Day into night']};
+let sceneClock='All';
+function sceneCard(sc){const f=byId[sc.fit];return '<button class="scene-card" data-act="open:'+sc.id+'"><div class="scene-photo">'+photograph(f)+'<span class="scene-clock">'+h(sc.clock)+'</span></div><div class="scene-copy"><h3 class="headline">'+h(sc.title)+'</h3><p>'+h(sc.hook)+'</p><div class="scene-foot"><span>'+sc.stops.length+' stops · '+h(f.name)+'</span><span>Open →</span></div></div></button>'}
+function scenes(){
+ const list=D.scenes.filter(sc=>sceneClock==='All'||(CLOCK_GROUPS[sceneClock]||[]).includes(sc.clock));
+ return '<div class="eyebrow">LEONIDA • NIGHT DRIVE</div><h1 class="title">Set the scene.</h1><p class="lead">'+D.scenes.length+' cinematic outings: a look, a ride and a mapped set of stops.</p><div class="chip-scroll"><div class="chipbar">'+['All',...Object.keys(CLOCK_GROUPS)].map(v=>b('sceneClock:'+v,h(v),'chip'+(v===sceneClock?' active':''),'aria-pressed="'+(v===sceneClock)+'"')).join('')+'</div></div>'+moreBlock(list,'scenes',sceneCard,'scene-grid',20)+(list.length?'':'<div class="empty">No scenes at that time of day.</div>')+'<p class="small-note">Music is a listening suggestion for your own soundtrack. These are not claimed to be on the in-game radio.</p>'
+}
 function sceneDetail(sc){const f=byId[sc.fit],stops=sc.stops.map(id=>byId[id]).filter(Boolean);return '<div class="detail-wrap">'+detailBar(sc.id)+'<div class="eyebrow">Cinematic outing · '+h(sc.clock)+'</div><div class="detail-top"><h1 class="title">'+h(sc.title)+'</h1>'+bookmark(sc.id)+'</div><p class="lead">'+h(sc.hook)+'</p><div class="panel"><div class="scene-top">'+photograph(f)+'<div class="scene-copy"><div class="theme-label">Wear this</div><h2 class="headline">'+h(f.name)+'</h2><p>'+h(f.who)+' · '+h(f.by)+'</p>'+b('open:'+f.id,'Shop the look →','textbtn')+'</div></div></div><div class="factgrid">'+fact('Ride',sc.ride)+fact('Soundtrack suggestion',sc.song)+'</div>'+sceneRouteMap(stops)+section('The route','<span>~'+stops.reduce((n,x)=>n+x.minutes,0)+' min + travel</span>')+'<div class="cards">'+stops.map(routeCard).join('')+'</div><div class="panel"><h3>Make it your own</h3><p class="sub">Use Photo Studio for a wide shot at the first stop. Leave time to drive between the locations; change the plan if the in-game clock makes a stop impractical.</p></div></div>'}
 function progressPanel(){
  const o=hubOverview(allRoutes,state.done),mapStops={label:'Map stops',done:D.pois.filter(p=>has('done',p.id)).length,total:D.pois.length};
@@ -1030,7 +1039,7 @@ document.addEventListener('click',e=>{
  case 'note':askText({title:'Your note',label:'Note',value:state.notes[id]||'',maxLength:280,confirmLabel:'Save note',allowEmpty:true}).then(v=>{if(v===null)return;const t=v.trim();if(t)state.notes[id]=t;else delete state.notes[id];save();render(true);toast(t?'Note saved':'Note removed')});break
  case 'rideOff':modeRide=false;render(true);break;
  case 'rideSpeak':rideSpeak=!rideSpeak;try{localStorage.setItem('backseat-speak',rideSpeak?'1':'0')}catch{/* storage unavailable */}spokenKey='';if(!rideSpeak&&canSpeak)window.speechSynthesis.cancel();render(true);break;
- case 'save':toggle('saved',id);btn.classList.toggle('on',has('saved',id));btn.setAttribute('aria-pressed',String(has('saved',id)));btn.setAttribute('aria-label',has('saved',id)?'Remove from saved':'Save');toast(has('saved',id)?'Saved':'Removed from saved');if(view==='list'&&(tab==='Saved'||(tab==='Atlas'&&localOnly)))render(true);break;
+ case 'save':toggle('saved',id);btn.classList.toggle('on',has('saved',id));btn.setAttribute('aria-pressed',String(has('saved',id)));btn.setAttribute('aria-label',has('saved',id)?'Remove from saved':'Save');toast(has('saved',id)?'Saved':'Removed from saved');if(view==='list'&&(tab==='Saved'||(tab==='Atlas'&&localOnly)||(tab==='Wardrobe'&&D.fits.some(f=>f.id===id))))render(true);break;
  case 'like':toggle('liked',id);render(true);toast(has('liked',id)?'Recommendations updated':'Preference removed');break;
  case 'hide':toggle('hidden',id);render(true);toast(has('hidden',id)?'Hidden from recommendations':'Restored');break;
  case 'complete':toggle('done',id);if(has('done',id)&&state.active===id){state.active=null;save()}modeRide=false;render(true);toast(has('done',id)?'Discovered · nice detour':'Discovery undone');break;
@@ -1040,6 +1049,8 @@ document.addEventListener('click',e=>{
  case 'filters':showFilters=!showFilters;render(true);break;
  case 'shuffle':if(explorePage==='home'){surpriseId=chooseSurprise();render(true);}else render(true);break;
  case 'choose':openChoices(id);break;
+ case 'more':pages[id]=(pages[id]||1)+1;render(true);break;
+ case 'sceneClock':sceneClock=id;pages.scenes=1;render(true);break;
  case 'page':{
   if(id==='atlas')atlasPage=Number(extra);else pages[id]=Number(extra);
   render(true);const section=$('#page-'+id);section?.focus({preventScroll:true});section?.scrollIntoView({block:'start',behavior:motion()});break

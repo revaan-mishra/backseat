@@ -4,14 +4,15 @@
   "id": "car65",
   "title": "Bourbon Windsor",
   "region": "Vice City",
-  "anchor": "Sound4Sound Studio, Stockyard",
-  "prep": "Save first. Expect hostile guards, possibly a dog, at the back gate.",
+  "anchor": "Sound4Sound Studio, northern Stockyard (photo studio, car on the white backdrop)",
+  "prep": "Expect guards in the workroom and gang members in the lounge.",
   "steps": [
-   "Follow the road to the bridge towards Penmarch Isle and look for Sound4Sound in northern Stockyard.",
-   "Go around to the back gate. Once inside, use the right-hand doorway.",
-   "Find the studio with lighting equipment and a green screen. Check the white photography backdrop for the car."
+   "Drive to Sound4Sound Studio in northern Stockyard.",
+   "Enter through the glass double doors into the workroom.",
+   "Take the guards in the workroom down quietly from behind, then cross the lounge carefully; gang members there will fight.",
+   "Find the car in the photo studio, parked on the white backdrop."
   ],
-  "retry": "If you are still in the lobby, backtrack to the rear entrance.",
+  "retry": "If you are still in the lobby, go through the glass double doors into the workroom.",
   "hook": "Sound4Sound Studio, Stockyard",
   "minutes": 15,
   "party": "Either",
@@ -20,7 +21,8 @@
   "sources": [
    "https://www.gta6choices.com/locations/hidden-cars/bourbon-windsor-sound4sound",
    "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
-   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-sound4sound-studio-bourbon-windsor-san4san-k17/"
   ],
   "kind": "Car hunt",
   "theme": "Cinema & cars",
@@ -30,17 +32,19 @@
   "verification": {
    "status": "single-source",
    "independent": 1,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "read": [
     "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
-    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations"
+    "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-sound4sound-studio-bourbon-windsor-san4san-k17/"
    ],
    "unreadable": [],
    "conflicts": [
-    "Trigger details (unlocked, no tracker) come from only one read page; the second read page gives location only.",
-    "Exact room and backdrop details come from one source only."
+    "The earlier record used a back gate; games.gg says the glass double doors are the entrance.",
+    "Allthings gives no region for the studio; GameBrief places it in Stockyard.",
+    "The tracker-free note comes from one GameBrief channel as well as games.gg; the trigger detail is only lightly sourced."
    ],
-   "note": "Second site confirms location; trigger single-source."
+   "note": "Allthings, GameBrief and games.gg are three different sites."
   }
  },
  "maps": [
