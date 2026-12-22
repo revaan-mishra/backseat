@@ -91,3 +91,31 @@ test('map name labels are never cut off', async ({ page }) => {
   const cut = await page.locator('.navmap-label').evaluateAll(els => els.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.textContent));
   expect(cut).toEqual([]);
 });
+
+async function firstEntryVisible(page) {
+  const entry = await box(page.locator('.library [data-act^="hub:"]'));
+  expect(entry.y + entry.height).toBeLessThanOrEqual(await navTop(page));
+}
+
+test('Explore still shows the Library while a guide is in progress', async ({ page }) => {
+  await start(page);
+  await act(page, 'allSearch').click();
+  await page.locator('#all-search').fill('lighthouse');
+  await page.locator('dialog [data-act^="open:"]').first().click();
+  await page.locator('[data-act^="ride:"]').first().click();
+  await act(page, 'rideOff').click();
+  await act(page, 'tab:Explore').click();
+  await expect(page.locator('.resume')).toBeVisible();
+  await firstEntryVisible(page);
+});
+
+test('Explore still shows the Library while a play session is running', async ({ page }) => {
+  await start(page);
+  await act(page, 'sessionOpen').click();
+  await act(page, 'sessionTime:60').click();
+  await act(page, 'sessionGenerate').click();
+  await act(page, 'sessionStart').click();
+  await act(page, 'tab:Explore').click();
+  await expect(page.locator('.session-entry')).toContainText('SESSION IN PROGRESS');
+  await firstEntryVisible(page);
+});

@@ -549,6 +549,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
  .library .lib-ring{flex-basis:34px;width:34px;height:34px}
  .library .lib-ring .ring{width:36px;height:36px}
 
+ /* On a route, Resume is the suggestion, so the Library comes before the other cards. */
+ .explore-home.on-route{display:flex;flex-direction:column}
+ .on-route>.home-top{order:1;margin-top:14px}
+ .on-route>#around19,.on-route>.home-more{order:2}
+
  /* Atlas: search, one Layers button, then the map down to the bottom bar. */
  .atlas-filterbox{margin:0 0 8px}
  .eyebrow.atlas-eyebrow{display:none}

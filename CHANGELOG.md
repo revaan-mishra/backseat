@@ -2,6 +2,7 @@
 
 - **Content first on phones:** shorter header and bottom bar, a hunt bar on Explore, a map that fills the Atlas behind one Layers button, outfits and scenes visible straight away, "Left to find" grouped by category.
 - **Ride mode** takes the whole phone screen.
+- **On a route:** the Library now stays on the first screen, with the suggestion cards below it.
 - **Fixed:** updates that never arrived on an open tab, letters cut off in the A-Z strip, verified leads labelled "Reference only", stray dots in card names, cut-off map labels.
 
 ## 21 December 2026 — Releases v1.23.0 to v1.26.0
