@@ -55,3 +55,10 @@ describe('library hubs',()=>{
   expect(full.offset).toBe(0);expect(empty.offset).toBe(empty.circumference);
  });
 });
+
+describe('card titles with a separator', () => {
+  it('splits "Player · Colour" without leaving a stray dot', () => {
+    expect(splitTitle('Julian Cruz · Bronze')).toEqual({ livery: 'Julian Cruz', model: 'Bronze' });
+    expect(splitTitle('Jude Flores · Standard')).toEqual({ livery: 'Jude Flores', model: 'Standard' });
+  });
+});

@@ -52,6 +52,8 @@ const VEHICLE_OVERRIDES = {
 export function splitTitle(title) {
   const o = VEHICLE_OVERRIDES[String(title || '').trim()];
   if (o) return { livery: o.livery, model: o.model };
+  const parts = String(title || '').trim().split(' · ');
+  if (parts.length === 2) return { livery: parts[0], model: parts[1] };
   let core = String(title || '').trim().replace(/\s+(in|at|near|by|on|outside|under|inside|behind)\s.*$/i, '').replace(/^the\s+/i, '');
   const words = core.split(/\s+/);
   const last = words[words.length - 1] || '';

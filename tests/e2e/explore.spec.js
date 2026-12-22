@@ -57,6 +57,7 @@ test('Ride mode offers read-aloud and survives without wake-lock support', async
 test('Atlas Banks layer lists real banks only', async ({ page }) => {
   await skipIntro(page);
   await act(page, 'tab:Atlas').click();
+  await act(page, 'atlasLayers').click();
   await act(page, 'category:Banks').click();
   const list = page.locator('main');
   await expect(list).toContainText('Fleeca');
@@ -116,6 +117,7 @@ test('Score planner: pick a bank, see getaway points, track the take, mark a loo
 test('Atlas offers "Plan a score here" on banks only, and Back returns step by step', async ({ page }) => {
   await skipIntro(page);
   await act(page, 'tab:Atlas').click();
+  await act(page, 'atlasLayers').click();
   await act(page, 'category:Banks').click();
   await page.locator('[data-act^="place:"]', { hasText: 'Druthers State Bank' }).first().click();
   await actStarts(page, 'scoreOpen:').click();

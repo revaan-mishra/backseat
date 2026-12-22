@@ -1,3 +1,9 @@
+## 22 December 2026 — Phone layout
+
+- **Content first on phones:** shorter header and bottom bar, a hunt bar on Explore, a map that fills the Atlas behind one Layers button, outfits and scenes visible straight away, "Left to find" grouped by category.
+- **Ride mode** takes the whole phone screen.
+- **Fixed:** updates that never arrived on an open tab, letters cut off in the A-Z strip, verified leads labelled "Reference only", stray dots in card names, cut-off map labels.
+
 ## 21 December 2026 — Releases v1.23.0 to v1.26.0
 
 - **Calmer confidence:** the "Sources disagree on N details" line is gone. Guides show a small status chip (Verified, Sources agree, One source, Unconfirmed) that opens the Sources panel; notes from checking sit there, not on the guide.
