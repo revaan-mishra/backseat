@@ -11,6 +11,7 @@ import {createStoreResolver} from '../lib/stores.js';
 import {createStateModel} from '../lib/state.js';
 import {loadPhotos,putPhoto,deletePhoto} from '../lib/photos.js';
 import {askConfirm,askText} from '../lib/dialogs.js';
+import {leadNotice} from '../lib/lead.js';
 const D=BACKSEAT_DATA;
 const $=s=>document.querySelector(s);
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -329,7 +330,7 @@ function routeMapCanvas(entries,focused,z,action='routeStop',key='route:'+detail
 function routeMap(x){
  const entries=(D.questMaps[x.id]||[]).map((m,i)=>({m,p:indexPlaces.get(m.id),i})).filter(e=>e.p);
  const zstate=questMapState.get(x.id)||{stop:0,z:1};const focus=entries[Math.min(zstate.stop,entries.length-1)];
- let out='<section class="quest-map" id="routeMap"><div class="quest-map-header"><div><h2>Map & waypoints</h2><p>'+(!entries.length?'Location not confirmed':entries.length===1?'One mapped location':entries.length+' map references')+'</p></div><span class="map-quality '+(focus?.m.kind||'area')+'">'+(focus?mapQuality(focus.m):'No pin')+'</span></div>';
+ let out='<section class="quest-map" id="routeMap"><div class="quest-map-header"><div><h2>Map & waypoints</h2><p>'+(!entries.length?'No exact map pin yet':entries.length===1?'One mapped location':entries.length+' map references')+'</p></div><span class="map-quality '+(focus?.m.kind||'area')+'">'+(focus?mapQuality(focus.m):'No pin')+'</span></div>';
  if(!focus)return out+'<p class="notice">No reliable position found for this lead. There is no destination pin to navigate to. Check the in-game mission marker if available.</p>'+b('tab:Atlas','Explore named places in Atlas','secondary full')+'</section>';
  const {m,p}=focus,near=m.kind==='area'?null:namedAnchor(p,indexPlaces.get(m.near)),extra=near&&!entries.some(e=>e.p.id===near.id)?[placeEntry(near,{role:'reference',type:'Sights',kind:'landmark'})]:[];
  out+='<div class="quest-location"><div class="waypoint-heading">'+mapBadge({number:focus.i+1,kind:m.kind,type:'Activities',selected:true})+'<div><b>'+h(m.label)+'</b><p>'+h(p.area||x.region)+'</p></div></div><p class="sub">'+(m.kind==='point'?'Set the in-game waypoint on this reported site. The encounter may not spawn.':m.kind==='landmark'?'Find this named landmark first; the actual entrance or objective may be nearby.':'Approximate area only — not a precise waypoint. Look for an in-game marker.')+'</p></div>';
@@ -379,7 +380,7 @@ function detailRoute(x){
  content+=segment19(guideLevels,level,'override');
  if(level==='Discover'&&!modeRide)return content+'<div class="panel"><h3>'+h(x.region)+'</h3><p>Choose Guide for a map and directions, or Reveal for available answers.</p></div>'+rabbit(x)+'</div>';
  if(inSession)content+='<div class="session-route-actions"><b>Current Play Session stop</b><p>Finish only when you have actually reached the discovery.</p><div class="row">'+b('sessionOpen','← Itinerary','secondary')+b('sessionSkip','Skip stop','textbtn')+'</div></div>';
- if(x.reference)content+='<p class="ref-banner">Reference only. Directions here are from the earlier catalogue and may not be sufficient for a reliable trip.</p>';
+ if(x.reference)content+='<p class="ref-banner">'+h(leadNotice(x,Boolean(D.questMaps[x.id]?.length)))+'</p>';
  if(!x.reference&&!modeRide)content+='<div class="row route-start">'+b('ride:'+x.id,count?'Resume ride →':'Start ride →','primary')+b('routeLocate','Locate on map ↓','secondary')+'</div>';
  content+=routeMap(x);
  if(!x.reference)content+=contextHint('ride','Ride mode shows one direction at a time. Map waypoints stay available; optional answers are tucked away.');
@@ -1213,7 +1214,7 @@ function options19(){
 async function checkUpdate(){
  const info=$('#update-state');if(!info)return;info.textContent='Checking…';
  try{const reg=await navigator.serviceWorker?.getRegistration();if(!reg){info.textContent='Offline installation unavailable here.';return}
- await reg.update();info.textContent=reg.installing||reg.waiting?'Update downloading. Reopen when ready.':'Update check complete.'}
+ await reg.update();if(reg.waiting){$('#refresh19').hidden=false;info.textContent='A new version is ready. Tap Update.'}else info.textContent=reg.installing?'Downloading a new version. The Update button appears when it is ready.':'You have the latest version.'}
  catch{info.textContent='Could not check. Try again online.'}
 }
 let undoTimer;
