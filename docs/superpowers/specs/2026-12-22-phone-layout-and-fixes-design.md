@@ -1,6 +1,6 @@
 # Phone layout and bug fixes: design
 
-Status: awaiting owner approval (22 Dec 2026). Base: v1.28.0, branch `next-1221-162242`.
+Status: approved and built (22 Dec 2026), not released. Base: v1.28.0, branch `next-1221-162242`.
 
 ## Why
 
@@ -52,3 +52,14 @@ The rules below apply at phone width (under 650 px). Desktop keeps its current l
 - `npm run check` and `npm run e2e` pass. Browser tests that tap Atlas filters or Wardrobe styles open the new button first.
 - Each screen is checked at 393 x 660 against the table above, and once at desktop width.
 - Commits carry only the owner's name (`HANDOFF.md`). Nothing is pushed or released without the owner's OK.
+
+## Added while building
+
+The owner asked for more creativity inside the current look, without a visual overhaul.
+
+- **Hunt bar** at the top of Explore: what is left to find, with one segment per Library category that fills as items are ticked. It replaces the "What's left to find" row on every screen size.
+- **Ride mode** on a phone shows only the current step, with Exit, Map and Done. Header and bottom bar are hidden.
+- **Map name labels** are sized from the measured text, so none are cut off.
+- The Guide button in the phone header is the "?" icon alone.
+
+The phone goals are tested in `tests/e2e/phone.spec.js`.
