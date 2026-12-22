@@ -256,7 +256,8 @@ function exploreHome(){
  const pick=byId[surpriseId];
  let out='<div class="explore-home"><div class="home-heading"><div><h1 class="title">Explore Leonida.</h1><p class="sub">Find somewhere worth going next.</p></div><span class="home-count">'+D.routes.length+' guides · '+D.pois.length+' map stops</span></div>';
  out+=huntBar();
- if(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id)out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume');
+ const onRoute=Boolean(active&&active.steps&&!has('done',active.id)&&active.id!==activeSessionStop()?.id);
+ if(onRoute){out=out.replace('class="explore-home"','class="explore-home on-route"');out+=b('resume:'+active.id,'<div><span>On your route · '+activeCount+'/'+active.steps.length+' steps</span><strong>'+h(active.title)+'</strong></div><strong>Resume →</strong>','resume')}
  out+='<div class="home-top">';
  out+=pick?'<div class="pick-for-you"><div class="eyebrow">Pick for you</div>'+discoveryCard(pick,pickWhy,true)+'</div>':'<div class="empty">You have discovered or hidden all mapped suggestions. Browse the full catalogue to revisit places.</div>';
  out+='<div class="home-launch single">'+sessionEntry()+'</div>';out+='</div>';
